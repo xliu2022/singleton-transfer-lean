@@ -1,0 +1,53 @@
+'SingletonTransfer.CoreAxis.exists_coloured_universal_product_compiler' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.CoreAxis.colouredUniversalOrder_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.SingleCoreAxis.universalOrder_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.SingleCoreAxis.computedRealizationProduct_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.VariableFaceCatalogue.exists_exact_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.VariableFaceCatalogue.exists_bounded_catalogue_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.VariableFaceCatalogue.exists_rational_threshold_equivalent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.VariableFaceCatalogue.repeatedMember_has_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Regularity.RankHostGeometry.exists_pinned_counting_sample_at_manuscript_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Regularity.exists_variable_pinned_face_catalogue_extraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Regularity.exists_variable_positive_realization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.exists_positive_dependent_realization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.homDensity_finiteSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.support_mass_pow_mul_homDensity_induce_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Cherry.exists_evaluation_count_at_manuscript_constants_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.CherryDensity.density_le_of_ordered_palette_count_seeds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.CherryDensity.exists_weighted_face_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.exists_directed_complete_marginals_bounded_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.uniform_complete_marginals_missing_order_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+1
+1
+1
+0

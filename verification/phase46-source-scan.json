@@ -1,0 +1,21 @@
+{
+  "phase": 46,
+  "scope": "production Lean source after stripping nested comments and strings",
+  "modules": 1630,
+  "counts": {
+    "sorry": 0,
+    "admit": 0,
+    "sorryAx": 0,
+    "axiom": 0,
+    "native_decide": 0,
+    "unsafe": 0
+  },
+  "occurrences": {
+    "sorry": [],
+    "admit": [],
+    "sorryAx": [],
+    "axiom": [],
+    "native_decide": [],
+    "unsafe": []
+  }
+}

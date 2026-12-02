@@ -1,0 +1,4167 @@
+{
+  "lean": "Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)",
+  "dependency_manifest_sha256": "4d681960d8ec718a7dc70b5e8e4bb1b0ff6b9f37b6f3c65875026788a6795819",
+  "axiom_spec_sha256": "8177b83c388a2d7ac47c71d96c0b8ed56e66d5fca1e8469e33f7468d0af3f8b8",
+  "verification_mode": "hash-checked incremental",
+  "modules": [
+    {
+      "module": "SingletonTransfer.Hypergraph.Basic",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3ddff1452a483db83c06ce93f6bd6b58e37ef6faa59abe9eb5d87e1151a3cde4",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "e1e294e58f66b8dd2727f569ccc93fdcb5d8006f5ea470b1cbd62399a866e2e7",
+      "original_compile_seconds": 1.93
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.Codegree",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "b5538a50245eee1450f7acae743af84ce3801fc49cc886c711bed9427df2fca2",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "70b2d90ab65060faf2024316924c29c1d00cf0da75b37a3534ffefafc80ce8ff",
+      "original_compile_seconds": 1.769
+    },
+    {
+      "module": "SingletonTransfer.Density.Codegree",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "4955e365a582d4acdb2af4aecf1b8cf1640a22199ae8f1e6444376eb891101fe",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "f3fc7471bb079f44d1ee5c2b8dc1410d72d453326f677036454f1a31c40b16d8",
+      "original_compile_seconds": 1.456
+    },
+    {
+      "module": "SingletonTransfer.Density.Extremal",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "517939dd435bf4bf96a5503a50d577660300b66e9d56f8eda56cb16541e13c19",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "78beb67220ff5ff04c66b7809f14b2d77899b47a4196ebfb0be5c7232a03ad22",
+      "original_compile_seconds": 2.091
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.Relation",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "1f0e3d4eb186c77f2d05ff5a495bc9f6df5817fe07bec95d8e894e3c05c2b758",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "84be8b1e0e2959d7ac8b0ad78d4a3dd286e79f2e44771e859fb6727543dff249",
+      "original_compile_seconds": 1.439
+    },
+    {
+      "module": "SingletonTransfer.Density.SampledGraph",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "2df40a42c136ff61580c00a23cbaa922f4961a95373af61deb406ea5ed5bcc4c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "6b74e5c7d69b7a995bc7eb6e94e6590d10fe2a618c136addf4b3f55b797f55b0",
+      "original_compile_seconds": 2.009
+    },
+    {
+      "module": "SingletonTransfer.Density.SamplingBounds",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f3ad96405fbe70142e24fe37c8b660aa7759ef56d92cf23ab8be67283a691dd4",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "88ee836f31632f61c9d41adbc14d6dd3bddb5e29cbe2d7d5db85fe3bd38bcd79",
+      "original_compile_seconds": 4.903
+    },
+    {
+      "module": "SingletonTransfer.Density.SamplingCounting",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "768bf83a677b6f5e35873115ba03387507b59735c182a771aeaabd8efe3b813b",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "96e26a5c6fc816aec25a88cd8a63ceda50344fbd08c290ad5898f88e6847d16c",
+      "original_compile_seconds": 4.057
+    },
+    {
+      "module": "SingletonTransfer.Density.SamplingPair",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "8bb659619f08e55f93ea3b62f6a107469d18919fc81a8037834577ba3caf1db9",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "2a6bf11f9da5c65c566a4d5e37dac0a5435b245bf93df1c1de074a8f36e53cec",
+      "original_compile_seconds": 2.143
+    },
+    {
+      "module": "SingletonTransfer.Density.SamplingProbability",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3ad36ecad2a437510c7d481b4dec60b3d25a63f890421ca7390a865448877d40",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "2fea8f514aed3c1d7aa455285cc62e57ac45bb0d7835514d40a9a9de7e612297",
+      "original_compile_seconds": 63.235
+    },
+    {
+      "module": "SingletonTransfer.Density.SamplingConditional",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a1c60cd0e112b1ac8177a6032dfb8ce14f433c7931d94c1c2101898837723cb7",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "cc94ce11db53c6c72b0f2099c2cf0b7f2b317b83948698cf2078001fbda2974d",
+      "original_compile_seconds": 9.513
+    },
+    {
+      "module": "SingletonTransfer.Density.SamplingUnion",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "2071caae8231a15a2bd1d3f47e6bdfbcd09be99b59bc9f3f295c2a08810d2f52",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "e7433545c18e5cce7b3c4b5231fde61a349c61cc82632e20a34a911635c5011e",
+      "original_compile_seconds": 3.639
+    },
+    {
+      "module": "SingletonTransfer.Density.SamplingExistence",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "d4afd3e29c73a3f06f2084b953c26e31bfbfd20ec81021d4bcb917e7553fc624",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "7eb9cd68ad311f2b58b49db8882b066114884a4a41173a841fad7192dab3d468",
+      "original_compile_seconds": 5.438
+    },
+    {
+      "module": "SingletonTransfer.Density.CodegreeSampling",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "c09c701a9ed7ba744afe9cff1cbd121e2ccc6f460969e0b82b8573521e5f0e81",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "b863ffe9b42a59e5abea98c7d3413ab4bae78a00e0e07719596595ca5da25a5c",
+      "original_compile_seconds": 2.581
+    },
+    {
+      "module": "SingletonTransfer.Density.ExtremalNumber",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "0b87a6d2612f0f51f96f6505c82e5e74dc622d776f6c3ffa8b2ce005cb3fe291",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "7850bebc7e0a7b6bae9048c243831d87adf2e1e354923e3f881a4a9b37bb3d10",
+      "original_compile_seconds": 2.009
+    },
+    {
+      "module": "SingletonTransfer.Transforms.Psi",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "6416114cba64727c8c9a7fd7550ad017424ceec175c5bb8515672985eacc9f3d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "8688178bda494de50bceae07e9f95307a1257a79e08673024ad90a41f701045d",
+      "original_compile_seconds": 3.769
+    },
+    {
+      "module": "SingletonTransfer.Constructions.CodegreeJoin",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "73ae9aa5bf67522ce8d5a09c6c1e4438fd2f1b699a7315f537c740f387e59756",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "1667b310a1c2c1eaeaf4503d076a222c236b75475afd034a5f4ec1c495a8fba2",
+      "original_compile_seconds": 11.01
+    },
+    {
+      "module": "SingletonTransfer.Constructions.Direct",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "7d6f2560eaebcbc997e7cc1ec5f817dc2bc0b1eae27f47addf2f0f80ed55d247",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "faa2205f89459f540d9c423b01464d929c3250418692e0baf0cb4d6efbb5bf12",
+      "original_compile_seconds": 5.603
+    },
+    {
+      "module": "SingletonTransfer.Constructions.CodegreeJoinFree",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "0c3741fbdc3f9983f82d1ff28093241f0ca4837bcdee91b1ef1e2d0d2a0816d5",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "c39e235d83d164da075787dfa29cdb7b464826a4b5be4a8ff86079f2d94a0066",
+      "original_compile_seconds": 3.701
+    },
+    {
+      "module": "SingletonTransfer.Theorems.DirectLower",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "26a197186cddd8ec65adeba393632b02b44dde1b2b8f6f3b98b49e2d9fd7c0a8",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "23288d0b38dad79bf774cd38818c14b12e921c646caa432d5ed443345c29982b",
+      "original_compile_seconds": 2.92
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.Greedy",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "2deb8da8b9a95e3c2f61038ff47ba5effa6fc01f42665111f9855ccc4a3406bd",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "d1780e596215dfc5706a0e7cb00c82335d312a8fbac73c97ec4056b1bde828d2",
+      "original_compile_seconds": 1.59
+    },
+    {
+      "module": "SingletonTransfer.Constructions.DirectEmbedding",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "09d06bfbd2d77023dd6ecc6b24fbfae8d9edac09bf3a7da6e5256de3017a13c1",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "ce7905ba13d45a6d61665fd4619e9aaf808239b4d7a6788cd7aa9537fa04648c",
+      "original_compile_seconds": 2.377
+    },
+    {
+      "module": "SingletonTransfer.Theorems.DirectUpper",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "70c1150f13828854f75e9fe8c212959213705df86dbac588d5c30f821fe3b043",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "cb0d85f2e45105e8679d29d69e8100788107c61f78fc47441975ba5fda289419",
+      "original_compile_seconds": 6.426
+    },
+    {
+      "module": "SingletonTransfer.Theorems.DirectCodegree",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "7e30af4b6a9ceb78cfd3c55f30379768520cbaf3419156e22e6ce3640429470b",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "bb45c571690bf29e1df3ddbfb8539506e82fe091a7b7c79f75998dec764c5ca4",
+      "original_compile_seconds": 3.44
+    },
+    {
+      "module": "SingletonTransfer.Theorems.CodegreeLimit",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "325875d3cb666062a9fef2aaf2f455601d9ea2860b1094f61abeae2796080eb4",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "c3bf8f9f9b866d19dcc46b433bb6641eadef3c61eddd21f243ebc24e70a0a95c",
+      "original_compile_seconds": 14.634
+    },
+    {
+      "module": "SingletonTransfer.Constructions.DirectCounts",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a62042016d1d44d62b7685c8c2908849d2d9e7ab14399157e36c00ce56c0f8c8",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "5efe039ea73bc636f733f731e2d4e3b3ccd390d1702d62dd20788c97be28d832",
+      "original_compile_seconds": 3.666
+    },
+    {
+      "module": "SingletonTransfer.Constructions.DirectExamples",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "e1ee6de6a87d186c778b950d6283ae7d471c2d9803f2e1de5e68f57e3b1e9605",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "4b78fc874dbdc8340ecfaf3629cebb76813c447757cd4f9a96b4f89c9d194827",
+      "original_compile_seconds": 2.566
+    },
+    {
+      "module": "SingletonTransfer.Theorems.SingleEdge",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "ca6d7b80c1480216f8cb9efdab5d300542c7fd4cb2bdccc104a4e7aec9ff9712",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "745a01b11248a21ed970c000b5b449530e5926c71a598812a36ae9d52bd07869",
+      "original_compile_seconds": 4.019
+    },
+    {
+      "module": "SingletonTransfer.Transforms.PsiField",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "43b6b420319a9219445f0879745d9d8e0a64655fcf15665c57077a04ffeae315",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "1b9351b95900d515bcfdff69b3d2898569af3ac54cd2799f1959f29e12e26347",
+      "original_compile_seconds": 18.843
+    },
+    {
+      "module": "SingletonTransfer.Theorems.Examples",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "d663240eaaa2f89e25e2f4c976a31ea62a5206c839f9f022314424f5f7cd49a1",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "47c62d17d32aafd0b5d69b245afc28ec19e2e928e7d6c2a66e4defdbd834c29c",
+      "original_compile_seconds": 29.876
+    },
+    {
+      "module": "SingletonTransfer.Palette.Basic",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "ab15c79bc79d0c2044e0753ed4540d933bd01ae9bc09edee27ebec01e5694191",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "4b5bee52135ad13ca34980ad3795877ecd6f91e5663e5b891a1f28fc67b1bf95",
+      "original_compile_seconds": 2.968
+    },
+    {
+      "module": "SingletonTransfer.Palette.Product",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "ef6f2aebe3f41a1e7d9263dc1d731786a12e8042ff61d6ed8bc7cb62b0db1807",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "0b51db0828213a39838ec202173f04f7ea4931359948dccc18619590a327e102",
+      "original_compile_seconds": 2.077
+    },
+    {
+      "module": "SingletonTransfer.Palette.Weight",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "0790523b247f0e8e5c42ef5201ebf7dc01ab5315bf2044b7be1aee0a206efbfe",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "e9640abaf90bc62eb2d101c0e91fbf8fd889cc0a8d88801df0cd4451584a2969",
+      "original_compile_seconds": 3.853
+    },
+    {
+      "module": "SingletonTransfer.Constructions.RootPalette",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a6291d06fbc7b3c90542e57e9ac3faf5f4a13b9ad9493fb9ad00fd5815a52c0c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "f78b928bea6071974067f5796849812e94cf1d04abdfb11d74be4b382cc1e2f5",
+      "original_compile_seconds": 2.631
+    },
+    {
+      "module": "SingletonTransfer.Transforms.RootBalance",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "89f7bb7c21d8adda76ce16cf1a170c04813b14eb8f98ee78812c19610263a3f2",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "2bfec589f406ae26124b7ddac6d73280feb5dec28fcbc42409c9c3f3d117368f",
+      "original_compile_seconds": 4.938
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.Uniform",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "e54cad53828890b58dd177dfde2e65f72e84e219e98df67f749bdea4a0329436",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "99d7be50fbe6188dfa13e58e322ba64d332bf4c2baf0e69b6102d80959e3fead",
+      "original_compile_seconds": 2.822
+    },
+    {
+      "module": "SingletonTransfer.Constructions.RootDistinctMass",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "4875cadb6d8b60ff5220ac8545a4b8a967bbdc06e6ba0e2ed4e6b75b94f79489",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "a5776d6d50938b1605cf22e6f25a48272fa44b4162eb98081fcedc57fb3405ff",
+      "original_compile_seconds": 2.393
+    },
+    {
+      "module": "SingletonTransfer.Constructions.RootExpansion",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "d01d9722375cc53a24f61d3a0b95050a6f680a4dd2797d346dbe75ef9cbd1c98",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "ea3dd0f03ff5d40a10783da256ec6ef9d71e74e121c1c06ab8577dd998d9bea1",
+      "original_compile_seconds": 2.807
+    },
+    {
+      "module": "SingletonTransfer.Palette.Lagrangian",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "63e3d73cc7396ed01231212750a9d92134769e4c5fb8e537f8bb2c8a30bdb99a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "d54d0191d92ef4944aab4afe111c0a10fc24efdfd30db18d91b882d364731236",
+      "original_compile_seconds": 2.099
+    },
+    {
+      "module": "SingletonTransfer.Transforms.Phi",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "c1a5bdea6fd74949964a6480a2da166efc268c45c70d27a5c7a03c9851af39a0",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "93e6e397f1a9339317ac26ab54e40e17699ef35a79f64b20f37a0e3f5def8720",
+      "original_compile_seconds": 5.269
+    },
+    {
+      "module": "SingletonTransfer.Constructions.RootCapacity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "539bfb2792782b32167a0ea01295edf46b1691ea61bc530fe708af9c751ac2bc",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "85811983608f1a1a0517031ddd2ba7025a525c3cd25f78330a7c0f6482550deb",
+      "original_compile_seconds": 2.327
+    },
+    {
+      "module": "SingletonTransfer.Palette.Clone",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f6bf7557bd97e81ac76a79a2b7078c769dfd5bf7359182c294318b9f754e8002",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "b9bc72221d851ad6274e4a93efc262a255e569251a144d9fdb456b2b77fc820d",
+      "original_compile_seconds": 1.624
+    },
+    {
+      "module": "SingletonTransfer.Palette.Blowup",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "d4de4032a9f1896087575a511455318e8cdf515a25ec94d9996f4c3eef39b665",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "10a26072ee254375df7b26582ed54529025dd55203c9a7a7fe35160598ef623f",
+      "original_compile_seconds": 2.287
+    },
+    {
+      "module": "SingletonTransfer.Palette.Collision",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "4433522022fa1dc7a889731150c00ba04d7d2ff1cba643e661649627251f02dc",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "ce951acf67eca741ccd6bee76697b0430d0fa013c0c669b91c1789ebe13650cb",
+      "original_compile_seconds": 2.777
+    },
+    {
+      "module": "SingletonTransfer.Constructions.OrdinaryRoot",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a4fff77bab7e57db3cb946023573014c80aa5e26fbdb34529071ce6984b676f1",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "29a350398126027b527ee5ab1b563a2b13523f86e6dc64d245b1fbef9d892998",
+      "original_compile_seconds": 2.297
+    },
+    {
+      "module": "SingletonTransfer.Constructions.RootFamilyCapacity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "1b4ce6ba1df9b8016a091098edb4d47588bb0edd3d5e576918fe54ce53331219",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "bbbb9a6ba2981e60d6657507be26f59554d69567336de542d9d279323f018043",
+      "original_compile_seconds": 1.75
+    },
+    {
+      "module": "SingletonTransfer.Palette.FiniteModel",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "fb67f558306d4d94c26d8c585371160c0698ab70cc14679804691e1c24533a04",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "d64a0ddb9cce00cce9b3d2e3d73c63e054c41a8ed554b51f7eaccc73901c0464",
+      "original_compile_seconds": 2.118
+    },
+    {
+      "module": "SingletonTransfer.Palette.Induced",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3cf5bfc911a4c37bf88618281bc20b52d001203e6d6d1b2b8b8119c2c3af3079",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "8a65b1f3220c8e2e99b75c9ac86651dbec812b483ac89ac7c7f0372c24816c21",
+      "original_compile_seconds": 1.661
+    },
+    {
+      "module": "SingletonTransfer.Palette.Forbidden",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3a2a27d81bbbf00982e57183ae16a44b6f69d87121ea53a33c5a67102dc3381e",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "d0d23edc6d952660a14f644e401ef9277097dd83ae498ea8c8eb24175e00ea18",
+      "original_compile_seconds": 2.247
+    },
+    {
+      "module": "SingletonTransfer.Palette.ClassCapacity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "8d998065c742b39fa03b6f0f3a389ced0cf3d3083f36be820028768983e5be39",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "ec21022b73009823e4bd3a2ea581a650c25b586728212cf3737609fd3d0cb1ae",
+      "original_compile_seconds": 2.431
+    },
+    {
+      "module": "SingletonTransfer.Constructions.RootClass",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "1f3f0b457c0c9c8abbb4d2e81e7ead65d71a90970d3a0a3af610566438e44489",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "f96e05761720ee09088e2849c2e8613d07ac0361aae7aded3b04a07585978c75",
+      "original_compile_seconds": 2.098
+    },
+    {
+      "module": "SingletonTransfer.Constructions.RootClassRepresentation",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "e8480ffb98acd83d9c9707fed00a5e1955c03c0bfa1efe5faea5396e47ec0da8",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "804773bc0937ab1ab089e993049e45c08701cf389aa3b1658392d76365d40167",
+      "original_compile_seconds": 2.182
+    },
+    {
+      "module": "SingletonTransfer.Theorems.RootClassCapacity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "419758468fd13fcadce369d37ce49975d5c54f561f5fa2dffbf6634668ab57b5",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "57087a179171d52b86cc88ffa80788ece86c59f26b3047cd1c3288f33fa28a64",
+      "original_compile_seconds": 2.634
+    },
+    {
+      "module": "SingletonTransfer.Palette.RandomHom",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "8a67e33e2df8791a48a3c777f56383ef575d0c8e06169cc37d5ad524198bc386",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "de4515ee791954461a2cb5bfdc15a21a9ae202ae57eb2396cc8f31d7e2b0897a",
+      "original_compile_seconds": 4.141
+    },
+    {
+      "module": "SingletonTransfer.Palette.ForbiddenGap",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "b8683eceea491d4dee62e7823782510e83467ed912f6fccc2bbf6646082a99ff",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "7ef7a8ee51a473eb127cb8ae8723c72f1b8b8debf652ddf7055358403fefbc99",
+      "original_compile_seconds": 1.768
+    },
+    {
+      "module": "SingletonTransfer.Theorems.RootClassGap",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "497823d56dec69c2220f17e14ac2df74e887c02ea570e78038f34170687f2b3c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "2735d55cb90b3ab0f634cde88492bf5e56a273a77b5ad3fd194b3891693cb1d3",
+      "original_compile_seconds": 1.619
+    },
+    {
+      "module": "SingletonTransfer.Palette.BoundedTransversal",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "734d8f08cc86e7d860a467deee5fe45d772be644a1ada6ca231ca5b3da4883fc",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "10c6afadc09b8cf2775cce60852d97c07593e436cf9a5c14ef1ad90fe5562889",
+      "original_compile_seconds": 1.907
+    },
+    {
+      "module": "SingletonTransfer.Theorems.BoundedObstruction",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "19f48c09e642865491bee6f6ca8c19e873be10a5b71fcd3f42cb782920d8f57b",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "4f1d77199a94dfbbcfb192ef672ebe00e4597211173d4bc2a823d01f3b4bda1c",
+      "original_compile_seconds": 1.914
+    },
+    {
+      "module": "SingletonTransfer.Palette.SharpCollision",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "c102abe6c818c31a43f8455ba1bdd60bb2aa25b1cc6051eb6ac07c7943112cb7",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "8859ed34a7990a520a9b011339ec56e379c098878821cee82096d1a32c7f9b3a",
+      "original_compile_seconds": 4.439
+    },
+    {
+      "module": "SingletonTransfer.Constructions.SharpOrdinaryRoot",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "9ff5cce930f46d2d07a1710275fb735fa1f447fdc0993c18cdace7418d8a5c70",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "6fe2c19a97ee72b711661e6e28c5f06e66263456bd3e67ccd6ac96ee73a18778",
+      "original_compile_seconds": 4.787
+    },
+    {
+      "module": "SingletonTransfer.Palette.OptimalSupport",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "2cb8386c956d212ff33812156d80356619b600bbcbd985af889d549b6ac7a7de",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "8e8c0e81ff87fa3038f1f5e72675c26df53d72f23248f2cc950ed3e9dcca48d8",
+      "original_compile_seconds": 3.243
+    },
+    {
+      "module": "SingletonTransfer.Palette.Stationarity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "11674aeca81ae9b744a5383cd596011e5eb843a75502664771316e057976dc3a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "86b36cd7c73137364153d75f9bf36cfd49232b0362ffc77900cdc4b91d772be6",
+      "original_compile_seconds": 19.22
+    },
+    {
+      "module": "SingletonTransfer.Palette.ConditionalDegreeBounds",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "040a4483cacbe001193613e830e28c199d3be02b428f32c1c89f8480474a87e1",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "59742a3ed4cf4138d278da13d804f6ad6f3e82315618f5261b284604706ccdb6",
+      "original_compile_seconds": 5.765
+    },
+    {
+      "module": "SingletonTransfer.Palette.RainbowCloning",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "944b22a5bb26e6adbac03ad2f4a2715327eadb46da00a1f02e2b1654faabdae2",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "4025c2253e751c56f0235d4f9b7c25b4a5caa97de74363b2790e5d7e19ff52a8",
+      "original_compile_seconds": 4.369
+    },
+    {
+      "module": "SingletonTransfer.Theorems.WeightedPreparation",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "d17dbf3dabc11e99fd78c3316ac27b7f9814c834d876b4a44e51702398ea7c05",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "701ca8ce729f3c972f1483845b7b71a79770e6c67440fec700cffcb2f3af1939",
+      "original_compile_seconds": 18.748
+    },
+    {
+      "module": "SingletonTransfer.Weighted.Kernel",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "bf45ff9b713c3b1b3225e4535b4c8fb82f4a01d3bdacdbca7b77dda5a865e1c6",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "90a34bd0b29391a55b920417dca489d3ee28e1d8f0ae9141ce5e25d9e1dcaef7",
+      "original_compile_seconds": 3.282
+    },
+    {
+      "module": "SingletonTransfer.Weighted.IndependentSets",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "0ea9426beb79f870b995a22cd61498e0058bd293a0bc805c77e4e2a0f8449671",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "29167ec12553625d5be38eb2654864063ee1fe10f7a352646af6c880ddfc9335",
+      "original_compile_seconds": 4.516
+    },
+    {
+      "module": "SingletonTransfer.Weighted.DenseRelation",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "5d012940c636099e8069529fc40c05f4a916bd478f98b56e4fb9ee89e62df85e",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "22dbfc680fb0d4b45c9acf6646edcecb6eff61c44074804acd50b0985c5872bd",
+      "original_compile_seconds": 6.45
+    },
+    {
+      "module": "SingletonTransfer.Weighted.TransportDual",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "92461cc1d277b7f5efa3be3376a84150399bb35d02e55b6a5afddc9e4d1490a6",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "f13d87e72a08b240bce70c9c81250e007df7800b68e9d44e9369d1cf53040823",
+      "original_compile_seconds": 2.879
+    },
+    {
+      "module": "SingletonTransfer.Weighted.FiniteTransport",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "bccea58d6a5702da2fd7f165950bb9884d6fbc64ca23fce79e575ffa1fbe822c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "2baa4c1807234117b6210a2b70dcbc52c54d0e3ee6471ff39753afd56add28ab",
+      "original_compile_seconds": 64.601
+    },
+    {
+      "module": "SingletonTransfer.Weighted.MixingOfTransport",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "45342d3293a7a9b52ee0f02f4889d270a2d0fd0956ac2baaa0eb4b39c5ff074f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "6a2d1e197f8226d9c9e16a4c205ea0a454cb2777844c9334500237ae17f8d5c7",
+      "original_compile_seconds": 5.674
+    },
+    {
+      "module": "SingletonTransfer.Weighted.SymmetricMixing",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "9dbe145b482d76efab24d81fb1b8f973c7d7eb6481a8468f2552c3d93bc11bd1",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "d1c88a821109223f45363e4454ffc12ecdee8eeafe865de41c0ecb6ce2376f1e",
+      "original_compile_seconds": 2.219
+    },
+    {
+      "module": "SingletonTransfer.Weighted.MixingKernel",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "815c0ae61218fb1cc61971bbab26662daf4aaa545f2a0017af4e99895fada2de",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "8fa9bf6b89eea3c8a1add74199b116cc234c5ca245b39fd35b9a6f6ed8730476",
+      "original_compile_seconds": 23.001
+    },
+    {
+      "module": "SingletonTransfer.Weighted.TensorKernel",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "8c288ee8842d8be7f201817af75e6a3161953ec4ed0e908a04f820b72fe36b61",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "e5b04002de7a685d91089f4a6cbb22076badb2ed27b58aa0a49583bbf16ae6ae",
+      "original_compile_seconds": 9.792
+    },
+    {
+      "module": "SingletonTransfer.Weighted.PiKernel",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "5a80f50483de1399b3700b212fc415fd94a7e9d2dcb7a7fcaa4be3ab24ff3122",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "00de581c6454d57b3347a7b02ccf847bad75ccdbfb8f01427788485fc15052ad",
+      "original_compile_seconds": 2.256
+    },
+    {
+      "module": "SingletonTransfer.Weighted.ProductIndependentSets",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3980675d62f788ced1d2f06cd48286bdf673cd90bcf9cd15d8f6bed2f331170a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "9387dd9e5e7259a2558d2223d8c978a11cac44f8167177bef845541697be7206",
+      "original_compile_seconds": 1.694
+    },
+    {
+      "module": "SingletonTransfer.Weighted.Sections",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "0ddc7750122fd1bb9379510c8804f6552597052461bc52590ba57dd70186404b",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "870103ab4cf01fedf14925f776bcb9f3b2a7e6f7ac21e702ad013e1b1623d74f",
+      "original_compile_seconds": 3.521
+    },
+    {
+      "module": "SingletonTransfer.Weighted.HigherLevels",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "db2292488cbee05f33340dba7814576d0db067d8cd3e732668951c6382839587",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "4f26b200d18e74a4797c677b1a2410c5e5047939e92d1abee9f0546885bf3398",
+      "original_compile_seconds": 4.949
+    },
+    {
+      "module": "SingletonTransfer.Weighted.SpectralLowerBound",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "dbad7595ff049705ea36a82dffb6c3cede22abc23ae92cccf7043501a86cfcaa",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "052a0aa60fd1bfe6474d88ade58042b619dafea2e7d34313782753856e61e4df",
+      "original_compile_seconds": 3.15
+    },
+    {
+      "module": "SingletonTransfer.Weighted.IndependentMoments",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "19b8d3994736c24633fff1091b283bde523220fa9ee127b44d7484409a5bccb9",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "54b16e41ead68694aa05bf793d7b561938705426aeb207828cd69c56db0d155f",
+      "original_compile_seconds": 4.753
+    },
+    {
+      "module": "SingletonTransfer.Weighted.HeavySectionNumeric",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "78537d13fdb02a74de9b09f120524dc4c5ad38b45ce3292ed2a716cfbc8ecf3c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "5a7e396363bb41cb9cd403bc2be887312dad16e4a9e3fac6a65a9ffcaf08e11e",
+      "original_compile_seconds": 23.683
+    },
+    {
+      "module": "SingletonTransfer.Theorems.HeavySection",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "e3855278094c9b56a7f51a1e5d03ee20c56aa246a65e29f9f4531be00d37428a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "d12679412dd563b600a6f4561c8f207c3dd5c27f7be3d774df6b09cd5979a053",
+      "original_compile_seconds": 6.496
+    },
+    {
+      "module": "SingletonTransfer.Palette.Cliques",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "9ea8d8a5eb6f19d9707953c9bdd7e5686000968bfa1dad54053ed7c149e13ed3",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "74dbb1ef3c77d13fed77e9f8052c581c9484e249493635b20b7275ac78193d53",
+      "original_compile_seconds": 3.408
+    },
+    {
+      "module": "SingletonTransfer.Weighted.FixedSampling",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "b79bfa79f13b8bb6ae507275ff61e735ae6a6d6e6d796f542e468cc14a457503",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "76ea3a6cf86cbce929ff07e8fc2ec6be2864fdd5a12913ee44e79402eb614d03",
+      "original_compile_seconds": 5.638
+    },
+    {
+      "module": "SingletonTransfer.Weighted.SamplingRestriction",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "53bca117fe1a7b83378ddf2b5aab7801740eba4c01fb912b53bc8936d879a4a8",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "bbaa6cfb549b6902a26df4a724be052a2476d1f127cfc7930bfa6bad60736df7",
+      "original_compile_seconds": 4.959
+    },
+    {
+      "module": "SingletonTransfer.Palette.ConditionalSampling",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "d1e3c8aedb887acaa312e49fe35a1e2bac99f42e436aeeba72cb50d1e0e8109a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "b58ddf3d5b664a2b0f3897685bfe9ad1e7523efbac40fa416970c411001bd30c",
+      "original_compile_seconds": 19.323
+    },
+    {
+      "module": "SingletonTransfer.Palette.CliqueSampling",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "28d89c9f5fded83d5ed1172fb3969b58d60aa55f00011784f7ee39c5822788be",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "dacfdaa664b10add075d72ef9bb6bc9b3aa6af39b389e762fcba1adf702e4926",
+      "original_compile_seconds": 14.243
+    },
+    {
+      "module": "SingletonTransfer.Weighted.CliqueMarginals",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "64d85227a1ab0b6a00b540a255fde9fd12e00edba60bbbc6485247680284b65d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "c0e357d9fb30a39cdc788d95fe3e406bc785007c848a19161a16cfaff5c8b832",
+      "original_compile_seconds": 21.175
+    },
+    {
+      "module": "SingletonTransfer.Theorems.ExactCliqueMarginals",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "2103bbf353d3e6843db53e27a046505970b55741e6dd7062a163cdbc213c230e",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "60062db9ccfdb5f2d4c160f843383a715df53b29f3f6cb7e4db8c3507cd24e64",
+      "original_compile_seconds": 90.294
+    },
+    {
+      "module": "SingletonTransfer.Weighted.MomentNumeric",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "423110b25155e6ed31b7e42de4db713e45d835fc9aba766f3d28ff1e8e3b71db",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "fc7a636d6310d706626316e9a34d3ae8c82537961c0c1bfd34f22ec4811bdcd9",
+      "original_compile_seconds": 12.65
+    },
+    {
+      "module": "SingletonTransfer.Palette.MaxOptimalWeight",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a365c9a41ef8648d631df6f9351f78edf739defba78aea310610b72a24e0fcd3",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "725f1d857a250e9f7805fed78513d44b70f8e14b29bbe51d2d85cb72cf28090c",
+      "original_compile_seconds": 44.602
+    },
+    {
+      "module": "SingletonTransfer.Palette.CollisionProbabilities",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "78ff2dc5e867bfefe3751075881c7facbd3272bc694b8d35f38b599fba4b5096",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "7806d05de44d4a9550ee16b8e5e7f72c79897b3feed8cf466f0d4e91e1fa772f",
+      "original_compile_seconds": 8.084
+    },
+    {
+      "module": "SingletonTransfer.Palette.CollisionPairs",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "7268d4ce6e8866724360550f92aaa662958c6346197386446d6bc724702c00d9",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "34d49b8156f541532307d06523ec08cc6c42469678639e76959045e513b7b20e",
+      "original_compile_seconds": 8.192
+    },
+    {
+      "module": "SingletonTransfer.Palette.CollisionIntersections",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "eb38b50f076006fe696fbe12cf0cdcf52cb7cca2f9f7bba8fd042ee46e203a3a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "cc0f066f715a9b57f62ea463136903d9a51158bdc7e585e000feeab14e604dc7",
+      "original_compile_seconds": 13.508
+    },
+    {
+      "module": "SingletonTransfer.Weighted.Bonferroni",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "15c1c56658c0cef6e0ec2b56b859c06ecef51990ac653e7800795f40303bddcb",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "f2904240506ba7a964adf2426c2d9e20ac6a3eefbfbbe4b8c5bc02ebfe95ed41",
+      "original_compile_seconds": 7.385
+    },
+    {
+      "module": "SingletonTransfer.Palette.CollisionMoments",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "7b8cf89b8a8d584739eea88a6d837a73d1416f5b7a75240089007f259a6dae6e",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "a8cd1c4b03557fa349c7432c8ebee6136fc13680910e2516b1af33608c45588c",
+      "original_compile_seconds": 21.927
+    },
+    {
+      "module": "SingletonTransfer.Theorems.OptimalMoments",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "65b8289b8c626d2d4fdb4d7ac5a0b596ecd4c1af8a4c3c40eeb8dd9ca53691f7",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "601895576bd6d206b75414580e056ba06ad697580af361cb761196ceba87c8fb",
+      "original_compile_seconds": 76.44
+    },
+    {
+      "module": "SingletonTransfer.Theorems.OptimalMomentSubsets",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "e3510d755a59a962f162f26613a650b8382b2a82e6db8569b19f401a20abbf8c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "027625732c23e5175b533fcdf14a5cc92c210e1bf1c7a9e848cc9d6aff3f7ee7",
+      "original_compile_seconds": 38.301
+    },
+    {
+      "module": "SingletonTransfer.Weighted.CoordinateBudgetBasic",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "bb00121ec99ac4f1884dd344015741af2266b38794189fd832c3d7aebe4b2fa6",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "91c0d1fc7db33f20726a4d08aec7d44462339570079533b3b6a932c0989d2e29",
+      "original_compile_seconds": 3.142
+    },
+    {
+      "module": "SingletonTransfer.Weighted.CoordinateBudgetLog",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "ae5f413b2d5fe4a40d77f3150a33c15906982c750d3fe50936b2999dc82fd0f5",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "f8d2ab18736c257bd242bf965640b12320de12ab10fd24444427cbc5d098d42e",
+      "original_compile_seconds": 4.682
+    },
+    {
+      "module": "SingletonTransfer.Theorems.CoordinateBudget",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f9bffec374b1a27a392a0d7006032094ea062a9abd0fb6c4435c10a4e3508c43",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "5ae529c521cf4d0ff7e026b4aaffc818458e3244506aa2ee694581f70216f2cd",
+      "original_compile_seconds": 2.482
+    },
+    {
+      "module": "SingletonTransfer.Weighted.CoordinateSlices",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "c9c8cb675e153acd73e690d9a36b0d13f8a899a4cc6295631c6394907578a0f5",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "1bc1c839d191f13694421b4b792c0dbd0ce7654e6c177eee52d5312de89c8fcf",
+      "original_compile_seconds": 2.332
+    },
+    {
+      "module": "SingletonTransfer.Theorems.OptimalCoordinateBudget",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "94c7d29ed2eb458a5f416c161759a65c61893aa72088c69571436416c4b4f5de",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "639723c6583feae0c19eec566da8542df7258fbb68a0dc834006b06762e0c706",
+      "original_compile_seconds": 2.714
+    },
+    {
+      "module": "SingletonTransfer.Palette.Compatibility",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "22af39243b7fe16ff977da6866398d2560de82a953e4354a34d18d03862752e4",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "792c0405e0a9a411b35367ec9e38496b069ff9a4ec7f068c7751764cc277b5a0",
+      "original_compile_seconds": 1.74
+    },
+    {
+      "module": "SingletonTransfer.Palette.CompatibilityMass",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "1ede6ed53091100f2f5be990e09ee20293b5078d62f0bda5c17d52238eb86af2",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "78273b316c18428c731306c1242214a3554dfb2805eea6e9ba815c9d7be7d701",
+      "original_compile_seconds": 4.309
+    },
+    {
+      "module": "SingletonTransfer.Theorems.CompatibilityKernel",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "7117b1b65d76b9219d14718e90aa46af5c994809019d3f13ddc134f479e4f763",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "bff41e5f09a9066e393627126c93c364962ced50624ba47644fcf99f475c12fc",
+      "original_compile_seconds": 2.445
+    },
+    {
+      "module": "SingletonTransfer.Weighted.SelectorParameters",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "277332e686a466c5177c3e73c6b7af47253a69a493c587b65a66ea89cd628fd3",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "7cacd46f5ca219aa59f92021f3ee2c962b9ff851940ef762eec367b055872e35",
+      "original_compile_seconds": 5.342
+    },
+    {
+      "module": "SingletonTransfer.Palette.SelectorGeometry",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "b57f8e5181bd2d4cee432f4c2f0d575c139b02c72eb5328d7f4632af35db36e8",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "79d282ef2851b1b033517e9e712c70d9585c6964ba0cd8b3817c9d535b228b07",
+      "original_compile_seconds": 1.923
+    },
+    {
+      "module": "SingletonTransfer.Weighted.SetSections",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "b8a6755fb98e52b9f21f60212065eb481c25b44a41ac54a4ec48ce3e9cd2ba6d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "58fb0e0f4b3e0afc5f660d60e2f2e5d4df3c4ae20d1b59f5bb48d38cec5e72d4",
+      "original_compile_seconds": 2.261
+    },
+    {
+      "module": "SingletonTransfer.Theorems.SelectorFibers",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "479c8fb3feec94c1ee1fed4f62f3498e5bed8e56f8ea2e55eb2e9f778ac14e41",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "45080f2088407dce7ee21757b0915350f12bdec131e65633a221946d2d38f9b1",
+      "original_compile_seconds": 3.497
+    },
+    {
+      "module": "SingletonTransfer.Weighted.AlignedSampling",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "66a7561ff7fde2baa59aa122282cf91b3a677f884bb765b53b590fbbc430854f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "8ae5ea3002052872d5972cc803a86edc8618b20fcef6d71e3d6f66af85598317",
+      "original_compile_seconds": 2.963
+    },
+    {
+      "module": "SingletonTransfer.Palette.CliqueAvoidance",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "429b816206d9e5e8952812777d77fcc4cf584177f248933038510ec39f75223b",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "731542694cc8be2f3c043cec6391119452609d93f958c3d4eee6f7e31f8da07e",
+      "original_compile_seconds": 1.85
+    },
+    {
+      "module": "SingletonTransfer.Theorems.SelectorSampling",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "09e767056be597451bbadfefa40be02bc85f42edd84efa88a18ab3b8d9dc639b",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "b39f25f5010b5952435ef4af6e896742efa6c73619a87541093d3da0eea87142",
+      "original_compile_seconds": 2.596
+    },
+    {
+      "module": "SingletonTransfer.Palette.CliqueCompletion",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "8e52dd9141b5994f02951d9bdc7d2aba69ee9c44a202548a77103d88c36ed547",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "b6da7232a78bdf2ba60d99e7053e9b9b3f30d6d9dc2c9800bfbe2a10999cff20",
+      "original_compile_seconds": 1.971
+    },
+    {
+      "module": "SingletonTransfer.Theorems.SelectorProfiles",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "7b119f6f4e0d893ba4d765808d08b4bc2b824ff1f5ec989c0a77ba83b165c933",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "c47e357fca7ae19aef93a9e130c42850df79f90f2ec61d165a618f1ce7fc5e3c",
+      "original_compile_seconds": 2.725
+    },
+    {
+      "module": "SingletonTransfer.Weighted.HeavyAssignments",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f82ac461d58c0a45d0e052c9f29f68de448795d4d702e7ae23cdf2bc68a588dc",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "1a4b2a1f2dabd3a8a66636578b2ee6ddfa664b4e89955d87094e89277e4425e3",
+      "original_compile_seconds": 2.374
+    },
+    {
+      "module": "SingletonTransfer.Weighted.SliceAssignments",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "0e6a82f3253ef942d6b30dead84102ab34e19ab0cf8d527e84869db27fa8be48",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "c549e94c05265183cc53109ec870c9304e5d0f253e785c61a227f034b5e158fc",
+      "original_compile_seconds": 2.393
+    },
+    {
+      "module": "SingletonTransfer.Theorems.WeightedSelector",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "aa8181d6c121a2bf011edaa0120ffb5ce534ba3b78031150fbf7341772f2d36c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "410d59f1227a16c29f32b8e30035112165ec5e12540bc955082de1c31ab17f0e",
+      "original_compile_seconds": 4.218
+    },
+    {
+      "module": "SingletonTransfer.Theorems.ProductSelector",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "690e85bf0db6ed5ad91c77034b68edd1bd2f7843c1a5be3a01a8edf14fe83016",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "a982b8f0862b204982c7d812bb012d19b06c7985bd2d227de5635af74ac8824c",
+      "original_compile_seconds": 2.905
+    },
+    {
+      "module": "SingletonTransfer.Palette.FiniteSearch",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "8ad41d1da25164dbf195b57426a63bff67440cf68538a12dadb5dc79571478b3",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "a5c00f81fa85675632647279a015cc1d26bebe8683b654e91459507198374af6",
+      "original_compile_seconds": 3.828
+    },
+    {
+      "module": "SingletonTransfer.Palette.RationalWeights",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "535a983b6e5a7b762d02c2df9aadc3ceec268355f6bb8ea75a766292a77a244f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "1424faaae120a03da1d88f901085fd03020802b59f275da6229b92490e3d70d3",
+      "original_compile_seconds": 11.852
+    },
+    {
+      "module": "SingletonTransfer.Palette.FiniteCatalogue",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "4dc29c2ae2ec37c1f567f21484f08fc50905e68bb3c58160591a83b6e73393ec",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "9dda427e0433c1f2f03ed80da73552a3c1cc67cbf7505027251b3c9b6f2f598a",
+      "original_compile_seconds": 4.87
+    },
+    {
+      "module": "SingletonTransfer.Palette.PairGuards",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "2cd304270ad0260de6cb49463e6b7b698c2fc5d0b1b4aaee52c24c14247433bb",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "bc7c15a3102dd3892e5aa73e31d8481e09fdc9e60aaf52015475bdb31449a257",
+      "original_compile_seconds": 13.265
+    },
+    {
+      "module": "SingletonTransfer.Palette.GuardedCatalogue",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a3ef7ef068e9783f84f8eca89c5be05d722950b434eb42043393a546caa252cc",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "5636e658f3a6aa9da75e55a94b0cf05f7fbe9871dd1a7f4d78130f9e6a0905b0",
+      "original_compile_seconds": 3.414
+    },
+    {
+      "module": "SingletonTransfer.Transforms.BernsteinCollision",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "4395e3b12b9450241bc71998729b35eb1dc0a448c21cd8468c43631558f531af",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "926c99fc4585811386df4761d705b5934a7d67e2c99e68233f95d498b5ebe9bc",
+      "original_compile_seconds": 4.219
+    },
+    {
+      "module": "SingletonTransfer.Weighted.GuardGap",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "ac272ae7b335056e2550befdad8a42e9253915b8079bb0167bca42b4e8d9cf08",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "3cd8f8eca0a5e56a3c3152c378587bfe6c238c236b13b433c09c7869f190f829",
+      "original_compile_seconds": 5.094
+    },
+    {
+      "module": "SingletonTransfer.Theorems.CatalogueGap",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "6f09d1f1d62550fb239e3b880568ba3031bf655839dce3c420c392a35d552921",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "d284a13e1903226238683a2e69b492571537bfa7401ae1610f1ad0666269dfd8",
+      "original_compile_seconds": 3.227
+    },
+    {
+      "module": "SingletonTransfer.Theorems.CatalogueCapacity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "466ee6f92dde992ba3d1114406324b0b8ab8768a4d4b4b8b595589cdd23e8501",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "2f4caa3ff176a6171ff15d3eb28a2c73484de322150dfaa4a8ce3b3605f1521b",
+      "original_compile_seconds": 2.174
+    },
+    {
+      "module": "SingletonTransfer.Weighted.EmpiricalSampling",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a26b90c8d8ac5c600a2f0144238a135ecd5caf0a5fb529c620a12a9340804c5f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "1bbfd5f4bc128846e9e86e5830387c27c48bea50c1adff0242e46f87df69ca42",
+      "original_compile_seconds": 1.972
+    },
+    {
+      "module": "SingletonTransfer.Palette.EmpiricalWeights",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "d7cedcf406e5648a278227012c6418f64f695134d5432d40eacf56d1ea21f99d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "5686c60d42f4c2ebe130c77c71aee5bfea9a054f71f0e9d5c2131de1397a2f59",
+      "original_compile_seconds": 2.462
+    },
+    {
+      "module": "SingletonTransfer.Theorems.SmallDenseSubpalette",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "e06652b23a1ff22d71352ff47d12604ad3b852571d76bebde275ac2ba54efb5f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "9daedbd240649dc5604747094ad55cf60d79365c0884fee5226411318ab1b42b",
+      "original_compile_seconds": 1.916
+    },
+    {
+      "module": "SingletonTransfer.Theorems.DenseObstruction",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "52f30da883d69dcbab5d559a85d6e639e2327dc460b91d42ed48c066c949e4d1",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "2ee842d2fd699957fca617c448c567123371053b89d63f614dfe7a8e0ba86fee",
+      "original_compile_seconds": 2.108
+    },
+    {
+      "module": "SingletonTransfer.Theorems.ProductObstruction",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "c46b51f455838b808b1c77ed0873b86da4fe08a733ba22010302421f9417f8b1",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "fa09281fdaa0a39209f4a87d85d8b2257cced00422ec7e58d93d1910080fdda8",
+      "original_compile_seconds": 4.138
+    },
+    {
+      "module": "SingletonTransfer.Theorems.OrdinaryObstruction",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "362b9ca72757104b920c162f591f2d2a07603e3eb27ef4da85351a421a727d5c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "f4cc69daee44a54b5a775a11a87aa1a4959ec18e56740bf344e66840c7759232",
+      "original_compile_seconds": 2.591
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.EdgeDensity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "5e036014f5181b712495654ae9b388959d455b2e360bd1fbc5810f8083e271ae",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "b60930a629f28d161fc39ef2a517e706f4a2fc2040472050b45f1be088b82941",
+      "original_compile_seconds": 1.673
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.Blowup",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "0c1654ebab5516249b0a363c2640a47ac2fc5b96ea5508d99f3ddcf9cb604566",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "cc2ff5d2d68c4e13695b8668a5921e7b1c933a2b20914070f0769c24d62f07c3",
+      "original_compile_seconds": 1.301
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.Relabel",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "5162fce4238e136b9d24ab898ad4eca1749648c64a9c01154283002fb75615d9",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "5e98924ab915a41f195ea64d2fd372598571f376592a7bc8e478f752d2f5c2f8",
+      "original_compile_seconds": 0.936
+    },
+    {
+      "module": "SingletonTransfer.Density.Ordinary",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "df3cffaeac64d328583183e45101eea0a94fd269ea9841b1c53d271f5b8a1733",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "fa6db6af9ae83823b9ee7f0cf0622fcfc488cfd965d60cf9cd966ab00ac72f8f",
+      "original_compile_seconds": 1.237
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.CloneDensity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "ccfe8a7c8e88931ebed2d9ae7fe2bd55727ac2ecaf114e1a69eac8d1f5fcc86f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "0f7f1ef4aa7bf3c34034b75facde66edea21f543b33770d74992507b496259ac",
+      "original_compile_seconds": 1.046
+    },
+    {
+      "module": "SingletonTransfer.Density.OrdinaryLower",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a8701a5c3435c65c3f87bef88be60222a2f86d2a09f8d1a9b5204ea1dbbb66df",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "9d1edd87be89d2711e9a3dce48840c58232a1007ab774a2742d3f6964bfebc7a",
+      "original_compile_seconds": 0.946
+    },
+    {
+      "module": "SingletonTransfer.Weighted.BoxMean",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "14f44b4e806b8d06deafc3b8da0ae9edecef36893275843ff77652ed3c205d8b",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "be0d6c71199a49436e41e8d65208601eefdf40e775f89fa8bbeae8a2897e5439",
+      "original_compile_seconds": 1.337
+    },
+    {
+      "module": "SingletonTransfer.Weighted.DenseSamples",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "16e34b8ca60c198386e36baa60ba7b4424663934368b960bc857cdab52775350",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "64d37400746140cfffa296c876cbe1d8edfbe18043b15ddf375a77b40d1f420a",
+      "original_compile_seconds": 1.305
+    },
+    {
+      "module": "SingletonTransfer.Theorems.DenseCopies",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "c6c3ae33396b1ebec323f18039e2a388c38c2dd3781a774dff0f0f9345cec905",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "92fb33b87d25eef596fee3f0f6186e59fc44283b1916404cf534162c85b564f4",
+      "original_compile_seconds": 1.497
+    },
+    {
+      "module": "SingletonTransfer.Weighted.DenseBox",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "6bb86513785b08775e39e4e469143bd41464a9ec5f843784a848d6c88220d6e5",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "a030c8f36a2c0cff5933eb77143269bc37c4ef5b5c6823e159ce251cb26d02bb",
+      "original_compile_seconds": 1.711
+    },
+    {
+      "module": "SingletonTransfer.Density.OrdinaryUpper",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "dd12b249889cca8ef5446221d5ec0254f4e5da6e13a65fa7b7b7b34d3ac32380",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "7a7bb2d3b2515715edec0439a5a066f36d73ed2148d0d755a506c5050d37c08a",
+      "original_compile_seconds": 1.541
+    },
+    {
+      "module": "SingletonTransfer.Density.OrdinaryExtremal",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "23a600b98caf7e415f91e40c28e7f90adb455505e31aede7f5fb37b13c74d6b4",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "dbb1541dcddf55293f2e8389fdb1b7590359d9344c3ed3843ec48b892f64ea9a",
+      "original_compile_seconds": 1.438
+    },
+    {
+      "module": "SingletonTransfer.Theorems.OrdinaryObstructionCapacity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "1e009d63a2bca53bab94e54385fb1ded18396c56f9abcd8811a8412292b62f2c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "b9021cd686db0cb57bfac648f817d50cb0b19a56bc912900bedbe406437d3e60",
+      "original_compile_seconds": 1.523
+    },
+    {
+      "module": "SingletonTransfer.Theorems.OrdinaryTransfer",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "eb5e420eb1fb63d4e0f9889e222dcd9b69b18e6422af9dd85022f387bfca7190",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "de54758062fb312ca675b082d6b11dbc1c7473e77cdc7defdb6ecf179d509030",
+      "original_compile_seconds": 1.378
+    },
+    {
+      "module": "SingletonTransfer.Weighted.SelectorParametersComputable",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "6fbbc2b3ef47bd2e92520075ccdd104a25426689e4179d853f9cc8d2cf171e6d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "1d22078cb22e1264984da990c8f89dad5ce27de63e9dbf68772f711e9b85001c",
+      "original_compile_seconds": 1.269
+    },
+    {
+      "module": "SingletonTransfer.Theorems.OrdinaryEffectiveTransfer",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "234dead000110720b93d9df0d78530b6cceedf04ec0e3d5335c9c4f37bfa7a74",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "95880c8909ba5e967f03d2236d5e03efac881edfe43b0d23d91df01102672bdd",
+      "original_compile_seconds": 1.294
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.Faces",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "949a7903df910a58c4c6c63dac09da806f46a3a8264b3a85a58d5533e91fce1d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "fd381d7b2ee44abc0e8a3dbca022b5baba1b99fceaccfea5d3c8a2386e2e86e8",
+      "original_compile_seconds": 0.994
+    },
+    {
+      "module": "SingletonTransfer.Palette.FaceColouring",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "0c631533220ee112d8194fead3c54e0550b16d3a43da083c5df7ef485aef4d87",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "393d07c426b28834dbb61e49b6cddbab0e642939f750b214fc76df7d692f6acc",
+      "original_compile_seconds": 1.322
+    },
+    {
+      "module": "SingletonTransfer.Palette.RootLabelling",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "45570081430861f09e85865e765d6537259ccf8c5a9e924b3a6af2d44cd4982f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "b4afaaf7624beeade2c80b57afab9d1016a37e2ff2c08e1eafea010c93f7695a",
+      "original_compile_seconds": 1.268
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.RootFaceLabels",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "5f4e73c80c69c21037f50a02ec33dc5715881686252d40591d460ebc6bffb30e",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "0c881b5dd54cee4fd544c3b6dd09623fc2b085286ac4e8c1851e9212d5231805",
+      "original_compile_seconds": 1.229
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.FaceLabelDecision",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "2943a5a88f707ccc9c1414f074004e7495b2dde1643ca677ecb602bbd1130442",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "dfae26e9eddbca758361e9c521e1468965cd7f984c6f6f0cd308bbd39e2dfbae",
+      "original_compile_seconds": 1.161
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.FaceRealization",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f0256780d41ae3f1c7de234e6023ea25ad93cd17ff5afa64ec647e50ff272305",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "4b04d674f4117eb9e2e7f4f30a666e5efc87471b8c1905865cc6e833261cab4c",
+      "original_compile_seconds": 1.022
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.FaceLabelWitnesses",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "bffe0fc593468f8d1ceddf2d6e4e7390ce01554f7f52cb6d0ad8a5ccf3a27da5",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "14ea742972c07554ec0e8614842c11776bc97735d9ecef33375e5f2dc6c7edc5",
+      "original_compile_seconds": 1.069
+    },
+    {
+      "module": "SingletonTransfer.Palette.FaceFamily",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "ab8de25e56da79c95ff68534e3048d22e91beefb2dcec8bbec612d9e5bd8ce37",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "fa0b34767265b04fe9a93ad8e59c48ac00e4bf17693090ac520a37bfe083c5eb",
+      "original_compile_seconds": 0.941
+    },
+    {
+      "module": "SingletonTransfer.Palette.FaceObstruction",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "2f2ae1f8606751a055f572b9813f8af693a350ca525cd0fcef65dafbf28c848d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "4e6a4b0c4f2a27ff34e1350a4dcb36ac00f8dbba50f93ac704975b5c09123bd5",
+      "original_compile_seconds": 0.992
+    },
+    {
+      "module": "SingletonTransfer.Palette.HomEnumeration",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "6f088b53543855d9d6b81d7cea7363f837b496bd23da16c07ec5ba20682b0070",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "eb05bfcf8e1ac8916edfe525a40d2c8d98949599330334aa22fdcd78f7520848",
+      "original_compile_seconds": 0.835
+    },
+    {
+      "module": "SingletonTransfer.Ramsey.DisjointBlocks",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "4d1dc954c80c503fb866e63bfaf463bcab5755b245a21bf7f899785f8bb592c1",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "a56277d5b74064377e89d113c2ea4d7db87500eac335f35047cc0b51cbc4ca77",
+      "original_compile_seconds": 0.738
+    },
+    {
+      "module": "SingletonTransfer.Palette.FaceTemplate",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "fa548a449f60314c156d73b59b8552eefffbeff82b1bc1bdf567f5a1def172bf",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "22b08441bd0ad4ff608927d8c59857876a675f49a361c071f693ffa072e9561a",
+      "original_compile_seconds": 1.121
+    },
+    {
+      "module": "SingletonTransfer.Ramsey.PartiteStructures",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "ece07cbf4124c7b5d08288d646972e0464de97a2555e2d13444f87d643f6c48d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "d0f5a19f56551d989197c2611911e3e587995f42099f1e6a280ff5a22cbe6f37",
+      "original_compile_seconds": 1.018
+    },
+    {
+      "module": "SingletonTransfer.Ramsey.FaceSeedBasic",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "8908e7e96c6046c336fad5f2f4e8dbd5004bf07a99d438c8fd1bbec611640be0",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "21f3a4e5f38f295919146c4f4f5809e5f6df61549448de70be53bd945d2ed5a8",
+      "original_compile_seconds": 0.965
+    },
+    {
+      "module": "SingletonTransfer.Ramsey.FaceStructures",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "0b6ce52d65835ec25882c3af14c0373b49bdb1664b31acc14f785e817a0cea9c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "f05868cfd5dcfa0f97d9c4f565c2bca1dc1903dc03ae594dd3405c07098b1117",
+      "original_compile_seconds": 0.892
+    },
+    {
+      "module": "SingletonTransfer.Ramsey.FaceSeed",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "21342fe29de3fbea64a9e13347ef5fc767ec277aa46ef826215436826d701763",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "eb2bf0734278ba86ae5ed6b7f75209b51a18a81518e6d0e71388a6519859bb10",
+      "original_compile_seconds": 0.704
+    },
+    {
+      "module": "SingletonTransfer.Ramsey.Partite",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "49f69702c0d63e12137f6c36a6b9c73583085f2ce433d50835398bac37f6e285",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "9b93592ebf1e87f6479516c98835f5f8c57dd2aa51cdb5f6fc5ea3be154b6245",
+      "original_compile_seconds": 0.945
+    },
+    {
+      "module": "SingletonTransfer.Ramsey.PartiteConstruction",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "40a5a2de66bc453ad04d938f9ccd3d37addea8d8fdd0e78407e38208a39a9e8e",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "fbdc4fc08de9b4e040e8f2d7edaf6676f9e1c395ac742fd24c0f1880ac59c61a",
+      "original_compile_seconds": 0.803
+    },
+    {
+      "module": "SingletonTransfer.Ramsey.FiniteSets",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "95490c8176b0b4c592e0c1f2c651dd884c866bd4b887936a2b1cdcf3deeb7c34",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "be96f4e72ee74e5fa819638c1430339707562a290912d519128bb1ea1cca69e1",
+      "original_compile_seconds": 0.982
+    },
+    {
+      "module": "SingletonTransfer.Ramsey.FaceRamsey",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "6807d40a45b2008de0f4388113e4c65b7325ccc90a91be706c0e827756f861bd",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "6f92eb9d966fd2bca0fe8c76a5fd132d2f44e7cba00230c1a02e609bee1ce2b9",
+      "original_compile_seconds": 0.807
+    },
+    {
+      "module": "SingletonTransfer.Ramsey.CanonicalFaces",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "c574810a450da33f44415f2d98671782126c6374222b3814b2883628ae3a42a8",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "e18d56821c0427c241f4af424ffb510a0f98409eb04bcca8ba6fe3d1c35b2f30",
+      "original_compile_seconds": 0.84
+    },
+    {
+      "module": "SingletonTransfer.Theorems.FaceRootObstruction",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "9f73c148985110507eafbc51f8333f61c0cd01d8cd4000f72ff1f6133ea9d008",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "63061f9dab7998a7d6597f3b18245a4253f37290b56174b16cd5920ff6f66eab",
+      "original_compile_seconds": 0.917
+    },
+    {
+      "module": "SingletonTransfer.Theorems.FaceCompiler",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "76c1a0e6666dfa8aced9117c5c1fb59c50e017b307be0e259d09a043d3af33f5",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "f84d444e9dddf9aaa73eadb81903d8540b4719b3862bbd3dac431992b3d63cf1",
+      "original_compile_seconds": 1.031
+    },
+    {
+      "module": "SingletonTransfer.Theorems.EffectiveFaceCompiler",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "611ffa7ec6d5658f2d538d6e05cea10da79c28b8ab5d479f3da69bfd3597cbb9",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "212f10039c89d6e7bba0a1926c07a37977300dff337bc93c8a3c106f01bf795d",
+      "original_compile_seconds": 1.145
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.TestSystem",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "006e2725c3daed7cbbf0bb15e23cb3fe76c2c301a17dca769a9ca3d8623485f5",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "a7bc99d41d279ec4125dad7562533ece2775c0cfcd6c7189788da95d7b08e26b",
+      "original_compile_seconds": 1.994
+    },
+    {
+      "module": "SingletonTransfer.Density.Test",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "250bbb0d9787781ff668c5577de0fabfd7173d4a4f76c449bc59060e8dcbd13f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "e9ef043a4bc0ba7e57b0835494fa949d7da7487d304241c67f15a7ed9a548948",
+      "original_compile_seconds": 1.483
+    },
+    {
+      "module": "SingletonTransfer.Density.EmptyTests",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "efb860e4982266ba506ff7639d8eb99b3c34a2d6d3d1158c50c0d859cddc5f3d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "0b09d5469be051e6b474c61423a999868153f8dd8526962f6a31185460657393",
+      "original_compile_seconds": 1.381
+    },
+    {
+      "module": "SingletonTransfer.Probability.WeightedMeasure",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a475d393a77924bf0b148a0902c4201290db1566d128201dbcd4d90b2cfaa33a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "6dae907d7d82eee986b756281d6af88cb09e3465f05f10f1915dc95db22d2d05",
+      "original_compile_seconds": 1.973
+    },
+    {
+      "module": "SingletonTransfer.Probability.McDiarmidBasic",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "61607299ed3b38cbecf393fd804fe994f9c7c43c2967f7971057b35bf2f10fd0",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "bbb8a8114e48255d5643ba4ddb60b3b2fc4815aed7511fd846f098b210beab01",
+      "original_compile_seconds": 1.577
+    },
+    {
+      "module": "SingletonTransfer.Probability.McDiarmid",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "02b538de5ffaa70ed8ea88c707d4e6f482438397f8a7d626cbf6287c030e3b28",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "ff06e937171dc6a7a8f0c6690f4673202ce7fcd5e96d857a40c0424a7a8a86fb",
+      "original_compile_seconds": 4.186
+    },
+    {
+      "module": "SingletonTransfer.Probability.BoundedDifferences",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "41807b903a70ac5bd8c4c75b0df93b4d1fe74e2242b9ba0f92478fe8eef71aff",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "6429e9717b1e8eb8f880d875e255710da55b21f5936bda603eef99c9dc8f4030",
+      "original_compile_seconds": 1.407
+    },
+    {
+      "module": "SingletonTransfer.Probability.FiniteBoundedDifferences",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "87d2993647f4423ec1df86e71050c9294234d27185d72bc4c2fe5434a258bbcf",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "728136db2934a48a895cbc210709cc43552f609fa01700bec4c9844416f79cbf",
+      "original_compile_seconds": 1.5
+    },
+    {
+      "module": "SingletonTransfer.Density.FaceSampling",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "c869bc696fbd2a692fc97f1e9502e77802e34f17eeb4d8af4781d7e4b1dff5e9",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "e69df078fcb4a4851bdd264ab37c478e5b9895e05b6cd6f44281ec6267ac6889",
+      "original_compile_seconds": 1.539
+    },
+    {
+      "module": "SingletonTransfer.Density.FaceInfluence",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "914931bba1b57eba86e887dbbbd6e9aa0ad845398ef9f1b883d0fc95dbd4a8dd",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "b2e4ca9cfb7997a019f7ff1d1736a9ceb04aab33f0d6895dd7ff1770133771fc",
+      "original_compile_seconds": 1.449
+    },
+    {
+      "module": "SingletonTransfer.Density.FaceSamplingBounds",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3e908bd53335fb5707e9e8dcd065fd276b141afc4731fa1dc7c965166285e369",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "5232a7c07618fec264ba6db5d4d9b2edab6413906a019b77fc6838a0a72f092b",
+      "original_compile_seconds": 1.586
+    },
+    {
+      "module": "SingletonTransfer.Density.Uniform",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "b34982f979d1982e687b3e867c9b6fe8ea0fc6c630354e207314f656c3cdf5b6",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "609f3f62766ddb42e723eb26027eaca91d7b3d82a172872090ddfc5db461897e",
+      "original_compile_seconds": 0.869
+    },
+    {
+      "module": "SingletonTransfer.Density.FaceConcentration",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "55bb615ceee2a15c93a0b0ff527a6d8662224f644743038cfe55a0eab130ae4a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "937930fd258e04b53f5865002b3c7cc22b169ee50e20b83d9db9c0464d4c5611",
+      "original_compile_seconds": 1.808
+    },
+    {
+      "module": "SingletonTransfer.Density.UniformPaletteLower",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3992e65105452133bf21fc16d1ebd04ad0b4a5ce738c7888d097d7b51699c637",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "f2a710db9a1c8cd29aa69d4828528a5190f7dc8c54536f1c2ddda36b93099f43",
+      "original_compile_seconds": 1.436
+    },
+    {
+      "module": "SingletonTransfer.Palette.EncodedCatalogue",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f6ebf5d3439278fc9945aadc8a0919e23cce712c3f592006980a6c2b5330ca0d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "532ce6d537e840697290151b1c1cc005948f22959e66df546f40e2a5dd417fec",
+      "original_compile_seconds": 2.419
+    },
+    {
+      "module": "SingletonTransfer.Theorems.UniformObstruction",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "120cf60b1e0114d7eda799e70ca7848f3b0a76a122c57620d54f38e31907b699",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "74bd369215ca1cd01e7a9d357b29a19edd89dff780fe7b9fdfcb52a8313bf90c",
+      "original_compile_seconds": 1.411
+    },
+    {
+      "module": "SingletonTransfer.Theorems.UniformPaletteTransfer",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "1ce387c90c6ba382b75a1cce8b28a8b338c98bc8e14134ae376be63dcc4f892e",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "4f95c18cd477ffa93dc1e0970088980e069ddf5be8226d61d87740c5ff1d96aa",
+      "original_compile_seconds": 1.511
+    },
+    {
+      "module": "SingletonTransfer.Theorems.UniformLowerTransfer",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f6263084184ab68d591d94b5eb75d772f0ff12afcc72b731652c160929b4a34c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "8a2c2b827fff6c7efccab667c139e98029ae36d286d7ac2080f8004db665087b",
+      "original_compile_seconds": 1.459
+    },
+    {
+      "module": "SingletonTransfer.Reduced.Homogeneous",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "989727eaf4eabfa0c0acbf528f7b06afeab2e544beded04dff59abc2c8982e22",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "08927c2866594a37470ebb3092faab82095506e9885590e9fe6ce2d7b9b061f4",
+      "original_compile_seconds": 1.429
+    },
+    {
+      "module": "SingletonTransfer.Reduced.Basic",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "067d0c30060e8762df4baebaf871781080ecdb0060b998e671ccc9565842d0bf",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "2b34cf2dbca50b0b73c514243859ba0512dd8bddb63522ea2a70a8c7b06c369f",
+      "original_compile_seconds": 1.105
+    },
+    {
+      "module": "SingletonTransfer.Reduced.SamplingBasic",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f78a181dcce23ee3481dc45a0fc4e18871e536f17d1c6806b3a7a74eaa7504bc",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "bf055f23aca1bf5805962021b1ad7faec5675e0b73f28f43e64062469a6acc28",
+      "original_compile_seconds": 1.981
+    },
+    {
+      "module": "SingletonTransfer.Reduced.Projection",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a53e3c2f822a23b41a9e59c54328b4785893412cb1c9408bf21d0573858f3069",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "f00851a047ff2237ab506ede51e59bc41394e9c054dfb35bf6700719fff476fa",
+      "original_compile_seconds": 1.576
+    },
+    {
+      "module": "SingletonTransfer.Reduced.Extensions",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "7ecf36d75a297ed07a3fc22071fb0bd1070862051d48a323b2d257fc8001d909",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "d27ee91119871dce41860f57bcfda0e373a04423103d1b355d5dc64a971a212d",
+      "original_compile_seconds": 0.968
+    },
+    {
+      "module": "SingletonTransfer.Reduced.SamplingBounds",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "559115b7f2e0eacf57cf9cb91dfd844c2bf8613cdcf752eae4de3c0e3c09c3ae",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "10657e21b5933d52e04c45a21d2a91d60851f08a794dc3cb4cf992c065f8aa14",
+      "original_compile_seconds": 2.046
+    },
+    {
+      "module": "SingletonTransfer.Reduced.SamplingProducts",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "61cd38d30a6f1624ec423bfe8a93af2e5508aebb48e71b6fbf93d63961f4449f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "e0afd767cbfc0aac3848aa3f1a187ec277b4fe1186df86dcb9467deb22378071",
+      "original_compile_seconds": 1.701
+    },
+    {
+      "module": "SingletonTransfer.Reduced.MixedRounds",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "774be44f78db4c2a16f18bf49a445bc1559087265c7899cc8b4b5d07c2b36002",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "4c16b2baf57ab441aa125e27f69226b9837ca8c1de3c118f4df84e13bbae6e5f",
+      "original_compile_seconds": 1.561
+    },
+    {
+      "module": "SingletonTransfer.Reduced.ExtensionTests",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "b19d3f26b0f8ede4194e2fc8dfde7cff85decd47ef5f2ad463b8e94d058851d4",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "abe94b0d29d42095170bf381b9418055aff6cb3d8e413b0a528609c8b4fe9976",
+      "original_compile_seconds": 1.626
+    },
+    {
+      "module": "SingletonTransfer.Reduced.RoundProfiles",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "5279e8173e43ba3442de48d1190c3c63af7d42cab327c3559350ab96c2600ebc",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "d4d871e1a6065c9cea540a0f07e9cf7f44673e1e7698de65885b6e4563c840e8",
+      "original_compile_seconds": 1.425
+    },
+    {
+      "module": "SingletonTransfer.Reduced.BadSetsInterpolation",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "ecdb7bb124e3e15dc559b82902267c3b73c4e82a25592a40474f9fa0b7c4bdc7",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "707bbb206faebd039454509011bcaab09e47bb16dacbd10c6628808ad52f57b5",
+      "original_compile_seconds": 1.583
+    },
+    {
+      "module": "SingletonTransfer.Reduced.BadSets",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f5344acade6ff3dd62cea7babf87ec593222440d70d6e50da778001bae69639a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "0d1bc6d468a7acbfb46c4b9e72dc692a88eda8fb8e095ea21f1cb3cc62404349",
+      "original_compile_seconds": 1.547
+    },
+    {
+      "module": "SingletonTransfer.Reduced.SimultaneousSampling",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "356dc001f5945c0282061fa163ab70b9fee24ebcdc0357015f3fa798971f6097",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "758fb1b3e2bb42a531d9f50980411ce26b73014cfc632558793442633bf80696",
+      "original_compile_seconds": 5.226
+    },
+    {
+      "module": "SingletonTransfer.Reduced.RoundStep",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3099851ec83f6c925e58fa71fe9bc7f8ce6c83a86478a6d5b238939ecfb4e336",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "fcfda0522f9d681856fcca3b0576ecdbfdffc64286e534b687069bc7e84741b8",
+      "original_compile_seconds": 1.605
+    },
+    {
+      "module": "SingletonTransfer.Reduced.RoundIteration",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "4b718a09de5081c3b064be3ff4045ce49fd81771e9c6c4d85f39da2655662022",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "08933119f3b98173c58bdba4c336e0a9a62347fa323ef4bdaebef56b7c9edbd7",
+      "original_compile_seconds": 1.423
+    },
+    {
+      "module": "SingletonTransfer.Reduced.Restriction",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "2d13e058abf7f66ad4ccdf0a28889fce839f45c445d8e5cf3380210440e397e6",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "956d0e51537bcbd2bef2ed419df665562b62f0626265cddf7c86a62babb3f7a5",
+      "original_compile_seconds": 1.247
+    },
+    {
+      "module": "SingletonTransfer.Reduced.RoundConclusion",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "acf7cf86edb6909c4b3f7e3798b1c644b04877d8d6e1ab4d7f7019095619f4e3",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "4ef9d838be241152e44c60272db36c612dc9c4e55b9be56deea9a980267398c9",
+      "original_compile_seconds": 1.771
+    },
+    {
+      "module": "SingletonTransfer.Reduced.Contraction",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "7b864fb7f5497f63ba899109f55f0efad2768fe7a8a4ac96be5289e38695b6e5",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "9733b29bfc9436c034d9ecbe3428c6cb0ea8b2a1b94468a30b8ae773b7f37f8a",
+      "original_compile_seconds": 1.471
+    },
+    {
+      "module": "SingletonTransfer.Reduced.Palette",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "52ec12849bc33f1f0b69778e59656f905c8173f39202fa39f2c089016f912b30",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "f710d69b091fc8d166d6a46917924d909ad38b95d8215668b1bcf9ce74a0cb48",
+      "original_compile_seconds": 1.188
+    },
+    {
+      "module": "SingletonTransfer.Reduced.FixedCapacity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "d54b9816486f98e3c0cd85ca1ac1f90f137961f10633fe54a9267c6a3889baec",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "67587ea6a5f78859733d76e58d8d82aaacf3247c9c635d256fa36b4a319c0570",
+      "original_compile_seconds": 0.95
+    },
+    {
+      "module": "SingletonTransfer.Reduced.Capacity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "039dc94d525768d7a8afc907db102b5d27a20cf6e078cfe85e3b1171d3c82877",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "9c8cc0df5aecd4adffa1f4e67b42f5eb4cd7a4ef1cd692ed12479878a714f0fd",
+      "original_compile_seconds": 1.639
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.CliqueTests",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "649ce808b3161c107fc99d265a003ea4193c48f95084d2ba3dc5cad937e25979",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "20a44eedfbce758959c51f06537809e39abc61f938f90ca888069ddfef4470ba",
+      "original_compile_seconds": 1.216
+    },
+    {
+      "module": "SingletonTransfer.Density.Clique",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a2d8844d6237636e340c0d59e8336cf9b3248580aa178103962366ab833b0c41",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "02241dad08dcb3bc1b200668a0df877f26ddcfe87f36e6f507eed9a56410946b",
+      "original_compile_seconds": 1.234
+    },
+    {
+      "module": "SingletonTransfer.Regularity.Relative",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "6f8e07e7afa2904a9e85ee881f091cc34082f51609faa8b815608ebecb0c311a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "16478a7693770864aff032e0a829e7cf161b063355ae1e6f42ce11906cb2f7c0",
+      "original_compile_seconds": 1.375
+    },
+    {
+      "module": "SingletonTransfer.Regularity.CliqueRegular",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "53bdb7fec8ff9df98bbeda790e1eb783847b156c2d62725752023b79d21ac719",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "7da7802bf013c8650026881d7ea194b4cfecd2a34ac64a06522594401d947989",
+      "original_compile_seconds": 1.25
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FiniteEnergy",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "9357204ba34e127e886ead3a9f0698e162497d007cab4d74c63e63e5f2703663",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "bba951cef199043125b45d50ab9adcc8b2600330397912e1a1555fd40744bdbb",
+      "original_compile_seconds": 1.302
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RefinementEnergy",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3a36362eda5d05835dd992f7659d563431a8e42f2adde6c2cc00c5b8d4666a21",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "0fac26b266f6000187857e51c611cd203fe0a7b2b2ea25e8a1b663c96135252c",
+      "original_compile_seconds": 1.295
+    },
+    {
+      "module": "SingletonTransfer.Regularity.EnergyPartition",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "78cc820f656707115187cfe8711bb471ecd2ce1081c2f52dbfbc4f75c8f11b9c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "ca08c171dd46a8cdc8e2e3b0035d6331542145d537a3718001115270bb53453b",
+      "original_compile_seconds": 1.156
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FacePartition",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "84c4d2d77feb0f2084ac7bb527d46a0d5e5bcc8304aa3d3800411afa42a68307",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "a371331166132a6130fbf5f1ab459101a1e2f697a592025bf577d941839083a4",
+      "original_compile_seconds": 1.173
+    },
+    {
+      "module": "SingletonTransfer.Regularity.PolyadDensity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "57eb3416a6708c39a7b8b1ea297d96d94469dcfd56c3be9096be9fb73f0f6179",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "0e3a96992fa528a457ddd96a2b8d78829ce7e14b1db57726c362aba1af20d6a8",
+      "original_compile_seconds": 1.524
+    },
+    {
+      "module": "SingletonTransfer.Regularity.PolyadRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "30df9a30854631c7fd5a1c9596d36a9409988aff9de3c95518283116a58784c8",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "98d7ccdc064f206a3d8316dc391f64911989b6292ef38e5aa4ca001fd8795fbf",
+      "original_compile_seconds": 1.219
+    },
+    {
+      "module": "SingletonTransfer.Regularity.Extraction",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "135f6b29f8c762d1a577e2185226e5ddadc32d53ea96dc6698229da41b3a0165",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "b0802f8dbfd8c24618aab7b8bd0252c270eb3c2bb4ff84f0f97eed74e89b6aba",
+      "original_compile_seconds": 1.183
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FaceRefinement",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "0d319f5961e53107276dc14079a660c6853976856a040e17693b7e6f8076767c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "06b30b3245f91d9741000973f04a68180ea1da998188eb8ab4ee71be0f50fd01",
+      "original_compile_seconds": 1.44
+    },
+    {
+      "module": "SingletonTransfer.Regularity.TrivialPartition",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "07cd2f2fe1d2ddb203cd1e20128a2e8316822893b478d2c49257ba750cf6d856",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "db9b4adbef66dcdea1c2e75cd4198ed17db948391c09c4f4d0da79306f6ff892",
+      "original_compile_seconds": 1.091
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FaceRefinementEnergy",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "01b68371b68b102408520823767ea3734a050d50c4ce7558b8ec5df00031b7af",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "eb5f8af1026044bdd8ec754325085184cd6f33d90cd300f352f6823f0e001eb9",
+      "original_compile_seconds": 1.273
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FaceRefinementFamily",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "1c8bb76cd9bfaa6b6a3b9c1832363eb50ec4f0c73ea8eff77af479979cafe31a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "ad2ac823ef909bd8af8517fe4b5496b817957ec9f678afab3065c7cb99817628",
+      "original_compile_seconds": 1.49
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FaceRegularityBound",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "945d6090291f8bb15a7f4dd1242cd9970d883bd963fdd43a1713b91f3d57b366",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "e386d5198a1d5f2f7725335d1bc38206410c2d27d782ae29921ff84a794f05ed",
+      "original_compile_seconds": 1.332
+    },
+    {
+      "module": "SingletonTransfer.Regularity.CellEnergy",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "853f9889fa9eaad0ca192b0663dce36e77182525912b6bae46277b340bf785b6",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "985bd7ec0c3f33fdf7cee99452bf7d2af47c2f7583cc6e7518a2491e2a7bb148",
+      "original_compile_seconds": 1.448
+    },
+    {
+      "module": "SingletonTransfer.Regularity.UniformCells",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "5ebf6de4790acbb0adf321c1815cc3f01af1ca008df7b23fc22b3aa6d946eef2",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "81963bdec09fa6dac8b99edee6dcf5bf5c9c26e62d54a59b1236715be3f3df96",
+      "original_compile_seconds": 1.634
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FaceRegularityStep",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "fde4a11905e734ec76bfe624ab4000cdad62e570d976b9f2abb28386d4012bcd",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "75682e8fdf8e6e806afef7999e469afa4e2f790ca68b18e404396ba0cf60a0e5",
+      "original_compile_seconds": 1.993
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FaceRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "99fb6de74a1c06c052482026364d709c444644b49a0e5567df65860e8fb5afe1",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "9c3f5a3ca24aa250a42de9ad32462e00c851fe9d606845af4cd2af748865ad77",
+      "original_compile_seconds": 1.51
+    },
+    {
+      "module": "SingletonTransfer.Regularity.SimultaneousFaceRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "590b571c598c46d04c682b2fc8968d9de217bade8832e5e8e3eb28c68cfeb124",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "90f62ac9bf8cb106be26b2626351e6818482cd5a1a98b2da42d23725a81fad77",
+      "original_compile_seconds": 1.748
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FaceRegularityExistence",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "7bae2bf5623dd0e828ba391825635cf9a18979c427caade91aa72d65747dd520",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "20a4c4375e9a1f86de29673724697e5925248b4df764b93506633ff2ec24cc5c",
+      "original_compile_seconds": 1.406
+    },
+    {
+      "module": "SingletonTransfer.Regularity.PartiteBasic",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "49864cc8878eb174acae808b529c7ab4d17f0022ab6fc688aec90e35e8cf24dd",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "3f311b841e4648eab9402bbcbe63056de1185e842cb9ef115ae39426c030e907",
+      "original_compile_seconds": 1.225
+    },
+    {
+      "module": "SingletonTransfer.Regularity.PartiteClique",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "1e24716ea99ff7fdaf938aecfb882f9f60d10c590f50cd68944426333ba5b78d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "afe9e510cf6348494553590db4846d33dc893defa8883322fa2df79f47e0d310",
+      "original_compile_seconds": 1.325
+    },
+    {
+      "module": "SingletonTransfer.Regularity.PartiteTests",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "7d69fd4104e5252e24316c7b8df4dc9231a283490f8f06b55f0e8e40dc04153d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "4f027ef2b48a76eda8ba5da2504b08568fc39b7e14abb8b26ebf6322fc2c9ccf",
+      "original_compile_seconds": 1.298
+    },
+    {
+      "module": "SingletonTransfer.Regularity.PartiteRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "b66021a4dacef947130805ee921c0e952cc7d19dfcceb79351c10727a85b7c88",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "2506fc249c470cb7aa95079f0f9f2017ead1f7349a828b770f3d39747825ee0b",
+      "original_compile_seconds": 1.236
+    },
+    {
+      "module": "SingletonTransfer.Regularity.PartiteSupport",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "5eb400e5545ba81c79d4fd70c968fa03f1b957b9b11511737d21d0982f2b3ab3",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "9c0bb7a30ce669d620a5f3f49b6acd8931c17306c2f6c533b47139c16d6f7d88",
+      "original_compile_seconds": 1.285
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FaceRefinementCliqueTests",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "5499607b04865ff14e4752c01e9334cd4e6ed25a8a1995043a26aedb29391e8f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "69d4e15d85e8ef34bfb6f3dc17e4e59e64512a26952a52c6bfa9bf4e5ed21dbd",
+      "original_compile_seconds": 1.229
+    },
+    {
+      "module": "SingletonTransfer.Regularity.PolyadClique",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3768e548cf858290661edb42fddc8189d208109c5f26f5301408b20b075acf98",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "0082663da2024a5d025d4136053190522fca5801e1dc42134fec2308958f9e65",
+      "original_compile_seconds": 1.816
+    },
+    {
+      "module": "SingletonTransfer.Regularity.HostFaceRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "809f20c99b5fda3e83ac8cd39fe7fe90492f62cca853111fb024bfd0cb76202d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "8f366565061b44a4dc463d92ac09ff5610a876a106153c132afd0248bf22bfa5",
+      "original_compile_seconds": 1.544
+    },
+    {
+      "module": "SingletonTransfer.Regularity.Cleaning",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "4b2fed7ffbb9a1171e59e818ddf6aeccac4f1216174a3d7e45258e82a7eab2b6",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "c4efe321aff65a1340e72f660cc655aaa7ec29b809a8e04cf624b329e6010086",
+      "original_compile_seconds": 1.01
+    },
+    {
+      "module": "SingletonTransfer.Regularity.CleaningTransversals",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "dc03537486e62679785609aa01bff4113824b0e4a508a057c6cd16c2f5761bc7",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "ca44c75fd850733b05196b5c0784abb97a56b04e4b7e6701282d7d853f7bb362",
+      "original_compile_seconds": 0.828
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ScheduledFaceBound",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "d58d0078ff21507bc6ca8db16bbb2012120d34b6300f9f0b87765478fc319178",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "de999d32bf61a30ff475af73ea695bd0911462bf8c10f0d7fb04355e604d64a9",
+      "original_compile_seconds": 1.459
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ScheduledFaceRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "5a4121061dec4ecc93e46513db943548819d118bfbc4daf5f047ad87e17b3631",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "04a66b95bff1f869eba96d84a7923999eb4a6593957402e3c31e9fe0f89bb899",
+      "original_compile_seconds": 1.61
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ScheduledHostRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "882e9e5cee743f1c8c76d2d06044ec7c85e3ae413f1b5850ae29ff4df2d8e45b",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "dc30128e20a64b2b2baeecfd6087a0cf5d56acae1dd983e41d9ae26aa801ee84",
+      "original_compile_seconds": 1.516
+    },
+    {
+      "module": "SingletonTransfer.Regularity.AssignmentFibers",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3ad354c8ff82eb64989a9d6f910d846cb48bf0bfa2fbefb331c8c09569157ce3",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "ea16595bec7633bd1dfd84881b1fa9861c0690cdbe673b0d4d32c652e10954ea",
+      "original_compile_seconds": 1.322
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexDomains",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "e1d14f57906ae519bf169acc48fb990209586f813bcd328fad1b6a8606c7e24a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "c702598c760d5d348b2f0662b2cd43f1da9adb36bfcac9ad98c6576798079149",
+      "original_compile_seconds": 0.988
+    },
+    {
+      "module": "SingletonTransfer.Regularity.CompleteComplexFaces",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "d9b09478a99f2f715373a758027ae5902cafc491117c9e941bc5349f54e4450c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "3371e2057308f9e21fea37720b4e9298959066d1cc0e4e51b46d767c08c200fb",
+      "original_compile_seconds": 1.031
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FiberFaceTests",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "27c5169d074608f4309e181788d021ba916e7b899758db5b4884ae5b9d4c8f43",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "f4af45e4853ee38701454e63d236d8c83caab39b301421261dface9f5dd240a3",
+      "original_compile_seconds": 2.398
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexCountingStep",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "ecfd7490924d9e247a12085363e40c4a42a31e277b5a7bbb117304eb73fcf534",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "83971d91f31facb7116da101100fcce43e5dff3e455f79448733867d589b958c",
+      "original_compile_seconds": 1.479
+    },
+    {
+      "module": "SingletonTransfer.Regularity.CountingTelescope",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "1913298797acc9682fb44118e0cde78426e97f632c80ce55e98776de563204f8",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "703a2aea6daa19c40caf6570f10d6d9359c114812d7f0e4605fce5ba418ecfbc",
+      "original_compile_seconds": 1.257
+    },
+    {
+      "module": "SingletonTransfer.Regularity.CountingDeletions",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "0eb906377aa00b33b8c69a0bad88f9b4d718fbba21e55fe874174d3e12202bf1",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "1c877fa867508d58a440025a793a4a624427d7c07e32dadb514196f054942f36",
+      "original_compile_seconds": 1.172
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexCounting",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "bf4e7bbb7d5a51983e59a8a6f5142d848b067a979af346f71e22373c0cd2a574",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "657a5e1650ec8028b71c0b0f5325c4b0bb7b208836ff81f60606561ebc1237d0",
+      "original_compile_seconds": 1.844
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexCliqueDomains",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "6128823dc45283d54ac86709fec10ea7c4fee4856ac9794f5a122fd61822d089",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "9439e04989b2a9bb427b80bb0015aa3c44b1c65f7b36c8b10268005a40afc193",
+      "original_compile_seconds": 1.246
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "d916273ab9965f7a499bd520cfd96f3d74f3fa8b4ad93861fbef35a5f83d3318",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "bd4eb6709c82cbe5f6ceccecce8dd2ccc272c45ffcc3289ba75c5c2e3236e0c0",
+      "original_compile_seconds": 1.612
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexCountingTests",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f8bacd9425f95655f7bfeb5b20c4e634d9804a4755d63c3533e97f17f8922d97",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "88bd14484afe0ce6704c3fffee79ca5cb1a07d26d80311eac10ccf1eb42332d4",
+      "original_compile_seconds": 1.543
+    },
+    {
+      "module": "SingletonTransfer.Regularity.CompleteComplexCounts",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "63bcb04f85bf39de4ffedb818a99b76112e630164a9138025734dab0786939b4",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "fbfa3bb52d4344344745534a1caf3ead9f4b31650ee372ada7a64406a219bdac",
+      "original_compile_seconds": 2.149
+    },
+    {
+      "module": "SingletonTransfer.Regularity.PartiteEmbedding",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "5b8656f3f3849a9df7c95fb7010c2061b279b8cd5c5b85fe36890d0c29ee7618",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "a7dae5374996dcbe7fa147c19a752e295912b855276504011310d4c807e65c31",
+      "original_compile_seconds": 1.07
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexEmbedding",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "012cc77c01316216413b7756fa393a179e74e07423861cc0866c457e500ba5ed",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "d50b8f0328bc126baadb32e7ae05ea4c57a40cdd4b1bd32f52942587f36252f5",
+      "original_compile_seconds": 1.397
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexPartition",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "160242349723e4dfa512a3fc97f9be521225830674e284558448eca5ada7d1f8",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "ad38fe3d1992dc03aa061cf31bd26ede81d71fa7419893ea3477cf223aa2b733",
+      "original_compile_seconds": 1.272
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexProfiles",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "28f48f6e3447e0b4ce725a902ff12dbc783305d867682da5120d41ad459778cd",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "4aecb32f40a303c6d13750179e81bf020f3b6bf97d608f5a0a78a91536f4b96f",
+      "original_compile_seconds": 1.041
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexBoundaryCells",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "07e89d1581c45667eb4af5b9896c17696dd49672b379590ab0f381d15ca2e10a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "f05d4a6b22e12fe78e6d1e5712e412cefeef90e8cddb0df4413b6534bcb13b1e",
+      "original_compile_seconds": 1.03
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexNonempty",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "dcf30cef5d3a4a16d0bbe263aac7bf81d5679eace3d1b55faea38ef8b987c2bc",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "487a8f122c5bbf566678ad0ffff9cc155cf9a0f66b557f55e15d3d824afd06f0",
+      "original_compile_seconds": 1.609
+    },
+    {
+      "module": "SingletonTransfer.Regularity.CompleteConditionalCounts",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "26e9d0f4a263294a180841798588bb4c4ef5c7200f6a0cf6dcdd93c78c6dea31",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "61a83fc5f519e7afa9a74e925d7fcd354e1324f4a63ae1f0e5a9e541fc218810",
+      "original_compile_seconds": 1.639
+    },
+    {
+      "module": "SingletonTransfer.Regularity.EquitableProfileCounts",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "51905f333fee95a19e99642911d984fe1ad3664fdc60d8f3cc07c90422200b0a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "53507966f232d5989ea6066340bce99047a0aa07072ba8324243d76a9b89834c",
+      "original_compile_seconds": 1.646
+    },
+    {
+      "module": "SingletonTransfer.Regularity.BalancedProfileMass",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "e40fc135912c3d9c05b0a39a9df91d58dd79ff89eb25f18b8dd050f9131d9731",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "05b32a81414ea690c6550e09801a06a1b2fab17009104162955295f350389443",
+      "original_compile_seconds": 1.582
+    },
+    {
+      "module": "SingletonTransfer.Regularity.EquitableProfileExtraction",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "e3775c29e88bc15d2e7dad9df9b175021f8c8e1221d2d7018bb9f8568f7e167f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "6e45864c483828c557e4e971ae597e80575d05eb88ec3226a3a0da4d60fa0aa2",
+      "original_compile_seconds": 1.486
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexProfileRestriction",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "ad42c5940542c9bd39df815145629e9d91ce18bc042dae1784ea06d09eb5d465",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "119f7b1e152e1d69e1481c72e684f89de26ddecfa51904d73a078c4619589191",
+      "original_compile_seconds": 1.061
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ProfileSampling",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "56162c1998d56d3966bce51b88c2ee284dd6eb62ffb7e898b3b5e4fe3930763d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "a391bcec8474efd08f1461f1d4322c5ea06e4e976910d811371091c38f9d310b",
+      "original_compile_seconds": 5.866
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexProfileSampling",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3fe56b587ec62f62628f00f82a9d7436fc916884f6cf8a22d0ae32cb8482bca9",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "8fd3e18f00661199873e3154c0d950b55042625c0629bcaa8151d7a5f33b4bc4",
+      "original_compile_seconds": 1.433
+    },
+    {
+      "module": "SingletonTransfer.Regularity.EquitableProfileCleaning",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "5825ac44692bc59dfe627b2425d88e321f8460aca20205b39d485cd30668df4b",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "85719ecea6c34d8adaad1d119120e98caa13768de5da2a39de5f3adaf79fdb04",
+      "original_compile_seconds": 1.567
+    },
+    {
+      "module": "SingletonTransfer.Regularity.UnionDiscrepancy",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "7d397f62d89bc0383957df28ee0a8e9b0f9cc0997772b2df6ea49d152a99422f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "024e34a0e813a93f0b6b0b61bdd86a147f178d90880e30a8eefa0269970bcc7f",
+      "original_compile_seconds": 1.604
+    },
+    {
+      "module": "SingletonTransfer.Regularity.CliqueRegularityConversion",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "ebbd761c1e91e75876e729936ca3c79b3646c0345d404473ac86b195524f026f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "9d79261ba79915a43829f18e1f846e7042c50c7e8fb447a277152043e5fa7c6e",
+      "original_compile_seconds": 1.662
+    },
+    {
+      "module": "SingletonTransfer.Regularity.LowerErrorBudget",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "601de1efc9706144e6a76b8f3e7646fa1e3b041a0bdf5620394a5df8fc8b1734",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "b3508f8e52fab7710588f879e2b70f724571a8ef55607175f065eb1a258fcbc6",
+      "original_compile_seconds": 1.279
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RegularizeLabels",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "efebd74e5b43874454bcb40bcba2a29592194706cda87d42fa5f964a9bba98db",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "fa9661876403396957f18b4f6490eb64640052865b2a3356afcb12bda9d72e28",
+      "original_compile_seconds": 1.678
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FamilyFaceEnergy",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "0c8ea3aaf44dd039edbe31f9d5508f0ee13223db4a70f5d47d940f14fc4baed8",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "c42f35971eaed732dbaa95a320657dc663fea82edc207ae69bc9bc8e60d66187",
+      "original_compile_seconds": 1.469
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FamilyFaceRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "d5e0ac4d7b65bd07e6a8cf7e8acbcb206b12c18840ff085bdceaf8f476f2f95f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "6630d8aafe9dbc72035383cf05a63adcf56f8e039b09eda1c96161e7f762ebc1",
+      "original_compile_seconds": 1.412
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FamilyFaceRegularityCounts",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "8533dfdb25a676a0d517bed802aeee77b99e0d3727178aaa9e6fb7c32ba446d1",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "d9d40e356365f6ec73bcb1488fc5f4057650694c91014388f9179255d2e1d34e",
+      "original_compile_seconds": 1.372
+    },
+    {
+      "module": "SingletonTransfer.Regularity.CellFamilyRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "76c4c0bfb2209d333596996c8178283b72c15bda7f85e60d857fee24c0604003",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "82e512087eefa4f0c33c5ddfba2e192b3015fdb516072ba9b9340721295af61b",
+      "original_compile_seconds": 1.688
+    },
+    {
+      "module": "SingletonTransfer.Regularity.CellRegularization",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "87af7874304b2014eb1bc9b045ba9e4aeebc770a4bee9a43d9692b9fd98719d0",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "7575ea23c641f239fdc40721ad8fc9ecb6ae5bcc3479617745b8d85f5126a676",
+      "original_compile_seconds": 1.514
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexRefinement",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "af537d75d487b6033b6f910789b4beed071b130e651dc3748bbf355a2b510bf0",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "b3cef8a2816ea3c385263cc464a01bc2d8bf19693f71382e75bd2787665cf57c",
+      "original_compile_seconds": 0.943
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexRefinementFibers",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "443ea8eff512566392994fbc9fffff0ced1a842ca112e8fab20434f1ba44364e",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "65029754e80e29829c020e376783a9127dcffb0622ffff61b156a88440b38300",
+      "original_compile_seconds": 1.07
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexCommonRefinement",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "63b92e304576b6c8a45811428620417f98a583adc728a510092c85f11a80f785",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "977b16f65d3bb3666fa48988b6a765a538c5ab6b142ea922e720a48c811f6982",
+      "original_compile_seconds": 0.989
+    },
+    {
+      "module": "SingletonTransfer.Regularity.EnergyTransfer",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "cc78c3ff7bd22c590edb5380294bbd2c2614a57ed6a3d7a96064fedef8e1ef3f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "121c6a88e6cfff77086923d7049e7cf9dbb941d09e88f21cb368dda192c1a08c",
+      "original_compile_seconds": 1.279
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FaceEnergyTransfer",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a418efc4aec18d6a5dc9af7b7955e9c52abef476c399ac294070c4f03739b499",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "f27056aaf04f36bc11f82ec4a19249679792099e4d7401e064c211c389493bbf",
+      "original_compile_seconds": 1.595
+    },
+    {
+      "module": "SingletonTransfer.Regularity.DensityChangeProfiles",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3e231d6c7329bbf89e19c224e76964d25ebe824422f3db83970ff9001ef55553",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "6bbe6ff7abc348294c350db93768a6a7a2fea495d9f7890ac8de7ea8ba237a60",
+      "original_compile_seconds": 1.501
+    },
+    {
+      "module": "SingletonTransfer.Regularity.EnergyStabilization",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "e848289ff1dfebb7078295692b0198f280518cb67b84884145d763e85588db3f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "d94cf25cadcae876fc67af5cbf676bb21ac64d675816156d3466eb128afec06c",
+      "original_compile_seconds": 1.144
+    },
+    {
+      "module": "SingletonTransfer.Regularity.TwoScaleFaceRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "df71b8305490ac0670c3127831cab273d296351ffab5db6e9827e4fa619cbfdf",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "87d03dd686f822fce649c01d34d6779733c860a6623e4fb8101dead764146c42",
+      "original_compile_seconds": 1.42
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FamilyEnergyTransfer",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "07b9bccfb14f11638876c927341b49527a33d97548699ed3c3d42975de13ec6f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "465d6773a9a54a4e913d25622e9945ed7b5374b9171ee1d9cc2e8ecd2c69affa",
+      "original_compile_seconds": 1.459
+    },
+    {
+      "module": "SingletonTransfer.Regularity.TwoScaleDensity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "469c19fc9be0e1addf3a314e3ab4ea824f3a2c237f89775423518d679ced7443",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "62238649a79b9d651bb4b81c10cde0c1c4aebfc3c8dd0b399cb9f100c3357e67",
+      "original_compile_seconds": 1.459
+    },
+    {
+      "module": "SingletonTransfer.Regularity.PrescribedLabels",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "9f8ca3c0075c2e335f156db280e18d480ec82b1a131940eb074caa888062cf5e",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "227bc89a4696a923886ae7f419deefed1dfd0003bdc2d0980df052aa1348fc4f",
+      "original_compile_seconds": 2.09
+    },
+    {
+      "module": "SingletonTransfer.Regularity.LabelRebalance",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f72609fcfab66a899a31929b0c59b6a31dda6739f10a5a0d47dc8493f3c8bcf4",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "c35fb904fbff9ee90dc394f253011baf20e3e57c1544610df9586eaad046d671",
+      "original_compile_seconds": 1.631
+    },
+    {
+      "module": "SingletonTransfer.Regularity.EquitableLabels",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "de5479a83026114de04ca8728562ca0ce955ba50d1abc455abbbf6cb964a247e",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "86bfa7763caf60b68e615fba0059bb73dcf643055fbfdd4748daecce5ed2ac43",
+      "original_compile_seconds": 2.103
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RandomCellSplit",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "76ee6725c599c4e48eac32dc13b749085f0d88081373fcb5894b6c6b4c7f7d7d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "12b7359b8c992fefeb6500fbe84a40d00d9fe3468f2bc22fa32179b6d088c159",
+      "original_compile_seconds": 1.665
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RandomCellSplitSets",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a8738a2c5927f783f1f0dfe13e9cd83dcce2c33819a920984fc9847f2fe369e2",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "2ce6ee5e3fef26db0ef410036fba290644d9979874d54d6bb4f7007502d89c54",
+      "original_compile_seconds": 1.583
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RegularityEdits",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "5fefd866fad466593e0b231d854bd791625021a55041d0ed5336c8baa6f9fcf6",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "a00a75e6eac0b8f85cb5506b2a57c9dfbcc6e50736f47987f434f9cc5c9050b3",
+      "original_compile_seconds": 1.59
+    },
+    {
+      "module": "SingletonTransfer.Regularity.LabelEditBounds",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "8f148bed52c1ee55ef8f26b486051179c2a5045ce762443d5a34d336af4395ea",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "aa4003a527bee80344d9c4e7870c998e2cbdd0b888b3a0af45664e632618b628",
+      "original_compile_seconds": 1.723
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RandomCellSplitEdits",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "7689a4bb0357b4fd7c77b719cebc36804a1f4fe64ec2a1a2f444b1da685040dd",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "5089e5e343fbcbfb41b825cf98746e20a51045381eced22a1a39aeb1919cc861",
+      "original_compile_seconds": 1.762
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RandomCellSplitRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "1e99658c136c216f6126fe4dcbf236f5c6523730d9cf97472fc81a278dacd40b",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "0dea401aae572ef1252ca6ae52ab45a2d40551098f9f128446dd1a4299ac4731",
+      "original_compile_seconds": 1.521
+    },
+    {
+      "module": "SingletonTransfer.Regularity.BalancedCellSplit",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "9134dbbdc3b138ba1b7d757da8f35fc0885a58d9f03271113964518b2070c841",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "9930a94e0f82e97045ab16c486cc968aebddb5b811bd40d4a99b9e90da2519aa",
+      "original_compile_seconds": 1.829
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FaceTestCount",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3375a3ae04d269142a6dbce873cb86d63ae1d8424d8e28aca0a75d298bb3330c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "127d11bc554f4b8c4b8c1ac1f5d7f7d55c9a7ea393356c0d5ecbbee73011edc0",
+      "original_compile_seconds": 2.226
+    },
+    {
+      "module": "SingletonTransfer.Regularity.SplitSizeBounds",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "6ac9b6e36bc15a05993334c4c3375f33aae89c0047b24cc7cc047b99a26a684f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "d50fe28c58e3fa8748ab88d1dbdda9ac95f3f15913cdb720d1ab2e8a9281a841",
+      "original_compile_seconds": 2.286
+    },
+    {
+      "module": "SingletonTransfer.Regularity.EquitableFaceSplit",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "fa9158942408f56695e15bb9947e70f2da9c89334e892659c607d6c979d04c06",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "e24c81268d8c0e198227ad657ffcec69c8bbe03de67ea6136ddc645f9e779914",
+      "original_compile_seconds": 1.827
+    },
+    {
+      "module": "SingletonTransfer.Regularity.EquitableChunks",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "1f0e21cc2699be1b30aedbc712c57d5f171760f7cefb53b3e95ee36e7ef096a7",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "9a00f627a4c88c527369a3e117bd28219849e1c27dd14db5271cb8b2ccfb1744",
+      "original_compile_seconds": 1.698
+    },
+    {
+      "module": "SingletonTransfer.Regularity.LabelChunks",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "0a899311b85ba612b92cfd1c50011b123a9481ae00b760bfe3e62d71aa733c16",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "33f5f4dc4b26814c5cc5a832c844be86ed3384d640a712c5232380b155591dfd",
+      "original_compile_seconds": 1.569
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RegularitySlicing",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "192f31947436b9e47e3e9d1aa9fac7810aba64e66e992e26eab1f2bc11851894",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "85dfadd645ec3a7cde18a400276139b9478d39ac1f5f9b5cfb76b32700c5724f",
+      "original_compile_seconds": 1.42
+    },
+    {
+      "module": "SingletonTransfer.Regularity.HierarchyBudgets",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "e9404260bf0b90a437dd3bc75aaea81f4cb7df4df6b957e4b64c9992cc65ee40",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "245e39d6353d2d66a7b48a14cfaa3dbc171c9b195fb23b454448e954d5e77cb8",
+      "original_compile_seconds": 4.984
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FiberLabeling",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "d0310858811dd469603f1e74b966d7dffff2eb59fd2d243c1a3890db24dc6471",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "5b9f541ec51df62387fca8a19e0b9599ee487487b608d0f73c937edb6e792d60",
+      "original_compile_seconds": 1.769
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FiberRegularSplit",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "1884207f6a42b95db0dfa14ca2a509e5f72ff7d43e1db90eab0d3177f67f68c1",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "44bebc846d1def983459c353cb0d099eb3c8939d39d51151ea14ab93fd7a7920",
+      "original_compile_seconds": 1.774
+    },
+    {
+      "module": "SingletonTransfer.Regularity.BoundaryVolumes",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f5e3c4e38ea131bfa93bd2bab3f50989f265e15b736ddb97bdef2abff42ecada",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "45b49eb2a1162dc001835b8e9fde1ac979f52ebdf87a44b767f7a48f6067ce40",
+      "original_compile_seconds": 2.265
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RankTruncation",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "32ac6ae9b332269721156356e7785325c11a8620005e9496da01bae2d28fd527",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "542b0aa1f06baa0110873a6c3b6f5038ad2b6d119617cbb3ce6d634bfff08664",
+      "original_compile_seconds": 1.253
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RankExtension",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "c54f8e8880a1467d01c1baf5a5087bbeb9eaad70fe87c912e7ca71d8f432546d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "8cd6add7f683977c5c0c1c474ea587ed72a536da888744e9c8440d48819a67bb",
+      "original_compile_seconds": 1.43
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RankRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "2a1210841522bbd6bcd027c24026ddeb082d0c1b660324188b43ce8f3345dc30",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "7151da5d10fa54dbba65bc4177ac630bccb26ca87b733f95b1ef7f234e62260f",
+      "original_compile_seconds": 1.655
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RankEquitability",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "92e38a9e2a6a8b9a2cdba11a216ceaa699d235c9c5f14a2a8b1d2763b2c71802",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "dc2c634b4bf3e76552bb13f0c611e07c216d94849ff8e06d24deba2688a68667",
+      "original_compile_seconds": 1.547
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RankExtensionExistence",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "8b51678940511451168461bf45091afc3bc66b9350e4c1394371192c87a696c3",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "057f48640a60fdc1c0f9165e47ba30fcc897501bbbfecee15379671aec0766e0",
+      "original_compile_seconds": 1.625
+    },
+    {
+      "module": "SingletonTransfer.Regularity.HierarchyExistence",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "903444631c2b8ae7ca2e13f11614eb0c1cc77aa58c8591fe44c69891ef7ea3bc",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "fe90a4a266a780cf97109898489321f1e63af0dd50ab0a0206c80843733ac07e",
+      "original_compile_seconds": 1.658
+    },
+    {
+      "module": "SingletonTransfer.Regularity.HierarchyExtension",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "834c3c648eb1dcf833380f72c1adc55d6ad1e1e40f2405b50c6b21445b62b181",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "cb9d24c7a6268c446bd0e832c212317bef53b16d63446cdae11e3fbd31852d03",
+      "original_compile_seconds": 1.534
+    },
+    {
+      "module": "SingletonTransfer.Regularity.UnionAmplification",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "e28ca8a87e1f7d26d8dfcc4e5142a74e9395edbd6e83c6f8c9938a910e67344d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "277a8ed153489a3d8236fbf7f5d063afa514df566b9c67c4f37f994fc847f1a9",
+      "original_compile_seconds": 2.485
+    },
+    {
+      "module": "SingletonTransfer.Regularity.AmplificationParameters",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "382bb0ec8236825720400ce4456f697147629f3cbc011c4922542a1b46c0deee",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "8c36cea496ed139327f14bea4ebb40c27f7173cac475f36077af2e1e31a1519c",
+      "original_compile_seconds": 1.607
+    },
+    {
+      "module": "SingletonTransfer.Regularity.DensityIndependentDiscrepancy",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "2c0d74c72722773ddfbf7f970394636ec287437221e94cabcfa029018e6d5207",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "c10bdd2263fe400f889137b630460c20069682f4bdf91c888f3e38da6eeb3ff8",
+      "original_compile_seconds": 1.492
+    },
+    {
+      "module": "SingletonTransfer.Regularity.AmplifiedCountingStep",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "e18fb18318b601650e97884b90b9f1b52c5888f21f3a4e91c4dfd302191d3085",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "63b4f1af6e2530adfde2b7a55a2226bdefbb9eea3ae888292d154446c533b8cd",
+      "original_compile_seconds": 1.482
+    },
+    {
+      "module": "SingletonTransfer.Regularity.HierarchyFaceEncoding",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "cffd176d0b1b718eb4aa01d117498993004352922c89755f0a7c82f6ded7c225",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "812bb13f0037f0f32dd6decdd2f5181470d95db60153c581a84bbc94d2e5c9f9",
+      "original_compile_seconds": 1.638
+    },
+    {
+      "module": "SingletonTransfer.Regularity.HierarchyFaceAbsorption",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "1a3aebef796e6c8c1278a1d8c4d56c8255ebe7f1e82eaaf7c3328a97de3cf409",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "f1f693875abb99f0d08c6b7e96b3ab4db8b7f42308c3532da1019d11185fd438",
+      "original_compile_seconds": 1.3
+    },
+    {
+      "module": "SingletonTransfer.Regularity.HierarchyFaceRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "fd6fb8df9a6f883826f5c1c98360de79fcb349c156f58f757b26781bc5f2445a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "3fe25a472d53ccc582219875aec2fd19fef7f4814edda0b76c57e3d00a9690e4",
+      "original_compile_seconds": 1.535
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ActualCellTransport",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "0716be6755403a6ad934806d824e4c229061f49aef4aebdc064449a627d4b5e6",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "df4ae8079cfe469b9eed1c5213e577184319bbc67e6a9bf025df71fcd8ae2a9a",
+      "original_compile_seconds": 1.397
+    },
+    {
+      "module": "SingletonTransfer.Regularity.HierarchyHostRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "94028fc10a0f315ccabf2af661c831e14bb638549b0e0873ea84622dbf870ef6",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "e5e488bb8c2aa5cc36a1a41d29c7322a9648b9157bb8e4f6aa64b4274361d178",
+      "original_compile_seconds": 1.515
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RefinedBoundaryRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "ad90e393cfaabd35478e05401f635f5c094fd58d1457e26af98865dc2a00dffb",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "b99b5966165998e9cbcfaa5c80947a9ad2b573e53c4a6b9aa6ec880817dad3c7",
+      "original_compile_seconds": 1.705
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RefinedBoundarySplit",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "2479da89c33d2985afab246f9ee197b32b56395c4469748ddaf5308cd04ee83f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "6ad8693c84174560f8095d6dde2d0330b1e36943b1334cd70361839dd4dfc57d",
+      "original_compile_seconds": 1.739
+    },
+    {
+      "module": "SingletonTransfer.Regularity.AmplifiedCountingTelescope",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f9807924c546bdf87facf515fc90ae848dc87fa83fae013bf86a557efab45f1e",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "65e37faa66d6cf4d67fa5220afcf0c07ff6ae26ebaa02a6d9ebef01899508fb3",
+      "original_compile_seconds": 2.212
+    },
+    {
+      "module": "SingletonTransfer.Regularity.CommonFaceTestCounts",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "c8f6ae11c453be5d00fb05295a151cb31cb24b99a625af715c8db2a6bcf2e8df",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "8a28f79c413e1e0d6b742965d89f745de8bf4308ebc0a3260031caa5b00e73b7",
+      "original_compile_seconds": 1.917
+    },
+    {
+      "module": "SingletonTransfer.Regularity.LowerDomainCounts",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "702f5a3d3b29dd47a158445296b4512e7173dd10c5f4f38819e875c5d1f24be3",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "729217e2308f21f59a691d5769949c11e004dce1697aac307c018a778a4aeaa4",
+      "original_compile_seconds": 1.84
+    },
+    {
+      "module": "SingletonTransfer.Regularity.LowerCountBudgets",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f51add6010f7507291dc83c2432a273715213fbbc7d35dc3c28f6acfdf5d9ffb",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "b26e0abfb9c53c188550c2129d477ce4dff93b4fd921eae1829aaf016ac54e71",
+      "original_compile_seconds": 1.67
+    },
+    {
+      "module": "SingletonTransfer.Regularity.OverlapFromCounts",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a16ac931763cd54c8dc0d45a9795849a6fc491931b6dbb9dac0f8f1362a235e9",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "c860054cf0f08d112079a53e42ee9130f5c401e8b4d8cc1ce2c758195415e0b5",
+      "original_compile_seconds": 1.619
+    },
+    {
+      "module": "SingletonTransfer.Regularity.DoubledComplex",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "1801d1f79a90cbcfc69b123db3f22ab49418efc32f4c311862c2cdeb1ae2f856",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "dd4dff4ff14a80f1ec4ce5f0dab9f807f0f5c95b859e9f99403ffb6e69cadafc",
+      "original_compile_seconds": 1.092
+    },
+    {
+      "module": "SingletonTransfer.Regularity.DoubledAssignments",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "053d9817de56100820ce802c84ec1b9d49eb6ed520d317312d7be4fec3cd36a8",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "cfd9b9af0c3fa13328fe581d67b36192b57892403b6260375f5abf90d2a8b2a4",
+      "original_compile_seconds": 1.198
+    },
+    {
+      "module": "SingletonTransfer.Regularity.TypeMapPullback",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "26d248996bd613789c82b037577aaa2a9d995fc5975f303f9e6bb509de4739cf",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "c51599ee734f610714f63558adc266ba7598e1059701118bea92fa44b47ebad7",
+      "original_compile_seconds": 1.269
+    },
+    {
+      "module": "SingletonTransfer.Regularity.DoubledDomains",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3d6c13fb4431c6ae268b948cc1efbc9d8d9d0091e481951f9656312fd7578316",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "9c4d93c72a7b87d8c7a1f1a827a3ed8ce38242b49e45bf08087ced44949ca341",
+      "original_compile_seconds": 1.04
+    },
+    {
+      "module": "SingletonTransfer.Regularity.DoubledProducts",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "0a0468b14fe17b79f7fe5575dc5b9e5c996fa2f1a3c7a308fc56883a0c3eb245",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "7d1a78a74c8e420b6c8384a98c7800388c634c20f1a2ea03b95b7ea00d2061f7",
+      "original_compile_seconds": 0.995
+    },
+    {
+      "module": "SingletonTransfer.Regularity.TypeMapTests",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "070356dc125f8634aac8b8b363cfc3856f46ff23f53c7b5e9cd89adb849b8bbd",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "c1accd7e949df3908f2de452bb1b6b03383790befcddc1c981efb0413e6d0f47",
+      "original_compile_seconds": 1.882
+    },
+    {
+      "module": "SingletonTransfer.Regularity.TypeMapRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "cac27ff373e9f3c49ba1eb4564e0748fe0e2d593b2c7cacca6a308074ebf234c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "04c1586a0eb2d9cce97867a7cd3885cc52f1faa054f0ee36224faedebcfa43c1",
+      "original_compile_seconds": 1.488
+    },
+    {
+      "module": "SingletonTransfer.Regularity.LowerOverlapCounting",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "52d3afc395afc2d722bd538d4b6f5b93b3e9365f1e17c2bb3073940709e1ea85",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "1e37feca961f9664674a9ff21304096298c36c7ec618361edb73ef9e3ca34640",
+      "original_compile_seconds": 1.719
+    },
+    {
+      "module": "SingletonTransfer.Regularity.StrongTopCounting",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f282ef7a6d7ea514c451025f8e33439f48f9bf5311880e501576fd2d489ce64d",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "9ab51d60679975bd5b5a69d5d0e0e6b7da1429aa5234aec9276463874ee6b8aa",
+      "original_compile_seconds": 1.778
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ShadowFaces",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "31e36e43071cff31a1317fd48193bdaedb4ef55c8a6cc399e651118d25a86500",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "6fa1e92943442c3b35c1b0c15df885305f6383541a9da14f4c2ba0ab7559cb40",
+      "original_compile_seconds": 1.076
+    },
+    {
+      "module": "SingletonTransfer.Regularity.StrongShadowCounting",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f0deb159a91135d7c4adf936aa82512b4015dbea926c72c8b2a5686bf558c7b2",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "cdbf887baaf9aa3c68385d823487ab67f9e14d157a53473b87fe4aa0edf4a487",
+      "original_compile_seconds": 1.546
+    },
+    {
+      "module": "SingletonTransfer.Regularity.TypeMapCollisions",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "459b47a5087443d56c41713ddcb214076ce47a0cfea16d213ff9f48194c6c6ae",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "bdda9aef89379475c31f8fddcd53f442bb592b1e83cfce2710277894d364dd21",
+      "original_compile_seconds": 1.777
+    },
+    {
+      "module": "SingletonTransfer.Regularity.TypedEmbedding",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "dc6a1a596779cc5aea300f69e5f9fceeb79909e38242d68ba8875451c52949f2",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "07eedc878a74f4d0734f716a8e98b5bbc8d83bf90540f5d9d73d2ff90808f70a",
+      "original_compile_seconds": 1.221
+    },
+    {
+      "module": "SingletonTransfer.Regularity.TypedAssignmentCounts",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "b227915f82aa972016d3061ace5d019e29a3277d9c0d47e0d4c29e9d3e0659cc",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "99daa004fbc0b306a69a4148342ad6286980240681d69442502c01a043e98b6f",
+      "original_compile_seconds": 1.624
+    },
+    {
+      "module": "SingletonTransfer.Regularity.StrongTypedCounting",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "b86c0be4818d2b95cc4786e08f9fba172826e071e03409d5a9f1416980cfb604",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "ca10f1ed40d826f5271cb0efae7e468897a2d6b755cbf3f311b681ee72b4be6b",
+      "original_compile_seconds": 1.713
+    },
+    {
+      "module": "SingletonTransfer.Regularity.StrongTypedEmbedding",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a438cc76b2b471fa4ce02a7ceb4d88e2dcd60901924f852250f1149308fcc78a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "d22bb42e9a324f853e74a5b75817bedb0510e7a85d67c5c2fda794f67dfc390b",
+      "original_compile_seconds": 1.734
+    },
+    {
+      "module": "SingletonTransfer.Regularity.InitialVertexPartition",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "5a7224294a5bdcdcee41e077807aa2d912f9cfda78a8ade75e9a4c7bf32b1eff",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "b4decd52375fbf6c16cfd110e8012d78193156952999cce1778b4ee1b6d634ae",
+      "original_compile_seconds": 1.965
+    },
+    {
+      "module": "SingletonTransfer.Regularity.InitialVertexPartitionBounds",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "4e6e645d70e7985609db9b9d060347ed802991844436a73da6f94dcf6bbb2d23",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "bb52b691a3593f7a7617ff61c5c19b68fb359ef9c1f9f457e1478bf3d7c4a208",
+      "original_compile_seconds": 2.193
+    },
+    {
+      "module": "SingletonTransfer.Regularity.InitialCompleteHierarchy",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f7db7b8ce65a44b090f9d6274b83af47f47b7451e5b0664e7f6074eeee715a68",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "712eb37938b30cdc4cd63a4499bd5d7859da197e51721f633f9c28b72e85d90a",
+      "original_compile_seconds": 1.843
+    },
+    {
+      "module": "SingletonTransfer.Regularity.AssignmentCylinderCounts",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "24b68ebe78ddeb5ee361134a095bd139b2824b3498e458926f5a93fadf020640",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "43c18d813de74035e6e6700bf19b09148b4baca1bd5c612de017f08094254e80",
+      "original_compile_seconds": 1.552
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexLabelEdits",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a7c0428eefc36258a02e365f7b3fba3a3d2ad234ef06d34dcf01977f580c5ead",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "4d2e9019bc624cfc552488d5fa2c746ad4aa0f9bb357ac1493629929d661c46d",
+      "original_compile_seconds": 1.895
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RegularityAmbientEdits",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "c40f9d1ab0c522ca61687aa138caaa05d1292d7fb797472cab044564db6e64f5",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "1cea31ae569440b6bb7c9a613a9b7dafa55b66de32b8116fecca120f8b01cc64",
+      "original_compile_seconds": 1.498
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FaceTestAmbientEdits",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "08fca910c9bbb6d9266229c143f7d5e0414de0ae87e1372da2126bae1e08a8cb",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "b7a5ddae34738bdcd60ea346b1594733782a9fa4c0e62a8d3a827f4c5e982d01",
+      "original_compile_seconds": 1.539
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ComplexEditRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "c4d6216a3acfde529609c8733285b57940c516952f8194d32f2d3965baa2f22c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "a497b9f25a569748cce18ddcbdbf615cdabe44e377b790dc0d5510b66fe4670b",
+      "original_compile_seconds": 1.686
+    },
+    {
+      "module": "SingletonTransfer.Regularity.TopRegularityEdits",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "474bb23f5491727ecbcccc5b91bbcf733d87c36af3605f2df428f4a1d8e0b3ac",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "30e07e7ad566927f2609b625e6a5810af1f06b30fce9e5772befa6dbdd3b5195",
+      "original_compile_seconds": 2.257
+    },
+    {
+      "module": "SingletonTransfer.Regularity.UniformHierarchyEdits",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "1e122cca8fef5d014f95c1a39ed0135b47b2451e48602888ec963954751f940a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "ebe293424a3ac8b0782b751f52b9d7d18ad844b27b678af388a5ae2e2a396565",
+      "original_compile_seconds": 2.307
+    },
+    {
+      "module": "SingletonTransfer.Regularity.VertexClassRestriction",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "ddc92e6ae1a78d22911e0f805e55cb33dd2d8295b89947b5e831ead1ddaecd41",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "5ebd2e6b75336e02fea8092600c801d2bf19279a24b729e72556cfafe986585b",
+      "original_compile_seconds": 1.193
+    },
+    {
+      "module": "SingletonTransfer.Regularity.VertexClassTests",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "7303f7575d53374539f2224be0cc5aa5fa7abce535a4d5048e4555a89d3baf29",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "ee619da05e13aaffc0275138d095d0268e872356fa920798d4cdd2593cb81d05",
+      "original_compile_seconds": 1.705
+    },
+    {
+      "module": "SingletonTransfer.Regularity.VertexClassRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "02b14ef51c3a9be4521c8780728b41f24c949a900fb4564aa9fc653ce7ed0001",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "ce395d45e4b48ea9cb9b0bbcf141c2631fb8469b783687aad32591f0b470ccba",
+      "original_compile_seconds": 1.63
+    },
+    {
+      "module": "SingletonTransfer.Regularity.VertexClassLabeling",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a0958c5be31e3ded65524e11019537916c092f6dd0586bc9eccc625ee52a9ff5",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "e1a92d2175d81d38a811b4da70b6729ec0bb55daa46447f9b63c2f5ad9626e42",
+      "original_compile_seconds": 1.643
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ApproxEquitableCells",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "bbbb6c00a50d056d448ab1a6e8c6813d729cda1f81f5ed32f2cdc0e0e93be43b",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "10e9c50e990220fa00a7a8ece69159c2214f2197b0b69b1257e1ec5e6ed63606",
+      "original_compile_seconds": 2.107
+    },
+    {
+      "module": "SingletonTransfer.Regularity.BalancedProfileEdits",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "789b20063fa477b09b6d7af515f7f33dd35e0cef1e8c5a581eec164f4bc472ce",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "bd0ec66aeeb1f2027aa45f5e6b5306df3e798afffd5dd280c23fce97a887123e",
+      "original_compile_seconds": 2.371
+    },
+    {
+      "module": "SingletonTransfer.Regularity.BalancedHierarchyEdits",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "5c76b3787ff8d566586d599c7a24644922f3bd661c687f6421e93cfa2cda41b5",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "e0c4fbe5a976f8f24be0c0c8c09bb89eefb0d566c7d4b1804c9eff7add9e2b86",
+      "original_compile_seconds": 1.845
+    },
+    {
+      "module": "SingletonTransfer.Regularity.VertexRefinementClasses",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3d95b3f3bf36f4fe6fa596a2f0b7573268f4f609db3ec0de6379ed460d64d8c3",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "cdcabbad5dde63b244d0783d2a275657cdab69daf4cccddd641bb395152b891c",
+      "original_compile_seconds": 1.885
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ParentCrossingFaces",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3c3745042518c79e919b5d3db580a8bc3ebf53596336952b0e33f954286a6f9f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "0ef321462cdd25610cda29def016c2f7246cd0227c196782898d307d2be70f25",
+      "original_compile_seconds": 1.702
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ParentCollisionMass",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "a2c89fdec03fb5dabade63e699942f59c34178b94760df38236a255e4658f0c3",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "39a67a9c27aa6388cf182046107fa95171d6d9becb812a380e8dbc8f6a520671",
+      "original_compile_seconds": 2.023
+    },
+    {
+      "module": "SingletonTransfer.Regularity.WeightedCellSplit",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "0020bfb0ccaa27f2e6394196a7e5f990467d9c8bc9cbdd9d5ee21b4ec5603e4f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "938822df494dff3cbf27c6f111184e5cffa9680f7322f001792228bb1c9226de",
+      "original_compile_seconds": 1.47
+    },
+    {
+      "module": "SingletonTransfer.Regularity.PrescribedCellSplit",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "ba9ad04a7f1547b13ca95daede8212d14d66a181020185c34888612a8dfd5cbf",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "41d2786a8d12fa8e77048b07108f879d72674b2320b5c84f46274e65714d1175",
+      "original_compile_seconds": 1.439
+    },
+    {
+      "module": "SingletonTransfer.Regularity.PrescribedSplitRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "d7070df50d5b8be2915968eb60a90cde5becd984488f5c73b0c79adb745a8b21",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "56353366d14d372b1a5b9e820ebb1469bb132267b118fe3c87ab715398aad3a7",
+      "original_compile_seconds": 1.495
+    },
+    {
+      "module": "SingletonTransfer.Regularity.PrescribedFaceSplit",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "ee39bd1a566e36ce085b9bc8c59f186e13a12ab7fb4ee30d40d4954aa4f984fb",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "26494b06e3f33dae7c0f3ae2b7f37641a0784b6b0abc67cb738d7ad83cec066e",
+      "original_compile_seconds": 1.373
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ColourPacking",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f7f19bac31b6384e47e198995fed3a967ca94062e0c1cc9e6f6bfd171e7e54b2",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "c6abad7f05ae0e53a4d978a37f12bf03131c5165373f7ab587d35518f6f442b3",
+      "original_compile_seconds": 1.79
+    },
+    {
+      "module": "SingletonTransfer.Regularity.PackedCellSplit",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "37e4be5d52f3ca8ed9da9e6dfd800ab1aad7d83f44c8d5fb149d95680ac3f084",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "dcdfb7c903a937806ad4ade2375937314987062b14f170d5cc986ddc747e3ae4",
+      "original_compile_seconds": 1.647
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ColourApproximationRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "da493dd0b720ff8ccf030ab5db68e562cee9c5af71cef558cdff87fc6113a997",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "bf3ff023ac1965788a05563b783adb2ccc755000c4c6660e63c515adbf56fc47",
+      "original_compile_seconds": 1.965
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ColourPackingBounds",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "69e13a27b10708f2978a50fe68bf6069d2c81762a1b3b365fbd1869754a3c90c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "3311dbe8e62a488b2b83cba8c84010d7ee2bc735eba409bad44b964f8cf69150",
+      "original_compile_seconds": 1.783
+    },
+    {
+      "module": "SingletonTransfer.Regularity.UniformColourApproximation",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "1e922f30abc7fbf4da86c3fbac144a7914f3db4aa00a178ab1b12c723a188622",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "28c24d565e7f1dcd5a4d354be4a981da480a16027205810763c242f37b931e3b",
+      "original_compile_seconds": 2.02
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RankColourApproximation",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "bc644203c5ee925a3704ed0b465e27f0dd03f745b756b049d182a9b063d759c2",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "cae7d8c0ffcdda444342829c8ea4f5901aa8ddf5e3161c19892bcbcd8873d9d1",
+      "original_compile_seconds": 1.839
+    },
+    {
+      "module": "SingletonTransfer.Regularity.DecodedLabelEdits",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3fb57fd2ce41ca05b193e752350579affa7bc1ccf05906aa53f9a5d02ac4d8bd",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "fc45ce096e600c57e4affadd3ae762dfb9e9b0ccf912cde32f52db3e13cbe2dd",
+      "original_compile_seconds": 2.256
+    },
+    {
+      "module": "SingletonTransfer.Regularity.HierarchyDecoding",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "8e05e1fb28790f18b412ac84acfa0f8652578ea0db518e6bff81918ca577bdd4",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "45b0c9f205de2065b38f9a4136ab8bc84461bad9cf6a35b2a8ff013235dd27cf",
+      "original_compile_seconds": 1.942
+    },
+    {
+      "module": "SingletonTransfer.Regularity.HostColourRepair",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "ef587270133b1e84e50b798f23fb727511e0ce9a46fe573ea248363d6afccbce",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "573cbc96cf0e8670c8c12dbeb3097f1043295acfaf9eb9125b1ff9b6b55817d7",
+      "original_compile_seconds": 2.199
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ScheduledColourApproximation",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "53bcd87043fff3d7dba968e2a7d3b28565152eb216239523b80b830cc82ead55",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "e370ec44f4c40a8c0af6997a908b583bca464020b6ea3972ec5106d92f06024d",
+      "original_compile_seconds": 1.959
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RankDecodedApproximation",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "3d6954d2ed69232a39e65b569e89f0d093d381c4adf1798c215c11697700a526",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "5a0167188a5804f7606061173d35f849ea943bf79381c24dd5aa463a38d2120a",
+      "original_compile_seconds": 1.746
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RankProfileBalance",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "036649f5f6b436e527726a6edcbd88558bbeabb3907f087b3c2509d9fc9842f1",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "7510556b26df9db39a0ed1c85da187b0813096454308b49f7208be779372b77f",
+      "original_compile_seconds": 3.567
+    },
+    {
+      "module": "SingletonTransfer.Regularity.BalancedRankApproximation",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "11b6a8126010f6f4a10f5c0bf9e3e43413c9deca4e2672791ca5105ba0ee26d4",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "482ecfa3df32647f55361bb3025999d33d0ba79eee42e7fa6408b5c6888d5970",
+      "original_compile_seconds": 1.961
+    },
+    {
+      "module": "SingletonTransfer.Regularity.DecodedBoundaryEdits",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f7108c70de89fd5da9340a8ca9a4acbf021b4fb6b6e6777543265f0e76cb1b45",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "763c94ecc22caf208af210c85f28990f4746c1f2285eb07a0b1adafae0bc2ce0",
+      "original_compile_seconds": 1.947
+    },
+    {
+      "module": "SingletonTransfer.Regularity.DecodedBoundaryRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "949f15c4c372f6720d62eb495be739f1c0c0af6629bd33898cc883caf535d142",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "b3ba97bc7e13d4e7d718b782a0bdf4cd1659fc750805862acc38d476d9f8287a",
+      "original_compile_seconds": 2.195
+    },
+    {
+      "module": "SingletonTransfer.Regularity.HierarchyBalanceIteration",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "cb0e0592f77e96366e2d6e3bfcd3d51e3c486531c5ed864709607a45a65b79cc",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "33abe398b9e3ce7ac950a7a1e0b311f12242618db822ecaa709f8555bf29f8f6",
+      "original_compile_seconds": 1.869
+    },
+    {
+      "module": "SingletonTransfer.Regularity.DecodedRankExtension",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "f4ff955cf01c68f4cf974f817b36db152afb9da66db72ac7571e4c16201ef31a",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "158e61fe4bf8067aa9da5adbd0664d595cebecb78399ce68920c71e334c437a6",
+      "original_compile_seconds": 2.083
+    },
+    {
+      "module": "SingletonTransfer.Regularity.RepairedRankExtension",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "40c23292c8c73ed0628795b24b71f767c5b78460f363c496fb5ef8cb4dd45845",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "5c9e6736312df94cdaaa56a24fa65201b20b622accfb269fec4e120c68ad85d4",
+      "original_compile_seconds": 1.761
+    },
+    {
+      "module": "SingletonTransfer.Regularity.PrescribedDensityTargets",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "761aa66a6dea63eb330eb09150a99da5fd18fa018f2c80836cf69847c5a34ba4",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "5c2dad2060e0b60791190c7fa95d6594e0d99b4c256e6ead5725a26419a49d6a",
+      "original_compile_seconds": 1.75
+    },
+    {
+      "module": "SingletonTransfer.Regularity.PrescribedColourRebalance",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "9012acd8fc42b4674350ee83dfe97f639f595b37ff0bdbd878ab425187e2c47f",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "8295a3a7091db4a8ad5ab415df17518618a25474bea4aff196c928bdf8c65643",
+      "original_compile_seconds": 1.676
+    },
+    {
+      "module": "SingletonTransfer.Regularity.DisjointCellRegularity",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "6eafb8755af82cd48d08dadeaa3a9e36df91a4197a13ca708cde3a895b988896",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "757773fbf15bba3d5282ba3f29dfc91ffe4342ee39f51fc4a653d21e9b42066f",
+      "original_compile_seconds": 1.817
+    },
+    {
+      "module": "SingletonTransfer.Regularity.DensityChangeRebalanceBudget",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "578adc6ac5e93f23d1ee7ff236d83ae673f08d105646598135d37cf0c47e3eff",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "1bdc950bf01d6b060e05844dab9f7ba2453aa8fff4c6ef0542ff6fa07301b033",
+      "original_compile_seconds": 1.62
+    },
+    {
+      "module": "SingletonTransfer.Regularity.DensityColourRebalance",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "b4eb945a40233411b9cda0def4e047bfd06ab4cf0929082ab57e2092f06dc96c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "c8faa29d2f0bb34917d5a1b4bffa0572d953d045cc26b7214fa128c7491feac2",
+      "original_compile_seconds": 2.741
+    },
+    {
+      "module": "SingletonTransfer.Regularity.CoarseColourRebalance",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "8fa942ad5ea208351e1199ad617d438e7b41b1298d886e7718637bb0c52a5f10",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "320e79c3bf1fa2b9b24d28f0b3bc6f48d7137286fe5182512bbe333a58f1b343",
+      "original_compile_seconds": 1.881
+    },
+    {
+      "module": "SingletonTransfer.Regularity.EnergyStableColourRebalance",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "5f67f3cc45993e876e0575374b0f52c89b0294af0c73b53212c3aba4324e9f74",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "9e98d781daad7b5ffc6b6268618cbbc884f3bf9f62e522768ebd5c54028e7bd8",
+      "original_compile_seconds": 1.692
+    },
+    {
+      "module": "SingletonTransfer.Regularity.SmallCellBudgets",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "fbe752410f9536f0f03f4911f8012fb45f74261a6cc9fb410666d89a586f0192",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "bfbb14b1d63f3781c0942d1d3ea44d05a49089e9ff7b11d2f6271bfaaa237a7c",
+      "original_compile_seconds": 1.487
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ExceptionalCoarseColourRebalance",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "b4a5a04cd7f79db5cb262ac1f9ecd53035bdcd5af4b2616b07fc8c5ce6910a32",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "75833b97842d55acf5b0a837ffd9ed7b1d04adcb3065bdd0e95b4848025e1452",
+      "original_compile_seconds": 2.014
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ExceptionalEnergyRebalance",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "30de94a66b1932aef4bf8756dfc2b9b91d89afdf9f353195f25738ea038b40e4",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "cfb8f007357d6a500fe18bc7897a64034568e75cbdc8e7c456c7f09162336057",
+      "original_compile_seconds": 1.61
+    },
+    {
+      "module": "SingletonTransfer.Regularity.CoarseRebalanceParameters",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "cef581763eb93a0937452bd3052a77e957ba2249fa99c6f6cf2d3ae8edd47200",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "60dde21b542f0759e5d0a1ab204305342c833ca30c68fcc877888384a4ad1f5d",
+      "original_compile_seconds": 2.145
+    },
+    {
+      "module": "SingletonTransfer.Regularity.WeakCellExceptionBudget",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "d182ab8f34404c7f325a202e58d590c2202ce495ea25b98a73d8044b48953da8",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "06a728bf568f09ac6db67df137563ac7cbff28a3556486cd1982d7ceb1de473e",
+      "original_compile_seconds": 1.501
+    },
+    {
+      "module": "SingletonTransfer.Regularity.WeakFaceColourRebalance",
+      "returncode": 0,
+      "seconds": 0.0,
+      "source_sha256": "2c85649bfb019b8615164c74b4587dcce9a0bf37caf3ccf01588c95c6a26b89c",
+      "reused": true,
+      "warnings": 0,
+      "olean_sha256": "6a4b9dc5527df36ac80d2bc69cbb34d6f4921fbe5641681dc78544415f619822",
+      "original_compile_seconds": 2.063
+    },
+    {
+      "module": "SingletonTransfer.Regularity.SelectedCoarseRebalance",
+      "returncode": 0,
+      "seconds": 2.009,
+      "source_sha256": "847f2b3595b1c7679f466f206ec6d78a3f74eb4c7f517b8990ceff8c42934079",
+      "reused": false,
+      "warnings": 0,
+      "olean_sha256": "c5c3954fccc1c2882c5ef08256df1c94ae490613943916604f1e51174332d005"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.SmallCoarseRepair",
+      "returncode": 0,
+      "seconds": 1.767,
+      "source_sha256": "2fa4b66f2bdc80eecc6cfecd07e45af044e0a7bf2e5289f1eb37cbfa50218c4b",
+      "reused": false,
+      "warnings": 0,
+      "olean_sha256": "8ffab515f7d3c37e8c146f632057131d9ac9d4b3e4872598359fb2d3fd1480dc"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FixedEnergyFaceRebalance",
+      "returncode": 0,
+      "seconds": 3.053,
+      "source_sha256": "1444da3b07e25f185ec2f8087a268e50bd6fdbb55b59a2d14cb6cae900981aed",
+      "reused": false,
+      "warnings": 0,
+      "olean_sha256": "166af6d4bcd877f41aa834ab4057769ccf70e9f4ef0d709dec3eaf4233ed190e"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.HierarchyTwoScaleEnergy",
+      "returncode": 0,
+      "seconds": 1.708,
+      "source_sha256": "6a3c11d3d39bff93cf8f30d7eb58fba1e1c95ef076e77662594c0188418e0987",
+      "reused": false,
+      "warnings": 0,
+      "olean_sha256": "d261e52b772f2056145e72821cee9cd52f1f6edde45eeabd1ee32c73e33613fd"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ScheduledFaceRebalance",
+      "returncode": 0,
+      "seconds": 1.619,
+      "source_sha256": "231b2c40c18ed3e78c7caf083f2ed97775c6dd0bb79ee7d0b6448d8df95a16ad",
+      "reused": false,
+      "warnings": 0,
+      "olean_sha256": "b199e20dc503a6e8ec820bbc6dd1ae908894aba12be2db56bf7a4feeaccf4de2"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.VolumeFreeFaceRebalance",
+      "returncode": 0,
+      "seconds": 1.772,
+      "source_sha256": "77b72ef6956fe400109897eee70ff85fb0813d6235f0f7d50d107ca6f24bbccc",
+      "reused": false,
+      "warnings": 0,
+      "olean_sha256": "4528893fee7e0b92ca2cb4551aa41dc4aa4ca3962f8a544aaf716d6e918dcd11"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.VolumeFreeScheduledFaceRebalance",
+      "returncode": 0,
+      "seconds": 1.596,
+      "source_sha256": "6493a410472d97ea2f1d2c188952cd87fff132822ae5520716d7cc1ced1b7dfe",
+      "reused": false,
+      "warnings": 0,
+      "olean_sha256": "2895728ba5056accb2b196bc09570e47a140bbe918b5902a02e4f40f1fe0dbb4"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.JointHostColourApproximation",
+      "returncode": 0,
+      "seconds": 1.716,
+      "source_sha256": "09f6281e02fd791a924d1a97e58e1aae2d62c3ea5886ea303e2639f57e760dc8",
+      "reused": false,
+      "warnings": 0,
+      "olean_sha256": "b0ab13b122df7693383e995434e2f3cd38687d1a90721c6b0aad51628c6cd513"
+    },
+    {
+      "module": "SingletonTransfer",
+      "returncode": 0,
+      "seconds": 1.394,
+      "source_sha256": "a286da6529c72473802e25a2928f0b221d2bcb8674ccb33d91464249dbd001d0",
+      "reused": false,
+      "warnings": 0,
+      "olean_sha256": "6370f0cde1f2fecc9db0b403de2eab500b2885a3465bdfdb2802d495fcd0e228"
+    }
+  ],
+  "axiom_audit_passed": true,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "compiled_this_run": 9,
+  "reused_verified_modules": 407
+}

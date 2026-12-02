@@ -1,0 +1,67 @@
+{
+  "phase": 32,
+  "status": "passed",
+  "review_type": "mathematical same-object, quantifier, normalization and scope review",
+  "verified_build_report_sha256": "adc946e68b2ee07b191d67a0d34188a96ae9aad97b2d2e81397346ce487bcdd5",
+  "final_new_source_sha256": {
+    "SingletonTransfer/Regularity/BalancedProfileMarginals.lean": "b24cdbf0be405e4a97b85c6614eac3f07b0b12f2b3e8b8a27193c385d45614f1",
+    "SingletonTransfer/Regularity/CardinalUniformEnergyCostRebalance.lean": "f1b95a223fa040b79df28834e2b34c1658f1d00df08a68a25f6871bc30fe459e",
+    "SingletonTransfer/Regularity/CardinalUniformFamilyRefinement.lean": "48318b2d4afd9f3bb7320efa1f7239c935ede726405503beeae25f23530988a8",
+    "SingletonTransfer/Regularity/CardinalUniformFiberColourApproximation.lean": "f397e6b793f452e8c88b217d1d1214b79bc238c2cbd1c3d1eeee3969160d2f5b",
+    "SingletonTransfer/Regularity/CardinalUniformSourceRebalance.lean": "95dfe78b4deb57fb14875ba16eca37ead253718193bc746fe35f55025772ebb0",
+    "SingletonTransfer/Regularity/FamilyAverageEditBudget.lean": "6f88c057c7d959a00f6182f7bf5eb80345cd46d434492c0c1a3f351b284d2dae",
+    "SingletonTransfer/Regularity/FixedHostPatchStabilization.lean": "a3240069af0922bc37ece83a42f40031d75aa914d4ab83de7ce3ce8f5a723986",
+    "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean": "a136638526870e0cee89e7df03ea9de7e46bc614b601b0776f29c72f36c91d18",
+    "SingletonTransfer/Regularity/HierarchyFaceEncodingExact.lean": "8306996e7de6db11619d1a9ea70e50dc5692b5331d9b924a3b819d5575e89aba",
+    "SingletonTransfer/Regularity/HostEdgeWeight.lean": "07ac4efa5a87a485676869145375c3c52423a5b010dc64c014ee9ca609cebbf2",
+    "SingletonTransfer/Regularity/HostEnergyIncrement.lean": "df4a7c00d938fe64168d7df639340ef19c911b2f9b95b724c8fd6b20cd8fa44e",
+    "SingletonTransfer/Regularity/HostPartitionEnergy.lean": "1c0d9df5259a972b57b2072f231b405a7d77e95f16c9ee9a1d294bff80178a87",
+    "SingletonTransfer/Regularity/HostRankTwoFullDomain.lean": "428ad5633b20b74c1ee1cb60d33dfca691f8b244f626b0f91079c918b2d7382f",
+    "SingletonTransfer/Regularity/HostSourceExtension.lean": "96c990f130a99cb26eb06a2d16b582baac0e06d573c4223da3d02c5cc1f042ae",
+    "SingletonTransfer/Regularity/HostSubfaceEditMass.lean": "4f8732589feddac5f2aea1772c87ee8125996ab0b42903f2fe9377b1a34aecd8",
+    "SingletonTransfer/Regularity/HostTripleEnergyIncrement.lean": "8b82e1ce30bb06343618582f3549fb8b1c2eda44cac545093cda78151f18914e",
+    "SingletonTransfer/Regularity/InjectedPartitionEnergy.lean": "eeb9622755cfa1119275ab200e3c39c39f58f4738af83fdd7310c1239552eb88",
+    "SingletonTransfer/Regularity/InjectiveSourceExtension.lean": "3b046d38264eb7e1d93deb77ac9bca46d043fed9ba3288d972e50f00e462b690",
+    "SingletonTransfer/Regularity/JointDecodedPartitionEnergy.lean": "cb2a2dfa0e2857e0b2b79fe61588b5fce24da74d8bab282063298ee0336abe47",
+    "SingletonTransfer/Regularity/NormalizedRankSourceEdits.lean": "9fc7a92139d473e9d735db1864908ed8e69f335c72d2237d2bcf70a85cd630cf",
+    "SingletonTransfer/Regularity/PartitionEnergyTransport.lean": "2c24af678e6bcc56a0f7b552b1798b42985ccd6b4d687dcfafe5c52b8ee301bd",
+    "SingletonTransfer/Regularity/RankExtensionRecovery.lean": "110d44a9ddb28ddf1e51829190a14a1fb9896858ab61cd0a37e8ae6702b05385",
+    "SingletonTransfer/Regularity/RankThreeColourApproximation.lean": "3e760287f75727b32ab800e23c090a72e11dcb2b0e3c25e9ee7cce89546c2867",
+    "SingletonTransfer/Regularity/RankThreeEncodedBoundary.lean": "2839ddeae2709173bc5be358dc945fb77e5e3bcf757251dbb84d5b314e3a714c",
+    "SingletonTransfer/Regularity/RankThreeHostAlternative.lean": "11b2ab89515584794d5b57ba9d0cb0d108b1d542a708022c6d856362a587396c",
+    "SingletonTransfer/Regularity/RankThreeSourceEnergyAlternative.lean": "7f2722b9c217fdbc62ebafbb68ffd3885c063cad42e53963082a061beb7a9e5e",
+    "SingletonTransfer/Regularity/RankTwoBoundaryVolumes.lean": "65d86bd80033707de3a026f79c0daa543b81480ecd86377c06f69ec2da0df35c",
+    "SingletonTransfer/Regularity/RankTwoFutureAlphabet.lean": "bf1cc96113c395223417880e1885d549b9a00e42cb648ad1d234723a1ea2f052",
+    "SingletonTransfer/Regularity/RetainedRankEditBudget.lean": "0df0a58139c2cfdb37694454bc45f6e0cd0fd834e7d31ebc15f03b3bc6fa178b",
+    "SingletonTransfer/Regularity/SigmaPartitionEnergy.lean": "0582548ec2ab2b14380ea9bd47f0c4f7e3f04b28289f204a891b7ca050b43ba5",
+    "SingletonTransfer/Regularity/TripleHostMassBudget.lean": "ebcd2204865117dde8ccaeff9b5869d8d7f5aa396f6fcf6f6dfb55ea6848718c",
+    "SingletonTransfer/Regularity/WeightedColourEnergy.lean": "7dd8d27668799bad63ee0b5aa4b45eaf5dde380f1131b19e57b8f75f733bfcab"
+  },
+  "independent_reviews": [
+    {
+      "reviewer": "changed_source_energy",
+      "scope": "FixedHostPatchStabilization, HostRankTwoFullDomain, RankThreeSourceEnergyAlternative and RankThreeHostAlternative",
+      "finding": "Actual patch decoder and fixed-source raw gains have the correct orientation and capacity c. Original pair edits are exactly extended with bound nu+1/m. The triple alternative uses arbitrary unchanged original f and the same P,A,g,R, with threshold (nu/(c+1))^2*F and total decoder cost (nu+2c/M3)*F*h^3. Source tolerance and size cutoffs have the stated acyclic order; no geometry loop is inferred."
+    },
+    {
+      "reviewer": "final_vector_schedule",
+      "scope": "FamilyAverageEditBudget, HostSubfaceEditMass, NormalizedRankSourceEdits, HostRankTwoFullDomain and final rank-three alternative",
+      "finding": "Family Cauchy and rounding costs each retain their one-half factor; there is no missing face or colour multiplicity. Actual coface contamination has factor k, hence three for triples. Joint assignment injection prevents repeated old edits. The same R preserves exact equitability only through the explicit exact-prefix implication; deltaSrc and numerical cutoffs precede their actual inputs."
+    }
+  ],
+  "root_review": {
+    "scope": "final public interfaces, exact host energy transport, actual patch representation and source/build hashes",
+    "finding": "Exact energy transport keeps the same H, actual child embedding and outside labels; outside cancels. Low-branch source regularity is returned at the chosen deltaSrc, and full exact equitability is conditional on the prefix. Explicit cell extensionality resolves only Lean enumeration-instance differences and changes no mathematical hypothesis or budget."
+  },
+  "boundaries": {
+    "host_compatible_prefix_constructed_through_rank": 2,
+    "actual_rank_three_extension_or_gain_complete": true,
+    "unconditional_rank_three_host_constructor_complete": false,
+    "geometric_repair_step_instantiated": false,
+    "cumulative_discard_and_patch_invariant_complete": false,
+    "complete_final_alphabet_vector_schedule": false,
+    "original_top_host_irregular_mass_conclusion_complete": false,
+    "regularity_of_unchanged_exceptional_sets_claimed": false,
+    "complete_uniform_density_identity": false
+  }
+}

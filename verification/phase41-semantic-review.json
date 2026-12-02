@@ -1,0 +1,27 @@
+{
+  "phase": 41,
+  "status": "reviewed",
+  "verified_build_report_sha256": "e3253e374e34af9a5b3186224e057130b412724cdb660b66c72b184938d12d0f",
+  "checks": [
+    {
+      "subject": "Actual vertex-pair transfer",
+      "finding": "The final theorem produces an actual finite ternary hypergraph with a nonempty edge set, the exact Phi transform of the original vertex-pair density, and the original full root-face dichotomy, for q at least 2^100 h^8. Finite degree-preserving guards, product selection, and finite catalogue assembly are proved. The remaining effectivity gap is a certified executable uniform root-class obstruction cutoff."
+    },
+    {
+      "subject": "Directed product and guarded selector",
+      "finding": "Actual ordered anchored links, retained-coordinate couplings, three distinct heavy pins, and coordinate closure yield a common concentrated root coordinate. Cross estimates preserve literal orientation. Guarded labels, finite clone selection and exact complete-profile laws lift an actual product partition to an actual factor-core partition. The final guarded selector discharges all analytic and numerical premises at the original parameter bound."
+    },
+    {
+      "subject": "General products",
+      "finding": "Actual KGraph independent products now have heavy sections, coordinate closure and root concentration from the original minimum codegree conditions. This is not yet the final rational selector or compiler composition."
+    },
+    {
+      "subject": "Cherry observations and counting",
+      "finding": "A positive evaluation-count constant is chosen before the palette alphabet. The tensor criterion, actual reduced tensor model, and actual injective reduced embeddings follow. The directed-density seed theorem has no observation or counting oracle. Original-host extraction and the reverse comparison remain outside this frozen snapshot."
+    },
+    {
+      "subject": "Scope",
+      "finding": "Still open: general rational face-product, final selector and compiler integration, including an executable certificate for exact rational clique marginals; the executable vertex-pair obstruction cutoff; cherry original-host extraction, reverse comparison and representation, directed finite-catalogue singleton and final cherry transfer; remaining test-system reductions and zero-density conclusions; explicit ternary radical rewriting. The vertex-pair actual finite-hypergraph transfer theorem is proved at the original parameter bound, but its uniform obstruction cutoff is presently obtained by existence. This verified snapshot is not a complete-manuscript claim."
+    }
+  ]
+}

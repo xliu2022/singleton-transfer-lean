@@ -1,0 +1,121 @@
+{
+  "review_kind": "Independent read-only semantic review; no production edits, new proofs, or F32 recompilation",
+  "conclusion": "No semantic mismatch or external numerical premise found in the final F32 endpoints.",
+  "findings": [],
+  "checks": [
+    {
+      "topic": "Literal forbidden object",
+      "declarations": [
+        "Direct.f32",
+        "ThreeGraph.f32_embedding_of_edges",
+        "ThreeGraph.free_f32_iff"
+      ],
+      "result": "Direct.f32 has exactly five vertices and four edges 012,013,014,234. Free forbids an injective, non-induced embedding. Four preserved edge facts force all five vertices distinct, so independent pair-neighborhoods are equivalent to ordinary F32-freeness, including coincident candidate vertices."
+    },
+    {
+      "topic": "Auxiliary stars",
+      "declarations": [
+        "F32.star",
+        "F32.StarWitness",
+        "F32.collapseCenters"
+      ],
+      "result": "star c k has c distinct centers and k distinct leaves, with precisely one-center/two-distinct-leaf edges. StarWitness stores a globally injective vertex map. collapseCenters maps the actual two-center star to the one-center star and is used only via the proved homomorphism density comparison."
+    },
+    {
+      "topic": "Four-clique blow-up and certificates",
+      "declarations": [
+        "F32.cliqueFour",
+        "F32.doubleCliqueFour",
+        "F32.collapseDoubleClique",
+        "F32.cliqueCertificate_valid",
+        "F32.doubleClique_link_card_le_two"
+      ],
+      "result": "cliqueFour is the four-edge K4^3. doubleCliqueFour is its six-vertex, twelve-edge blow-up with projection [0,1,2,2,3,3]. All twenty choices of three among six tested pairs have explicit four-edge F32 certificates checked with kernel decide. The extra vertex may lie inside the embedded seed; f32_embedding_of_edges supplies injectivity from edge distinctness, so no unproved freshness assumption is used."
+    },
+    {
+      "topic": "Finite link inequalities",
+      "declarations": [
+        "F32.StarWitness.doubleStar_load_le",
+        "F32.StarWitness.doubleStar_improved_load_le",
+        "F32.StarWitness.doubleStar_codegree_bound",
+        "F32.StarWitness.doubleStar_improved_codegree_bound",
+        "F32.doubleClique_codegree_bound"
+      ],
+      "result": "The leaf link counts ordered off-diagonal pairs, consistently contributing k(k-1) in the summed degree bound. Pointwise bounds hold for every host vertex, including seed vertices. For k>=3 the final bounds are (3k-1)*delta<=k*n in an F32-free host with a double star, and 3*delta<=n under the stated extra K4/longer-star exclusions or a double-clique embedding."
+    },
+    {
+      "topic": "Family homomorphism direction",
+      "declarations": [
+        "GeneralCodegreeDensity.density_le_of_homs",
+        "TestDensity.density_le_of_homs",
+        "GeneralCodegreeDensity.density_eq_fullBlock"
+      ],
+      "result": "The premise is forall i in F, exists j in B, Hom(B_j,F_i); the conclusion is density(B)<=density(F). The direction is correct and is justified through finite-family blow-up forcing and the actual full-block/min-codegree identity. The proof never silently replaces a homomorphism by an embedding. In the induction, B={F32,doubleK4,doubleStar(k+1)} maps componentwise into A={F32,K4,singleStar(k+1)}."
+    },
+    {
+      "topic": "Upper-bound induction",
+      "declarations": [
+        "F32.starFamily_three_density_le",
+        "F32.starFamily_density_succ",
+        "F32.starFamily_density_le",
+        "F32.f32_density_le_one_third"
+      ],
+      "result": "The base uses the three-edge four-vertex single star. The step first bounds A using the previous double-star family and the improved finite inequality, then transfers to B, then removes the double-clique term using its finite 3*delta<=n bound. For an arbitrary d>1/3, a finite k>d/(3d-1) makes the final double-star inequality contradict min codegree d*n. The final theorem takes no inductive or external density premise."
+    },
+    {
+      "topic": "Same minimum-codegree invariant",
+      "declarations": [
+        "ThreeGraph.hasMinCodegree_toKGraph",
+        "CodegreeDensity.realizable_toKGraph_iff",
+        "CodegreeDensity.density_toKGraph",
+        "GeneralCodegreeDensity.tendsto_finiteDensity"
+      ],
+      "result": "ThreeGraph uses every distinct vertex pair; KGraph 3 uses every two-element set. Neighbors, codegrees, injective embeddings, normalized condition delta_2>=d*n, realizability, and singleton densities are proved equivalent. Both upper and lower bounds concern this same actual minimum-codegree density. The project also has unconditional convergence of the finite extremal values, so the older Codegree.lean comment that the limit is not proved in that module does not indicate a remaining global limit assumption."
+    },
+    {
+      "topic": "Constructive lower bound",
+      "declarations": [
+        "F32.cyclicTripartite",
+        "F32.cyclicTripartite_free",
+        "F32.cyclicTripartite_minCodegree",
+        "F32.cyclicTripartite_realizable",
+        "F32.one_third_le_f32_density"
+      ],
+      "result": "The actual host has 3m vertices in equal classes and cyclic edge types AAB, BBC, CCA. Each pair-neighborhood is contained in a single independent class. The finite bound delta_2>=m-2 yields realizability for every d<1/3 after choosing m large enough. This is an actual family of F32-free hosts, not a palette or an ordinary/cherry density substituted for minimum codegree."
+    },
+    {
+      "topic": "Final numerical endpoints",
+      "declarations": [
+        "F32.f32_density",
+        "Direct.f32_density",
+        "Direct.f32_family_density_unconditional",
+        "Direct.f32_first_unconditional"
+      ],
+      "result": "The seed identity is internally proved as CodegreeDensity.density Direct.f32=1/3. The direct family formula is (2q+1)/(2q+3) for every natural q; q=1 gives 135 vertices, 233 edges and density 3/5. The older reusable Examples.lean lemmas still accept h32, but the new unconditional endpoints explicitly discharge it with Direct.f32_density."
+    }
+  ],
+  "validation_boundary": {
+    "source_review": "All listed statements, definitions, map directions and the finite induction were read. Relevant proof dependencies were inspected; no source was modified.",
+    "compilation": "Parent reported all requested F32 modules compiled from current source with zero warnings and only propext/Classical.choice/Quot.sound. This reviewer did not rerun those builds.",
+    "scope": "This record concerns F32 and its numerical examples only. It does not assert that every numbered statement of the manuscript is literally true; the separately reported 6.11 boundary correction is outside this review."
+  },
+  "source_sha256": {
+    "Hypergraph/F32IndependentNeighborhoods.lean": "2a3d65cd0a1a8d284621169f0309130f1bcbd35cb3da2e69b7fb18a184a124d2",
+    "Hypergraph/ThreeGraphCodegreeEquivalence.lean": "786ec0a16be8639696d6adeb2281589a83d26c5829622d7ebb4eaebe12e1b5ed",
+    "Hypergraph/F32WeightedExtension.lean": "ce6e4c92f69e0bfea382cd5102370d062cc787e3465c299868367090032cd3af",
+    "Constructions/DirectExamples.lean": "e1ee6de6a87d186c778b950d6283ae7d471c2d9803f2e1de5e68f57e3b1e9605",
+    "Constructions/F32Stars.lean": "e1ecd33ad2561adc61abd07aa2dee87dda39ff55586c99586085e4ca26c623f9",
+    "Constructions/F32CliqueDouble.lean": "a1b0d81946a33d862e16ee76f8a49e1d3b88def8a4eaf18afa8dedd0793ffb83",
+    "Constructions/F32CyclicTripartite.lean": "72ae85fd43570b70cafbb1b403319e544716cbfa62df4b84f1da85d2460f1bf4",
+    "Constructions/F32StarBase.lean": "a33493885de995ce9269116c15cf3f2ad65402c43b2634a584c347b7a8db3660",
+    "Constructions/F32DoubleStarBounds.lean": "fa1a5e87b281d47a01833a0ee667f57320a0dd8b045bb2b0b83d97b16a8db142",
+    "Constructions/F32DoubleStarImproved.lean": "f5e4f50e50baecd2dfff547387c250277ad6bd3592b858b076a820e9c7deee62",
+    "Constructions/F32StarCodegreeBounds.lean": "b877c25501915649ca47e2daeb25ab6aced11c15d612a690128de1fd0ec5e9a0",
+    "Density/GeneralCodegreeForcing.lean": "a94b1b6b12ee6858a59d66f2eb2da2531641fd4f96a7851dec0cad647c2f206c",
+    "Density/FullBlockCodegreeIdentity.lean": "48036a35d8f52bf56646fe57af4c54e88d92b68e8d8d946fd46b4b22d2dc731e",
+    "Density/TestHomomorphism.lean": "b803ad93ad6d492e950d805777ea3696c43888c05623bd3c7e8c90395beefffd",
+    "Density/GeneralCodegreeSampling.lean": "111c4559d47f193f8682738b99ee00fc2d0811a0f3cf8761abd22d905bb5543b",
+    "Theorems/F32CodegreeDensity.lean": "d67f88ac5be87558243e04c679f5922ceed8b98e094c3711c8dd6e7324eaa99e",
+    "Theorems/F32NumericalExamples.lean": "0ace83bf628e060c440b6eac19acd5621ffafc7ad706ede9afd92947801686d1"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "phase": 45,
+  "reviewer": "general_transfer",
+  "status": "pass",
+  "source": "SingletonTransfer/Theorems/ThreeTestSystemTransfer.lean",
+  "sha256": "c16c3e9f730195669f49fc06ae8ccab9bb3d5ba41835f842151fb8336aad9861",
+  "compiled_from_source": true,
+  "warnings": 0,
+  "classification_dependency": {
+    "source": "SingletonTransfer/Density/ThreeTestClassification.lean",
+    "author": "check_chat_continuation",
+    "all_test_systems": 256,
+    "api": "TestDensity.density_eq_threeRepresentative"
+  },
+  "executable_definitions": [
+    "SingletonTransfer.ThreeTestTransfer.threshold",
+    "SingletonTransfer.ThreeTestTransfer.encodeGraph",
+    "SingletonTransfer.ThreeTestTransfer.algorithmForType",
+    "SingletonTransfer.ThreeTestTransfer.algorithm"
+  ],
+  "main_correctness_theorem": "SingletonTransfer.ThreeTestTransfer.algorithm_spec",
+  "input": "An arbitrary S : TestSystem 3, positive finite family length l, finite orders, actual F a : KGraph 3 (Fin (orders a)) with each edge set nonempty, q at least the common computed threshold.",
+  "output": "An actual dependent pair Sigma n : Nat, KGraph 3 (Fin n), retaining its full finite vertex set and complete edge set.",
+  "correctness": "The returned graph has an edge, and its density for the original arbitrary S equals exactly tableTransform q S of the original family density for S.",
+  "quantifier_order": "The one computed threshold depends only on the input orders. It works for every q above it and every test system S. The actual graph may depend on S, as permitted by the corollary.",
+  "table": [
+    {
+      "type": "empty",
+      "transform": "phi q 3",
+      "branch": "ordinary"
+    },
+    {
+      "type": "oneVertex",
+      "transform": "phi q 3",
+      "branch": "ordinary plus singleton-density identity"
+    },
+    {
+      "type": "twoVertices",
+      "transform": "psi q",
+      "branch": "general rational singleton"
+    },
+    {
+      "type": "allVertices",
+      "transform": "phi q 3",
+      "branch": "uniform rank-three transfer"
+    },
+    {
+      "type": "onePair",
+      "transform": "psi q",
+      "branch": "general rational singleton"
+    },
+    {
+      "type": "vertexPair",
+      "transform": "phi q 3",
+      "branch": "effective vertex-pair transfer"
+    },
+    {
+      "type": "cherry",
+      "transform": "psi q",
+      "branch": "effective cherry transfer"
+    },
+    {
+      "type": "allPairs",
+      "transform": "identity",
+      "branch": "actual one-edge three-graph and full-face zero theorem"
+    },
+    {
+      "type": "full",
+      "transform": "identity",
+      "branch": "actual one-edge three-graph and full-coordinate zero theorem"
+    }
+  ],
+  "common_threshold_components": [
+    "OrdinaryTransfer.computedThreshold 3 (fun a => Fin (orders a))",
+    "UniformPaletteTransfer.computedThreshold 3 (fun a => Fin (orders a))",
+    "VertexPairPaletteTransfer.computedThreshold (fun a => Fin (orders a)); also supplies the cherry ambient pair-colour bound",
+    "manuscriptRationalSingletonBound 3 orders"
+  ],
+  "construction_notes": [
+    "Ordinary output is relabelled by the existing executable Encodable.fintypeEquivFin, with density preserved by a proved exact source-relabel equivalence.",
+    "All other nonzero branches already output finite ordinal graphs.",
+    "Classification removes empty and nonmaximal tests and accounts for coordinate permutations; no graph relabeling by a noncomputable coordinate choice is used.",
+    "The real transformation function is used only in the theorem statement. The actual algorithm never examines a density or real optimum.",
+    "The existing conservative cherry bound is sufficient for this sufficiently-large-q corollary; no claim about the sharper shadow threshold is made here."
+  ],
+  "external_oracle_hypotheses": [],
+  "audit_exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "evaluations": {
+    "threshold_for_one_input_of_order_3": "15839991751976963806823433673071324580336218229146320284946628134179668986959706227282097995776",
+    "encoded_single_edge_order": 3,
+    "encoded_single_edge_edge_count": 1,
+    "classification_empty": "empty",
+    "classification_only_empty_test": "empty",
+    "classification_permuted_vertex_pair": "vertexPair",
+    "classification_full_system": "full",
+    "actual_algorithm_all_pairs": [
+      3,
+      1
+    ],
+    "actual_algorithm_full": [
+      3,
+      1
+    ]
+  },
+  "audit_source": "import SingletonTransfer.Theorems.ThreeTestSystemTransfer\n\nopen SingletonTransfer\n\n#print axioms ThreeTestTransfer.algorithmForType_spec\n#print axioms ThreeTestTransfer.algorithm_spec\n#print axioms ThreeTestTransfer.algorithm\n#check ThreeTestTransfer.algorithm\n#check ThreeTestTransfer.algorithm_spec\n\n#eval ThreeTestTransfer.threshold (fun _ : Fin 1 => 3)\n#eval (ThreeTestTransfer.encodeGraph ThreeTestTransfer.singleEdge).1\n#eval (ThreeTestTransfer.encodeGraph ThreeTestTransfer.singleEdge).2.edges.card\n#eval TestSystem.classifyThree (∅ : TestSystem 3)\n#eval TestSystem.classifyThree ({∅} : TestSystem 3)\n#eval TestSystem.classifyThree ({{2}, {0, 1}} : TestSystem 3)\n#eval TestSystem.classifyThree (Finset.univ : TestSystem 3)\n\ndef sampleOrders : Fin 1 → ℕ := fun _ => 3\ndef sampleFamily : ∀ a, KGraph 3 (Fin (sampleOrders a)) :=\n  fun _ => ThreeTestTransfer.singleEdge\n\ndef sampleZeroOutput (c : TestSystem.ThreeType) : Σ n : ℕ, KGraph 3 (Fin n) :=\n  ThreeTestTransfer.algorithm c.representative (q := ThreeTestTransfer.threshold sampleOrders)\n    (by decide) sampleOrders sampleFamily (fun _ => ThreeTestTransfer.singleEdge_edges_nonempty) le_rfl\n\n#eval ((sampleZeroOutput .allPairs).1, (sampleZeroOutput .allPairs).2.edges.card)\n#eval ((sampleZeroOutput .full).1, (sampleZeroOutput .full).2.edges.card)\n",
+  "evaluation_limit": "Large positive-transform outputs are theoretical finite constructions and were not evaluated in full. Their complete correctness and termination follow from the source-checked branch theorems.",
+  "created_utc": "2026-11-30T08:59:54.963594+00:00"
+}

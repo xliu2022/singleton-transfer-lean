@@ -1,0 +1,28 @@
+{
+  "verified_modules": 367,
+  "new_modules": [
+    "SingletonTransfer.Regularity.InitialVertexPartition",
+    "SingletonTransfer.Regularity.InitialVertexPartitionBounds",
+    "SingletonTransfer.Regularity.InitialCompleteHierarchy",
+    "SingletonTransfer.Regularity.AssignmentCylinderCounts",
+    "SingletonTransfer.Regularity.ComplexLabelEdits",
+    "SingletonTransfer.Regularity.RegularityAmbientEdits",
+    "SingletonTransfer.Regularity.FaceTestAmbientEdits",
+    "SingletonTransfer.Regularity.ComplexEditRegularity",
+    "SingletonTransfer.Regularity.TopRegularityEdits",
+    "SingletonTransfer.Regularity.UniformHierarchyEdits",
+    "SingletonTransfer.Regularity.VertexClassRestriction",
+    "SingletonTransfer.Regularity.VertexClassTests",
+    "SingletonTransfer.Regularity.VertexClassRegularity",
+    "SingletonTransfer.Regularity.VertexClassLabeling"
+  ],
+  "unchanged_baseline_math_modules": 352,
+  "source_lines": 49898,
+  "principal_exports": 1887,
+  "statement_queries": 1895,
+  "compiled_this_run": 15,
+  "reused_verified_modules": 352,
+  "executable_checks": 0,
+  "kernel_examples": 12,
+  "verified_build_report_sha256": "597a8c9946d4086047a46dda28bf54ee497e055ecd951fe576057cdc004002f1"
+}

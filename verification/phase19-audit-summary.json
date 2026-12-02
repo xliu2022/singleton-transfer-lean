@@ -1,0 +1,30 @@
+{
+  "verified_modules": 310,
+  "new_modules": [
+    "SingletonTransfer.Regularity.PrescribedLabels",
+    "SingletonTransfer.Regularity.LabelRebalance",
+    "SingletonTransfer.Regularity.EquitableLabels",
+    "SingletonTransfer.Regularity.RandomCellSplit",
+    "SingletonTransfer.Regularity.RandomCellSplitSets",
+    "SingletonTransfer.Regularity.RegularityEdits",
+    "SingletonTransfer.Regularity.LabelEditBounds",
+    "SingletonTransfer.Regularity.RandomCellSplitEdits",
+    "SingletonTransfer.Regularity.RandomCellSplitRegularity",
+    "SingletonTransfer.Regularity.BalancedCellSplit",
+    "SingletonTransfer.Regularity.FaceTestCount",
+    "SingletonTransfer.Regularity.SplitSizeBounds",
+    "SingletonTransfer.Regularity.EquitableFaceSplit",
+    "SingletonTransfer.Regularity.EquitableChunks",
+    "SingletonTransfer.Regularity.LabelChunks",
+    "SingletonTransfer.Regularity.RegularitySlicing"
+  ],
+  "unchanged_baseline_math_modules": 293,
+  "source_lines": 41792,
+  "principal_exports": 1451,
+  "statement_queries": 1459,
+  "compiled_this_run": 17,
+  "reused_verified_modules": 293,
+  "executable_checks": 0,
+  "kernel_examples": 44,
+  "verified_build_report_sha256": "d7eee65e33b9754963e1bff9bff62bae3b8217434167c7994c39bb297dc11fbe"
+}

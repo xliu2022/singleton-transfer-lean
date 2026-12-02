@@ -1,0 +1,35 @@
+{
+  "phase": 37,
+  "status": "reviewed",
+  "verified_build_report_sha256": "eae8ec04d73ac01d2ee80816c77d70c08405c312e3eaf12900cb7436e0925539",
+  "checks": [
+    {
+      "subject": "CSP lift",
+      "finding": "Actual forbidden ordered assignments are retained. Disjoint clause tags in a proved finite linear hitter make distinct clauses share at most one variable. Projection and majority descent prove exact satisfiability equivalence, including isolated variables."
+    },
+    {
+      "subject": "CSP embedding and testability",
+      "finding": "Actual product laws, one error per linear constraint, and an explicit collision budget produce an injective map into the actual host. Two unary scales, positive-probability representative selection and original-clause error counting yield a local cutoff before the host. No testability or satisfiability oracle is a premise."
+    },
+    {
+      "subject": "Effective high chromatic witness",
+      "finding": "A complete coloring CSP is unsatisfiable by pigeonhole; its linear lift remains unsatisfiable. Forgetting labels gives a genuine uniform linear graph with a monochromatic edge for every coloring. An explicit finite minimum yields computable edges at a proved bounded order."
+    },
+    {
+      "subject": "Rational finite-family transformation",
+      "finding": "The actual mixed tree has density Psi_1 and the recursive obstruction. Iteration is computed before the test system, works for every one-free-coordinate system simultaneously, allows varying input orders, and retains source isolates. It is still a finite family; no single-output selector is claimed."
+    },
+    {
+      "subject": "Coordinate-degree contraction",
+      "finding": "The sample size is fixed before the target index count. Conditional sampling, original-color bad-fraction estimates and all round profiles are proved. Concatenation and Ramsey homogenization yield the actual deficient-capacity upper bound for reduced graphs with arbitrary class sizes; original-host extraction remains separate."
+    },
+    {
+      "subject": "Toth bound",
+      "finding": "The finite product independent-neighborhood argument is proved with actual finite sets and cardinalities. The endpoint bounds independent subsets of a genuine product graph from actual factor minimum-degree bounds."
+    },
+    {
+      "subject": "Completion boundary",
+      "finding": "The ordinary and full uniform branches, the direct three-uniform single-forbidden codegree result, actual hypergraph/family removal and polynomial arithmetic remain complete. The simultaneous computable rational finite-family transformation, actual finite CSP testability, effective high-chromatic linear witnesses, and coordinate-degree contraction/capacity for arbitrary reduced class sizes are now complete. Still open: the general rational single-output selector/compiler and general minimum-codegree identity; the original-host vertex-pair upper characterization and complete transfer/repair; cherry representation, directed singleton construction and transfer; remaining test-system reductions and zero-density conclusions; and the explicit ternary radical rewriting. This is not a complete-manuscript claim."
+    }
+  ]
+}

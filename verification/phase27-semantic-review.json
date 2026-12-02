@@ -1,0 +1,85 @@
+{
+  "phase": 27,
+  "status": "completed_no_substantive_issues_found",
+  "method": "Independent read-only source review, followed by root checks of documented assumptions and declaration mappings",
+  "source_scope": [
+    {
+      "module": "SingletonTransfer.Regularity.PrescribedDensityTargets",
+      "source_sha256": "761aa66a6dea63eb330eb09150a99da5fd18fa018f2c80836cf69847c5a34ba4"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.PrescribedColourRebalance",
+      "source_sha256": "9012acd8fc42b4674350ee83dfe97f639f595b37ff0bdbd878ab425187e2c47f"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.DisjointCellRegularity",
+      "source_sha256": "6eafb8755af82cd48d08dadeaa3a9e36df91a4197a13ca708cde3a895b988896"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.DensityChangeRebalanceBudget",
+      "source_sha256": "578adc6ac5e93f23d1ee7ff236d83ae673f08d105646598135d37cf0c47e3eff"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.DensityColourRebalance",
+      "source_sha256": "b4eb945a40233411b9cda0def4e047bfd06ab4cf0929082ab57e2092f06dc96c"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.CoarseColourRebalance",
+      "source_sha256": "8fa942ad5ea208351e1199ad617d438e7b41b1298d886e7718637bb0c52a5f10"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.EnergyStableColourRebalance",
+      "source_sha256": "5f67f3cc45993e876e0575374b0f52c89b0294af0c73b53212c3aba4324e9f74"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.SmallCellBudgets",
+      "source_sha256": "fbe752410f9536f0f03f4911f8012fb45f74261a6cc9fb410666d89a586f0192"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ExceptionalCoarseColourRebalance",
+      "source_sha256": "b4a5a04cd7f79db5cb262ac1f9ecd53035bdcd5af4b2616b07fc8c5ce6910a32"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ExceptionalEnergyRebalance",
+      "source_sha256": "30de94a66b1932aef4bf8756dfc2b9b91d89afdf9f353195f25738ea038b40e4"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.CoarseRebalanceParameters",
+      "source_sha256": "cef581763eb93a0937452bd3052a77e957ba2249fa99c6f6cf2d3ae8edd47200"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.WeakCellExceptionBudget",
+      "source_sha256": "d182ab8f34404c7f325a202e58d590c2202ce495ea25b98a73d8044b48953da8"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.WeakFaceColourRebalance",
+      "source_sha256": "2c85649bfb019b8615164c74b4587dcce9a0bf37caf3ccf01588c95c6a26b89c"
+    }
+  ],
+  "verified_build_report_sha256": "8679f02aa342ac15f460c1a922734d73b3f3acb3032cea4abdf547c4ac34c361",
+  "proof_map": "docs/phase27-energy-stable-recolouring.md",
+  "proof_map_sha256": "d47eb2e6c53b39051b292fa78397127992d977f6c48fe94fb6398c4f5c405e4a",
+  "checks": [
+    "One actual g is preserved across transport, fibre gluing, count, regularity and editing conclusions.",
+    "Zero-support conclusions are attributed only to public interfaces that actually export them.",
+    "Random test error and bad-point mass are absent from the actual editing bound.",
+    "Exceptional mass counts actual points inside the relevant coarse ambient.",
+    "Unused fine-label slots are permitted in rounding bounds and are not confused with containment-based profile indices.",
+    "UniformWeight energy uses actual |X|; equal-size classes justify |X|=n^k in the weak face endpoint.",
+    "Intersecting a test with a one-test fine cell preserves the original test count.",
+    "Recentering at new actual densities requires gamma<=1 and the explicit ambient test.",
+    "Source and energy tolerances precede fine-label complexity; the fine-volume floor precedes tests.",
+    "Existing two-scale pair existence is distinguished from the unfinished joint multirank host construction."
+  ],
+  "documented_corrections": [
+    "Use the actual Regularity namespace for both weak-face endpoints.",
+    "State explicitly that bounded weak-regular/small-gap coarse-fine pairs already exist separately."
+  ],
+  "remaining_inputs": [
+    "Exact supplied coarse/fine label maps and one-test fine cells",
+    "A positive actual volume floor on every nonempty coarse cell",
+    "Per-colour weak actual irregular-assignment mass",
+    "Per-colour actual coarse/fine energy gaps"
+  ],
+  "full_joint_multirank_host_construction_claimed": false
+}

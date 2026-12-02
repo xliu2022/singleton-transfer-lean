@@ -1,0 +1,11 @@
+{
+  "phase": 45,
+  "status": "passed",
+  "returncode": 0,
+  "warnings": 0,
+  "statement_spec_sha256": "68e42d30d799fcbeb3ba05f6957cb6388895c01ca6050808b320a0c320e7d9d8",
+  "statement_queries": 7847,
+  "seconds": 37.677,
+  "command": "lean -j1 verification/Statements.lean",
+  "log": "verification/phase45-statements.log"
+}

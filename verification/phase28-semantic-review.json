@@ -1,0 +1,60 @@
+{
+  "phase": 28,
+  "status": "completed_no_substantive_issues_found",
+  "method": "Independent read-only source and quantifier review, followed by root checks of statement mappings and frozen hashes",
+  "source_scope": [
+    {
+      "module": "SingletonTransfer.Regularity.SelectedCoarseRebalance",
+      "source_sha256": "847f2b3595b1c7679f466f206ec6d78a3f74eb4c7f517b8990ceff8c42934079"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.SmallCoarseRepair",
+      "source_sha256": "2fa4b66f2bdc80eecc6cfecd07e45af044e0a7bf2e5289f1eb37cbfa50218c4b"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.FixedEnergyFaceRebalance",
+      "source_sha256": "1444da3b07e25f185ec2f8087a268e50bd6fdbb55b59a2d14cb6cae900981aed"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.HierarchyTwoScaleEnergy",
+      "source_sha256": "6a3c11d3d39bff93cf8f30d7eb58fba1e1c95ef076e77662594c0188418e0987"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.ScheduledFaceRebalance",
+      "source_sha256": "231b2c40c18ed3e78c7caf083f2ed97775c6dd0bb79ee7d0b6448d8df95a16ad"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.VolumeFreeFaceRebalance",
+      "source_sha256": "77b72ef6956fe400109897eee70ff85fb0813d6235f0f7d50d107ca6f24bbccc"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.VolumeFreeScheduledFaceRebalance",
+      "source_sha256": "6493a410472d97ea2f1d2c188952cd87fff132822ae5520716d7cc1ced1b7dfe"
+    },
+    {
+      "module": "SingletonTransfer.Regularity.JointHostColourApproximation",
+      "source_sha256": "09f6281e02fd791a924d1a97e58e1aae2d62c3ea5886ea303e2639f57e760dc8"
+    }
+  ],
+  "verified_build_report_sha256": "70bd086cfd90811282db07da337d8f7417a67e87bcda96f9ca70a85ea5838db4",
+  "proof_map": "docs/phase28-joint-host-colour-approximation.md",
+  "proof_map_sha256": "f5b6f5530814751086a51be361a0c5f1137341dab48192681ca9a427cead3fde",
+  "checks": [
+    "Small-coarse completion changes only colours, preserving the selected P,Q and their initial hierarchy capture.",
+    "Small-cell completion does not export old support or the previous bad-fine-point preservation.",
+    "Energy and rounding each use at most nu/4 of the actual face assignments; small coarse completion uses at most nu/2.",
+    "The fixed raw energy threshold depends only on nu and c; H(a) and gamma(a) affect the source error schedule.",
+    "delta(a) precedes T, finite-box N follows T, and the maximum is not used to reselect T.",
+    "Positive test-count values supply actual ambient tests; no monotonicity is used.",
+    "One two-scale call supplies the same P,Q to every recolouring call, and the source family f supplies all weak/gap hypotheses.",
+    "A family-energy gap bounds every constituent/colour gap; g is not asserted to inherit the old raw gap.",
+    "Edit counts are per face, with actual |LocalVertices|=n^k from equal classes.",
+    "Every coarse polyad, including empty ones, is regular for the new g at its own actual density.",
+    "Raw hierarchy absorption preserves exact fibres and arbitrary weighted energies, without balance/equitability."
+  ],
+  "documented_corrections": [
+    "Selected-coarse public fields are distinguished from counts retained only in its underlying construction."
+  ],
+  "remaining_scope": "Compatible multirank balanced approximately equitable host hierarchy, final entire-vector errors, changed-source energy accounting, and final reduced assembly",
+  "full_joint_multirank_host_construction_claimed": false
+}

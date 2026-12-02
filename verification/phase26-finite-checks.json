@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "warnings": 0,
+  "executable_checks": 0,
+  "kernel_checked_examples": 1,
+  "sources": [
+    {
+      "status": "passed",
+      "returncode": 0,
+      "source": "verification/Phase26BoundaryChecks.lean",
+      "source_sha256": "535db87c59a739bfb990b2922f9a25ff263a3bfebc1cf99e78cfdcd826a9e3b0",
+      "verified_build_report_sha256": "8c6c22be9a3d4e58ea90ac22c9dfaa3181f8c6f53420cff2725b8a6d8e0e260e",
+      "source_freshness_checked": true,
+      "warnings": 0,
+      "seconds": 3.317,
+      "environment": "Pinned Lean with hash-verified project artifacts in .lake/verification",
+      "kernel_checked_examples": 1
+    }
+  ],
+  "verified_build_report_sha256": "8c6c22be9a3d4e58ea90ac22c9dfaa3181f8c6f53420cff2725b8a6d8e0e260e",
+  "source_freshness_checked": true
+}

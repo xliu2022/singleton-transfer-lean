@@ -1,0 +1,337 @@
+{
+  "phase": 45,
+  "reviewer": "check_chat_continuation",
+  "created_utc": "2026-11-30T08:50:46.210279+00:00",
+  "review_type": "Manuscript-to-final-statement and remaining-scope review, followed by the authorized bounded Fin 3 classification module. No production source besides the new classification module was changed; no lower dependency tree was re-audited.",
+  "status": "targeted_main_endpoints_and_quantitative_bounds_covered_external_F32_seed_remains",
+  "all_manuscript_results_formalized": false,
+  "manuscript": {
+    "path": "../manuscript/forbidden_families.tex",
+    "sha256": "0e0c1c5adbb9f126451e52273f1c04539ae296c0dedd9851fefa3c3263d024a4"
+  },
+  "previous_remaining_scope": {
+    "source": "verification/phase44-audit-summary.json",
+    "general_rank_catalogue_selector_compiler": "Closed by the compiled GeneralRationalSingleton and GeneralEffectiveRationalSingleton endpoints; exact manuscript Q = 8*T*choose(T,k), T = 2^20*h^2, h = maximum input order.",
+    "clique_five_cherry_upper_bound": "Closed: CliqueFiveCherryDensity.lean, including the original cherry-density upper bound and exact cherry/directed density 1/3, compiled from source with exit code 0 and no warnings, as reported by root.",
+    "numerical_cherry_sequence_and_explicit_palette": "Closed: ExplicitCherrySequence.lean compiled from source with exit code 0 and no warnings, as reported by root. The same executable graph has density (2r+1)/(2r+3), the explicit rational palette has its exact completion minimum and excludes the graph in every order; first values, strict increase, and convergence to 1 are proved."
+  },
+  "coverage": [
+    {
+      "manuscript_labels": [
+        "paper-thm:polynomial",
+        "fu-thm:transfer"
+      ],
+      "status": "covered_by_compiled_branch_endpoints",
+      "endpoints": [
+        "SingletonTransfer.OrdinaryTransfer.effective_ordinary_transfer",
+        "SingletonTransfer.UniformPaletteTransfer.effective_uniform_transfer",
+        "SingletonTransfer.VertexPairPaletteTransfer.computedGraph_spec"
+      ],
+      "checks": "Actual finite output graphs; original ordinary/full-layer/vertex-pair densities; exact Phi formula; computable thresholds from finite input; all source vertices retained. A common sufficiently large Q can be taken as a finite maximum of branch thresholds. No external density, regularity, or extraction oracle is an input."
+    },
+    {
+      "manuscript_labels": [
+        "paper-thm:rational",
+        "fc-thm:main"
+      ],
+      "status": "covered_by_compiled_branch_endpoints",
+      "endpoints": [
+        "SingletonTransfer.rationalSingletonAlgorithm_spec",
+        "SingletonTransfer.exists_rational_singleton_manuscript_bound",
+        "SingletonTransfer.CherryTransfer.effectiveGraph_spec",
+        "SingletonTransfer.ShadowCherryTransfer.computedGraph_spec"
+      ],
+      "checks": "The general-rank executable endpoint chooses one actual G before the universal quantifier over S, and that same G has every requested one-free-coordinate density and minimum-codegree density equal to Psi_q of the original family density. The cherry branch supplies its own actual graph, including the manuscript exact shadow-size threshold through ShadowCherryTransfer.computedGraph_spec. No auxiliary family or realization oracle remains in the final API."
+    },
+    {
+      "manuscript_labels": [
+        "fc-thm:direct-q-root"
+      ],
+      "status": "covered_by_compiled_endpoints",
+      "endpoints": [
+        "SingletonTransfer.Direct.direct_codegree_transfer",
+        "SingletonTransfer.Direct.direct_codegree_limit"
+      ],
+      "checks": "Literal D_q(F), exact Psi formula, root partition obstruction, and the standard normalized integer extremal-codegree limit. Valid also at q=0; the paper only requests q>=1."
+    },
+    {
+      "manuscript_labels": [
+        "fv-thm:transfer"
+      ],
+      "status": "covered_with_the_stated_quantitative_threshold",
+      "endpoints": [
+        "SingletonTransfer.VertexPairPaletteTransfer.computedGraph_spec"
+      ],
+      "checks": "Uses h=max(3,max_F choose(v(F),2)), exactly the vertex-pair theorem parameter; the cutoff and output are computed from the finite input."
+    },
+    {
+      "manuscript_labels": [
+        "fh-thm:cherry-transfer"
+      ],
+      "status": "covered_with_the_stated_exact_shadow_threshold",
+      "endpoints": [
+        "SingletonTransfer.ShadowCherryTransfer.computedGraph_spec",
+        "SingletonTransfer.ShadowCherryTransfer.exists_cherry_transfer",
+        "SingletonTransfer.ShadowCherryTransfer.cherry_transfer"
+      ],
+      "checks": "shadowBound F is exactly max_F card(edgeShadow F 2), where edgeShadow is the union of the two-element subsets of actual edges. computedThreshold F is exactly 2^100*(shadowBound F)^8, with no ambient-pair maximum added. The ordinary computedGraph definition returns an actual Fin-labelled graph with the exact original cherry-density formula and fullPairRootDichotomy. The existence wrappers remove Encodable assumptions; all original graph vertices and vertex orders, including isolates, remain present.",
+      "injectivity_check": "The smaller source palettes contain only actual tuple-support colours. Their homomorphic projection from the full face family is not treated as an embedding. A finite ((q+1)*M)-fold blowup, with M bounding full source colour counts, supplies distinct labels in a common partition-colour bucket and constructs an injective data embedding. Directed blowup invariance preserves density; the original full-family pair-face compiler is then applied.",
+      "source_compilation": "All three new support/blowup/endpoint modules reported compiled from the final frozen sources with exit code 0 and zero warnings by restore_lean_runtime; final statements and proof assembly independently read by this reviewer."
+    },
+    {
+      "manuscript_labels": [
+        "paper-cor:three",
+        "paper-tab:types"
+      ],
+      "status": "covered_by_compiled_total_executable_transfer",
+      "row_coverage": {
+        "empty_or_one_singleton": "OrdinaryEffectiveTransfer plus TestDensity.density_singleton_eq_ordinary and the empty-test ordinary identity.",
+        "two_singletons": "rationalSingletonAlgorithm_spec with union cardinality 2.",
+        "three_singletons": "UniformTransfer at rank 3.",
+        "one_pair": "rationalSingletonAlgorithm_spec and full-block/codegree identity.",
+        "vertex_plus_disjoint_pair": "EffectiveVertexPairTransfer.",
+        "two_overlapping_pairs": "EffectiveCherryTransfer.",
+        "all_three_pairs": "TestDensity.density_fullFace_eq_zero.",
+        "full_three_coordinate_test": "TestDensity.density_eq_zero_of_full_mem."
+      },
+      "reduction_endpoints": [
+        "SingletonTransfer.TestDensity.density_eq_maximal",
+        "SingletonTransfer.TestDensity.density_eq_erase_empty",
+        "SingletonTransfer.TestDensity.density_eq_permute"
+      ],
+      "classification_endpoints": [
+        "SingletonTransfer.TestSystem.classifyThree",
+        "SingletonTransfer.TestSystem.exists_three_type_indexed_permutation",
+        "SingletonTransfer.TestSystem.exists_three_type_permutation",
+        "SingletonTransfer.TestDensity.density_eq_threeRepresentative"
+      ],
+      "endpoints": [
+        "SingletonTransfer.ThreeTestTransfer.algorithm",
+        "SingletonTransfer.ThreeTestTransfer.algorithm_spec"
+      ],
+      "checks": "algorithm takes arbitrary S : TestSystem 3 and returns an actual dependent pair Sigma n, KGraph 3 (Fin n). threshold orders is computed solely from the finite input orders and works for every S; it is the maximum of four proved branch bounds. The same returned graph is proved nonempty and satisfies its original S-density equal to tableTransform q S of the original family S-density. Both occurrences of S are transported by density_eq_threeRepresentative, so redundant/empty tests and permutations are included.",
+      "table_check": "Phi is used exactly for empty, oneVertex, allVertices and vertexPair; Psi for twoVertices, onePair and cherry; identity for allPairs and full. The zero rows return the actual one-edge three-graph and use the proved zero-density theorems. Ordinary output is explicitly encoded onto Fin without deleting any vertices.",
+      "computation_check": "algorithm, algorithmForType, encodeGraph and threshold are ordinary definitions. Real-valued transform/tableTransform appear only in correctness statements, never in runtime branch selection. The common threshold may remain conservative for the cherry case, which is allowed by paper-cor:three."
+    },
+    {
+      "manuscript_labels": [
+        "paper-cor:cherry-sequence"
+      ],
+      "status": "covered_by_compiled_unconditional_numeric_and_explicit_palette_endpoints",
+      "compiled_endpoints": [
+        "SingletonTransfer.CherrySeed.sequenceGraph_spec",
+        "SingletonTransfer.CherrySeed.explicitSeedPalette_completionDegree_exact",
+        "SingletonTransfer.CherrySeed.explicitSeedPalette_no_sequence_colouring",
+        "SingletonTransfer.CherrySeed.sequenceGraph_explicit_lower_bound",
+        "SingletonTransfer.CherrySeed.cliqueFive_cherry_density_eq_one_third",
+        "SingletonTransfer.CherrySeed.sequenceGraph_exact_density",
+        "SingletonTransfer.CherrySeed.explicit_cherry_sequence_spec",
+        "SingletonTransfer.CherrySeed.sequenceGraph_density_tendsto_one"
+      ],
+      "checks": "The compiled numerical file applies the K5 upper/lower equality rather than accepting 1/3 as a hypothesis. The same executable sequenceGraph is used, with density (2r+1)/(2r+3), actual rational weights, a completion line attaining equality, and no face colouring in any order. It includes r=0 as well as the requested r>=1."
+    }
+  ],
+  "explicit_external_seed_dependency": {
+    "manuscript_location": "fc-sec:direct-q-root numerical example citing fc-F32",
+    "source": "SingletonTransfer/Theorems/Examples.lean",
+    "endpoints": [
+      "SingletonTransfer.Direct.f32_family_density",
+      "SingletonTransfer.Direct.f32_first"
+    ],
+    "remaining_hypothesis": "h32 : CodegreeDensity.density Direct.f32 = 1/3",
+    "impact": "The numerical D_q(F_{3,2}) codegree sequence, including the first value 3/5, remains conditional on this separate cited baseline. The unconditional direct transformation and the proven counts 135 vertices/233 edges do not establish that baseline. This seed is different from the K5^3 cherry seed.",
+    "handoff_record": "verification/f32-external-seed-scope.md"
+  },
+  "oracle_review": {
+    "result": "No hidden oracle premise was found in the inspected final general-rank, K5 numerical, arbitrary-test-system or exact-shadow cherry-transfer endpoints. The separate F_{3,2} numerical baseline remains an explicit premise.",
+    "intermediate_hypotheses": "CherryCompletionCriterion takes a reduced-forcing theorem as a reusable premise; CliqueFiveCherryDensity explicitly supplies Cherry.exists_reduced_five_bound from K5GeneralReduced. General final endpoints supply their own auxiliary families and finite searches.",
+    "boundary": "All final endpoints in the requested scope have reported zero-warning source compilation. Final whole-project freeze and independent kernel replay are root integration work. This bounded endpoint review is not an additional re-audit of every manuscript lemma or lower-level dependency."
+  },
+  "evidence": {
+    "compiled_records": "verification/phase45-intermediate-build.json",
+    "existing_reviews": [
+      "verification/phase45-general-review.json",
+      "verification/k5-cleaning-and-density-review.md",
+      "verification/phase45-three-test-transfer-review.json"
+    ],
+    "endpoint_source_checks": [
+      {
+        "source": "SingletonTransfer/Theorems/OrdinaryEffectiveTransfer.lean",
+        "source_sha256": "234dead000110720b93d9df0d78530b6cceedf04ec0e3d5335c9c4f37bfa7a74",
+        "matching_intermediate_build": true,
+        "reused_verified_module": true
+      },
+      {
+        "source": "SingletonTransfer/Theorems/UniformTransfer.lean",
+        "source_sha256": "5f14bd42a484ae912c03dd7f2c75b82115e90bf67524db4e64ea0ac2922a8d4f",
+        "matching_intermediate_build": true,
+        "reused_verified_module": true
+      },
+      {
+        "source": "SingletonTransfer/Theorems/EffectiveVertexPairTransfer.lean",
+        "source_sha256": "d18255764fd1890e70212af0dec0b6da409467d227334117baf390fc4a9d9bb5",
+        "matching_intermediate_build": true,
+        "reused_verified_module": true
+      },
+      {
+        "source": "SingletonTransfer/Theorems/EffectiveCherryTransfer.lean",
+        "source_sha256": "990bf76292bdbbf307bd526a94d736ee8305328087c66cb4e8de6295b0d63167",
+        "matching_intermediate_build": true,
+        "reused_verified_module": true
+      },
+      {
+        "source": "SingletonTransfer/Theorems/DirectCodegree.lean",
+        "source_sha256": "7e30af4b6a9ceb78cfd3c55f30379768520cbaf3419156e22e6ce3640429470b",
+        "matching_intermediate_build": true,
+        "reused_verified_module": true
+      },
+      {
+        "source": "SingletonTransfer/Theorems/CodegreeLimit.lean",
+        "source_sha256": "325875d3cb666062a9fef2aaf2f455601d9ea2860b1094f61abeae2796080eb4",
+        "matching_intermediate_build": true,
+        "reused_verified_module": true
+      },
+      {
+        "source": "SingletonTransfer/Theorems/Examples.lean",
+        "source_sha256": "d663240eaaa2f89e25e2f4c976a31ea62a5206c839f9f022314424f5f7cd49a1",
+        "matching_intermediate_build": true,
+        "reused_verified_module": true
+      },
+      {
+        "source": "SingletonTransfer/Theorems/GeneralRationalSingleton.lean",
+        "source_sha256": "2c6fc5eebc401116a06ce8623c75f33e0fcc3c052d4925ebada308ab974fc4cc",
+        "matching_intermediate_build": true,
+        "reused_verified_module": false
+      },
+      {
+        "source": "SingletonTransfer/Theorems/GeneralEffectiveRationalSingleton.lean",
+        "source_sha256": "6e0645c9f71d26a557a5ebe47767de695c783ce898640185041f97915ece0f42",
+        "matching_intermediate_build": true,
+        "reused_verified_module": false
+      },
+      {
+        "source": "SingletonTransfer/Theorems/ExplicitCherrySequenceLower.lean",
+        "source_sha256": "25cf6a8ea2ca9bb844b27fd3aeb3467ac8c0e65592098399ccb117af0822a04e",
+        "matching_intermediate_build": true,
+        "reused_verified_module": false
+      },
+      {
+        "source": "SingletonTransfer/Theorems/CliqueFiveCherryDensity.lean",
+        "source_sha256": "09e178125c4c8acd7ca26b756fe0ecc3df7c7e44852ce5f99c9d265c6ed2b359",
+        "matching_intermediate_build": false,
+        "reused_verified_module": null,
+        "source_compilation": {
+          "exit_code": 0,
+          "warnings": 0,
+          "evidence": "root direct source-compilation report in this session; olean also present; not part of the earlier intermediate-build snapshot"
+        }
+      },
+      {
+        "source": "SingletonTransfer/Theorems/ExplicitCherrySequence.lean",
+        "source_sha256": "42ff9022c6ba2b21bb87dd0b16d0fe17ad441fc7329ab93b42f3aada44a3db17",
+        "matching_intermediate_build": false,
+        "reused_verified_module": null,
+        "source_compilation": {
+          "exit_code": 0,
+          "warnings": 0,
+          "evidence": "root direct source-compilation report in this session; olean also present; not part of the earlier intermediate-build snapshot"
+        }
+      },
+      {
+        "source": "SingletonTransfer/Density/ThreeTestClassification.lean",
+        "source_sha256": "63d5510063c2291b169ce0beb6756344c2bda56e4c61d97bab24988a4503f827",
+        "source_compilation": {
+          "exit_code": 0,
+          "warnings": 0,
+          "evidence": "directly compiled by this reviewer with the pinned runner and -j1"
+        }
+      },
+      {
+        "source": "SingletonTransfer/Theorems/ThreeTestSystemTransfer.lean",
+        "source_sha256": "c16c3e9f730195669f49fc06ae8ccab9bb3d5ba41835f842151fb8336aad9861",
+        "source_compilation": {
+          "exit_code": 0,
+          "warnings": 0,
+          "evidence": "final frozen source-compilation report from author; final source independently reviewed and hashed here"
+        }
+      },
+      {
+        "source": "SingletonTransfer/Palette/ShadowFaceFamily.lean",
+        "source_sha256": "9209c6b7a3d4d5642035b59ba58fef3151ec584ea124db2d56e5de464d0f7c4e",
+        "source_compilation": {
+          "exit_code": 0,
+          "warnings": 0,
+          "evidence": "final frozen source-compilation report from author; final source independently reviewed and hashed here"
+        }
+      },
+      {
+        "source": "SingletonTransfer/Constructions/SupportedJoinBlowup.lean",
+        "source_sha256": "c7d3acececb315368e3b9aada59f36a4328c520e07ebd743f7401d785508eb99",
+        "source_compilation": {
+          "exit_code": 0,
+          "warnings": 0,
+          "evidence": "final frozen source-compilation report from author; final source independently reviewed and hashed here"
+        }
+      },
+      {
+        "source": "SingletonTransfer/Theorems/EffectiveShadowCherryTransfer.lean",
+        "source_sha256": "8df029383df40342a397f7d24b0fac03a3786161b49409d40261cef553405869",
+        "source_compilation": {
+          "exit_code": 0,
+          "warnings": 0,
+          "evidence": "final frozen source-compilation report from author; final source independently reviewed and hashed here"
+        }
+      }
+    ],
+    "source_search_scope": "Theorems, Density, and then all production Lean declarations for an exhaustive three-test classification/dispatcher; relevant final statements inspected directly.",
+    "classification_verification": {
+      "exhaustion": "All 256 finite test systems, six explicit coordinate permutations; theorem proved with decide +kernel, no changed recursion/heartbeat settings and no native_decide.",
+      "executable_algorithm": "classifyThree is an ordinary definition using normalized finite-set cardinalities and membership tests. It does not call noncomputable permute; permutations occur only in erased proofs.",
+      "executed_samples": [
+        "empty",
+        "twoVertices",
+        "vertexPair",
+        "cherry",
+        "full with redundant tests"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "axiom_and_execution_harness": "/workspace/scratch/c4f412e5a782/runtime/three_test_classification_checks.lean"
+    },
+    "independent_final_statement_checks": {
+      "ThreeTestSystemTransfer": "Read the complete frozen module and checked the signature, S-independent common Q, actual Fin output, all nine branches, and original-S density transport; its source hash matches the author review.",
+      "EffectiveShadowCherryTransfer": "Read all three support/blowup/endpoint modules and the final non-Encodable existence wrappers; checked exact shadow parameter, all original orders/vertices, genuine injective data restoration and actual original-density conclusion."
+    },
+    "shadow_final_axiom_and_execution_checks": {
+      "reported_by": "restore_lean_runtime",
+      "audit_exit_code": 0,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "endpoints": [
+        "Palette.outside_join_blowup_of_homs",
+        "Palette.ShadowFaceFamily.card_color",
+        "Palette.ShadowFaceFamily.directed_density_eq",
+        "ShadowCherryTransfer.computedGraph_spec",
+        "ShadowCherryTransfer.cherry_transfer"
+      ],
+      "executed_example": {
+        "input": "Fin 5 with one edge {0,1,2} and two isolated vertices",
+        "shadowBound": 3,
+        "support_palette_tuple_count": 1,
+        "old_full_palette_colour_count": 10
+      },
+      "author_review": "verification/shadow-cherry-threshold-review.md"
+    }
+  },
+  "conclusion": "Every item explicitly listed in the stage-44 remaining core scope is now covered by compiled final endpoints. The subsequent scope review gaps for the arbitrary Fin 3 test-system wrapper and the manuscript exact shadow-size cherry threshold are also closed. Within this targeted review, the sole remaining external numerical premise is the separate F_{3,2} minimum-codegree seed. Accordingly all_manuscript_results_formalized remains false; this report does not claim an unconditional formalization of that cited example.",
+  "updated_utc": "2026-11-30T09:03:15.996357+00:00",
+  "remaining_items": [
+    "The independent F_{3,2} minimum-codegree density theorem remains the explicit premise of its numerical example. No other unresolved endpoint or quantitative-bound gap was found within the requested review scope."
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "phase": 27,
+  "modules": [
+    "SingletonTransfer/Regularity/PrescribedDensityTargets.lean",
+    "SingletonTransfer/Regularity/PrescribedColourRebalance.lean",
+    "SingletonTransfer/Regularity/DisjointCellRegularity.lean",
+    "SingletonTransfer/Regularity/DensityChangeRebalanceBudget.lean",
+    "SingletonTransfer/Regularity/DensityColourRebalance.lean",
+    "SingletonTransfer/Regularity/CoarseColourRebalance.lean",
+    "SingletonTransfer/Regularity/EnergyStableColourRebalance.lean",
+    "SingletonTransfer/Regularity/SmallCellBudgets.lean",
+    "SingletonTransfer/Regularity/ExceptionalCoarseColourRebalance.lean",
+    "SingletonTransfer/Regularity/ExceptionalEnergyRebalance.lean",
+    "SingletonTransfer/Regularity/CoarseRebalanceParameters.lean",
+    "SingletonTransfer/Regularity/WeakCellExceptionBudget.lean",
+    "SingletonTransfer/Regularity/WeakFaceColourRebalance.lean"
+  ],
+  "public_declarations": [
+    {
+      "name": "SingletonTransfer.Regularity.exists_prescribed_density_targets_strict",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PrescribedDensityTargets.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_prescribed_density_targets",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PrescribedDensityTargets.lean",
+      "line": 91
+    },
+    {
+      "name": "SingletonTransfer.Regularity.sum_prescribed_density_rounding_error_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PrescribedDensityTargets.lean",
+      "line": 99
+    },
+    {
+      "name": "SingletonTransfer.Regularity.sum_nat_sub_eq_half_sum_abs",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PrescribedDensityTargets.lean",
+      "line": 109
+    },
+    {
+      "name": "SingletonTransfer.Regularity.half_sum_abs_sub_le_prescribed_mass",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PrescribedDensityTargets.lean",
+      "line": 132
+    },
+    {
+      "name": "SingletonTransfer.Regularity.half_sum_abs_sub_le_prescribed_density",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PrescribedDensityTargets.lean",
+      "line": 149
+    },
+    {
+      "name": "SingletonTransfer.Regularity.sum_nat_sub_le_prescribed_density",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PrescribedDensityTargets.lean",
+      "line": 178
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_prescribed_density_targets_with_cost",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PrescribedDensityTargets.lean",
+      "line": 189
+    },
+    {
+      "name": "SingletonTransfer.Regularity.card_changedLabels_eq_off_diagonal",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PrescribedColourRebalance.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_colour_rebalance_transport",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PrescribedColourRebalance.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_prescribed_colour_rebalance_test_counts",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PrescribedColourRebalance.lean",
+      "line": 60
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RandomSplit.exists_prescribed_colour_rebalance_discrepancy",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PrescribedColourRebalance.lean",
+      "line": 110
+    },
+    {
+      "name": "SingletonTransfer.Regularity.discrepancy_biUnion_of_disjoint",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DisjointCellRegularity.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Regularity.discrepancyOn_of_disjoint_cells",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DisjointCellRegularity.lean",
+      "line": 48
+    },
+    {
+      "name": "SingletonTransfer.Regularity.regularOn_of_disjoint_cells",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DisjointCellRegularity.lean",
+      "line": 79
+    },
+    {
+      "name": "SingletonTransfer.Regularity.discrepancyOn_of_good_disjoint_cells",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DisjointCellRegularity.lean",
+      "line": 95
+    },
+    {
+      "name": "SingletonTransfer.Regularity.discrepancyOn_of_label_cells",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DisjointCellRegularity.lean",
+      "line": 126
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.Refines.sum_discrepancy_inter_fiber_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DisjointCellRegularity.lean",
+      "line": 163
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.Refines.discrepancyOn_fiber",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DisjointCellRegularity.lean",
+      "line": 173
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.Refines.profilesInCell",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/DisjointCellRegularity.lean",
+      "line": 201
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.Refines.mem_profilesInCell",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DisjointCellRegularity.lean",
+      "line": 205
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.Refines.biUnion_cell_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DisjointCellRegularity.lean",
+      "line": 212
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.cell_isFaceTest_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DisjointCellRegularity.lean",
+      "line": 229
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.Refines.discrepancyOn_cell",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DisjointCellRegularity.lean",
+      "line": 236
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.Refines.regularOn_cell",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DisjointCellRegularity.lean",
+      "line": 255
+    },
+    {
+      "name": "SingletonTransfer.Regularity.sum_abs_cell_density_change_le_of_gap",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DensityChangeRebalanceBudget.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.Regularity.sum_abs_cell_density_change_le_of_gaps",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DensityChangeRebalanceBudget.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.Regularity.sum_colour_density_change_le_of_gaps",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DensityChangeRebalanceBudget.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.Refines.sum_abs_density_change_le_of_gaps",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DensityChangeRebalanceBudget.lean",
+      "line": 83
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.Refines.sum_abs_density_change_fraction_le_of_gaps",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DensityChangeRebalanceBudget.lean",
+      "line": 98
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.Refines.sum_family_abs_density_change_fraction_le_of_gaps",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DensityChangeRebalanceBudget.lean",
+      "line": 114
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RandomSplit.rounded_target_density_error",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DensityColourRebalance.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RandomSplit.exists_density_colour_rebalance_counts",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DensityColourRebalance.lean",
+      "line": 55
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RandomSplit.exists_density_rebalance_source_tolerance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DensityColourRebalance.lean",
+      "line": 108
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_coarse_colour_rebalance_counts",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CoarseColourRebalance.lean",
+      "line": 107
+    },
+    {
+      "name": "SingletonTransfer.Regularity.coarseColourDensityTarget",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/EnergyStableColourRebalance.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Regularity.coarseColourDensityTarget_eq_density_of_nonempty",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/EnergyStableColourRebalance.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.Regularity.coarseColourDensityTarget_at_point",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/EnergyStableColourRebalance.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Regularity.coarseColourDensityTarget_isProbabilityWeight",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/EnergyStableColourRebalance.lean",
+      "line": 59
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_energy_stable_colour_rebalance_regular",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/EnergyStableColourRebalance.lean",
+      "line": 87
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_energy_stable_colour_rebalance_regular_actual",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/EnergyStableColourRebalance.lean",
+      "line": 152
+    },
+    {
+      "name": "SingletonTransfer.Regularity.smallCellAssignments",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/SmallCellBudgets.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.card_smallCellAssignments_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/SmallCellBudgets.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.Regularity.card_inter_smallCellAssignments_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/SmallCellBudgets.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.Regularity.card_inter_smallCellAssignments_le_of_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/SmallCellBudgets.lean",
+      "line": 65
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_small_cell_threshold",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/SmallCellBudgets.lean",
+      "line": 85
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_exceptional_coarse_colour_rebalance_counts",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ExceptionalCoarseColourRebalance.lean",
+      "line": 104
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_exceptional_energy_stable_colour_rebalance_regular",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ExceptionalEnergyRebalance.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_exceptional_energy_stable_colour_rebalance_regular_actual",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ExceptionalEnergyRebalance.lean",
+      "line": 102
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_coarse_rebalance_parameters",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CoarseRebalanceParameters.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_coarse_rebalance_face_parameters",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CoarseRebalanceParameters.lean",
+      "line": 121
+    },
+    {
+      "name": "SingletonTransfer.Regularity.irregularCellAssignments",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/WeakCellExceptionBudget.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.regularLargeLabelCells",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/WeakCellExceptionBudget.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Regularity.mem_regularLargeLabelCells",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/WeakCellExceptionBudget.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.Regularity.card_outside_regularLargeLabelCells_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/WeakCellExceptionBudget.lean",
+      "line": 51
+    },
+    {
+      "name": "SingletonTransfer.Regularity.card_filter_outside_regularLargeLabelCells_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/WeakCellExceptionBudget.lean",
+      "line": 105
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_weak_face_colour_rebalance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/WeakFaceColourRebalance.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_weak_face_colour_rebalance_actual",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/WeakFaceColourRebalance.lean",
+      "line": 153
+    }
+  ],
+  "counts": {
+    "theorem": 53,
+    "def": 5
+  }
+}

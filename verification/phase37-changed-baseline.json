@@ -1,0 +1,17 @@
+[
+  {
+    "module": "SingletonTransfer.Regularity.UnaryProductPartition",
+    "previous_source_sha256": "e65156b6d8dacb6e64bd5a7e01772986146c47e4de96a71420a89734b4a52745",
+    "source_sha256": "fe48d4b9b0545376509848c365106276900e110fe2edbb4af792446da984629e"
+  },
+  {
+    "module": "SingletonTransfer.Regularity.UnaryProductRegularityStep",
+    "previous_source_sha256": "7f6cffe7394a9cb21f1e3d643e5795043ee713bcd00977a44dad4971a764b096",
+    "source_sha256": "184a67e9544c5dad7256667d8ced982e10ccb5a57504a680b7bc528d4ef1022e"
+  },
+  {
+    "module": "SingletonTransfer.Regularity.UnaryProductRegularity",
+    "previous_source_sha256": "d0de59784546b74ac4d11c284f391eb0d012f8dc0a7a05ef79f19d2f440b0f1e",
+    "source_sha256": "d937a77cda801945b7002002c3b714f34e1cda4f5da32e8e0caf80e451453a50"
+  }
+]

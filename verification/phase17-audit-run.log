@@ -1,0 +1,29 @@
+{
+  "verified_modules": 278,
+  "new_modules": [
+    "SingletonTransfer.Regularity.ComplexPartition",
+    "SingletonTransfer.Regularity.ComplexProfiles",
+    "SingletonTransfer.Regularity.ComplexBoundaryCells",
+    "SingletonTransfer.Regularity.ComplexNonempty",
+    "SingletonTransfer.Regularity.CompleteConditionalCounts",
+    "SingletonTransfer.Regularity.EquitableProfileCounts",
+    "SingletonTransfer.Regularity.BalancedProfileMass",
+    "SingletonTransfer.Regularity.EquitableProfileExtraction",
+    "SingletonTransfer.Regularity.ComplexProfileRestriction",
+    "SingletonTransfer.Regularity.ProfileSampling",
+    "SingletonTransfer.Regularity.ComplexProfileSampling",
+    "SingletonTransfer.Regularity.EquitableProfileCleaning",
+    "SingletonTransfer.Regularity.UnionDiscrepancy",
+    "SingletonTransfer.Regularity.CliqueRegularityConversion",
+    "SingletonTransfer.Regularity.LowerErrorBudget"
+  ],
+  "unchanged_baseline_math_modules": 262,
+  "source_lines": 37871,
+  "principal_exports": 1211,
+  "statement_queries": 1219,
+  "compiled_this_run": 16,
+  "reused_verified_modules": 262,
+  "executable_checks": 0,
+  "kernel_examples": 35,
+  "verified_build_report_sha256": "90e2588470b6ba9967dce1899f857e1aef1d466795f6116f40fb5b2ec9b43e1f"
+}

@@ -1,0 +1,30 @@
+{
+  "verified_modules": 294,
+  "new_modules": [
+    "SingletonTransfer.Regularity.RegularizeLabels",
+    "SingletonTransfer.Regularity.FamilyFaceEnergy",
+    "SingletonTransfer.Regularity.FamilyFaceRegularity",
+    "SingletonTransfer.Regularity.FamilyFaceRegularityCounts",
+    "SingletonTransfer.Regularity.CellFamilyRegularity",
+    "SingletonTransfer.Regularity.CellRegularization",
+    "SingletonTransfer.Regularity.ComplexRefinement",
+    "SingletonTransfer.Regularity.ComplexRefinementFibers",
+    "SingletonTransfer.Regularity.ComplexCommonRefinement",
+    "SingletonTransfer.Regularity.EnergyTransfer",
+    "SingletonTransfer.Regularity.FaceEnergyTransfer",
+    "SingletonTransfer.Regularity.DensityChangeProfiles",
+    "SingletonTransfer.Regularity.EnergyStabilization",
+    "SingletonTransfer.Regularity.TwoScaleFaceRegularity",
+    "SingletonTransfer.Regularity.FamilyEnergyTransfer",
+    "SingletonTransfer.Regularity.TwoScaleDensity"
+  ],
+  "unchanged_baseline_math_modules": 277,
+  "source_lines": 39808,
+  "principal_exports": 1338,
+  "statement_queries": 1346,
+  "compiled_this_run": 17,
+  "reused_verified_modules": 277,
+  "executable_checks": 0,
+  "kernel_examples": 41,
+  "verified_build_report_sha256": "0c85abd114cf824acf7066092fdf7ce203574edd11aae68e4e957bb61498e2b4"
+}

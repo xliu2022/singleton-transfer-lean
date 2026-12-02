@@ -1,0 +1,472 @@
+{
+  "phase": 3,
+  "modules": [
+    {
+      "module": "SingletonTransfer.Hypergraph.Basic",
+      "returncode": 0,
+      "seconds": 3.763,
+      "source_sha256": "3ddff1452a483db83c06ce93f6bd6b58e37ef6faa59abe9eb5d87e1151a3cde4",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.Codegree",
+      "returncode": 0,
+      "seconds": 4.044,
+      "source_sha256": "b5538a50245eee1450f7acae743af84ce3801fc49cc886c711bed9427df2fca2",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Density.Codegree",
+      "returncode": 0,
+      "seconds": 2.256,
+      "source_sha256": "4955e365a582d4acdb2af4aecf1b8cf1640a22199ae8f1e6444376eb891101fe",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Density.Extremal",
+      "returncode": 0,
+      "seconds": 4.276,
+      "source_sha256": "517939dd435bf4bf96a5503a50d577660300b66e9d56f8eda56cb16541e13c19",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.Relation",
+      "returncode": 0,
+      "seconds": 2.046,
+      "source_sha256": "1f0e3d4eb186c77f2d05ff5a495bc9f6df5817fe07bec95d8e894e3c05c2b758",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Density.SampledGraph",
+      "returncode": 0,
+      "seconds": 1.503,
+      "source_sha256": "2df40a42c136ff61580c00a23cbaa922f4961a95373af61deb406ea5ed5bcc4c",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Density.SamplingBounds",
+      "returncode": 0,
+      "seconds": 4.402,
+      "source_sha256": "f3ad96405fbe70142e24fe37c8b660aa7759ef56d92cf23ab8be67283a691dd4",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Density.SamplingCounting",
+      "returncode": 0,
+      "seconds": 2.172,
+      "source_sha256": "768bf83a677b6f5e35873115ba03387507b59735c182a771aeaabd8efe3b813b",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Density.SamplingPair",
+      "returncode": 0,
+      "seconds": 4.465,
+      "source_sha256": "8bb659619f08e55f93ea3b62f6a107469d18919fc81a8037834577ba3caf1db9",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Density.SamplingProbability",
+      "returncode": 0,
+      "seconds": 46.592,
+      "source_sha256": "3ad36ecad2a437510c7d481b4dec60b3d25a63f890421ca7390a865448877d40",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Density.SamplingConditional",
+      "returncode": 0,
+      "seconds": 208.632,
+      "source_sha256": "a1c60cd0e112b1ac8177a6032dfb8ce14f433c7931d94c1c2101898837723cb7",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Density.SamplingUnion",
+      "returncode": 0,
+      "seconds": 73.172,
+      "source_sha256": "2071caae8231a15a2bd1d3f47e6bdfbcd09be99b59bc9f3f295c2a08810d2f52",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Density.SamplingExistence",
+      "returncode": 0,
+      "seconds": 118.614,
+      "source_sha256": "d4afd3e29c73a3f06f2084b953c26e31bfbfd20ec81021d4bcb917e7553fc624",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Density.CodegreeSampling",
+      "returncode": 0,
+      "seconds": 2.878,
+      "source_sha256": "c09c701a9ed7ba744afe9cff1cbd121e2ccc6f460969e0b82b8573521e5f0e81",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Density.ExtremalNumber",
+      "returncode": 0,
+      "seconds": 2.29,
+      "source_sha256": "0b87a6d2612f0f51f96f6505c82e5e74dc622d776f6c3ffa8b2ce005cb3fe291",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Transforms.Psi",
+      "returncode": 0,
+      "seconds": 3.507,
+      "source_sha256": "6416114cba64727c8c9a7fd7550ad017424ceec175c5bb8515672985eacc9f3d",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Constructions.CodegreeJoin",
+      "returncode": 0,
+      "seconds": 34.168,
+      "source_sha256": "73ae9aa5bf67522ce8d5a09c6c1e4438fd2f1b699a7315f537c740f387e59756",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Constructions.Direct",
+      "returncode": 0,
+      "seconds": 52.604,
+      "source_sha256": "7d6f2560eaebcbc997e7cc1ec5f817dc2bc0b1eae27f47addf2f0f80ed55d247",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Constructions.CodegreeJoinFree",
+      "returncode": 0,
+      "seconds": 36.594,
+      "source_sha256": "0c3741fbdc3f9983f82d1ff28093241f0ca4837bcdee91b1ef1e2d0d2a0816d5",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Theorems.DirectLower",
+      "returncode": 0,
+      "seconds": 42.902,
+      "source_sha256": "26a197186cddd8ec65adeba393632b02b44dde1b2b8f6f3b98b49e2d9fd7c0a8",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.Greedy",
+      "returncode": 0,
+      "seconds": 8.933,
+      "source_sha256": "2deb8da8b9a95e3c2f61038ff47ba5effa6fc01f42665111f9855ccc4a3406bd",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Constructions.DirectEmbedding",
+      "returncode": 0,
+      "seconds": 1.806,
+      "source_sha256": "09d06bfbd2d77023dd6ecc6b24fbfae8d9edac09bf3a7da6e5256de3017a13c1",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Theorems.DirectUpper",
+      "returncode": 0,
+      "seconds": 5.006,
+      "source_sha256": "70c1150f13828854f75e9fe8c212959213705df86dbac588d5c30f821fe3b043",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Theorems.DirectCodegree",
+      "returncode": 0,
+      "seconds": 12.73,
+      "source_sha256": "7e30af4b6a9ceb78cfd3c55f30379768520cbaf3419156e22e6ce3640429470b",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Theorems.CodegreeLimit",
+      "returncode": 0,
+      "seconds": 70.728,
+      "source_sha256": "325875d3cb666062a9fef2aaf2f455601d9ea2860b1094f61abeae2796080eb4",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Constructions.DirectCounts",
+      "returncode": 0,
+      "seconds": 16.941,
+      "source_sha256": "a62042016d1d44d62b7685c8c2908849d2d9e7ab14399157e36c00ce56c0f8c8",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Constructions.DirectExamples",
+      "returncode": 0,
+      "seconds": 2.874,
+      "source_sha256": "e1ee6de6a87d186c778b950d6283ae7d471c2d9803f2e1de5e68f57e3b1e9605",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Theorems.SingleEdge",
+      "returncode": 0,
+      "seconds": 6.534,
+      "source_sha256": "ca6d7b80c1480216f8cb9efdab5d300542c7fd4cb2bdccc104a4e7aec9ff9712",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Transforms.PsiField",
+      "returncode": 0,
+      "seconds": 37.164,
+      "source_sha256": "43b6b420319a9219445f0879745d9d8e0a64655fcf15665c57077a04ffeae315",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Theorems.Examples",
+      "returncode": 0,
+      "seconds": 33.614,
+      "source_sha256": "d663240eaaa2f89e25e2f4c976a31ea62a5206c839f9f022314424f5f7cd49a1",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Palette.Basic",
+      "returncode": 0,
+      "seconds": 27.453,
+      "source_sha256": "ab15c79bc79d0c2044e0753ed4540d933bd01ae9bc09edee27ebec01e5694191",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Palette.Product",
+      "returncode": 0,
+      "seconds": 32.429,
+      "source_sha256": "ef6f2aebe3f41a1e7d9263dc1d731786a12e8042ff61d6ed8bc7cb62b0db1807",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Palette.Weight",
+      "returncode": 0,
+      "seconds": 179.466,
+      "source_sha256": "0790523b247f0e8e5c42ef5201ebf7dc01ab5315bf2044b7be1aee0a206efbfe",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Constructions.RootPalette",
+      "returncode": 0,
+      "seconds": 118.471,
+      "source_sha256": "a6291d06fbc7b3c90542e57e9ac3faf5f4a13b9ad9493fb9ad00fd5815a52c0c",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Transforms.RootBalance",
+      "returncode": 0,
+      "seconds": 24.622,
+      "source_sha256": "89f7bb7c21d8adda76ce16cf1a170c04813b14eb8f98ee78812c19610263a3f2",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Hypergraph.Uniform",
+      "returncode": 0,
+      "seconds": 26.584,
+      "source_sha256": "e54cad53828890b58dd177dfde2e65f72e84e219e98df67f749bdea4a0329436",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Constructions.RootDistinctMass",
+      "returncode": 0,
+      "seconds": 46.79,
+      "source_sha256": "4875cadb6d8b60ff5220ac8545a4b8a967bbdc06e6ba0e2ed4e6b75b94f79489",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Constructions.RootExpansion",
+      "returncode": 0,
+      "seconds": 17.777,
+      "source_sha256": "d01d9722375cc53a24f61d3a0b95050a6f680a4dd2797d346dbe75ef9cbd1c98",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Palette.Lagrangian",
+      "returncode": 0,
+      "seconds": 9.321,
+      "source_sha256": "63e3d73cc7396ed01231212750a9d92134769e4c5fb8e537f8bb2c8a30bdb99a",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Transforms.Phi",
+      "returncode": 0,
+      "seconds": 13.769,
+      "source_sha256": "c1a5bdea6fd74949964a6480a2da166efc268c45c70d27a5c7a03c9851af39a0",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Constructions.RootCapacity",
+      "returncode": 0,
+      "seconds": 13.358,
+      "source_sha256": "539bfb2792782b32167a0ea01295edf46b1691ea61bc530fe708af9c751ac2bc",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Palette.Clone",
+      "returncode": 0,
+      "seconds": 14.755,
+      "source_sha256": "f6bf7557bd97e81ac76a79a2b7078c769dfd5bf7359182c294318b9f754e8002",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Palette.Blowup",
+      "returncode": 0,
+      "seconds": 15.159,
+      "source_sha256": "d4de4032a9f1896087575a511455318e8cdf515a25ec94d9996f4c3eef39b665",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Palette.Collision",
+      "returncode": 0,
+      "seconds": 16.545,
+      "source_sha256": "4433522022fa1dc7a889731150c00ba04d7d2ff1cba643e661649627251f02dc",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Constructions.OrdinaryRoot",
+      "returncode": 0,
+      "seconds": 11.101,
+      "source_sha256": "a4fff77bab7e57db3cb946023573014c80aa5e26fbdb34529071ce6984b676f1",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Constructions.RootFamilyCapacity",
+      "returncode": 0,
+      "seconds": 21.02,
+      "source_sha256": "1b4ce6ba1df9b8016a091098edb4d47588bb0edd3d5e576918fe54ce53331219",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Palette.FiniteModel",
+      "returncode": 0,
+      "seconds": 17.481,
+      "source_sha256": "fb67f558306d4d94c26d8c585371160c0698ab70cc14679804691e1c24533a04",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Palette.Induced",
+      "returncode": 0,
+      "seconds": 19.3,
+      "source_sha256": "3cf5bfc911a4c37bf88618281bc20b52d001203e6d6d1b2b8b8119c2c3af3079",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Palette.Forbidden",
+      "returncode": 0,
+      "seconds": 22.149,
+      "source_sha256": "3a2a27d81bbbf00982e57183ae16a44b6f69d87121ea53a33c5a67102dc3381e",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Palette.ClassCapacity",
+      "returncode": 0,
+      "seconds": 16.529,
+      "source_sha256": "8d998065c742b39fa03b6f0f3a389ced0cf3d3083f36be820028768983e5be39",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Constructions.RootClass",
+      "returncode": 0,
+      "seconds": 21.556,
+      "source_sha256": "1f3f0b457c0c9c8abbb4d2e81e7ead65d71a90970d3a0a3af610566438e44489",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Constructions.RootClassRepresentation",
+      "returncode": 0,
+      "seconds": 32.703,
+      "source_sha256": "e8480ffb98acd83d9c9707fed00a5e1955c03c0bfa1efe5faea5396e47ec0da8",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Theorems.RootClassCapacity",
+      "returncode": 0,
+      "seconds": 19.455,
+      "source_sha256": "419758468fd13fcadce369d37ce49975d5c54f561f5fa2dffbf6634668ab57b5",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Palette.RandomHom",
+      "returncode": 0,
+      "seconds": 19.42,
+      "source_sha256": "8a67e33e2df8791a48a3c777f56383ef575d0c8e06169cc37d5ad524198bc386",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Palette.ForbiddenGap",
+      "returncode": 0,
+      "seconds": 61.09,
+      "source_sha256": "b8683eceea491d4dee62e7823782510e83467ed912f6fccc2bbf6646082a99ff",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Theorems.RootClassGap",
+      "returncode": 0,
+      "seconds": 61.303,
+      "source_sha256": "497823d56dec69c2220f17e14ac2df74e887c02ea570e78038f34170687f2b3c",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Palette.BoundedTransversal",
+      "returncode": 0,
+      "seconds": 43.524,
+      "source_sha256": "734d8f08cc86e7d860a467deee5fe45d772be644a1ada6ca231ca5b3da4883fc",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer.Theorems.BoundedObstruction",
+      "returncode": 0,
+      "seconds": 59.247,
+      "source_sha256": "19f48c09e642865491bee6f6ca8c19e873be10a5b71fcd3f42cb782920d8f57b",
+      "warnings": 0
+    },
+    {
+      "module": "SingletonTransfer",
+      "returncode": 0,
+      "seconds": 56.484,
+      "source_sha256": "9be9cd2129f55dcad911d7d2ef1d3fe0ab2d92cf9c3ac4c499a230b237a6f342",
+      "warnings": 0
+    }
+  ],
+  "kernel_replay": {
+    "export_command": "leanexport SingletonTransfer -- <the targets listed below>",
+    "check_command": "leanchecker --from-export principal-theorems.export",
+    "returncode": 0,
+    "seconds": 211.874,
+    "scope": "principal theorem statements and proofs, with their full transitive dependency closure",
+    "targets": [
+      "SingletonTransfer.Direct.density_direct_eq",
+      "SingletonTransfer.Direct.direct_codegree_transfer",
+      "SingletonTransfer.Direct.direct_codegree_limit",
+      "SingletonTransfer.Direct.no_joinPartition",
+      "SingletonTransfer.Direct.graph_edges_card_succ",
+      "SingletonTransfer.Direct.singleEdge_density",
+      "SingletonTransfer.Direct.singleEdge_first",
+      "SingletonTransfer.Direct.f32_edges",
+      "SingletonTransfer.Direct.f32_first",
+      "SingletonTransfer.psi_strictMonoOn",
+      "SingletonTransfer.psi_comp",
+      "SingletonTransfer.psi_inverse",
+      "SingletonTransfer.psi_subfield_closure",
+      "SingletonTransfer.isAlgebraic_psi_iff",
+      "SingletonTransfer.CodegreeSampling.sampling_statement",
+      "SingletonTransfer.CodegreeDensity.finiteDensity_eq_extremalNumber_div",
+      "SingletonTransfer.CodegreeDensity.tendsto_extremalNumber_div",
+      "SingletonTransfer.KGraph.weightedValue_toPalette",
+      "SingletonTransfer.Palette.homPiEquiv",
+      "SingletonTransfer.Palette.Hom.lagrangian_le",
+      "SingletonTransfer.RootBalance.elementary_le_uniform",
+      "SingletonTransfer.Palette.rootPolynomial_eq_sum",
+      "SingletonTransfer.Palette.lagrangian_rootExtension_eq_phi",
+      "SingletonTransfer.Palette.weightedValue_simpleRootExtension_blowup_ge",
+      "SingletonTransfer.Palette.exists_simpleRootExtension_blowup_approx",
+      "SingletonTransfer.KGraph.exists_rootBlowup_lagrangian_approx",
+      "SingletonTransfer.Palette.familyCapacity_rootExtension_eq_phi",
+      "SingletonTransfer.Palette.ordinaryRootFamilyCapacity_eq_phi",
+      "SingletonTransfer.phi_lt_one",
+      "SingletonTransfer.lipschitzWith_phi",
+      "SingletonTransfer.bernstein_three",
+      "SingletonTransfer.Palette.exists_hom_of_card_mul_missing_weight_lt_one",
+      "SingletonTransfer.Palette.HomFree.lagrangian_le_one_sub_inv_card",
+      "SingletonTransfer.Palette.deficientCapacity_lt_one",
+      "SingletonTransfer.Palette.ordinaryDeficientCapacity_lt_one",
+      "SingletonTransfer.Palette.rootClass_iff_exists_rootExtension_hom",
+      "SingletonTransfer.Palette.rootClassCapacity_eq_phi",
+      "SingletonTransfer.Palette.ordinaryRootClassCapacity_eq_phi",
+      "SingletonTransfer.Palette.rootClassCapacity_lt_one",
+      "SingletonTransfer.Palette.ordinaryRootClassCapacity_lt_one",
+      "SingletonTransfer.BoundedTransversal.exists_bounded_witness",
+      "SingletonTransfer.Palette.exists_bounded_induced_obstruction",
+      "SingletonTransfer.Palette.rootClass_iff_small_induced"
+    ],
+    "export_bytes": 337556592,
+    "checker": "Lean kernel replay from an empty environment; quotient declarations post-checked"
+  }
+}

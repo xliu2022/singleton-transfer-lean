@@ -1,0 +1,39 @@
+{
+  "phase": 26,
+  "verified_modules": 395,
+  "new_modules": [
+    "SingletonTransfer/Regularity/DecodedBoundaryEdits.lean",
+    "SingletonTransfer/Regularity/DecodedBoundaryRegularity.lean",
+    "SingletonTransfer/Regularity/HierarchyBalanceIteration.lean",
+    "SingletonTransfer/Regularity/DecodedRankExtension.lean",
+    "SingletonTransfer/Regularity/RepairedRankExtension.lean"
+  ],
+  "unchanged_baseline_math_modules": 389,
+  "source_lines": 54621,
+  "new_math_source_lines": 903,
+  "public_declarations_added": 24,
+  "new_theorems": 24,
+  "new_definitions": 0,
+  "principal_exports": 2068,
+  "statement_queries": 2076,
+  "compiled_this_run": 6,
+  "reused_verified_modules": 389,
+  "warnings": 0,
+  "axiom_audit_passed": true,
+  "kernel_replay_status": "passed",
+  "executable_checks": 0,
+  "kernel_examples": 1,
+  "verified_build_report_sha256": "8c6c22be9a3d4e58ea90ac22c9dfaa3181f8c6f53420cff2725b8a6d8e0e260e",
+  "all_verified_source_hashes_match": true,
+  "all_verified_artifact_hashes_match": true,
+  "source_token_scan": {
+    "sorry": 0,
+    "admit": 0,
+    "sorryAx": 0,
+    "axiom": 0,
+    "native_decide": 0,
+    "unsafe": 0
+  },
+  "full_uniform_density_identity_complete": false,
+  "full_host_adapted_iteration_complete": false
+}

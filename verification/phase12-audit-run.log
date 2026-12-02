@@ -1,0 +1,32 @@
+{
+  "verified_modules": 193,
+  "new_modules": [
+    "SingletonTransfer.Hypergraph.TestSystem",
+    "SingletonTransfer.Density.Test",
+    "SingletonTransfer.Density.EmptyTests",
+    "SingletonTransfer.Probability.WeightedMeasure",
+    "SingletonTransfer.Probability.McDiarmidBasic",
+    "SingletonTransfer.Probability.McDiarmid",
+    "SingletonTransfer.Probability.BoundedDifferences",
+    "SingletonTransfer.Probability.FiniteBoundedDifferences",
+    "SingletonTransfer.Density.FaceSampling",
+    "SingletonTransfer.Density.FaceInfluence",
+    "SingletonTransfer.Density.FaceSamplingBounds",
+    "SingletonTransfer.Density.Uniform",
+    "SingletonTransfer.Density.FaceConcentration",
+    "SingletonTransfer.Density.UniformPaletteLower",
+    "SingletonTransfer.Palette.EncodedCatalogue",
+    "SingletonTransfer.Theorems.UniformObstruction",
+    "SingletonTransfer.Theorems.UniformPaletteTransfer",
+    "SingletonTransfer.Theorems.UniformLowerTransfer"
+  ],
+  "unchanged_baseline_math_modules": 174,
+  "source_lines": 25838,
+  "principal_exports": 415,
+  "statement_queries": 418,
+  "compiled_this_run": 19,
+  "reused_verified_modules": 174,
+  "executable_checks": 9,
+  "kernel_examples": 9,
+  "verified_build_report_sha256": "773ac1d0f4522e935fcf1662f5e90b0a449cd2298bd2ddc04510ab4f4e1de76a"
+}

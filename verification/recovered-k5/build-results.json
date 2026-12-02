@@ -1,0 +1,266 @@
+[
+  {
+    "module": "SingletonTransfer.Reduced.BlockProductSampling",
+    "source_sha256": "86f7758d47c1f8b8747026a2616ee19faa851cab4d8b2bdd1e988eb978301883",
+    "exit_code": 0,
+    "seconds": 3.088,
+    "log": "verification/recovered-k5/SingletonTransfer.Reduced.BlockProductSampling.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5BlockSamplingTail",
+    "source_sha256": "f4ee68e7d47b66b219b730e5497586f5fd27f0509eb86c17a969e27b11868fc2",
+    "exit_code": 0,
+    "seconds": 3.525,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5BlockSamplingTail.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5SimultaneousSample",
+    "source_sha256": "29b4510059c41a16165ab6eed21e885af416b8196e5e7aa7596d19f070b30425",
+    "exit_code": 0,
+    "seconds": 2.983,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5SimultaneousSample.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Reduced.InhabitedTransversals",
+    "source_sha256": "d62f0ba524ec8a63cc2dfaabe57ea46327b61ee4b24f3c4f7c2584c896b28b38",
+    "exit_code": 0,
+    "seconds": 2.434,
+    "log": "verification/recovered-k5/SingletonTransfer.Reduced.InhabitedTransversals.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5SampledConstituents",
+    "source_sha256": "c75e465f857e26af4fb0bf2aea5fc2730b6a7f34a6206ed94017a06285e04ec0",
+    "exit_code": 0,
+    "seconds": 2.847,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5SampledConstituents.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5AvoidingTransversals",
+    "source_sha256": "5c0519fb3111d377ccbfa9c85d74bac98b026dc8566166aab56ffe0db96afcce",
+    "exit_code": 0,
+    "seconds": 2.906,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5AvoidingTransversals.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5PairSystem",
+    "source_sha256": "ce315bd8750c624fad90c7ee25cf47381a077f1f094358b6e548e144cb9388ff",
+    "exit_code": 0,
+    "seconds": 3.834,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5PairSystem.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5ClassConditioning",
+    "source_sha256": "e08a547cdcd8f0d2bc75689dcf88059870fed68f68a27a15c5c5ad50d516289b",
+    "exit_code": 0,
+    "seconds": 2.205,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5ClassConditioning.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5PairConditioning",
+    "source_sha256": "20453c7b4b5cfd7b45957337802335df6bc68963f97679d446d0c5295a3ab0f7",
+    "exit_code": 0,
+    "seconds": 7.233,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5PairConditioning.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5ConditionedModel",
+    "source_sha256": "a34326fff6e8942e70839bed7860923c640de3c2112313a4cb0d96c2733fc1ea",
+    "exit_code": 0,
+    "seconds": 14.929,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5ConditionedModel.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5SecondSelection",
+    "source_sha256": "e4aa6b1090d4787eabfccfb311d175d7d338b608fa2d213f05e541ec3f4fe31e",
+    "exit_code": 0,
+    "seconds": 2.182,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5SecondSelection.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5BicolouredWitness",
+    "source_sha256": "2d7c1002970a2baf283ed2c4418cdeb2cabf279efe1e107ccc3b1a8077f148ef",
+    "exit_code": 0,
+    "seconds": 2.376,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5BicolouredWitness.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5DegreeNumerics",
+    "source_sha256": "ee500c9b2c7eb7a2e308cd5fb8c12c668bbdfcf32a67bc6dae95b90f385aed77",
+    "exit_code": 0,
+    "seconds": 3.183,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5DegreeNumerics.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5ColourBalance",
+    "source_sha256": "c6ea33f8acf55a7336bcba6b73b05bc5fcb8613a856bbc122d3bb6e3cde3d670",
+    "exit_code": 0,
+    "seconds": 2.301,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5ColourBalance.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5PairFractions",
+    "source_sha256": "1ecb6c00664e1d4073aa8b1bc4e2e4fe4e77dd5cd015b825745ef2d219f83feb",
+    "exit_code": 0,
+    "seconds": 2.513,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5PairFractions.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5BicolouredForcing",
+    "source_sha256": "9393594ce37e0a8dd8f363460a35c17ac6c0d33d77286961ce4c4a3fd37cf35c",
+    "exit_code": 0,
+    "seconds": 2.442,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5BicolouredForcing.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5PairReindex",
+    "source_sha256": "a0ea1409acdfda9676287677d9e8f7e98998d9979c3bb9aa9255dbb9f49a2bce",
+    "exit_code": 0,
+    "seconds": 2.287,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5PairReindex.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5BicolouredFinite",
+    "source_sha256": "e80f68416108f448856d1453a70d25663151b3c29d33bc29129aa8e8eae1c425",
+    "exit_code": 0,
+    "seconds": 2.36,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5BicolouredFinite.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5PairIncidence",
+    "source_sha256": "8becee3eea2815e6f4692447dd8bcc9ce07bb5d154536e382a309ce639b18bdb",
+    "exit_code": 0,
+    "seconds": 3.934,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5PairIncidence.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5PairDensity",
+    "source_sha256": "9915487513aaaeac8909027c87b1f898ad0f5a1f7606d495e3c65a3511820aef",
+    "exit_code": 0,
+    "seconds": 3.491,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5PairDensity.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5PairColouring",
+    "source_sha256": "10bf057f2af2499cebcb6cf5c392517b0e778ec2a9a7524154faa10b4b096435",
+    "exit_code": 0,
+    "seconds": 2.443,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5PairColouring.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5BicolouredReduced",
+    "source_sha256": "55883680753a972e184b4d0224cf27399153ad33e62eaca89bd641fbf9f3ce0d",
+    "exit_code": 0,
+    "seconds": 2.677,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5BicolouredReduced.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5Holes",
+    "source_sha256": "a09c066a9511e7dbb0f5b7431df4d43118dbb5456b0ba793755c949dffd4c257",
+    "exit_code": 0,
+    "seconds": 2.559,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5Holes.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5FiniteAveraging",
+    "source_sha256": "ebb750018a0d8da9c99d8c6511836f6b4a77acbd5bfb65e633944954e29ce30b",
+    "exit_code": 0,
+    "seconds": 2.205,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5FiniteAveraging.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5FiveIndices",
+    "source_sha256": "19d0a4544cbd1c8c7162e1d80121f9fbaaa6919bd44b1d69e00c702c39406e41",
+    "exit_code": 0,
+    "seconds": 2.475,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5FiveIndices.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5DenseLinks",
+    "source_sha256": "c5cd3dfcdeeeb254a9344123396b6bab03400ab923b8ef22f597fe46b6d33c22",
+    "exit_code": 0,
+    "seconds": 2.292,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5DenseLinks.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5HoleMass",
+    "source_sha256": "26c5da4022c7c1ef5c84ffa738350dbf3391fffa2717a895378f93b4f3be7afc",
+    "exit_code": 0,
+    "seconds": 2.694,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5HoleMass.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5IntersectingLinks",
+    "source_sha256": "82d80eabf3bfe43314d2ba0d8142ed91ec5212090f44c737bbf460882b945cef",
+    "exit_code": 0,
+    "seconds": 2.527,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5IntersectingLinks.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5OrderedCoordinates",
+    "source_sha256": "1d73eb11c0a94708cb6a4ce0e9ae1b24761003575a212f47d0889574c1b83111",
+    "exit_code": 0,
+    "seconds": 3.487,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5OrderedCoordinates.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5ThreeSetMass",
+    "source_sha256": "ef302d4f651ec23845d2aee8bd5768412bc21a0b58b2a4966a827a46adaef00a",
+    "exit_code": 0,
+    "seconds": 2.235,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5ThreeSetMass.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Cherry.K5TripleSections",
+    "source_sha256": "b3b53cba0c6da15aeef9bde833aa77dcbd46e408eae4d162e5e1f5fcef72334d",
+    "exit_code": 0,
+    "seconds": 2.508,
+    "log": "verification/recovered-k5/SingletonTransfer.Cherry.K5TripleSections.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Ramsey.FiniteSubset",
+    "source_sha256": "dafe690e771b5e9d724e1e442ef3d149b56d8fa093d454616aa832acacd15516",
+    "exit_code": 0,
+    "seconds": 1.705,
+    "log": "verification/recovered-k5/SingletonTransfer.Ramsey.FiniteSubset.log",
+    "warning": false
+  },
+  {
+    "module": "SingletonTransfer.Ramsey.ProductFaces",
+    "source_sha256": "db5e9abcb3893bd6d435a1af23acbcd9c073fb7995c2445714784ff8f92f0fd5",
+    "exit_code": 0,
+    "seconds": 1.589,
+    "log": "verification/recovered-k5/SingletonTransfer.Ramsey.ProductFaces.log",
+    "warning": false
+  }
+]

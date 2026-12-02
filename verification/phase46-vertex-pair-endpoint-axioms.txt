@@ -1,0 +1,15 @@
+'SingletonTransfer.Palette.root_pinning_at_manuscript_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_rootClass_obstruction_at_manuscript_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_manuscript_stable_blocks_of_rootClass_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_rootClass_image_factor_of_general_dense_shadow_product_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_induced_average_degree_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

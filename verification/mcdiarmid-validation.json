@@ -1,0 +1,44 @@
+{
+  "checked_at_utc": "2026-11-29T00:43:11.035826+00:00",
+  "lean_version": "4.35.0-rc2",
+  "lean_revision": "11acb17ec6b07a8f9e9173e6845197929540936b",
+  "mathlib_revision": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "compile_result": "all three modules compiled with zero diagnostics",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "axioms_log": "tmp/phase12-env-log/mcdiarmid-axioms.log",
+  "forbidden_source_tokens_found": [],
+  "files": [
+    {
+      "source": "SingletonTransfer/Probability/McDiarmidBasic.lean",
+      "source_sha256": "61607299ed3b38cbecf393fd804fe994f9c7c43c2967f7971057b35bf2f10fd0",
+      "olean": ".lake/build/lib/lean/SingletonTransfer/Probability/McDiarmidBasic.olean",
+      "olean_sha256": "bbb8a8114e48255d5643ba4ddb60b3b2fc4815aed7511fd846f098b210beab01",
+      "lines": 46,
+      "declarations": 2
+    },
+    {
+      "source": "SingletonTransfer/Probability/McDiarmid.lean",
+      "source_sha256": "02b538de5ffaa70ed8ea88c707d4e6f482438397f8a7d626cbf6287c030e3b28",
+      "olean": ".lake/build/lib/lean/SingletonTransfer/Probability/McDiarmid.olean",
+      "olean_sha256": "ff06e937171dc6a7a8f0c6690f4673202ce7fcd5e96d857a40c0424a7a8a86fb",
+      "lines": 1122,
+      "declarations": 28
+    },
+    {
+      "source": "SingletonTransfer/Probability/BoundedDifferences.lean",
+      "source_sha256": "41807b903a70ac5bd8c4c75b0df93b4d1fe74e2242b9ba0f92478fe8eef71aff",
+      "olean": ".lake/build/lib/lean/SingletonTransfer/Probability/BoundedDifferences.olean",
+      "olean_sha256": "6429e9717b1e8eb8f880d875e255710da55b21f5936bda603eef99c9dc8f4030",
+      "lines": 48,
+      "declarations": 2
+    }
+  ],
+  "license": "SingletonTransfer/Probability/LICENSE-StatsMLlib",
+  "provenance": "SingletonTransfer/Probability/UPSTREAM-StatsMLlib.json",
+  "external_dependencies_added": false,
+  "baseline_sources_modified": false
+}

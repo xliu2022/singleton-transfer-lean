@@ -1,0 +1,436 @@
+{
+  "schema": "phase46.original_statement_map.v1",
+  "project_root": "/workspace/scratch/c4f412e5a782/recovered_finitetosingle/singleton_transfer_lean",
+  "manuscript": "../manuscript/forbidden_families.tex",
+  "reviewer": "restore_lean_runtime",
+  "production_source_state": "frozen; focal audit exit 0, zero warnings",
+  "conventions": {
+    "directed_density": "normalized by host order n, with injective forbidden copies",
+    "palette_degree": "all input colours in every position, including repeated and zero-weight inputs",
+    "shadow": "actual edgeShadow 2; original vertex orders and isolated vertices retained",
+    "root_owned_rows": [
+      "6.1",
+      "6.3",
+      "6.4",
+      "6.14"
+    ]
+  },
+  "rows": [
+    {
+      "number": "4.20",
+      "label": "fc-prop:higher-face-palette-selector",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.SingleCoreAxis.higher_face_product_selector_finite",
+        "SingletonTransfer.SingleCoreAxis.admissible_of_coloured"
+      ],
+      "sources": [
+        "SingletonTransfer/Theorems/FiniteSingleCoreAxisSelector.lean",
+        "SingletonTransfer/Theorems/SingleCoreAxisSelector.lean",
+        "SingletonTransfer/Palette/SingleCoreAxisCompiler.lean"
+      ],
+      "parameter_scope": "k=m+3>=3; q at the exact general-face threshold; every finite n satisfying ManuscriptRootOrderConditions, without an additional N cutoff; at least two factors; exact zero/one-core axis type space; arbitrary finite input/core vertex sets.",
+      "notes": "The finite-n endpoint was supplied and compiled by general_transfer. It consumes the weaker shared-profile Admissible predicate, so the explicit admissible_of_coloured theorem transfers the full independently labelled actual-face hypothesis. Support degrees, exact clique marginals, clone witness multiplicity and prescribed links are the actual palette data, not new premises standing for missing constructions.",
+      "owner": "general_transfer",
+      "verification": "source compilation exit 0, zero warnings, reported by owning agent"
+    },
+    {
+      "number": "4.21",
+      "label": "fc-lem:higher-face-axis-compiler",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.CoreAxis.exists_coloured_universal_product_compiler",
+        "SingletonTransfer.CoreAxis.colouredUniversalOrder",
+        "SingletonTransfer.CoreAxis.colouredUniversalOrder_spec",
+        "SingletonTransfer.SingleCoreAxis.universalOrder_spec"
+      ],
+      "sources": [
+        "SingletonTransfer/Palette/CoreAxisColouredPatterns.lean",
+        "SingletonTransfer/Palette/CoreAxisColouredCompiler.lean",
+        "SingletonTransfer/Palette/CoreAxisColouredComputation.lean",
+        "SingletonTransfer/Palette/SingleCoreAxisCompiler.lean"
+      ],
+      "parameter_scope": "Every finite palette list and finite input family; all independently chosen labels on each actual source face; repeated type maps allowed whenever projected edges are legal; N precedes the chosen universal realizations.",
+      "notes": "The catalogue enumerates each entire source graph decoration, not one shared global profile. The fixed test graph embeds injectively into the actual product with core coordinates fixed. universalOrder is an ordinary executable natural-number definition. The exact manuscript Q is obtained with toAmbient from SingleCoreAxis.TypeSpace; no extension to multicore types is assumed."
+    },
+    {
+      "number": "4.22",
+      "label": "fc-cor:higher-face-fixed-list",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.VariableFaceCatalogue.candidates",
+        "SingletonTransfer.VariableFaceCatalogue.mem_candidates",
+        "SingletonTransfer.VariableFaceCatalogue.candidates_nonempty",
+        "SingletonTransfer.VariableFaceCatalogue.exists_exact_representation",
+        "SingletonTransfer.VariableFaceCatalogue.exists_bounded_catalogue_representation",
+        "SingletonTransfer.VariableFaceCatalogue.exists_rational_threshold_equivalent",
+        "SingletonTransfer.VariableFaceCatalogue.familyCandidates",
+        "SingletonTransfer.VariableFaceCatalogue.repeatedMember_has_two",
+        "SingletonTransfer.SingleCoreAxis.computedRealizationProduct_spec"
+      ],
+      "sources": [
+        "SingletonTransfer/Palette/VariableFaceCatalogue.lean",
+        "SingletonTransfer/Palette/VariableFaceCatalogueRepresentation.lean",
+        "SingletonTransfer/Palette/VariableFaceCatalogueRealThreshold.lean",
+        "SingletonTransfer/Palette/VariableFaceCatalogueFamily.lean",
+        "SingletonTransfer/Palette/EffectiveFaceUniversalRealization.lean",
+        "SingletonTransfer/Palette/EffectiveCoreAxisRealizations.lean"
+      ],
+      "parameter_scope": "Every proper typed face has its own size in 1..K_j(n,T). Arbitrary finite lists of prescribed cores; n>=T and d*n<=n-s (equivalently r*n>=s when d=1-r) give nonemptiness.",
+      "notes": "Alphabet representation uses bijections and retains each actual size, without padding to the maximum. CheckValid uses finite checks and the verified rational marginal-certificate algorithm. The enumerator accepts rational cutoffs; every fixed real d has exactly the same catalogue as q=ceil(d*n)/n for n>0, so no computational Real comparison is asserted. Explicit integer cutoffs are the finite data required for real thresholds. Concrete universal auxiliary types, face labels, realizations, product and common order are ordinary executable definitions. Duplicating a nonempty list supplies two factors when needed."
+    },
+    {
+      "number": "4.23",
+      "label": "fc-thm:higher-fixed-complex-extraction",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.Regularity.RankHostGeometry.exists_pinned_counting_sample_at_manuscript_order",
+        "SingletonTransfer.Regularity.exists_variable_pinned_face_catalogue_extraction"
+      ],
+      "sources": [
+        "SingletonTransfer/Regularity/PinnedManuscriptSamplingBudget.lean",
+        "SingletonTransfer/Regularity/PinnedCountingSampleAtOrder.lean",
+        "SingletonTransfer/Regularity/VariablePinnedFaceCatalogueExtraction.lean"
+      ],
+      "parameter_scope": "Arbitrary real d>=0, g>0, d+g<=1; k=r+2>=3; T>=k; exactly the displayed auxiliary-order and exponential-tail conditions, plus the displayed clique budget. The strict original d,g range is included. Every catalogue member p may have a separately fixed H p, type assignment and face assignment.",
+      "notes": "No extra auxiliary threshold n>=M is imposed. The later M is a host partition-class/order budget. The strengthened internal sampling margins a=d+7g/16 and zeta=3g/8 make the original n and tail bounds sufficient. eta,c,N are chosen before the host and before the exact core embedding f. The conclusion counts c*N_host^(H p) genuine injective realization embeddings, each extending this same f pointwise. Hmax affects only uniform counting parameters."
+    },
+    {
+      "number": "4.24",
+      "label": "fc-cor:higher-positive-fixed-realization",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.KGraph.exists_many_dependent_fixed_core_extensions",
+        "SingletonTransfer.KGraph.exists_positive_dependent_realization",
+        "SingletonTransfer.Regularity.exists_variable_positive_realization"
+      ],
+      "sources": [
+        "SingletonTransfer/Constructions/DependentPinnedExtensionCounts.lean",
+        "SingletonTransfer/Regularity/VariablePinnedPositiveRealization.lean"
+      ],
+      "parameter_scope": "The same real parameters and exact n conditions as 4.23; at least a*N_host^L distinct good labelled core embeddings; each realization may have a different auxiliary order H p.",
+      "notes": "The exact output coefficient is a*c/|P| and the exponent is L+H p=v(G_p). Full labelled extensions of different core maps are disjoint because restriction recovers the exact map. The theorem does not replace the dependent orders by one common realization order."
+    },
+    {
+      "number": "6.1",
+      "label": "fh-prop:directed-representation",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.CherryDensity.density_eq_directed_face_density",
+        "SingletonTransfer.Palette.ShadowFaceFamily.directed_density_eq",
+        "SingletonTransfer.CherryDensity.density_eq_directed_manuscript_incidence",
+        "SingletonTransfer.CherryDensity.density_le_of_manuscript_shadow_colouring"
+      ],
+      "sources": [
+        "SingletonTransfer/Density/CherryUpper.lean",
+        "SingletonTransfer/Palette/ShadowFaceFamily.lean",
+        "SingletonTransfer/Theorems/ManuscriptDirectedPhysicalCompiler.lean"
+      ],
+      "parameter_scope": "Finite nonempty forbidden families with edges; every order of the full original vertex set, including isolated vertices; source palette restricted to the actual shadow. The homomorphism upper bound takes a rainbow directed relation and a graph with edges.",
+      "notes": "The source-family identity uses actual original-host cherry density, not an assumed reduced characterization. Parent agent owns the new literal (ij,ik,jk) convention bridge and will replace this row with its final compilation record.",
+      "owner": "root",
+      "root_replace": true
+    },
+    {
+      "number": "6.2",
+      "label": "fh-thm:cherry-transfer",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.ShadowCherryTransfer.computedThreshold",
+        "SingletonTransfer.ShadowCherryTransfer.computedGraph",
+        "SingletonTransfer.ShadowCherryTransfer.computedGraph_spec",
+        "SingletonTransfer.ShadowCherryTransfer.cherry_transfer"
+      ],
+      "sources": [
+        "SingletonTransfer/Theorems/EffectiveShadowCherryTransfer.lean"
+      ],
+      "parameter_scope": "Every finite nonempty family of three-graphs with edges, arbitrary original vertex orders and isolates; every integer q>=2^100*h_*^8, h_*=max_i |edgeShadow_2(F_i)|.",
+      "notes": "The threshold is the true shadow size, not all ambient pairs. An ambient-pair bound enters only an output blowup that turns source homomorphisms into actual injective data obstructions. The returned graph and search are ordinary executable constructions on finitely encoded input. The theorem gives exact psi_q(cherry density) and actual pair-label obstruction."
+    },
+    {
+      "number": "6.3",
+      "label": "fh-lem:observation",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.Palette.homDensity_finiteSupport",
+        "SingletonTransfer.Palette.support_mass_pow_mul_homDensity_induce_le",
+        "SingletonTransfer.Cherry.exists_evaluation_count_at_manuscript_constants_order",
+        "SingletonTransfer.Cherry.EvaluationModel.countOn_eq_count"
+      ],
+      "sources": [
+        "SingletonTransfer/Palette/HomDensitySupport.lean",
+        "SingletonTransfer/Cherry/ShadowReservoirCounting.lean",
+        "SingletonTransfer/Cherry/ManuscriptReservoirParameters.lean",
+        "SingletonTransfer/Cherry/ManuscriptObservation.lean"
+      ],
+      "parameter_scope": "0<sigma<1, 0<s<=1; every finite ordered target list with edges; m=max actual shadow cardinality, E=max edge count; c=(((1-sigma/4)^m*s)/2)^E/2, independent of Q.",
+      "notes": "All original vertices remain in the increasing embedding. Unused pair variables integrate to one, so the retained-mass exponent is the true shadow count. The source-count constant is exact; a more conservative internal sampling precision may depend on ambient pair bounds, which changes only the index bound. The main endpoint is verified at its selected finite order n. Parent/general agents own the literal source/evaluation coordinate conversion and extension to all host orders N>=n; this row must be replaced with that final wrapper.",
+      "owner": "root/general_transfer",
+      "root_replace": true,
+      "verification": "core endpoint source compilation exit 0, zero warnings"
+    },
+    {
+      "number": "6.4",
+      "label": "fh-lem:count-criterion",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.DirectedDensity.density_le_of_weighted_count_seeds",
+        "SingletonTransfer.CherryDensity.density_le_of_ordered_palette_count_seeds"
+      ],
+      "sources": [
+        "SingletonTransfer/Density/CherryCountingCriterion.lean"
+      ],
+      "parameter_scope": "Every finite ordered target list with edges and arbitrary real a (in particular a in [0,1]); for each s>a an arbitrary positive palette-size-independent seed.",
+      "notes": "No premise identifying a with directed density is required. The proof turns free directed hosts into all-input palettes by adding only repeated tuples, uses the actual collision estimate, and then the established original-host representation. A prescribed list of orders suffices; all vertex orders are not added as a hypothesis. Parent owns the literal (ij,ik,jk) source wrapper.",
+      "owner": "root",
+      "root_replace": true,
+      "verification": "source compilation exit 0, zero warnings"
+    },
+    {
+      "number": "6.5",
+      "label": "fh-lem:directed-foundations",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.DirectedDensity.tendsto_finiteDensity",
+        "SingletonTransfer.DirectedDensity.exists_supersaturation",
+        "SingletonTransfer.Palette.homDensity_blowup_lower_finite",
+        "SingletonTransfer.DirectedDensity.density_blowup_eq",
+        "SingletonTransfer.DirectedDensity.singleton_density_le_of_hom"
+      ],
+      "sources": [
+        "SingletonTransfer/Density/DirectedConvergence.lean",
+        "SingletonTransfer/Density/DirectedExtremal.lean",
+        "SingletonTransfer/Density/DirectedSupersaturation.lean",
+        "SingletonTransfer/Palette/HomDensitySource.lean",
+        "SingletonTransfer/Density/DirectedBlowup.lean",
+        "SingletonTransfer/Density/DirectedHomomorphism.lean"
+      ],
+      "parameter_scope": "Arbitrary finite forbidden directed families whose relations contain tuples; arbitrary source orders and isolates. Complete blowup factor L>0. Legal position-preserving homomorphisms are not assumed injective.",
+      "notes": "The extremal sequence divides codegree by n, exactly the section definition of pi_dir; the n-2 normalization appears only in the manuscript proof. Supersaturation has a uniform positive coefficient before every sufficiently large actual host and counts injective embeddings. Its stated d<=1 restriction is the nonvacuous normalized range; d>1 has no sufficiently large rainbow hosts. The weighted blowup bound is t(A(L),P)>=t(A,P)^(L^v(A)), with Rainbow source tuples; density invariance and homomorphism monotonicity are fully proved. No external sampling or supersaturation premise remains."
+    },
+    {
+      "number": "6.6",
+      "label": "fh-lem:palette-seeds",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.CherryDensity.exists_weighted_manuscript_shadow_sum",
+        "SingletonTransfer.CherryDensity.exists_weighted_face_count",
+        "SingletonTransfer.CherryDensity.exists_weighted_face_sum",
+        "SingletonTransfer.DirectedDensity.exists_weighted_positive_count",
+        "SingletonTransfer.DirectedDensity.exists_weighted_positive_sum",
+        "SingletonTransfer.Palette.homDensity_finiteSupport",
+        "SingletonTransfer.Palette.homDensity_permutePositions",
+        "SingletonTransfer.Palette.permutePositions_reverse_reverse"
+      ],
+      "sources": [
+        "SingletonTransfer/Density/ManuscriptCherryWeightedSeeds.lean",
+        "SingletonTransfer/Density/CherryWeightedSeeds.lean",
+        "SingletonTransfer/Density/CherryCountingCriterion.lean",
+        "SingletonTransfer/Density/DirectedWeightedSeeds.lean",
+        "SingletonTransfer/Palette/HomDensitySupport.lean",
+        "SingletonTransfer/Palette/PositionPermutationCounts.lean",
+        "SingletonTransfer/Palette/ManuscriptIncidenceCounts.lean"
+      ],
+      "parameter_scope": "Every d above the corresponding actual cherry/direct density, including d>1 as a vacuous input-palette range; all finite weighted palettes, allowing repeated inputs and zero-weight colours.",
+      "notes": "Both constants precede every host palette size and weighting. The literal cherry endpoint sums the actual manuscriptShadowPalette over FaceFamily.Index, hence every ordering of the full original vertex types, with isolates retained. Its proof inputs P.permutePositions Fin.revPerm to the previous sum, transfers all completion degrees, and uses manuscriptShadow_homDensity_reverse term by term plus reverse involutivity. The output has the original P, the same probability weights and the same c; only actual shadow colours remain. Both sum and selected-target forms have explicit declarations.",
+      "verification": "Literal manuscript wrapper source compilation exit 0, zero warnings; log verification/phase46-manuscript-cherry-weighted-seeds.log. Earlier core endpoint is included in the 19-declaration focal axiom audit."
+    },
+    {
+      "number": "6.7",
+      "label": "fh-thm:directed-exact-singleton",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.FiniteVariableDirectedFamily.directedSingleton",
+        "SingletonTransfer.FiniteVariableDirectedFamily.directedSingleton_spec",
+        "SingletonTransfer.Palette.encodedDirectedSingleton",
+        "SingletonTransfer.Palette.encodedDirectedSingleton_spec"
+      ],
+      "sources": [
+        "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean",
+        "SingletonTransfer/Theorems/EncodedDirectedSingleton.lean"
+      ],
+      "parameter_scope": "Every finite nonempty rainbow ternary input family with tuples and possibly different source orders; every q>=2^100*h^8 where h bounds all input relation orders.",
+      "notes": "Taking h equal to the maximum input order gives the original threshold. The output is a finite encoded relation, is genuinely outside the original root/data join class, and has exactly psi_q(pi_dir(input)). The guard-order search is executable and its termination is proved; no uncaptured density/effectivity assumption is supplied."
+    },
+    {
+      "number": "6.8",
+      "label": "fh-lem:directed-tree",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.DirectedNormalization.directed_join_capacity_eq_psi",
+        "SingletonTransfer.DirectedNormalization.transformedFamily_specification",
+        "SingletonTransfer.FiniteVariableDirectedFamily.transformed",
+        "SingletonTransfer.FiniteVariableDirectedFamily.transformed_density",
+        "SingletonTransfer.FiniteVariableDirectedFamily.transformed_outside"
+      ],
+      "sources": [
+        "SingletonTransfer/Density/DirectedRationalFamily.lean",
+        "SingletonTransfer/Density/DirectedJoinCapacity.lean",
+        "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean"
+      ],
+      "parameter_scope": "Every finite nonempty family of directed relations with tuples, all source orders and isolates, every q>=0.",
+      "notes": "The capacity is defined by actual arbitrarily large hosts in the partition class. The recursive family has the exact density and every member is outside the partition class for the original unnormalized input. The ordinary FiniteVariableDirectedFamily.transformed construction supplies the effective finite data; normalization affects neither density nor the required embeddings back to the original family."
+    },
+    {
+      "number": "6.9",
+      "label": "fh-lem:dir-cross-three",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.Palette.directedProduct_cross_three",
+        "SingletonTransfer.Palette.HasMinCodegree.permutePositions",
+        "SingletonTransfer.Palette.Rainbow.permutePositions"
+      ],
+      "sources": [
+        "SingletonTransfer/Palette/DirectedProductCrossThree.lean",
+        "SingletonTransfer/Palette/PositionPermutation.lean"
+      ],
+      "parameter_scope": "Arbitrary finite products with all three completion minima; A,B,C may overlap; u>6r; epsilon can be any upper bound for the exact one-anchor channel error, which is 1/(n-1) for common order n>1.",
+      "notes": "The exact bound is 8*epsilon^2/u. The explicit r<=1/3 input is implied in the nonvacuous case by u>6r and mass(A)<=1. All specified role permutations are instances of the same theorem after permutePositions; both Rainbow and every completion minimum are preserved. No stronger asymptotic n cutoff is used."
+    },
+    {
+      "number": "6.10",
+      "label": "fh-lem:dir-heavy-section",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.Palette.Independent.directed_product_firstEnergy_lower",
+        "SingletonTransfer.Palette.Independent.exists_directed_product_heavy_section"
+      ],
+      "sources": [
+        "SingletonTransfer/Palette/DirectedProductHeavySection.lean",
+        "SingletonTransfer/Theorems/HeavySectionFromEnergy.lean"
+      ],
+      "parameter_scope": "Any finite number of equal-order factors; rho=3r>0, rho<=1/4; s>=1024*rho^2; epsilon<=s/16 with epsilon bounding the exact 1/(n-1) channel error.",
+      "notes": "The literal lower bound is (1/64)*(s/rho)^(3/2), with actual one-coordinate conditional mass. The directed kernels can be nonsymmetric. Separate vertex types of the common finite order are identified with a common finite ordinal, as in the finite product representation; no dependence on the number of factors appears in the constants."
+    },
+    {
+      "number": "6.11",
+      "label": "fh-lem:dir-uniform-clique",
+      "status": "corrected_with_formal_counterexample",
+      "declarations": [
+        "SingletonTransfer.Palette.exists_directed_complete_marginals",
+        "SingletonTransfer.Palette.exists_small_complete_marginals",
+        "SingletonTransfer.Palette.exists_directed_complete_marginals_bounded_order",
+        "SingletonTransfer.Palette.uniform_complete_marginals_missing_order_counterexample"
+      ],
+      "sources": [
+        "SingletonTransfer/Palette/DirectedCliqueMarginals.lean",
+        "SingletonTransfer/Palette/DirectedCliqueMarginalsSmallOrders.lean"
+      ],
+      "parameter_scope": "The positive-host-order range n>0, T>=3 is fully proved. The corrected all-T statement assumes n>0 and T<=n; T=0,1,2 are handled by a genuine uniform random injection.",
+      "notes": "The unrestricted original statement is not marked proved. At n=1,T=2,r=1/2, the empty rainbow relation satisfies the distinct-pair codegree condition vacuously and the numerical expression is 0<1, but no injective two-set and hence no required probability law exists. This exact counterexample is formalized. All main applications have n>0 and T>=3 and remain valid; T>=3 alone is not asserted sufficient for an empty host. The original manuscript is unchanged.",
+      "erratum": "verification/phase46-uniform-clique-erratum.md",
+      "verification": "source compilation exit 0, zero warnings"
+    },
+    {
+      "number": "6.12",
+      "label": "fh-thm:dir-guarded-selector",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.Palette.directed_guarded_selector_manuscript"
+      ],
+      "sources": [
+        "SingletonTransfer/Theorems/ManuscriptDirectedGuardedSelector.lean",
+        "SingletonTransfer/Palette/DirectedManuscriptConcentration.lean"
+      ],
+      "parameter_scope": "Every r in the original interval 0<r<r_*(h), qr<1; every n satisfying all nine displayed DirectedManuscriptOrderConditions; any positive number of factors including one; arbitrary core orders.",
+      "notes": "No additional asymptotic N cutoff, stronger capacity assumption, or common core order is imposed. The clone multiplicity is q.choose 2+1. GuardCompletionAtLeast is the actual all-three-position neighborhood condition on every distinct pair. The implementation even permits a specified core embedding without using a separate disjointness hypothesis, so it includes the manuscript disjoint-core case.",
+      "owner": "general_transfer",
+      "verification": "source compilation exit 0, zero warnings, reported by owning agent"
+    },
+    {
+      "number": "6.13",
+      "label": "fh-lem:physical-lower",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.CherryDensity.psi_le_density_of_pairRootDichotomy",
+        "SingletonTransfer.KGraph.pairRootDichotomy_iff_not_pairRootClass"
+      ],
+      "sources": [
+        "SingletonTransfer/Density/CherryPhysicalLower.lean",
+        "SingletonTransfer/Hypergraph/PairRootClass.lean",
+        "SingletonTransfer/Hypergraph/PairRootLabels.lean"
+      ],
+      "parameter_scope": "Every finite nonempty forbidden family with edges, arbitrary q>=0, and every actual graph H outside the physical pair root/data class.",
+      "notes": "The theorem uses the weaker all-star-on-edge-faces obstruction, not the stronger all-ambient-faces obstruction. PairRootClass tests all edge incidences; giving labels also to unused ambient pairs does not change those predicates. All isolated source vertices remain in the injective AllStarCopy. The H.edges.Nonempty argument of the density theorem follows from the outside-class hypothesis and the nonempty input edges (apply the dichotomy to the constant data label). The proof uses actual physical lower models, with no external lower-density seed."
+    },
+    {
+      "number": "6.14",
+      "label": "fh-lem:physical-compiler",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.DirectedPhysicalCompiler.graph",
+        "SingletonTransfer.DirectedPhysicalCompiler.shadow_graph_spec",
+        "SingletonTransfer.ManuscriptDirectedCompiler.graph",
+        "SingletonTransfer.ManuscriptDirectedCompiler.colouring",
+        "SingletonTransfer.ManuscriptDirectedCompiler.graph_spec"
+      ],
+      "sources": [
+        "SingletonTransfer/Theorems/ArbitraryDirectedPhysicalCompiler.lean",
+        "SingletonTransfer/Theorems/ManuscriptDirectedPhysicalCompiler.lean"
+      ],
+      "parameter_scope": "Every finite rainbow directed relation outside the join class for the actual manuscript shadow-incidence family; arbitrary q and arbitrary original input orders and isolates.",
+      "notes": "Parent owns the final literal-coordinate endpoint. The output is an ordinary executable finite graph; the common clone lift turns shadow homomorphisms into actual injective data obstructions. The output graph is reversed in vertex order so its literal (ij,ik,jk) shadow palette maps to the given R, and the two actual density inequalities are proved.",
+      "owner": "root",
+      "root_replace": true
+    },
+    {
+      "number": "6.15",
+      "label": "paper-cor:cherry-sequence",
+      "status": "proved",
+      "declarations": [
+        "SingletonTransfer.CherrySeed.sequenceGraph",
+        "SingletonTransfer.CherrySeed.explicit_cherry_sequence_spec",
+        "SingletonTransfer.CherrySeed.sequenceGraph_density_first_values",
+        "SingletonTransfer.CherrySeed.sequenceGraph_density_strictMono",
+        "SingletonTransfer.CherrySeed.sequenceGraph_density_tendsto_one"
+      ],
+      "sources": [
+        "SingletonTransfer/Theorems/CherrySeedSequence.lean",
+        "SingletonTransfer/Theorems/ExplicitCherrySequence.lean",
+        "SingletonTransfer/Theorems/ExplicitCherrySequenceLower.lean"
+      ],
+      "parameter_scope": "Every integer r>=0, hence the manuscript r>=1 sequence; actual finite computed graphs and explicit finite rational weighted palettes.",
+      "notes": "The exact cherry density is (2r+1)/(2r+3); the explicit palette has this minimum completion degree with a line attaining it and excludes the graph in every full vertex ordering. The first values, strict increase and convergence to 1 are explicit theorems. The base K5 density 1/3 is unconditional in the project; no external K5 or F32 premise enters this sequence."
+    }
+  ],
+  "focal_audit": {
+    "source": "verification/Phase46FaceCatalogueAudit.lean",
+    "log": "verification/phase46-face-catalogue-audit.log",
+    "exit_code": 0,
+    "warnings": 0,
+    "declarations_checked": 19,
+    "axioms_allowed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "executable_checks": [
+      "1",
+      "1",
+      "1",
+      "0"
+    ]
+  },
+  "additional_source_verification": {
+    "source": "SingletonTransfer/Density/ManuscriptCherryWeightedSeeds.lean",
+    "log": "verification/phase46-manuscript-cherry-weighted-seeds.log",
+    "exit_code": 0,
+    "warnings": 0
+  },
+  "independent_review": {
+    "reviewer": "general_transfer",
+    "rows": [
+      "4.23",
+      "4.24"
+    ],
+    "result": "Passed read-only semantic review of original sample n and exponential tail, arbitrary real d, exact alphabet bijections, fixed-core pointwise extensions, and variable auxiliary orders with the exact positive-realization coefficient."
+  },
+  "final_linter_correction": {
+    "source": "SingletonTransfer/Palette/VariableFaceCatalogueRepresentation.lean",
+    "change": "Removed unused Fintype B and DecidableEq B section parameters from exists_bounded_catalogue_representation.",
+    "source_sha256": "32d39c1e7a2322cdab7897f94bdc724b1fe9b2e7eab8b94ee88afc3dafbc0372",
+    "verification": "verification/build-results.json",
+    "returncode": 0,
+    "warnings": 0
+  }
+}

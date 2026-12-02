@@ -1,0 +1,842 @@
+{
+  "modules": [
+    "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+    "SingletonTransfer/Regularity/ComplexEditRegularity.lean",
+    "SingletonTransfer/Regularity/ComplexLabelEdits.lean",
+    "SingletonTransfer/Regularity/FaceTestAmbientEdits.lean",
+    "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+    "SingletonTransfer/Regularity/InitialVertexPartition.lean",
+    "SingletonTransfer/Regularity/InitialVertexPartitionBounds.lean",
+    "SingletonTransfer/Regularity/RegularityAmbientEdits.lean",
+    "SingletonTransfer/Regularity/TopRegularityEdits.lean",
+    "SingletonTransfer/Regularity/UniformHierarchyEdits.lean",
+    "SingletonTransfer/Regularity/VertexClassLabeling.lean",
+    "SingletonTransfer/Regularity/VertexClassRegularity.lean",
+    "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+    "SingletonTransfer/Regularity/VertexClassTests.lean"
+  ],
+  "public_declarations": [
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.joinLocal",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.restrict_joinLocal_left",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.restrict_joinLocal_right",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.joinLocal_restrict",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 44
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.splitLocalEquiv",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 51
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.card_local_eq_mul",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 60
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.localCylinder",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 66
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.mem_localCylinder",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 70
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.mem_localCylinder_of_subset",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 75
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.card_localCylinder",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 81
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.localCylinder_edit_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 100
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.globalCylinder",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 111
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.mem_globalCylinder",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 115
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.fiber_globalCylinder",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 120
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.card_globalCylinder",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 126
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.globalCylinder_edit_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 133
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.globalDomain_symmDiff_subset_biUnion",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 141
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.globalDomain_symmDiff_card_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 168
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.globalDomain_edit_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentCylinderCounts.lean",
+      "line": 181
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.lowerLabelEditSum",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/ComplexEditRegularity.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.lowerDomain_volume_after_label_edits",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexEditRegularity.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.regularOn_relation_of_small_label_edits",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexEditRegularity.lean",
+      "line": 55
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.regularCells_of_small_label_edits",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexEditRegularity.lean",
+      "line": 96
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.changedProfiles_eq_biUnion",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexLabelEdits.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.card_changedProfiles_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexLabelEdits.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.changedProfiles_edit_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexLabelEdits.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.fiber_symmDiff_subset_changedProfiles",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexLabelEdits.lean",
+      "line": 71
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.fiber_symmDiff_card_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexLabelEdits.lean",
+      "line": 86
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.fiber_edit_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexLabelEdits.lean",
+      "line": 94
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.sum_fiber_symmDiff_card",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexLabelEdits.lean",
+      "line": 104
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.relation_symmDiff_subset_biUnion",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexLabelEdits.lean",
+      "line": 117
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.lowerDomain_relation_symmDiff_subset_biUnion",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexLabelEdits.lean",
+      "line": 146
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.relation_symmDiff_card_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexLabelEdits.lean",
+      "line": 210
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.lowerDomain_relation_symmDiff_card_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexLabelEdits.lean",
+      "line": 220
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.relation_edit_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexLabelEdits.lean",
+      "line": 231
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.lowerDomain_relation_edit_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexLabelEdits.lean",
+      "line": 244
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.FaceTest.inter_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FaceTestAmbientEdits.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.regularOn_relation_iff_own_label",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FaceTestAmbientEdits.lean",
+      "line": 53
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.regularOn_relation_of_label_and_boundary_edits",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FaceTestAmbientEdits.lean",
+      "line": 70
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.completeLabeling",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.completeLabeling_label",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.relation_completeLabeling",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+      "line": 37
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.lowerDomain_completeLabeling",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+      "line": 45
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.fiber_completeLabeling",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+      "line": 54
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.card_completeProfile",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+      "line": 63
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.equitableCells_completeLabeling",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+      "line": 67
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.regularCells_completeLabeling",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+      "line": 75
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.completeHierarchy",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+      "line": 98
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.completeHierarchy_equitableCells",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+      "line": 101
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.completeHierarchy_regularCells",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+      "line": 104
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.completeHierarchy_relation",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+      "line": 109
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.completeHierarchy_lowerDomain",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+      "line": 115
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.completeHierarchy_fiber",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+      "line": 125
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.completeHierarchy_card_fiber",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+      "line": 132
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.completeHierarchy_fiber_nonempty",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+      "line": 138
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.completeHierarchy_relation_nonempty",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialCompleteHierarchy.lean",
+      "line": 145
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition",
+      "kind": "structure",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartition.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.Regularity.nonempty_initialVertexPartition",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartition.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.retained",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartition.lean",
+      "line": 121
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.retained_disjoint_exceptional",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartition.lean",
+      "line": 124
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.retained_card",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartition.lean",
+      "line": 131
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.count_mul_size_add_exceptional",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartition.lean",
+      "line": 140
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.block_disjoint_core",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartition.lean",
+      "line": 148
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.VertexClass",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartition.lean",
+      "line": 153
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.card_vertexClass",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartition.lean",
+      "line": 156
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.vertexEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartition.lean",
+      "line": 161
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.vertexEmbedding_apply",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartition.lean",
+      "line": 175
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.image_vertexEmbedding",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartition.lean",
+      "line": 179
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.vertexEmbedding_colour",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartition.lean",
+      "line": 190
+    },
+    {
+      "name": "SingletonTransfer.Regularity.initialBlockSize",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartitionBounds.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.Regularity.initialBlockSize_dvd",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartitionBounds.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.Regularity.mul_initialBlockSize_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartitionBounds.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.Regularity.initialBlockSize_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartitionBounds.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Regularity.le_two_mul_initialBlockSize",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartitionBounds.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Regularity.initialBlockSize_le_div",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartitionBounds.lean",
+      "line": 43
+    },
+    {
+      "name": "SingletonTransfer.Regularity.initialVertexThreshold",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartitionBounds.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.Regularity.initialVertexThreshold_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartitionBounds.lean",
+      "line": 51
+    },
+    {
+      "name": "SingletonTransfer.Regularity.initialBlockSize_ge_core_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartitionBounds.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.count_le_of_volume",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartitionBounds.lean",
+      "line": 71
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.min_count_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartitionBounds.lean",
+      "line": 79
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.retained_dvd",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartitionBounds.lean",
+      "line": 97
+    },
+    {
+      "name": "SingletonTransfer.Regularity.InitialVertexPartition.exceptional_le_mul",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartitionBounds.lean",
+      "line": 103
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_initialVertexPartition_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartitionBounds.lean",
+      "line": 129
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_initialVertexPartition_parameters",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartitionBounds.lean",
+      "line": 155
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_initialVertexPartition_parameters_before_divisibility",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InitialVertexPartitionBounds.lean",
+      "line": 190
+    },
+    {
+      "name": "SingletonTransfer.Regularity.discrepancy_inter_add_sdiff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RegularityAmbientEdits.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.Regularity.DiscrepancyOn.change_ambient_count",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RegularityAmbientEdits.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.Regularity.DiscrepancyOn.edit_ambient_count",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RegularityAmbientEdits.lean",
+      "line": 58
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RegularOn.edit_ambient_of_global_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RegularityAmbientEdits.lean",
+      "line": 78
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_top_edit_tolerances",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/TopRegularityEdits.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RegularOn.edit_ambient_of_relative_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/TopRegularityEdits.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.regularOn_top_of_label_edits",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/TopRegularityEdits.lean",
+      "line": 77
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.regularOn_top_of_label_edits_at_density",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/TopRegularityEdits.lean",
+      "line": 115
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_positive_uniform_label_edit_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/UniformHierarchyEdits.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.lowerLabelEditSum_const_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/UniformHierarchyEdits.lean",
+      "line": 68
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_uniform_hierarchy_edit_tolerance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/UniformHierarchyEdits.lean",
+      "line": 86
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.vertexPullback",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/VertexClassLabeling.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.label_vertexPullback",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassLabeling.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.ofAssignment_vertexPullback",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassLabeling.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.Refines.vertexPullback",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassLabeling.lean",
+      "line": 41
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.fiber_vertexPullback",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassLabeling.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.image_fiber_vertexPullback",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassLabeling.lean",
+      "line": 59
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.relation_vertexPullback",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassLabeling.lean",
+      "line": 73
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.lowerDomain_vertexPullback",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassLabeling.lean",
+      "line": 82
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.card_lowerDomain_vertexPullback",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassLabeling.lean",
+      "line": 89
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.RegularCells.vertexPullback",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassLabeling.lean",
+      "line": 99
+    },
+    {
+      "name": "SingletonTransfer.Regularity.relativeDensity_preimage_embedding",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRegularity.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RegularOn.preimage_embedding_restrict",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRegularity.lean",
+      "line": 43
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RegularOn.preimage_embedding_slice",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRegularity.lean",
+      "line": 62
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RegularOn.preimage_embedding_slice_at_density",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRegularity.lean",
+      "line": 79
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.regularOn_vertexPullbackRelations_face",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRegularity.lean",
+      "line": 106
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.regularOn_vertexPullbackRelations",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRegularity.lean",
+      "line": 120
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.regularOn_vertexPullbackRelations_at_density",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRegularity.lean",
+      "line": 133
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.mapVertices",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.mapVertices_apply",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.restrict_mapVertices",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.mapVertices_globalRestrict",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.mapVertices_injective",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.mapEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 47
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.mapEmbedding_apply",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.vertexBox",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 58
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.mem_vertexBox",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 61
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.card_vertexBox",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 66
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.vertexPullbackRelations",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 81
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.mem_vertexPullbackRelations",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 86
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.image_vertexPullbackRelations",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 93
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_vertexPullbackRelations",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 104
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.mem_lowerDomain_vertexPullbackRelations",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 113
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.lowerDomain_vertexPullbackRelations",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 121
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.image_lowerDomain_vertexPullbackRelations",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 128
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_lowerDomain_vertexPullbackRelations",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 134
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.coherent_vertexPullbackRelations",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 141
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.mem_globalDomain_vertexPullbackRelations",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassRestriction.lean",
+      "line": 152
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.map_mem_cliqueDomain_image_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassTests.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.image_cliqueDomain_mapEmbedding",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassTests.lean",
+      "line": 43
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.image_cliqueUnion_mapEmbedding",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassTests.lean",
+      "line": 70
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.FaceTest.image_mapEmbedding",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VertexClassTests.lean",
+      "line": 97
+    }
+  ]
+}

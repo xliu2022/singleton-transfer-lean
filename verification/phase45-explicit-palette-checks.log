@@ -1,0 +1,16 @@
+45
+105
+1 / 5
+2 / 5
+'SingletonTransfer.CherrySeed.explicitSeedPalette_completionDegree_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.CherrySeed.explicitSeedPalette_sequence_deficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.CherrySeed.sequenceGraph_explicit_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.CherrySeed.explicitSeedPalette_no_sequence_colouring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

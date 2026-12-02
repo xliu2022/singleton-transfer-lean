@@ -1,0 +1,271 @@
+{
+  "modules": [
+    "SingletonTransfer/Regularity/DecodedLabelEdits.lean",
+    "SingletonTransfer/Regularity/HierarchyDecoding.lean",
+    "SingletonTransfer/Regularity/HostColourRepair.lean",
+    "SingletonTransfer/Regularity/ScheduledColourApproximation.lean",
+    "SingletonTransfer/Regularity/RankDecodedApproximation.lean",
+    "SingletonTransfer/Regularity/RankProfileBalance.lean",
+    "SingletonTransfer/Regularity/BalancedRankApproximation.lean"
+  ],
+  "public_declarations": [
+    {
+      "name": "SingletonTransfer.Regularity.sum_fiber_decoding_error_card",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedLabelEdits.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.decoded_label_edit_bound_of_fiber_bounds",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedLabelEdits.lean",
+      "line": 48
+    },
+    {
+      "name": "SingletonTransfer.Regularity.decoded_label_edit_bound_of_nonempty_fibers",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedLabelEdits.lean",
+      "line": 71
+    },
+    {
+      "name": "SingletonTransfer.Regularity.changedLabels_decode_comp_subset",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedLabelEdits.lean",
+      "line": 88
+    },
+    {
+      "name": "SingletonTransfer.Regularity.decoded_label_comp_error_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedLabelEdits.lean",
+      "line": 106
+    },
+    {
+      "name": "SingletonTransfer.Regularity.decoded_label_comp_error_bound_same_base",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedLabelEdits.lean",
+      "line": 142
+    },
+    {
+      "name": "SingletonTransfer.Regularity.decoded_label_comp_error_bound_transport",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedLabelEdits.lean",
+      "line": 160
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.restrictProfile_eq_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyDecoding.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.restrictProfile_eq_of_subset",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyDecoding.lean",
+      "line": 44
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.decodeProfile",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HierarchyDecoding.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.decodeProfile_label_eq_of_restrict_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyDecoding.lean",
+      "line": 58
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.decodeProfile_restrict_eq_of_restrict_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyDecoding.lean",
+      "line": 67
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.decode",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HierarchyDecoding.lean",
+      "line": 79
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.ofAssignment_decode",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyDecoding.lean",
+      "line": 85
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.decode_label_eq_of_local_profile_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyDecoding.lean",
+      "line": 95
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.fiber_subset_decoded",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyDecoding.lean",
+      "line": 105
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.relation_subset_decoded",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyDecoding.lean",
+      "line": 114
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.lowerDomain_subset_decoded",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyDecoding.lean",
+      "line": 132
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.decodedProfile_edit_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyDecoding.lean",
+      "line": 145
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.decoded_comp_error_bound_of_local_decoders",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyDecoding.lean",
+      "line": 163
+    },
+    {
+      "name": "SingletonTransfer.Regularity.regularOn_filter_colour_of_regularOn",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostColourRepair.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.regularOn_repaired_colour_absorbed_fiber",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostColourRepair.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.regularOn_repaired_colour_absorbed_relation",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostColourRepair.lean",
+      "line": 103
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_host_colour_repair_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostColourRepair.lean",
+      "line": 128
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_host_colour_repair_with_total_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostColourRepair.lean",
+      "line": 184
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RandomSplit.exists_source_error_before_test_and_boundary",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledColourApproximation.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RandomSplit.exists_colour_count_and_source_error_before_tests",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledColourApproximation.lean",
+      "line": 75
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RandomSplit.exists_colour_count_before_test_and_error",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledColourApproximation.lean",
+      "line": 114
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RandomSplit.exists_final_count_colour_approximation",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledColourApproximation.lean",
+      "line": 151
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RandomSplit.exists_box_uniform_colour_approximation",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledColourApproximation.lean",
+      "line": 179
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.decoded_rank_edit_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankDecodedApproximation.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_regular_equitable_rank_colour_approximation_global_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankDecodedApproximation.lean",
+      "line": 61
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.decoded_comp_error_bound_of_hierarchy_edits",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankDecodedApproximation.lean",
+      "line": 104
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_globalDomain_union_approx_top_product_full",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankProfileBalance.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_completeDomain_approx_previous_rank",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankProfileBalance.lean",
+      "line": 86
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.card_profile_succ",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankProfileBalance.lean",
+      "line": 129
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.fiber_truncate_eq_globalDomain",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankProfileBalance.lean",
+      "line": 136
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.card_fiber_approx_truncate_of_top_regularity",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankProfileBalance.lean",
+      "line": 153
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.balancedProfiles_succ_of_top_regularity",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankProfileBalance.lean",
+      "line": 183
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.balancedProfiles_succ_of_regularCells",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankProfileBalance.lean",
+      "line": 231
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_rank_balance_tolerance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankProfileBalance.lean",
+      "line": 253
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.BalancedProfiles.local_labelCell_volume_pow",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/BalancedRankApproximation.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_balanced_rank_colour_approximation_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/BalancedRankApproximation.lean",
+      "line": 56
+    }
+  ]
+}

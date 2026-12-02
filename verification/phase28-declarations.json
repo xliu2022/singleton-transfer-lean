@@ -1,0 +1,157 @@
+{
+  "phase": 28,
+  "modules": [
+    "SingletonTransfer/Regularity/SelectedCoarseRebalance.lean",
+    "SingletonTransfer/Regularity/SmallCoarseRepair.lean",
+    "SingletonTransfer/Regularity/FixedEnergyFaceRebalance.lean",
+    "SingletonTransfer/Regularity/HierarchyTwoScaleEnergy.lean",
+    "SingletonTransfer/Regularity/ScheduledFaceRebalance.lean",
+    "SingletonTransfer/Regularity/VolumeFreeFaceRebalance.lean",
+    "SingletonTransfer/Regularity/VolumeFreeScheduledFaceRebalance.lean",
+    "SingletonTransfer/Regularity/JointHostColourApproximation.lean"
+  ],
+  "public_declarations": [
+    {
+      "name": "SingletonTransfer.Regularity.exists_selected_energy_colour_rebalance_regular",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/SelectedCoarseRebalance.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Regularity.collapseSmallLabelCells",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/SmallCoarseRepair.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.Regularity.collapseSmallLabelCells_eq_on_large",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/SmallCoarseRepair.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.collapseSmallLabelCells_eq_on_small",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/SmallCoarseRepair.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.Regularity.regularOn_collapseSmallLabelCells",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/SmallCoarseRepair.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.Regularity.changedLabels_collapseSmallLabelCells_subset",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/SmallCoarseRepair.lean",
+      "line": 67
+    },
+    {
+      "name": "SingletonTransfer.Regularity.card_changedLabels_collapseSmallLabelCells_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/SmallCoarseRepair.lean",
+      "line": 80
+    },
+    {
+      "name": "SingletonTransfer.Regularity.card_changedLabels_collapseSmallLabelCells_from_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/SmallCoarseRepair.lean",
+      "line": 92
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_weak_face_colour_rebalance_fixed_energy",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FixedEnergyFaceRebalance.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_weak_face_colour_rebalance_fixed_energy_actual",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FixedEnergyFaceRebalance.lean",
+      "line": 161
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_weak_face_colour_rebalance_fixed_energy_on_coarse_cells",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FixedEnergyFaceRebalance.lean",
+      "line": 213
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.partitionEnergy_absorbFacePartition",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyTwoScaleEnergy.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_hierarchy_two_scale_energy_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyTwoScaleEnergy.lean",
+      "line": 61
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_two_scale_host_hierarchy_energy_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyTwoScaleEnergy.lean",
+      "line": 94
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_pair_schedule_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceRebalance.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.Refines.exists_profile_parent",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceRebalance.lean",
+      "line": 48
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.exists_scheduled_face_colour_rebalance_counts",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceRebalance.lean",
+      "line": 63
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.exists_scheduled_face_colour_rebalance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceRebalance.lean",
+      "line": 121
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_volume_free_face_colour_rebalance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VolumeFreeFaceRebalance.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.profile_card_le_max_size_pow",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VolumeFreeScheduledFaceRebalance.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.exists_volume_free_scheduled_face_colour_rebalance_counts",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VolumeFreeScheduledFaceRebalance.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.exists_volume_free_scheduled_face_colour_rebalance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/VolumeFreeScheduledFaceRebalance.lean",
+      "line": 105
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_host_colour_regular_approximation_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/JointHostColourApproximation.lean",
+      "line": 40
+    }
+  ],
+  "counts": {
+    "theorem": 22,
+    "def": 1
+  }
+}

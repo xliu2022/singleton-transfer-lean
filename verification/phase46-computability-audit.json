@@ -1,0 +1,14 @@
+{
+  "phase": 46,
+  "kind": "finite construction computability",
+  "status": "passed",
+  "returncode": 0,
+  "warnings": 0,
+  "queries": 28,
+  "seconds": 6.835,
+  "source": "verification/Phase46Computability.lean",
+  "source_sha256": "9cd3ad83e020c5e40504ca8696b25a26688804df6b34d99235959252fd3bc56a",
+  "verified_build_report_sha256": "b378382fc6e9015b5b3e05dfbefa84c268f763a728ade250dd5ee31aeb9c13d5",
+  "log": "verification/phase46-computability.log",
+  "successful_computability_checks": 28
+}

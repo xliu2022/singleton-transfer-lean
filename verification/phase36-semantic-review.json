@@ -1,0 +1,39 @@
+{
+  "phase": 36,
+  "status": "reviewed",
+  "verified_build_report_sha256": "35b0f96e4e911ee7f2c44f53cbfd16403c31b7fdf5e5be8d3130bb60863cd687",
+  "checks": [
+    {
+      "subject": "Removal is an actual graph statement",
+      "finding": "The final partite and ordinary theorems quantify epsilon, then delta and N, then the host. They count actual injective copies, retain isolated target vertices, and delete actual original host edges. The all-rank hierarchy and counting construction discharge all structural premises."
+    },
+    {
+      "subject": "Partite to ordinary conversion",
+      "finding": "An original graph is cloned into prescribed parts; the collision error is explicitly bounded by choose(v(F),2)/n. Deleting projected bad partite edges cannot cost more than the actual partite deletions."
+    },
+    {
+      "subject": "Finite families and supersaturation",
+      "finding": "Family deletions are combined by intersections. Actual ordered-test counts change by at most the proved k! deletion cost. The supersaturation output counts injective copies of the full input, including isolates."
+    },
+    {
+      "subject": "Finite linear hitter",
+      "finding": "Independent uniform tuples hit every large Cartesian box with exponential tail control. Actual conflicting sample indices are deleted; a finite Markov bound controls this deletion. The explicit positive divisible order and finite encoded minimum make the final hitter executable."
+    },
+    {
+      "subject": "Join capacity",
+      "finding": "Both the upper bound and lower bound refer to actual finite graphs and the same coordinate-test density. Mixed tuples, rounding, collisions and data-class size are paid explicitly; the resulting capacity is exactly Psi."
+    },
+    {
+      "subject": "Vertex-pair lower bound",
+      "finding": "Supported coordinate degrees are realized by uniformly weighted palette clones. Actual random pair colorings, conditional link means and bounded differences produce true vertex-pair test-dense hypergraphs; this checkpoint does not claim the missing upper characterization."
+    },
+    {
+      "subject": "Polynomial arithmetic",
+      "finding": "The root Bernstein polynomial is represented over Q. Its actual derivatives prove strict concavity, a unique stationary maximizer, a degree-(k-1) inverse polynomial, and strict monotonicity. Actual finite field extensions prove both minpoly degree bounds. A computable rational stationary point proves the effective ternary rational-threshold result, including a=1."
+    },
+    {
+      "subject": "Completion boundary",
+      "finding": "The ordinary and full uniform branches, and the direct three-uniform single-forbidden codegree theorem, remain complete. This checkpoint also proves actual hypergraph/family removal, supersaturation, join capacity, finite linear box hitters, the actual vertex-pair palette lower bound, and the polynomial inverse/algebraicity/degree/rational-threshold propositions. Still to close: simultaneous rational finite-family-to-single output in general uniformity, general minimum-codegree identification, vertex-pair upper characterization/transfer, cherry representation and transfer/sequence, remaining elementary test-system reductions/zero-density cases, and the explicit ternary radical rewriting. No complete-manuscript claim is made."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "phase": 38,
+  "status": "reviewed",
+  "verified_build_report_sha256": "01bb3b2d1025947496098972034a753e2461982672e6f7f89f64168027659cb9",
+  "checks": [
+    {
+      "subject": "Mixed-arity CSP",
+      "finding": "All arities, including zero, share one actual assignment. Actual injective maximum-arity padding preserves local satisfiability. A realized variable tuple has one realized forbidden label tuple; exact restriction marginals and a proved birthday bound control the padding loss. Empty and small hosts are handled directly."
+    },
+    {
+      "subject": "Real weighted testing and removal",
+      "finding": "Actual uniform clone fibers approximate every real probability vector, including zero atoms. The mean over actual independent representatives pulls assignments back without loss. The finite closed union of actual repair/assignment choices gives real weights. Threshold pullback from genuine unweighted partite graph removal gives real weighted edge-part deletion; no removal or testing oracle is assumed."
+    },
+    {
+      "subject": "General minimum codegrees",
+      "finding": "A single full-block test counts every prefix and bounds the actual low-degree fraction. Conditional Hoeffding for arbitrary injective lists of positions, a proved collision bound and an explicit union budget give actual injective induced samples. Minimum codegrees imply the reverse testing inequality. The finite extremal densities converge by this unconditional sampling theorem."
+    },
+    {
+      "subject": "Original-host vertex-pair density",
+      "finding": "An actual host test on the union of all low-degree labels bounds the fraction of bad labels without an alphabet factor. Common finite-family color deletion preserves all conditional degrees. Scheduled source mass cleaning, reduced embedding and actual contraction close both sides of the deficient-coordinate-capacity identity."
+    },
+    {
+      "subject": "Product analysis",
+      "finding": "Actual finite injection channels, exact anchored disintegration and tensor estimates yield genuine anchored cross edges and product independent-set bounds. The actual recursively defined derivative has energy bounded by variance and a dimension-free higher-part bound. The later heavy-section/root selection and single-output compiler are not claimed complete."
+    },
+    {
+      "subject": "Completion boundary",
+      "finding": "The ordinary and full uniform branches, direct three-uniform singleton codegree result, actual hypergraph/family removal, polynomial arithmetic, finite CSP testability, effective linear witnesses, simultaneous computable rational finite-family transformation and reduced coordinate contraction remain complete. Newly complete are arbitrary-real-weight partite removal, weighted mixed-arity testability, the general full-block/minimum-codegree identity and actual finite extremal limit, and the original-host vertex-pair deficient-coordinate-capacity characterization. Still open: the general rational single-output selector/compiler; vertex-pair pinning, stability, exact root-label extension and complete transfer; cherry representation, directed singleton construction and transfer; remaining test-system reductions and zero-density conclusions; and the explicit ternary radical rewriting. This is not a complete-manuscript claim."
+    }
+  ]
+}

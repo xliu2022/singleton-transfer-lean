@@ -1,0 +1,8 @@
+[
+  "Phase24BalancedHierarchyChecks.lean",
+  "Phase24ColourApproximationChecks.lean",
+  "Phase24PackingChecks.lean",
+  "Phase24PrescribedSplitChecks.lean",
+  "Phase24RankApproximationChecks.lean",
+  "Phase24VertexRefinementChecks.lean"
+]

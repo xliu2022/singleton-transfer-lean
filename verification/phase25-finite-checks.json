@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "warnings": 0,
+  "executable_checks": 0,
+  "kernel_checked_examples": 1,
+  "sources": [
+    {
+      "status": "passed",
+      "returncode": 0,
+      "source": "verification/Phase25DecodingChecks.lean",
+      "source_sha256": "f9a42a00015f310188a5febd499b4fa3889098b4b2a9c26257dbf4342cac324b",
+      "verified_build_report_sha256": "0fb709ce1891cf4bbb57bb1ea92817eacf2163a6039ebe822d5ad19f226d312b",
+      "source_freshness_checked": true,
+      "warnings": 0,
+      "seconds": 1.886,
+      "environment": "Pinned Lean with hash-verified project artifacts in .lake/verification",
+      "kernel_checked_examples": 1
+    }
+  ],
+  "verified_build_report_sha256": "0fb709ce1891cf4bbb57bb1ea92817eacf2163a6039ebe822d5ad19f226d312b",
+  "source_freshness_checked": true
+}

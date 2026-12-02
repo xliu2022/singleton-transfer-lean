@@ -1,0 +1,23 @@
+{
+  "statement_audit": {
+    "status": "passed",
+    "returncode": 0,
+    "source": "verification/Statements.lean",
+    "source_sha256": "03b4b81a74e4d7ba781a8de5a179ff5f59c045119057a154ad9d007663f6de55",
+    "verified_build_report_sha256": "8679f02aa342ac15f460c1a922734d73b3f3acb3032cea4abdf547c4ac34c361",
+    "source_freshness_checked": true,
+    "warnings": 0,
+    "seconds": 6.857,
+    "environment": "Pinned Lean with hash-verified project artifacts in .lake/verification",
+    "statement_queries": 2134
+  },
+  "source_scan": {
+    "sorry": 0,
+    "admit": 0,
+    "sorryAx": 0,
+    "axiom": 0,
+    "native_decide": 0,
+    "unsafe": 0
+  },
+  "axiom_targets": 2126
+}

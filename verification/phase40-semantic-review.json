@@ -1,0 +1,35 @@
+{
+  "phase": 40,
+  "status": "reviewed",
+  "verified_build_report_sha256": "283fa51158f873ef87a3cb80a4fc1fc243cba033c3d9c4824ffd9742978c7fbf",
+  "checks": [
+    {
+      "subject": "Directed recursive construction",
+      "finding": "The finite relation contains two root copies and a private child for every ordered root pair. Original all-position minimum completion degrees force actual injective trees above the rational value. Actual rounded joins prove the converse. The fully finite recursion has exact iterated rational density and lies outside the literal original join class."
+    },
+    {
+      "subject": "Unequal orders and isolates",
+      "finding": "The finite numerical normalization is executable and retains every original vertex. It adds only labelled isolates. Actual forward embeddings and backward homomorphisms prove density preservation. Arbitrary finite typed input families are transported at the boundary; their original incidence order is preserved."
+    },
+    {
+      "subject": "Directed product analysis",
+      "finding": "Both row and column degree of the actual directed anchored link are inherited from original completion minima. Proved nonnegative nonsymmetric stationary kernels yield actual cross-mass bounds and conditional spectral energy. Actual injection anchors and first-level energy yield a heavy coordinate section. The two-large-section estimate is proved by actual channel lower tails. Final product selection is not asserted here."
+    },
+    {
+      "subject": "Root labelling and bounded obstruction",
+      "finding": "Common anchors and bounded finite witnesses produce an actual global valid labelling on every original color. Repair and pinning tolerances are selected before the density parameter and host type. The resulting finite induced obstruction has no homomorphism into any literal root-class member. Compactness establishes the cutoff existence; executable numerical cutoff extraction is still open."
+    },
+    {
+      "subject": "Prescribed products and compiler",
+      "finding": "Actual fixed/free conditional laws, retained channels and dimension-independent joint estimates produce genuine selected anchors with two large conditional sections. The finite typed catalogue compiler is complete. Geometric links and the final selector/compilation composition remain open."
+    },
+    {
+      "subject": "Cherry observations",
+      "finding": "Retained profile palettes satisfy actual all-input completion minima. Ordered reservoir shapes and reference block laws cover every external target position. Actual joint-law replacement bounds and triangle incidence independence are proved. Complete host extraction, observation/counting and representation remain to be closed."
+    },
+    {
+      "subject": "Completion boundary",
+      "finding": "Still open: the general rational geometric pin completion, final selector and compiler integration; the vertex-pair dense-shadow weighted product selector, finite degree-preserving guards, full transfer and executable cutoff; the complete cherry observation/counting and representation, actual-host to reduced completion-degree extraction, directed product singleton selection and cherry transfer; remaining test-system reductions and zero-density conclusions; explicit ternary radical rewriting. The directed recursive rational family transformation and join capacity, exact root-label extension and bounded vertex-pair obstruction are complete. This is not a complete-manuscript claim."
+    }
+  ]
+}

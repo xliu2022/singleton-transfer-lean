@@ -1,0 +1,10 @@
+[
+  "Phase22CollisionChecks.lean",
+  "Phase22DoubledChecks.lean",
+  "Phase22LowerCountingChecks.lean",
+  "Phase22ShadowCountingChecks.lean",
+  "Phase22TopCountingChecks.lean",
+  "Phase22TypeMapChecks.lean",
+  "Phase22TypedCountChecks.lean",
+  "Phase22TypedEmbeddingChecks.lean"
+]

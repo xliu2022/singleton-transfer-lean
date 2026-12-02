@@ -1,0 +1,537 @@
+{
+  "phase": 34,
+  "modules": [
+    "SingletonTransfer/Regularity/GeometricRepairSchedule.lean",
+    "SingletonTransfer/Regularity/HostRankThreeRegularApproximation.lean",
+    "SingletonTransfer/Regularity/HostRankThreeSourceStabilization.lean",
+    "SingletonTransfer/Regularity/HostRankThreeSourceSuccess.lean",
+    "SingletonTransfer/Regularity/PairHostCrossingCoverage.lean",
+    "SingletonTransfer/Regularity/PairHostGeometry.lean",
+    "SingletonTransfer/Regularity/PairHostGeometryConfiguration.lean",
+    "SingletonTransfer/Regularity/PairHostGeometryRepair.lean",
+    "SingletonTransfer/Regularity/PairHostGeometryRepairBound.lean",
+    "SingletonTransfer/Regularity/PairHostInitialGeometry.lean",
+    "SingletonTransfer/Regularity/PairHostSourceProgress.lean",
+    "SingletonTransfer/Regularity/PairHostSourceStabilization.lean",
+    "SingletonTransfer/Regularity/PairHostSourceStep.lean",
+    "SingletonTransfer/Regularity/RankThreeIterationBudget.lean",
+    "SingletonTransfer/Regularity/RankThreeSourceSuccess.lean"
+  ],
+  "public_declarations": [
+    {
+      "name": "SingletonTransfer.Regularity.GeometricRepairSchedule.complexityBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/GeometricRepairSchedule.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.GeometricRepairSchedule.complexityBound_zero",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/GeometricRepairSchedule.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Regularity.GeometricRepairSchedule.complexityBound_succ",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/GeometricRepairSchedule.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.Regularity.GeometricRepairSchedule.complexityBound_le_succ",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/GeometricRepairSchedule.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.Regularity.GeometricRepairSchedule.complexityBound_monotone",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/GeometricRepairSchedule.lean",
+      "line": 44
+    },
+    {
+      "name": "SingletonTransfer.Regularity.GeometricRepairSchedule.step_le_complexityBound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/GeometricRepairSchedule.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.Regularity.GeometricRepairSchedule.requiredOrder",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/GeometricRepairSchedule.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.Regularity.GeometricRepairSchedule.requiredOrder_zero",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/GeometricRepairSchedule.lean",
+      "line": 62
+    },
+    {
+      "name": "SingletonTransfer.Regularity.GeometricRepairSchedule.requiredOrder_succ",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/GeometricRepairSchedule.lean",
+      "line": 67
+    },
+    {
+      "name": "SingletonTransfer.Regularity.GeometricRepairSchedule.requiredOrder_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/GeometricRepairSchedule.lean",
+      "line": 73
+    },
+    {
+      "name": "SingletonTransfer.Regularity.GeometricRepairSchedule.cutoff_le_requiredOrder",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/GeometricRepairSchedule.lean",
+      "line": 80
+    },
+    {
+      "name": "SingletonTransfer.Regularity.GeometricRepairSchedule.terminal_le_requiredOrder",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/GeometricRepairSchedule.lean",
+      "line": 89
+    },
+    {
+      "name": "SingletonTransfer.Regularity.GeometricRepairSchedule.next_order_le_of_dvd",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/GeometricRepairSchedule.lean",
+      "line": 98
+    },
+    {
+      "name": "SingletonTransfer.Regularity.GeometricRepairSchedule.IndexedStep",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/GeometricRepairSchedule.lean",
+      "line": 112
+    },
+    {
+      "name": "SingletonTransfer.Regularity.GeometricRepairSchedule.exists_stop_or_energy",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/GeometricRepairSchedule.lean",
+      "line": 119
+    },
+    {
+      "name": "SingletonTransfer.Regularity.GeometricRepairSchedule.exists_stopping",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/GeometricRepairSchedule.lean",
+      "line": 201
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.approximationError",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HostRankThreeRegularApproximation.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.mass_approximationError_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostRankThreeRegularApproximation.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.exists_host_rankThree_regular_approximation",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostRankThreeRegularApproximation.lean",
+      "line": 57
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.exists_host_rankThree_source_stabilization",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostRankThreeSourceStabilization.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.exists_host_rankThree_source_approximation",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostRankThreeSourceStabilization.lean",
+      "line": 98
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.sum_hostEdgeWeight_liftFaceSource_le_of_total_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostRankThreeSourceSuccess.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.RankThreeSourceSuccess.exists_host_source",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostRankThreeSourceSuccess.lean",
+      "line": 82
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.crossingImage",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PairHostCrossingCoverage.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.omittedCrossing",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PairHostCrossingCoverage.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.card_crossingImage",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostCrossingCoverage.lean",
+      "line": 41
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.mass_crossingImage",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostCrossingCoverage.lean",
+      "line": 55
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.mass_omittedCrossing_add_crossingImage",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostCrossingCoverage.lean",
+      "line": 71
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.mass_omittedCrossing_three_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostCrossingCoverage.lean",
+      "line": 149
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry",
+      "kind": "structure",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.complexity",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 59
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.index_card_le_complexity",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 63
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.alphabet_le_complexity",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 67
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.outside_card_le_complexity",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 72
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.total_card",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 78
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.host_card_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 85
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.partition",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 93
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.toState",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 97
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.toState_source",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 102
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.energy_toState",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 106
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.energy_mem_Icc",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 113
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.Good",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 120
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.CapturesRoot",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 130
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.DiscardBudget",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 135
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.DiscardBudget.mono",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 140
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.retained_card_ge",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 146
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.rawPartition",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 156
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.repair",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 172
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.capturesRoot_repair",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 188
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.index_card_le_repair",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 195
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.discard_repair",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 201
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.disjoint_discard_repair",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 212
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.local_discard_card_of_volume",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 221
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.discardBudget_repair",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 228
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.retained_card_repair_ge",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometry.lean",
+      "line": 240
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.configuration",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PairHostGeometryConfiguration.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.configuration_zero",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometryConfiguration.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.configuration_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometryConfiguration.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.configuration_two",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometryConfiguration.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.configuration_le_complexity",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometryConfiguration.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.configuration_le_of_complexity_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometryConfiguration.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.complexity_le_of_configuration_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometryConfiguration.lean",
+      "line": 44
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.max_one_configuration_zero",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometryConfiguration.lean",
+      "line": 48
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.max_one_configuration_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometryConfiguration.lean",
+      "line": 51
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.outside_card_repair_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometryRepair.lean",
+      "line": 37
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.complexity_repair_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometryRepair.lean",
+      "line": 58
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.fixedHostState_step_repair",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometryRepair.lean",
+      "line": 68
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.strict_gain_repair",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometryRepair.lean",
+      "line": 89
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.exists_raw_repair_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostGeometryRepairBound.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.exists_initial_geometry_before_divisibility",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostInitialGeometry.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.tripleSource",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PairHostSourceProgress.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.SourceSuccess",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PairHostSourceProgress.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.SourceProgress",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PairHostSourceProgress.lean",
+      "line": 37
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.SourceProgress.energy_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostSourceProgress.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.SourceProgress.nested",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostSourceProgress.lean",
+      "line": 61
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.SourceIterationInv",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PairHostSourceProgress.lean",
+      "line": 71
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.SourceIterationInv.discard_half",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostSourceProgress.lean",
+      "line": 80
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.SourceIterationInv.discard_total",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostSourceProgress.lean",
+      "line": 93
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.exists_source_stabilization_from_geometry",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostSourceStabilization.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PairHostGeometry.exists_source_step_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PairHostSourceStep.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_rankThree_iteration_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankThreeIterationBudget.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_rankThree_iteration_budget_for_discard",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankThreeIterationBudget.lean",
+      "line": 69
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rankThree_repaired_gain_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankThreeIterationBudget.lean",
+      "line": 98
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.RankThreeSourceSuccess",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RankThreeSourceSuccess.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_rankThree_source_alternative_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankThreeSourceSuccess.lean",
+      "line": 45
+    }
+  ],
+  "counts": {
+    "def": 20,
+    "theorem": 64,
+    "structure": 1
+  }
+}

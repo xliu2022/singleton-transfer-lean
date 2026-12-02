@@ -1,0 +1,160 @@
+{
+  "phase": 26,
+  "modules": [
+    "SingletonTransfer/Regularity/DecodedBoundaryEdits.lean",
+    "SingletonTransfer/Regularity/DecodedBoundaryRegularity.lean",
+    "SingletonTransfer/Regularity/HierarchyBalanceIteration.lean",
+    "SingletonTransfer/Regularity/DecodedRankExtension.lean",
+    "SingletonTransfer/Regularity/RepairedRankExtension.lean"
+  ],
+  "public_declarations": [
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.relation_decode_symmDiff_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedBoundaryEdits.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.lowerDomain_decode_symmDiff_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedBoundaryEdits.lean",
+      "line": 44
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.relation_decode_leakage_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedBoundaryEdits.lean",
+      "line": 59
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.lowerDomain_decode_leakage_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedBoundaryEdits.lean",
+      "line": 83
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.lowerDomain_decode_volume_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedBoundaryEdits.lean",
+      "line": 108
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RegularOn.edit_ambient_at_density_of_count_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedBoundaryRegularity.lean",
+      "line": 37
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RegularOn.edit_ambient_at_density_of_global_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedBoundaryRegularity.lean",
+      "line": 71
+    },
+    {
+      "name": "SingletonTransfer.Regularity.regularOn_filter_colour_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedBoundaryRegularity.lean",
+      "line": 94
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.regularOn_decoded_fine_boundary_at_density",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedBoundaryRegularity.lean",
+      "line": 124
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.regularOn_colour_on_decoded_relation",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedBoundaryRegularity.lean",
+      "line": 161
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.regularOn_repaired_colour_on_decoded_relation",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedBoundaryRegularity.lean",
+      "line": 215
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.truncateProfile_surjective",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyBalanceIteration.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.BalancedProfiles.mono_error",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyBalanceIteration.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.RegularCells.truncate_of_positive_alphabets",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyBalanceIteration.lean",
+      "line": 60
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.balancedProfiles_truncations_of_regularCells",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyBalanceIteration.lean",
+      "line": 69
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.balancedProfiles_of_regularCells_from_prefix",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyBalanceIteration.lean",
+      "line": 108
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.hierarchy_balance_error_sum_mono",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyBalanceIteration.lean",
+      "line": 124
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.balancedProfiles_truncations_of_final_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyBalanceIteration.lean",
+      "line": 140
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.profile_volumes_truncations_of_final_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyBalanceIteration.lean",
+      "line": 158
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_hierarchy_balance_errors",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyBalanceIteration.lean",
+      "line": 181
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.BalancedProfiles.relation_volume",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedRankExtension.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_decoded_balanced_rank_extension_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedRankExtension.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_uniform_decoded_rank_extension_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/DecodedRankExtension.lean",
+      "line": 112
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_repaired_balanced_rank_extension_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RepairedRankExtension.lean",
+      "line": 34
+    }
+  ],
+  "counts": {
+    "theorem": 24,
+    "definition": 0
+  }
+}

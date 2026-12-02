@@ -1,0 +1,62 @@
+{
+  "phase": 31,
+  "status": "passed",
+  "review_type": "mathematical scope and same-object/quantifier review",
+  "verified_build_report_sha256": "a91d43b3e51fb16f32b026c6c9e47f61c52741c774245a7a8a8247dda2251133",
+  "final_new_source_sha256": {
+    "SingletonTransfer/Regularity/CardinalUniformColourApproximation.lean": "98b5bdab11c05865412aaaa91a7f6a57ef01fe7026850de7ad8f48fb8651b706",
+    "SingletonTransfer/Regularity/CardinalUniformFaceSplit.lean": "058a724c80a95ba6266fe9a8233ec536d2b076ec0bb2bad35d7e26b5a0fca82e",
+    "SingletonTransfer/Regularity/CardinalUniformFiberSplit.lean": "503ad9c2f8e6e348397b7ebedba663829db0cf2456266a63bc3bf8011f065692",
+    "SingletonTransfer/Regularity/CardinalUniformParentCompletion.lean": "143fcbc8404c295e4a532334ee958b34799aaf2b9e0668384abfe45f6426b388",
+    "SingletonTransfer/Regularity/CardinalUniformSelectedHierarchyCompletion.lean": "6eb192270dd3463748fbc268d3038a8818f50715210207b9975ddcd8115ea9ec",
+    "SingletonTransfer/Regularity/CardinalUniformSelectedRankCompletion.lean": "ba50729cbca3b687d8b5a648d305bcb02ad952d19871ccad591648a3ebecc03f",
+    "SingletonTransfer/Regularity/DiscardedVertexMass.lean": "b349f118b4cb730dd259d9381e3e3f8d26550b9bd4f64a9766051f10e5ba665a",
+    "SingletonTransfer/Regularity/HostRankTwoApproximation.lean": "79278e9d072ad329a2e7ff73fde93374a5c63d8eb549a33ea71392ebabcc99a3",
+    "SingletonTransfer/Regularity/HostRankTwoDecodedApproximation.lean": "df8cfc8d6379921c2834284935c40a390f7d273a0e8c0abc59e72f31c0278b37",
+    "SingletonTransfer/Regularity/MonochromaticUnaryCapture.lean": "491924e5c005b676f6c49bc69eb4461fc39978acd6b9edc6c1f30814f0118cac",
+    "SingletonTransfer/Regularity/PairParentBlockSource.lean": "acb355f2229dbeb71b6f880be6bb10269753d5ec601a9823d6dbc2197592d7c9",
+    "SingletonTransfer/Regularity/PairParentSourceRegularity.lean": "3bed172e1ecc27d314513439324775ab8f17f772c29915fe248e7c8b27edde81",
+    "SingletonTransfer/Regularity/ParentAssignmentCounts.lean": "0dce50e7436c012958c202b809dca3099f1da6d5c7c4351a64bd368d84117443",
+    "SingletonTransfer/Regularity/ParentColourSource.lean": "1a6078c87da694442b50350b1319f613532fa9b1b1ae50cf3dcf80b3c0501d90",
+    "SingletonTransfer/Regularity/ParentDecodedSourceEdits.lean": "90ae20733aa103f02f8256b2410f72175cd034527bcc0a48f3068a3c2afe6a1d",
+    "SingletonTransfer/Regularity/ParentHostSourceEdits.lean": "fe6b947b8f47578a87ebc4bd3025b4fa3ca8b5bda07ac0f0b8898db5075b6570",
+    "SingletonTransfer/Regularity/ParentSourceEditCounts.lean": "8e75a471fbc6d016a2a94839cbdedd4e4ccdcbb41f8fc6c7591ccc769a9a783d",
+    "SingletonTransfer/Regularity/RankTwoColourApproximation.lean": "f1da1fb341e579a3a9bbd4538bd9956b501c47b8fae2bbf80e6e7a5cd67e3f3a",
+    "SingletonTransfer/Regularity/RankTwoHostSourceConstruction.lean": "6ef2bcbffddfc9fe94a6c920d02b296f41c98ac459d7220ec8c49c58bf0784da",
+    "SingletonTransfer/Regularity/RetainedPairEditBudget.lean": "6ba28ded8e45f31aa72ab9704c98193aded4de950b69cdcb67534d66bf63881d",
+    "SingletonTransfer/Regularity/ScheduledRankTwoApproximation.lean": "be50024224b448321a1b0897489c4a26454af3b2bbbefab725ca2b215853600c",
+    "SingletonTransfer/Regularity/TotalColourApproximation.lean": "185b91029adf638441c08e282fcd5d2637af43e64744c0cdcd44143b2850787d",
+    "SingletonTransfer/Regularity/UnaryBoundaryRelations.lean": "3746df3f0dfe686a8bf20f3abcfb82b9162a7afc62886867f1ef3644e322c49f",
+    "SingletonTransfer/Regularity/UnaryParentSourceRegularity.lean": "7730d870303727f1e1058624f55e9548b2e8875bf4391e5668f1ef3e224d0bb3"
+  },
+  "independent_reviews": [
+    {
+      "reviewer": "final_vector_schedule",
+      "scope": "cardinality-uniform cutoffs, actual host source construction, rank-two assembly, parameter order",
+      "finding": "Source schedules depend on actual coarse vector s before host T. Thresholds precede actual child index types. The same constructed Q has regularity/equitability/balance and exact unary capture; no supplied regular source or balanced prefix remains in the host rank-two endpoint."
+    },
+    {
+      "reviewer": "joint_rank_extension",
+      "scope": "actual monochromatic containment, source slicing, same-Q assembly, full profiles and manuscript boundary",
+      "finding": "Actual block volume gives alpha=(2K)^-2. Slicing/recentering is paid by min(alpha,epsilon*alpha/2). Sigma<1 and h>0 justify all full profiles nonempty. General higher-rank host source and top irregular mass remain unproved."
+    },
+    {
+      "reviewer": "changed_source_energy",
+      "scope": "joint assignment injection, true host reading, decoder counts, discarded/retained normalization and final M-before-errors theorem",
+      "finding": "Inherited edits are charged only once. The actual H is read also on parent collisions. Choosing M with 2c/M<=nu/2 and old nu0=nu*(1-rho)^2/2 gives 2E/R^2<=nu+n/R. R>0 is proved from actual count identities. The error domain excludes same-child pairs; discarded-edge loss uses the original host denominator."
+    }
+  ],
+  "root_review": {
+    "scope": "all new public interfaces, source instance normalization, full selected induction, final output object identity and scope",
+    "finding": "Final source changes after independent review only normalized definitional/typeclass instances and clarified the child-crossing domain. No mathematical hypotheses or conclusions were weakened to pass compilation."
+  },
+  "boundaries": {
+    "general_multirank_host_constructor_complete": false,
+    "fixed_vertex_domain_lossy_step_instantiated": false,
+    "cross_vertex_domain_energy_monotonicity_claimed": false,
+    "original_top_host_irregular_mass_conclusion_complete": false,
+    "same_child_pairs_in_final_edit_domain": false,
+    "discarded_edge_loss_included_in_retained_edit_bound": false,
+    "complete_uniform_density_identity": false
+  }
+}

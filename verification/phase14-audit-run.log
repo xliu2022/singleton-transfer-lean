@@ -1,0 +1,25 @@
+{
+  "verified_modules": 225,
+  "new_modules": [
+    "SingletonTransfer.Hypergraph.CliqueTests",
+    "SingletonTransfer.Density.Clique",
+    "SingletonTransfer.Regularity.Relative",
+    "SingletonTransfer.Regularity.CliqueRegular",
+    "SingletonTransfer.Regularity.FiniteEnergy",
+    "SingletonTransfer.Regularity.RefinementEnergy",
+    "SingletonTransfer.Regularity.EnergyPartition",
+    "SingletonTransfer.Regularity.FacePartition",
+    "SingletonTransfer.Regularity.PolyadDensity",
+    "SingletonTransfer.Regularity.PolyadRegularity",
+    "SingletonTransfer.Regularity.Extraction"
+  ],
+  "unchanged_baseline_math_modules": 213,
+  "source_lines": 30344,
+  "principal_exports": 723,
+  "statement_queries": 731,
+  "compiled_this_run": 12,
+  "reused_verified_modules": 213,
+  "executable_checks": 3,
+  "kernel_examples": 30,
+  "verified_build_report_sha256": "0793acd099b67789ca6a7557f9cd02fcb56a5ec17ee3f2ace5e4fe5eca6a89b0"
+}

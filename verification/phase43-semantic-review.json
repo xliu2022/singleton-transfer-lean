@@ -1,0 +1,31 @@
+{
+  "phase": 43,
+  "status": "reviewed",
+  "verified_build_report_sha256": "0b9ecc5fcd7fa607eb9f01d2f8c58b2d94a307194fb59b891e22790e59bb95ab",
+  "checks": [
+    {
+      "subject": "Executable directed singleton",
+      "finding": "Explicit rational fixed-core sampling bounds precede the host. A genuinely finite decision procedure checks the literal root/data JoinPartition. Nat.find searches actual catalogue products above the sampling bound; the proved eventual obstruction establishes termination. The computed output retains all colors, has exact Psi density, and is outside the original BaseJoin."
+    },
+    {
+      "subject": "Executable cherry transfer",
+      "finding": "Canonical encodings preserve every source ordering, every source face and isolated vertices. The computed directed singleton feeds the executable Ramsey pair-face compiler. The complete output algorithm returns an actual finite hypergraph with exact Psi cherry density and both physical pair-root dichotomies."
+    },
+    {
+      "subject": "Original weak physical lower lemma",
+      "finding": "An all-star copy uses only supported source faces; an injective map on those faces extends over all non-edge faces when the data alphabet is large enough. The actual rounded join avoids the entire ordered host-face family, giving the lower bound for every weak physical obstruction, not only the stronger compiler output."
+    },
+    {
+      "subject": "Exact finite algorithms",
+      "finding": "Fourier-Motzkin elimination decides rational systems, equivalently real feasibility, and a terminating search returns an actual rational solution. Exact clique-marginal tests and the bounded higher-face palette catalogue use this solver. Scalar stability uses a finite rational-grid predicate with proved Lipschitz soundness and termination."
+    },
+    {
+      "subject": "General rank and effective regularity components",
+      "finding": "Actual pinned universal product compilation, bounded palette relabeling, exact marginal catalogue decisions, weighted prefix sampling and rational iteration/counting components are proved. These are components; final general-rank extraction/assembly and the executable global removal-dependent source complexity are not yet completed in this snapshot."
+    },
+    {
+      "subject": "Scope",
+      "finding": "Still open: general-rank original-host extraction and final catalogue/selector/compiler assembly; the executable vertex-pair obstruction cutoff, including the displayed computable host-hierarchy/source-stabilization complexity needed for removal; the K5^3 numerical seed and explicit cherry sequence/palette corollary. Exact rational LP, finite marginal decisions, directed singleton and cherry transfer output algorithms, the weak physical root-class lower bound and elementary test-system reductions are now proved. This snapshot is not a complete-manuscript claim."
+    }
+  ]
+}

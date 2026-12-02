@@ -1,0 +1,30 @@
+{
+  "verified_modules": 383,
+  "new_modules": [
+    "SingletonTransfer.Regularity.ApproxEquitableCells",
+    "SingletonTransfer.Regularity.BalancedProfileEdits",
+    "SingletonTransfer.Regularity.BalancedHierarchyEdits",
+    "SingletonTransfer.Regularity.VertexRefinementClasses",
+    "SingletonTransfer.Regularity.ParentCrossingFaces",
+    "SingletonTransfer.Regularity.ParentCollisionMass",
+    "SingletonTransfer.Regularity.WeightedCellSplit",
+    "SingletonTransfer.Regularity.PrescribedCellSplit",
+    "SingletonTransfer.Regularity.PrescribedSplitRegularity",
+    "SingletonTransfer.Regularity.PrescribedFaceSplit",
+    "SingletonTransfer.Regularity.ColourPacking",
+    "SingletonTransfer.Regularity.PackedCellSplit",
+    "SingletonTransfer.Regularity.ColourApproximationRegularity",
+    "SingletonTransfer.Regularity.ColourPackingBounds",
+    "SingletonTransfer.Regularity.UniformColourApproximation",
+    "SingletonTransfer.Regularity.RankColourApproximation"
+  ],
+  "unchanged_baseline_math_modules": 366,
+  "source_lines": 52299,
+  "principal_exports": 2001,
+  "statement_queries": 2009,
+  "compiled_this_run": 17,
+  "reused_verified_modules": 366,
+  "executable_checks": 0,
+  "kernel_examples": 17,
+  "verified_build_report_sha256": "0e958dfdf15fc59e5435b9e09cad05edecd9b99607cb506b8c5bfa05451945e5"
+}

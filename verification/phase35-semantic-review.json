@@ -1,0 +1,40 @@
+{
+  "phase": 35,
+  "status": "reviewed",
+  "review_type": "Targeted source-level mathematical interface review, in addition to independent empty-kernel replay",
+  "checks": [
+    {
+      "subject": "Actual all-rank induction",
+      "finding": "The rank-two base and actual successor proof establish HostHierarchyConstruction for every r>=1. No regular partition or repair oracle is required by the final theorem."
+    },
+    {
+      "subject": "Parameter order",
+      "finding": "Top embedding error is chosen before the lower alphabet. Arbitrary test/error/balance schedules see the actual final alphabet and class count. Complexity precedes final order/divisibility requests, and the original host test error is fixed after the finite complexity bound."
+    },
+    {
+      "subject": "Original source identity",
+      "finding": "The source stabilization reads the same supplied original host function throughout. A repaired source is used to bound bad cells; the extracted reduced edges and lifted embeddings are actual original graph edges."
+    },
+    {
+      "subject": "Global consistency",
+      "finding": "A single lower profile and a real ordered index restriction are selected by exact profile averaging. Full local profiles are used by the raw-face decoder, rather than only top labels."
+    },
+    {
+      "subject": "Actual geometry and retention",
+      "finding": "All classes have positive equal order and actual injective embeddings into the original host. Rank induction preserves unary root capture, divisibility and true discarded-vertex budgets. Terminal rehosting uses an equivalence and changes no retained data."
+    },
+    {
+      "subject": "Embedding and isolated vertices",
+      "finding": "Strong typed embedding supplies actual hypergraph embeddings from reduced embeddings, retaining every target vertex, including isolated vertices."
+    },
+    {
+      "subject": "Final transfer scope",
+      "finding": "The computed finite graph satisfies exact full uniform density equality for k>=3, a nonempty finite family whose members have an edge, and q at least the computed paper threshold. The statement has no reduced-approximation hypothesis."
+    },
+    {
+      "subject": "Completion boundary",
+      "finding": "The ordinary and full uniform branches of Theorem 1.1, and the direct three-uniform single-forbidden codegree theorem, are complete. Remaining: vertex-pair density transfer; simultaneous finite-family rational transfer in general uniformity and minimum codegree; cherry-density transfer and sequence; remaining test-system reductions/zero-density cases; polynomial inverse, algebraicity, degree bounds and rational thresholds. Genuine hypergraph removal and related local repair are being developed next. This checkpoint does not claim complete formalization of the manuscript."
+    }
+  ],
+  "verified_build_report_sha256": "605139243e3d49f833b4cfb2f544963c1485dd25d2b7b9dbbd045144a39721ba"
+}

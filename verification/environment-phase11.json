@@ -1,0 +1,30 @@
+{
+  "phase": 11,
+  "recorded_utc": "2026-11-28T10:04:12.725098+00:00",
+  "continued_existing_workspace": true,
+  "baseline": "verification/baseline-phase10.json",
+  "baseline_project_modules_checked_before_continuing": 151,
+  "baseline_source_and_artifact_hashes_match": true,
+  "toolchain_declaration": "leanprover/lean4:v4.35.0-rc2",
+  "dependency_manifest_sha256": "4d681960d8ec718a7dc70b5e8e4bb1b0ff6b9f37b6f3c65875026788a6795819",
+  "mathlib_revision": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "mathlib_tracked_sources_clean": true,
+  "dependency_modules_compiled_from_exact_pinned_sources": [
+    {
+      "module": "Mathlib.Data.Fintype.Shrink",
+      "source_sha256": "b3f28002c943643c83377660dfe926e6d914e725fbf6cdf0af7f4812ee050731",
+      "olean_sha256": "1724c1259b664ce7e42c51d82a151ae8cdf79813b9d3ae2669557dac92fd0e0a"
+    },
+    {
+      "module": "Mathlib.Combinatorics.HalesJewett",
+      "source_sha256": "4cc0296edfcff87cda8daf3fdf8e9650b0ca7cab4f9207b8deef360f749a6f67",
+      "olean_sha256": "a5931c4e9d9bd0a169d9573415795925c36047d2d6429aa22d004c9d3c70141f"
+    },
+    {
+      "module": "Mathlib.Data.Sigma.Order",
+      "source_sha256": "86df0c98b7b5b8279b741c213fdb89a33e4d67f929775230ee19df05c3acc2b1",
+      "olean_sha256": "79228758b760e04ab09d9d1cb03816f7ed95adba3f64e69b51b0793f63aee9df"
+    }
+  ],
+  "project_and_dependency_versions_unchanged": true
+}

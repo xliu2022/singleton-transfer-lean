@@ -1,0 +1,3321 @@
+{
+  "phase": 40,
+  "modules": [
+    "SingletonTransfer/Cherry/EvaluationModel.lean",
+    "SingletonTransfer/Cherry/IncidenceCoordinates.lean",
+    "SingletonTransfer/Cherry/ObservationCounts.lean",
+    "SingletonTransfer/Cherry/ObservationLaws.lean",
+    "SingletonTransfer/Cherry/ObservationRamsey.lean",
+    "SingletonTransfer/Cherry/OrderedReservoir.lean",
+    "SingletonTransfer/Cherry/ReservoirGaps.lean",
+    "SingletonTransfer/Cherry/ReservoirLawBounds.lean",
+    "SingletonTransfer/Cherry/ReservoirReplacement.lean",
+    "SingletonTransfer/Constructions/DirectedJoin.lean",
+    "SingletonTransfer/Constructions/DirectedJoinDegree.lean",
+    "SingletonTransfer/Constructions/DirectedJoinPartition.lean",
+    "SingletonTransfer/Constructions/DirectedNormalization.lean",
+    "SingletonTransfer/Constructions/DirectedTree.lean",
+    "SingletonTransfer/Constructions/DirectedTreeEmbedding.lean",
+    "SingletonTransfer/Constructions/DirectedTreeObstruction.lean",
+    "SingletonTransfer/Constructions/EffectiveDirectedTree.lean",
+    "SingletonTransfer/Density/DirectedFamilyTransport.lean",
+    "SingletonTransfer/Density/DirectedJoinCapacity.lean",
+    "SingletonTransfer/Density/DirectedJoinLower.lean",
+    "SingletonTransfer/Density/DirectedLargeSubsets.lean",
+    "SingletonTransfer/Density/DirectedNormalization.lean",
+    "SingletonTransfer/Density/DirectedRationalFamily.lean",
+    "SingletonTransfer/Density/DirectedTreeDensity.lean",
+    "SingletonTransfer/Density/DirectedTreeUpper.lean",
+    "SingletonTransfer/Density/IteratedDirectedTree.lean",
+    "SingletonTransfer/Hypergraph/FacePaletteCounts.lean",
+    "SingletonTransfer/Hypergraph/OrderedConfigurations.lean",
+    "SingletonTransfer/Hypergraph/OrderedGapConfigurations.lean",
+    "SingletonTransfer/Hypergraph/OrderedPair.lean",
+    "SingletonTransfer/Hypergraph/OrderedPairNaturality.lean",
+    "SingletonTransfer/Hypergraph/PuncturedLinks.lean",
+    "SingletonTransfer/Palette/AnchoredRootLabelling.lean",
+    "SingletonTransfer/Palette/AverageCoordinateDegree.lean",
+    "SingletonTransfer/Palette/CompletionInduced.lean",
+    "SingletonTransfer/Palette/DirectedAnchoredLinks.lean",
+    "SingletonTransfer/Palette/DirectedPairs.lean",
+    "SingletonTransfer/Palette/DirectedProductCrossThree.lean",
+    "SingletonTransfer/Palette/DirectedProductHeavySection.lean",
+    "SingletonTransfer/Palette/DirectedProductLinks.lean",
+    "SingletonTransfer/Palette/FixedLinkTemplate.lean",
+    "SingletonTransfer/Palette/GreedyFamily.lean",
+    "SingletonTransfer/Palette/ProfileCompletion.lean",
+    "SingletonTransfer/Palette/ProfileMarginals.lean",
+    "SingletonTransfer/Palette/RootAnchorSystems.lean",
+    "SingletonTransfer/Palette/RootBlockWitnesses.lean",
+    "SingletonTransfer/Palette/RootCollisionMass.lean",
+    "SingletonTransfer/Palette/RootLocalToGlobal.lean",
+    "SingletonTransfer/Palette/RootRepairBlockLabels.lean",
+    "SingletonTransfer/Palette/RootRepairBlocks.lean",
+    "SingletonTransfer/Palette/RootRepairCore.lean",
+    "SingletonTransfer/Palette/RootRepairExtension.lean",
+    "SingletonTransfer/Palette/RootRepairOutsideTests.lean",
+    "SingletonTransfer/Palette/RootWitnesses.lean",
+    "SingletonTransfer/Palette/ShadowAvoidanceDegree.lean",
+    "SingletonTransfer/Palette/ShadowSelection.lean",
+    "SingletonTransfer/Palette/TypedPatternCatalogue.lean",
+    "SingletonTransfer/Palette/UniformRootRepairCore.lean",
+    "SingletonTransfer/Palette/VertexPairBoundedObstruction.lean",
+    "SingletonTransfer/Weighted/BlockMixtures.lean",
+    "SingletonTransfer/Weighted/ChannelCrossMass.lean",
+    "SingletonTransfer/Weighted/ChannelLowerThreshold.lean",
+    "SingletonTransfer/Weighted/ChannelSourceEmbedding.lean",
+    "SingletonTransfer/Weighted/ChannelTargetEmbedding.lean",
+    "SingletonTransfer/Weighted/FixedProductWeight.lean",
+    "SingletonTransfer/Weighted/JointChannelDisintegration.lean",
+    "SingletonTransfer/Weighted/JointChannelTensor.lean",
+    "SingletonTransfer/Weighted/NestedLaws.lean",
+    "SingletonTransfer/Weighted/NormalizedImageMass.lean",
+    "SingletonTransfer/Weighted/PinnedAnchorEvents.lean",
+    "SingletonTransfer/Weighted/PinnedAnchorSelection.lean",
+    "SingletonTransfer/Weighted/PinnedConditionalProduct.lean",
+    "SingletonTransfer/Weighted/PinnedJointMoments.lean",
+    "SingletonTransfer/Weighted/PinnedProductChannel.lean",
+    "SingletonTransfer/Weighted/PinnedProductMarginals.lean",
+    "SingletonTransfer/Weighted/PinnedProductSampling.lean",
+    "SingletonTransfer/Weighted/PinnedProductTail.lean",
+    "SingletonTransfer/Weighted/PrescribedConditionalLaw.lean",
+    "SingletonTransfer/Weighted/PrescribedHeadTail.lean",
+    "SingletonTransfer/Weighted/PrescribedMarginalDistance.lean",
+    "SingletonTransfer/Weighted/PrescribedRetainedAssembly.lean",
+    "SingletonTransfer/Weighted/PrescribedRetainedChannel.lean",
+    "SingletonTransfer/Weighted/PrescribedRetainedImages.lean",
+    "SingletonTransfer/Weighted/PrescribedRetainedPositions.lean",
+    "SingletonTransfer/Weighted/ProductMeanLoss.lean",
+    "SingletonTransfer/Weighted/PuncturedNeighborhood.lean",
+    "SingletonTransfer/Weighted/ReusedLawReplacement.lean",
+    "SingletonTransfer/Weighted/SingleAnchorEvent.lean",
+    "SingletonTransfer/Weighted/TwoLargeSections.lean",
+    "SingletonTransfer/Weighted/TwoPositionRemainder.lean",
+    "SingletonTransfer/Weighted/UniformDirectedKernel.lean",
+    "SingletonTransfer/Weighted/VariationDistance.lean"
+  ],
+  "public_declarations": [
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel",
+      "kind": "structure",
+      "source": "SingletonTransfer/Cherry/EvaluationModel.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.reindex",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/EvaluationModel.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.constituent",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/EvaluationModel.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.CompletionDense",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/EvaluationModel.lean",
+      "line": 43
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.observationLaw",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/EvaluationModel.lean",
+      "line": 47
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.isProbabilityWeight_observationLaw",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/EvaluationModel.lean",
+      "line": 53
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.observationLaw_reindex",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/EvaluationModel.lean",
+      "line": 57
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.shapeLaw",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/EvaluationModel.lean",
+      "line": 65
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.shapeLaw_reindex",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/EvaluationModel.lean",
+      "line": 69
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.shapeLaw_ofOrderEmbedding",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/EvaluationModel.lean",
+      "line": 75
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.Homogeneous",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/EvaluationModel.lean",
+      "line": 80
+    },
+    {
+      "name": "SingletonTransfer.Cherry.externalIndex",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/IncidenceCoordinates.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.Cherry.external_externalIndex",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/IncidenceCoordinates.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.Cherry.externalIndex_external",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/IncidenceCoordinates.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Cherry.deleted_not_mem_face",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/IncidenceCoordinates.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.Cherry.edgeIncidence",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/IncidenceCoordinates.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.Cherry.edgeIncidence_fst",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/IncidenceCoordinates.lean",
+      "line": 43
+    },
+    {
+      "name": "SingletonTransfer.Cherry.external_edgeIncidence",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/IncidenceCoordinates.lean",
+      "line": 46
+    },
+    {
+      "name": "SingletonTransfer.Cherry.insert_deleted_face",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/IncidenceCoordinates.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.Cherry.edgeIncidence_injective",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/IncidenceCoordinates.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.Cherry.edgeIncidenceEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/IncidenceCoordinates.lean",
+      "line": 78
+    },
+    {
+      "name": "SingletonTransfer.Cherry.edgeIncidence_sourceGap",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/IncidenceCoordinates.lean",
+      "line": 81
+    },
+    {
+      "name": "SingletonTransfer.Cherry.edgeFace",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ObservationCounts.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.Cherry.edgeCoordinates",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ObservationCounts.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Cherry.edgeProduct",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ObservationCounts.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.Cherry.edgeProduct_mem_Icc",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationCounts.lean",
+      "line": 46
+    },
+    {
+      "name": "SingletonTransfer.Cherry.lawCount",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ObservationCounts.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.Cherry.abs_lawCount_sub_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationCounts.lean",
+      "line": 61
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.count",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ObservationCounts.lean",
+      "line": 75
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.count_eq_lawCount",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationCounts.lean",
+      "line": 83
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.singleLaw",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ObservationLaws.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.diagonalMoment",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ObservationLaws.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.diagonalMoment_nonneg",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationLaws.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.diagonalMoment_comm",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationLaws.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.threeGapLaw",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ObservationLaws.lean",
+      "line": 43
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.probability_threeGapLaw",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationLaws.lean",
+      "line": 46
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.observationLaw_singleConfiguration",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationLaws.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.singleLaw_eq_observation_marginal",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationLaws.lean",
+      "line": 58
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.Homogeneous.singleLaw_distance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationLaws.lean",
+      "line": 65
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.observationLaw_doubleConfiguration",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationLaws.lean",
+      "line": 74
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.diagonalMoment_eq_observation_atom",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationLaws.lean",
+      "line": 83
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.Homogeneous.diagonalMoment_distance_ordered",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationLaws.lean",
+      "line": 100
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.Homogeneous.diagonalMoment_distance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationLaws.lean",
+      "line": 111
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.observationLaw_threeGapConfiguration",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationLaws.lean",
+      "line": 126
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.Homogeneous.threeGapLaw_distance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationLaws.lean",
+      "line": 133
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.profileMarginal_threeGapLaw",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationLaws.lean",
+      "line": 142
+    },
+    {
+      "name": "SingletonTransfer.Cherry.ObservationIndex",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ObservationRamsey.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.Cherry.observationArity",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ObservationRamsey.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.Cherry.observationCode",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ObservationRamsey.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Cherry.observationOutcome",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ObservationRamsey.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.ramseyCode",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ObservationRamsey.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.ramseyLaw",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ObservationRamsey.lean",
+      "line": 55
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.probability_ramseyLaw",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationRamsey.lean",
+      "line": 60
+    },
+    {
+      "name": "SingletonTransfer.Cherry.exists_homogeneous_evaluation_model",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ObservationRamsey.lean",
+      "line": 74
+    },
+    {
+      "name": "SingletonTransfer.Cherry.OrderedReservoir.order",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/OrderedReservoir.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.Cherry.OrderedReservoir.target",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/OrderedReservoir.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.Cherry.OrderedReservoir.block",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/OrderedReservoir.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Cherry.OrderedReservoir.block_lt_target",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/OrderedReservoir.lean",
+      "line": 45
+    },
+    {
+      "name": "SingletonTransfer.Cherry.OrderedReservoir.target_lt_block",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/OrderedReservoir.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.Cherry.OrderedReservoir.block_lt_block",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/OrderedReservoir.lean",
+      "line": 58
+    },
+    {
+      "name": "SingletonTransfer.Cherry.OrderedReservoir.replacement",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/OrderedReservoir.lean",
+      "line": 65
+    },
+    {
+      "name": "SingletonTransfer.Cherry.OrderedReservoir.replacement_of_mem",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/OrderedReservoir.lean",
+      "line": 77
+    },
+    {
+      "name": "SingletonTransfer.Cherry.OrderedReservoir.replacement_of_not_mem",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/OrderedReservoir.lean",
+      "line": 82
+    },
+    {
+      "name": "SingletonTransfer.Cherry.OrderedReservoir.pair_replacement",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/OrderedReservoir.lean",
+      "line": 87
+    },
+    {
+      "name": "SingletonTransfer.Cherry.OrderedReservoir.replacement_external",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/OrderedReservoir.lean",
+      "line": 98
+    },
+    {
+      "name": "SingletonTransfer.Cherry.OrderedReservoir.sourceGap",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ReservoirGaps.lean",
+      "line": 12
+    },
+    {
+      "name": "SingletonTransfer.Cherry.OrderedReservoir.sourceGap_eq_of_inGap",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ReservoirGaps.lean",
+      "line": 15
+    },
+    {
+      "name": "SingletonTransfer.Cherry.OrderedReservoir.inGap_sourceGap",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ReservoirGaps.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Cherry.OrderedReservoir.referenceGap",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ReservoirGaps.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.Cherry.OrderedReservoir.block_in_sourceGap",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ReservoirGaps.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.Cherry.OrderedReservoir.reference_block_inGap",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ReservoirGaps.lean",
+      "line": 58
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.targetPair",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ReservoirLawBounds.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.incidenceBlock",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ReservoirLawBounds.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.referenceBlock",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ReservoirLawBounds.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.referenceProfileLaw",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ReservoirLawBounds.lean",
+      "line": 37
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.probability_referenceProfileLaw",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ReservoirLawBounds.lean",
+      "line": 41
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.Homogeneous.referenceProfileLaw_distance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ReservoirLawBounds.lean",
+      "line": 46
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.observationLaw_replacement",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ReservoirLawBounds.lean",
+      "line": 58
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.Homogeneous.incidenceBlockJointLaw_distance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ReservoirLawBounds.lean",
+      "line": 67
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.Homogeneous.block_law_distance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ReservoirLawBounds.lean",
+      "line": 99
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.Homogeneous.incidence_reference_block_distance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ReservoirReplacement.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.freshPairLaw",
+      "kind": "def",
+      "source": "SingletonTransfer/Cherry/ReservoirReplacement.lean",
+      "line": 46
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.probability_freshPairLaw",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ReservoirReplacement.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.Cherry.EvaluationModel.Homogeneous.freshPairLaw_distance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Cherry/ReservoirReplacement.lean",
+      "line": 58
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.Vertex",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Constructions/DirectedJoin.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.color",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedJoin.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.relation",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedJoin.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.mem_of_mixed",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedJoin.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.mem_data",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedJoin.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.rainbow",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedJoin.lean",
+      "line": 45
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.vertex_card",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedJoin.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.rootClass",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedJoin.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.mem_rootClass",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedJoin.lean",
+      "line": 60
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.card_rootClass",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedJoin.lean",
+      "line": 69
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.partition",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedJoin.lean",
+      "line": 76
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.data_completion_subset",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedJoinDegree.lean",
+      "line": 15
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.same_completion_subset",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedJoinDegree.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.mixed_completion_subset",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedJoinDegree.lean",
+      "line": 57
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.hasMinCodegree",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedJoinDegree.lean",
+      "line": 71
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.hasMinCodegree_rounded",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedJoinDegree.lean",
+      "line": 119
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.hasMinCodegree_floor",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedJoinDegree.lean",
+      "line": 134
+    },
+    {
+      "name": "SingletonTransfer.Palette.Independent",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedJoinPartition.lean",
+      "line": 10
+    },
+    {
+      "name": "SingletonTransfer.Palette.JoinPartition",
+      "kind": "structure",
+      "source": "SingletonTransfer/Constructions/DirectedJoinPartition.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.Palette.JoinPartition.comap",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedJoinPartition.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.Palette.JoinPartition.colorWithout",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedJoinPartition.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Palette.JoinPartition.colorWithout_map",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedJoinPartition.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Palette.JoinPartition.eraseColor",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedJoinPartition.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.Palette.JoinPartition.relabelColors",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedJoinPartition.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.Palette.JoinPartition.impossible_with_empty_colors",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedJoinPartition.lean",
+      "line": 70
+    },
+    {
+      "name": "SingletonTransfer.Palette.JoinPartition.free_of_outside",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedJoinPartition.lean",
+      "line": 77
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily",
+      "kind": "structure",
+      "source": "SingletonTransfer/Constructions/DirectedNormalization.lean",
+      "line": 8
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.totalOrder",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedNormalization.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.order_le_totalOrder",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedNormalization.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.totalOrder_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedNormalization.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.inclusion",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedNormalization.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.retraction",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedNormalization.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.retraction_inclusion",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedNormalization.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.normalize",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedNormalization.lean",
+      "line": 43
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.normalizeEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedNormalization.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.normalizeHomBack",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedNormalization.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.Component",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.Vertex",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.rootMap",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.childMap",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.rootMap_injective",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.childMap_injective",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.spoke",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.spoke_injective",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.rootTuples",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.childTuples",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.spokeTuples",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 44
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.relation",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 47
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.rootEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.childEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 59
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.spoke_mem",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 68
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.relation_rainbow",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 72
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.relation_has_tuple",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 86
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.card_vertex",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedTree.lean",
+      "line": 91
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.rootImage",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedTreeEmbedding.lean",
+      "line": 15
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.embeddingOfRootsAndChildren",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/DirectedTreeEmbedding.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.exists_embedding_of_roots",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedTreeEmbedding.lean",
+      "line": 53
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.no_joinPartition_of_previous",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedTreeObstruction.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.no_joinPartition_succ",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedTreeObstruction.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.no_joinPartition_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedTreeObstruction.lean",
+      "line": 47
+    },
+    {
+      "name": "SingletonTransfer.FiniteDirectedFamily",
+      "kind": "structure",
+      "source": "SingletonTransfer/Constructions/EffectiveDirectedTree.lean",
+      "line": 8
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.StepIndex",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Constructions/EffectiveDirectedTree.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.effectiveRelation",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/EffectiveDirectedTree.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.step",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/EffectiveDirectedTree.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.iterate",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/EffectiveDirectedTree.lean",
+      "line": 45
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.no_joinPartition_step",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/EffectiveDirectedTree.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.no_joinPartition_iterate",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/EffectiveDirectedTree.lean",
+      "line": 60
+    },
+    {
+      "name": "SingletonTransfer.DirectedDensity.density_reindex_surjective",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedFamilyTransport.lean",
+      "line": 12
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoinDensity.realizable",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/DirectedJoinCapacity.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoinDensity.admissible",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/DirectedJoinCapacity.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoinDensity.capacity",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/DirectedJoinCapacity.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoinDensity.admissible_zero",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedJoinCapacity.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoinDensity.admissible_bddAbove",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedJoinCapacity.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoinDensity.le_capacity",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedJoinCapacity.lean",
+      "line": 37
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoinDensity.capacity_nonneg",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedJoinCapacity.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoinDensity.capacity_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedJoinCapacity.lean",
+      "line": 44
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoinDensity.capacity_le_density_of_outside",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedJoinCapacity.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoinDensity.psi_admissible_le_capacity",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedJoinCapacity.lean",
+      "line": 62
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoinDensity.psi_le_capacity",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedJoinCapacity.lean",
+      "line": 73
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoinDensity.capacity_eq_psi",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedJoinCapacity.lean",
+      "line": 92
+    },
+    {
+      "name": "SingletonTransfer.DirectedDensity.exists_join_host_below_psi",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedJoinLower.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.DirectedDensity.realizable_below_psi_of_outside",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedJoinLower.lean",
+      "line": 51
+    },
+    {
+      "name": "SingletonTransfer.DirectedDensity.psi_admissible_le_density_of_outside",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedJoinLower.lean",
+      "line": 59
+    },
+    {
+      "name": "SingletonTransfer.DirectedDensity.psi_le_density_of_outside",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedJoinLower.lean",
+      "line": 71
+    },
+    {
+      "name": "SingletonTransfer.DirectedDensity.eventually_embeds",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedLargeSubsets.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.DirectedDensity.exists_large_subset_forcing",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedLargeSubsets.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.density_normalize",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedNormalization.lean",
+      "line": 12
+    },
+    {
+      "name": "SingletonTransfer.DirectedNormalization.variableFamily",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/DirectedNormalization.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.DirectedNormalization.density_variableFamily",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedNormalization.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.DirectedNormalization.normalize",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/DirectedNormalization.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.DirectedNormalization.density_normalize",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedNormalization.lean",
+      "line": 53
+    },
+    {
+      "name": "SingletonTransfer.DirectedNormalization.exists_original_embedding",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedNormalization.lean",
+      "line": 58
+    },
+    {
+      "name": "SingletonTransfer.DirectedNormalization.exists_original_hom_back",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedNormalization.lean",
+      "line": 66
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.no_joinPartition_iterate_of_embeddings",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedRationalFamily.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.DirectedNormalization.transformedFamily",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/DirectedRationalFamily.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.DirectedNormalization.transformedFamily_specification",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedRationalFamily.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.DirectedNormalization.directed_join_capacity_eq_psi",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedRationalFamily.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.density_relation_le_psi_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedTreeDensity.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.density_relation_eq_psi_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedTreeDensity.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.exists_forcing_above_psi_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedTreeUpper.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.density_step",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/IteratedDirectedTree.lean",
+      "line": 11
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.density_iterate",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/IteratedDirectedTree.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.DirectedTree.iterate_specification",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/IteratedDirectedTree.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.KGraph.edgeFacePositions",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/FacePaletteCounts.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.KGraph.indicator_facePaletteHom_eq_product",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/FacePaletteCounts.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.KGraph.homDensity_facePalette_eq_reusedObservationCount",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/FacePaletteCounts.lean",
+      "line": 43
+    },
+    {
+      "name": "SingletonTransfer.Face.ofOrderEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/OrderedConfigurations.lean",
+      "line": 15
+    },
+    {
+      "name": "SingletonTransfer.Face.orderEmbOfFin_ofOrderEmbedding",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedConfigurations.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.Face.map_ofOrderEmbedding",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedConfigurations.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.ObservationShape.externalSet",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/OrderedConfigurations.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.ObservationShape.card_externalSet",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedConfigurations.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.ObservationShape.external",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/OrderedConfigurations.lean",
+      "line": 43
+    },
+    {
+      "name": "SingletonTransfer.ObservationShape.external_not_mem",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedConfigurations.lean",
+      "line": 46
+    },
+    {
+      "name": "SingletonTransfer.ObservationShape.external_surjective",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedConfigurations.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Face.doubleShape",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/OrderedGapConfigurations.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.Face.doubleExternal",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/OrderedGapConfigurations.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.Face.doubleConfigurationFunction",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/OrderedGapConfigurations.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.Face.doubleConfiguration_strictMono",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedGapConfigurations.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.Face.doubleConfiguration",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/OrderedGapConfigurations.lean",
+      "line": 48
+    },
+    {
+      "name": "SingletonTransfer.Face.doubleConfiguration_pair",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedGapConfigurations.lean",
+      "line": 53
+    },
+    {
+      "name": "SingletonTransfer.Face.external_doubleShape",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedGapConfigurations.lean",
+      "line": 65
+    },
+    {
+      "name": "SingletonTransfer.Face.doubleConfiguration_external",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedGapConfigurations.lean",
+      "line": 76
+    },
+    {
+      "name": "SingletonTransfer.Face.threeGapAnchors",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/OrderedGapConfigurations.lean",
+      "line": 83
+    },
+    {
+      "name": "SingletonTransfer.Face.threeGapShape",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/OrderedGapConfigurations.lean",
+      "line": 86
+    },
+    {
+      "name": "SingletonTransfer.Face.threeGapExternal",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/OrderedGapConfigurations.lean",
+      "line": 88
+    },
+    {
+      "name": "SingletonTransfer.Face.threeGapConfiguration",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/OrderedGapConfigurations.lean",
+      "line": 91
+    },
+    {
+      "name": "SingletonTransfer.Face.threeGapConfiguration_pair",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedGapConfigurations.lean",
+      "line": 102
+    },
+    {
+      "name": "SingletonTransfer.Face.external_threeGapShape",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedGapConfigurations.lean",
+      "line": 114
+    },
+    {
+      "name": "SingletonTransfer.Face.threeGapConfiguration_external",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedGapConfigurations.lean",
+      "line": 125
+    },
+    {
+      "name": "SingletonTransfer.Face.lower",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/OrderedPair.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.Face.upper",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/OrderedPair.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.Face.lower_lt_upper",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedPair.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.Face.pair_val",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedPair.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.Face.mem_pair_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedPair.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Face.InGap",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/OrderedPair.lean",
+      "line": 37
+    },
+    {
+      "name": "SingletonTransfer.Face.inGap_zero_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedPair.lean",
+      "line": 41
+    },
+    {
+      "name": "SingletonTransfer.Face.inGap_one_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedPair.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.Face.inGap_two_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedPair.lean",
+      "line": 68
+    },
+    {
+      "name": "SingletonTransfer.Face.singleConfiguration",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/OrderedPair.lean",
+      "line": 79
+    },
+    {
+      "name": "SingletonTransfer.Face.singleShape",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/OrderedPair.lean",
+      "line": 84
+    },
+    {
+      "name": "SingletonTransfer.Face.singleConfiguration_at_free",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedPair.lean",
+      "line": 87
+    },
+    {
+      "name": "SingletonTransfer.Face.singleConfiguration_pair",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedPair.lean",
+      "line": 92
+    },
+    {
+      "name": "SingletonTransfer.Face.external_singleShape",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedPair.lean",
+      "line": 106
+    },
+    {
+      "name": "SingletonTransfer.Face.pair_orderEmb_map",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedPairNaturality.lean",
+      "line": 12
+    },
+    {
+      "name": "SingletonTransfer.Face.lower_map",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedPairNaturality.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.Face.upper_map",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedPairNaturality.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.Face.InGap.map",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedPairNaturality.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Face.singleShape_val",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedPairNaturality.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.Face.faceTuple_eq_map_singleShape",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedPairNaturality.lean",
+      "line": 47
+    },
+    {
+      "name": "SingletonTransfer.Face.singleShape_inGap",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedPairNaturality.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.Face.faceTuple_inGap",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/OrderedPairNaturality.lean",
+      "line": 67
+    },
+    {
+      "name": "SingletonTransfer.KGraph.puncturedLink",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/PuncturedLinks.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.KGraph.puncturedLink_symmetric",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/PuncturedLinks.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.KGraph.freeVal_not_mem_used",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/PuncturedLinks.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.KGraph.puncturedLink_neighbor_image",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/PuncturedLinks.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.KGraph.puncturedLink_degree_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/PuncturedLinks.lean",
+      "line": 60
+    },
+    {
+      "name": "SingletonTransfer.KGraph.HasMinCodegree.exists_puncturedLink_kernel",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/PuncturedLinks.lean",
+      "line": 67
+    },
+    {
+      "name": "SingletonTransfer.KGraph.HasMinCodegree.punctured_neighbor_mean",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/PuncturedLinks.lean",
+      "line": 89
+    },
+    {
+      "name": "SingletonTransfer.Palette.validRootLabelling_of_root_map",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/AnchoredRootLabelling.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Palette.exists_validRootOn_of_local",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/AnchoredRootLabelling.lean",
+      "line": 46
+    },
+    {
+      "name": "SingletonTransfer.Palette.validRootLabelling_of_bounded_anchor_witnesses",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/AnchoredRootLabelling.lean",
+      "line": 60
+    },
+    {
+      "name": "SingletonTransfer.Palette.averageCoordinateDegree",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/AverageCoordinateDegree.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Palette.AverageCoordinateDegreeAbove",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/AverageCoordinateDegree.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Palette.CoordinateDegreeAtLeast.average_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/AverageCoordinateDegree.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Palette.mean_averageCoordinateDegree",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/AverageCoordinateDegree.lean",
+      "line": 43
+    },
+    {
+      "name": "SingletonTransfer.Palette.AverageCoordinateDegreeAbove.lt_weightedValue",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/AverageCoordinateDegree.lean",
+      "line": 61
+    },
+    {
+      "name": "SingletonTransfer.Palette.shadowNonneighbors",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/AverageCoordinateDegree.lean",
+      "line": 81
+    },
+    {
+      "name": "SingletonTransfer.Palette.mem_shadowNonneighbors",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/AverageCoordinateDegree.lean",
+      "line": 84
+    },
+    {
+      "name": "SingletonTransfer.Palette.averageCoordinateDegree_le_shadow_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/AverageCoordinateDegree.lean",
+      "line": 88
+    },
+    {
+      "name": "SingletonTransfer.Palette.shadowNonneighbors_mass_lt",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/AverageCoordinateDegree.lean",
+      "line": 101
+    },
+    {
+      "name": "SingletonTransfer.Palette.exists_compatibilityKernel_of_average",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/AverageCoordinateDegree.lean",
+      "line": 117
+    },
+    {
+      "name": "SingletonTransfer.Palette.card_completionSet_clone_equiv",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CompletionInduced.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.Palette.HasMinCodegree.cloneEquiv",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CompletionInduced.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Palette.card_completionSet_induce",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CompletionInduced.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Palette.HasMinCodegree.induce",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CompletionInduced.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Palette.completeTuple_pair_first",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedAnchoredLinks.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.Palette.completeTuple_pair_middle",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedAnchoredLinks.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.Palette.remaining_one_ne",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedAnchoredLinks.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Palette.mem_remaining_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedAnchoredLinks.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Palette.card_filter_remaining",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedAnchoredLinks.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.Palette.directedLink",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/DirectedAnchoredLinks.lean",
+      "line": 51
+    },
+    {
+      "name": "SingletonTransfer.Palette.directedLink_row_card",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedAnchoredLinks.lean",
+      "line": 54
+    },
+    {
+      "name": "SingletonTransfer.Palette.directedLink_column_card",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedAnchoredLinks.lean",
+      "line": 77
+    },
+    {
+      "name": "SingletonTransfer.Palette.HasMinCodegree.directedLink_degrees",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedAnchoredLinks.lean",
+      "line": 101
+    },
+    {
+      "name": "SingletonTransfer.Palette.HasMinCodegree.exists_directedLink_kernel",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedAnchoredLinks.lean",
+      "line": 115
+    },
+    {
+      "name": "SingletonTransfer.Palette.directedNeighbors",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/DirectedPairs.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.Palette.mem_directedNeighbors",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedPairs.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.Palette.completeTuple_pair_last",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedPairs.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.Palette.directedNeighbors_eq_completionPair",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedPairs.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Palette.HasMinCodegree.directedNeighbors",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedPairs.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Palette.directedProduct_cross_three",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedProductCrossThree.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.Palette.Independent.directed_product_firstEnergy_lower",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedProductHeavySection.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.Palette.Independent.exists_directed_product_heavy_section",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedProductHeavySection.lean",
+      "line": 68
+    },
+    {
+      "name": "SingletonTransfer.Palette.Independent.directed_punctured_link",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedProductLinks.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.Palette.directedProductLink_cross_mass_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedProductLinks.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.Palette.Independent.directed_punctured_firstEnergy_lower",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedProductLinks.lean",
+      "line": 69
+    },
+    {
+      "name": "SingletonTransfer.Palette.fixedLinkTemplate",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/FixedLinkTemplate.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.Palette.mem_fixedLinkTemplate",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/FixedLinkTemplate.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Palette.insertNth_mem_fixedLinkTemplate",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/FixedLinkTemplate.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Palette.subset_fixedLinkTemplate",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/FixedLinkTemplate.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.Palette.conditionalDegree_fixedLinkTemplate",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/FixedLinkTemplate.lean",
+      "line": 53
+    },
+    {
+      "name": "SingletonTransfer.Palette.rootAvailablePairs",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/FixedLinkTemplate.lean",
+      "line": 68
+    },
+    {
+      "name": "SingletonTransfer.Palette.mem_rootAvailablePairs",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/FixedLinkTemplate.lean",
+      "line": 73
+    },
+    {
+      "name": "SingletonTransfer.Palette.mass_rootAvailablePairs",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/FixedLinkTemplate.lean",
+      "line": 86
+    },
+    {
+      "name": "SingletonTransfer.Palette.link_subset_rootAvailablePairs",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/FixedLinkTemplate.lean",
+      "line": 107
+    },
+    {
+      "name": "SingletonTransfer.Palette.data_pair_mem_rootAvailablePairs",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/FixedLinkTemplate.lean",
+      "line": 127
+    },
+    {
+      "name": "SingletonTransfer.Palette.exists_disjoint_family_embeddings",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/GreedyFamily.lean",
+      "line": 11
+    },
+    {
+      "name": "SingletonTransfer.Palette.profilePalette",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/ProfileCompletion.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.Palette.mem_profilePalette",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/ProfileCompletion.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Palette.profilePalette_completion_indicator",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/ProfileCompletion.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Palette.retained_profilePalette_completion",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/ProfileCompletion.lean",
+      "line": 48
+    },
+    {
+      "name": "SingletonTransfer.Palette.pushWeight_pi_evaluation",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/ProfileMarginals.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.Palette.mean_profilePalette_indicator",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/ProfileMarginals.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootAnchorSystem",
+      "kind": "structure",
+      "source": "SingletonTransfer/Palette/RootAnchorSystems.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootAnchorSystem.Fixes",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/RootAnchorSystems.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootAnchorSystem.Fixes.mono",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootAnchorSystems.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.Palette.exists_root_anchor_system",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootAnchorSystems.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.Palette.label_eq_anchor_of_exclusions",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootAnchorSystems.lean",
+      "line": 81
+    },
+    {
+      "name": "SingletonTransfer.Palette.label_none_of_exclusions",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootAnchorSystems.lean",
+      "line": 97
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootAnchorSystem.exists_direct_witness",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootAnchorSystems.lean",
+      "line": 108
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootAnchorSystem.exists_witness_of_neighbors",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootAnchorSystems.lean",
+      "line": 144
+    },
+    {
+      "name": "SingletonTransfer.Palette.rootClassWitnessBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/RootBlockWitnesses.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootAnchorSystem.exists_block_witness",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootBlockWitnesses.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootAnchorSystem.not_cooccurs_of_same_witnesses",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootBlockWitnesses.lean",
+      "line": 68
+    },
+    {
+      "name": "SingletonTransfer.Palette.conditionalDegree_complete_three",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootCollisionMass.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.Palette.weightedValue_complete_rootExtension_three",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootCollisionMass.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Palette.NoRepeatedRootLabels.weightedValue_le_cubic",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootCollisionMass.lean",
+      "line": 54
+    },
+    {
+      "name": "SingletonTransfer.Palette.exists_root_local_to_global_degree_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootLocalToGlobal.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.labelsOn",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/RootRepairBlockLabels.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.labelsOn_eq_some_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlockLabels.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.labelsOn_data",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlockLabels.lean",
+      "line": 46
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.rootBlockColors_labelsOn",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlockLabels.lean",
+      "line": 51
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.rootBlockMass_labelsOn",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlockLabels.lean",
+      "line": 55
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.noRepeatedLabelsOn_of_independent",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlockLabels.lean",
+      "line": 59
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.sum_dataColors",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlockLabels.lean",
+      "line": 67
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.dataWeight_eq_original",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlockLabels.lean",
+      "line": 72
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.data_pair_mean_mul_mass_sq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlockLabels.lean",
+      "line": 83
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.rootColors",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.dataColors",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.dataPalette",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.dataWeight",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.dataInto",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.dataInto_apply",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 41
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.core_probability",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 43
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.core_data_mass_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 47
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.data_probability",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 53
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.retained_mass_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.rootColors_mass",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 61
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.dataColors_mass",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 66
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.rootColors_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 73
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.dataColors_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 77
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.rootColors_disjoint",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 81
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.rootColors_disjoint_data",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 91
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.data_degree",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 100
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.root_missing_data_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 105
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.cross_nonneighbor_mass_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairBlocks.lean",
+      "line": 116
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore",
+      "kind": "structure",
+      "source": "SingletonTransfer/Palette/RootRepairCore.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.into",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/RootRepairCore.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.into_apply",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairCore.lean",
+      "line": 44
+    },
+    {
+      "name": "SingletonTransfer.Palette.exists_root_repair_core_tolerance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairCore.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Palette.rootAnchorBaseBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/RootRepairExtension.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Palette.rootOutsideWitnessBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/RootRepairExtension.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Palette.rootExtensionLocalBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/RootRepairExtension.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.outsideLabels",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/RootRepairExtension.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.outsideLabels_eq_of_avoids",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairExtension.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.exists_avoids_of_outsideLabels_ne_none",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairExtension.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.valid_outsideLabels_of_bounded_pinning",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairExtension.lean",
+      "line": 59
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.AvoidsRoot",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/RootRepairOutsideTests.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.avoidsRoot_unique",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairOutsideTests.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootRepairCore.missing_data_le_of_avoidsRoot",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootRepairOutsideTests.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Palette.ValidRootOn",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/RootWitnesses.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.Palette.ValidRootOn.mono",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootWitnesses.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootForcedOn",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/RootWitnesses.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Palette.RootForcedOn.mono",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootWitnesses.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Palette.rootForcedOn_of_induced",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootWitnesses.lean",
+      "line": 37
+    },
+    {
+      "name": "SingletonTransfer.Palette.CooccursOn",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/RootWitnesses.lean",
+      "line": 44
+    },
+    {
+      "name": "SingletonTransfer.Palette.CooccursOn.mono",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootWitnesses.lean",
+      "line": 48
+    },
+    {
+      "name": "SingletonTransfer.Palette.CooccursOn.symm",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootWitnesses.lean",
+      "line": 53
+    },
+    {
+      "name": "SingletonTransfer.Palette.CooccursOn.cooccurs",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootWitnesses.lean",
+      "line": 58
+    },
+    {
+      "name": "SingletonTransfer.Palette.Cooccurs.exists_bounded_on",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootWitnesses.lean",
+      "line": 63
+    },
+    {
+      "name": "SingletonTransfer.Palette.CooccursOn.root_labels_ne",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootWitnesses.lean",
+      "line": 72
+    },
+    {
+      "name": "SingletonTransfer.Palette.root_anchor_labels_bijective",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootWitnesses.lean",
+      "line": 90
+    },
+    {
+      "name": "SingletonTransfer.Palette.label_eq_anchor_of_excluding_other_anchors",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootWitnesses.lean",
+      "line": 107
+    },
+    {
+      "name": "SingletonTransfer.Palette.label_none_of_all_anchor_neighbors",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/RootWitnesses.lean",
+      "line": 124
+    },
+    {
+      "name": "SingletonTransfer.Palette.cooccurs_insertNth_coordinate",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/ShadowAvoidanceDegree.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.Palette.conditionalDegree_le_square_compl_mass",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/ShadowAvoidanceDegree.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Palette.exists_common_shadow_neighbor",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/ShadowSelection.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.Palette.exists_pairwise_shadow_transversal",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/ShadowSelection.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.TypedFaceRule.Decoration",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Palette/TypedPatternCatalogue.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.TypedFaceRule.Accepted",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Palette/TypedPatternCatalogue.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.TypedFaceRule.singleEdge",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/TypedPatternCatalogue.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.TypedFaceRule.Catalogue",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Palette/TypedPatternCatalogue.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.TypedFaceRule.catalogueOrder",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/TypedPatternCatalogue.lean",
+      "line": 41
+    },
+    {
+      "name": "SingletonTransfer.TypedFaceRule.catalogueType",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/TypedPatternCatalogue.lean",
+      "line": 45
+    },
+    {
+      "name": "SingletonTransfer.TypedFaceRule.catalogueGraph",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/TypedPatternCatalogue.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.TypedFaceRule.catalogueLabels",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/TypedPatternCatalogue.lean",
+      "line": 55
+    },
+    {
+      "name": "SingletonTransfer.TypedFaceRule.catalogue_admits",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/TypedPatternCatalogue.lean",
+      "line": 61
+    },
+    {
+      "name": "SingletonTransfer.TypedFaceRule.TypeAdmissible",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/TypedPatternCatalogue.lean",
+      "line": 69
+    },
+    {
+      "name": "SingletonTransfer.TypedFaceRule.typeAdmissible_of_catalogue",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/TypedPatternCatalogue.lean",
+      "line": 77
+    },
+    {
+      "name": "SingletonTransfer.TypedFaceRule.catalogueOrder_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/TypedPatternCatalogue.lean",
+      "line": 103
+    },
+    {
+      "name": "SingletonTransfer.TypedFaceRule.exists_type_admissible_compiler",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/TypedPatternCatalogue.lean",
+      "line": 112
+    },
+    {
+      "name": "SingletonTransfer.Palette.exists_uniform_root_repair_core_tolerance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/UniformRootRepairCore.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.Palette.ValidRootLabelling.coordinateDegreeCapacity_le_phi",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/VertexPairBoundedObstruction.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Palette.exists_vertexPair_bounded_root_obstruction",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/VertexPairBoundedObstruction.lean",
+      "line": 44
+    },
+    {
+      "name": "SingletonTransfer.Palette.exists_vertexPair_bounded_rootClass_obstruction",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/VertexPairBoundedObstruction.lean",
+      "line": 96
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.pushWeight_apply_eq_mean",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/BlockMixtures.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.blockJointLaw",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/BlockMixtures.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.sampledObservationLaw",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/BlockMixtures.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.blockJointLaw_eq_mixture",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/BlockMixtures.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.isProbabilityWeight_blockJointLaw",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/BlockMixtures.lean",
+      "line": 75
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.lawDistance_blockJointLaw_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/BlockMixtures.lean",
+      "line": 81
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.MeanZeroBound.cross_mean_le_sq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/ChannelCrossMass.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.MeanZeroBound.lower_tail_gap_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/ChannelLowerThreshold.lean",
+      "line": 15
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.sourceEmbeddingKernel",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/ChannelSourceEmbedding.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.sourceEmbeddingKernel_apply",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/ChannelSourceEmbedding.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.sourceEmbeddingKernel_nonneg",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/ChannelSourceEmbedding.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.normSq_pushWeight",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/ChannelSourceEmbedding.lean",
+      "line": 45
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.apply_sourceEmbeddingKernel",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/ChannelSourceEmbedding.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.Stationary.sourceEmbedding",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/ChannelSourceEmbedding.lean",
+      "line": 60
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.MeanZeroBound.sourceEmbedding",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/ChannelSourceEmbedding.lean",
+      "line": 76
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.stationary_constant",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/ChannelSourceEmbedding.lean",
+      "line": 86
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.meanZeroBound_constant",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/ChannelSourceEmbedding.lean",
+      "line": 93
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.targetEmbeddingKernel",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/ChannelTargetEmbedding.lean",
+      "line": 15
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.targetEmbeddingKernel_apply",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/ChannelTargetEmbedding.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.targetEmbeddingKernel_nonneg",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/ChannelTargetEmbedding.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.Stationary.targetEmbedding",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/ChannelTargetEmbedding.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.MeanZeroBound.targetEmbedding",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/ChannelTargetEmbedding.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.pointWeight",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/FixedProductWeight.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.isProbabilityWeight_pointWeight",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/FixedProductWeight.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.mean_pointWeight",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/FixedProductWeight.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.fixedFactors",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/FixedProductWeight.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.fixedWeight_eq_piWeight",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/FixedProductWeight.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.mean_fixedFactors",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/FixedProductWeight.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.mean_head_tail_function_of_joint",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/JointChannelDisintegration.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.joint_pushWeight_of_bilinear",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/JointChannelTensor.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.piPairEquiv",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/JointChannelTensor.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.mean_product_head_tail_of_joint",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/JointChannelTensor.lean",
+      "line": 61
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.mean_nested_pi_laws",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/NestedLaws.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.mean_disjoint_blocks",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/NestedLaws.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.mass_image_normalizedRestriction",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/NormalizedImageMass.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.filter_image_subtype",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/NormalizedImageMass.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.mass_filter_image_normalizedRestriction",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/NormalizedImageMass.lean",
+      "line": 41
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.anchorEvent",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PinnedAnchorEvents.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.mem_anchorEvent",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedAnchorEvents.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.indicator_anchorEvent",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedAnchorEvents.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.mass_anchorEvent_eq_jointMean",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedAnchorEvents.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.anchorEvent_mass_lower",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedAnchorEvents.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.exists_anchor_with_large_sections",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedAnchorSelection.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.conditionalWeight",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PinnedConditionalProduct.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.conditionalWeight_probability",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedConditionalProduct.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.apply_anchorKernel_eq_conditionalMean",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedConditionalProduct.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.jointValue",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PinnedJointMoments.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.tailValue",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PinnedJointMoments.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.jointMean",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PinnedJointMoments.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.tailValue_sampledTail",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedJointMoments.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.tailValue_nonneg",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedJointMoments.lean",
+      "line": 37
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.tailValue_le_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedJointMoments.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.jointMean_product_abs_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedJointMoments.lean",
+      "line": 47
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.headWeight",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PinnedProductChannel.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.anchorKernel",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PinnedProductChannel.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.headWeight_probability",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductChannel.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.anchorKernel_stationary",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductChannel.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.anchorKernel_nonneg",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductChannel.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.anchorKernel_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductChannel.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.mean_head_tail",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductChannel.lean",
+      "line": 53
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.head_tail_correlation",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductChannel.lean",
+      "line": 67
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.coordinate_distance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductMarginals.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.point_law_distance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductMarginals.lean",
+      "line": 44
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.mean_point_sub_section_abs_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductMarginals.lean",
+      "line": 66
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.mean_point_ge_section_sub",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductMarginals.lean",
+      "line": 77
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.positions",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PinnedProductSampling.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.mem_positions",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductSampling.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.values",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PinnedProductSampling.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.card_positions_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductSampling.lean",
+      "line": 41
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.sum_card_positions",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductSampling.lean",
+      "line": 45
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.Sample",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Weighted/PinnedProductSampling.lean",
+      "line": 51
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.point",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PinnedProductSampling.lean",
+      "line": 53
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.weight",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PinnedProductSampling.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.weight_probability",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductSampling.lean",
+      "line": 59
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.point_pinned",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductSampling.lean",
+      "line": 66
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.mean_point",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductSampling.lean",
+      "line": 70
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.Tail",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Weighted/PinnedProductTail.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.sampledTail",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PinnedProductTail.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.tailWeight",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PinnedProductTail.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.readTailPoint",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PinnedProductTail.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.readTailPoint_sampledTail",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductTail.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.tailWeight_probability",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductTail.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.PinnedProduct.mean_sampledTail",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PinnedProductTail.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.mean_unusedRetained",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedConditionalLaw.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.conditionalLaw",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PrescribedConditionalLaw.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.apply_retainedKernel_eq_conditionalMean",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedConditionalLaw.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.retainedKernel_row",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedConditionalLaw.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.conditionalLaw_probability",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedConditionalLaw.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.mean_completion_conditional",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedConditionalLaw.lean",
+      "line": 76
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.consFreeEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PrescribedHeadTail.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.mean_free_times_retained_tail",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedHeadTail.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.mean_fixed_times_retained_tail",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedHeadTail.lean",
+      "line": 45
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.lawDistance_freeVal_uniform_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedMarginalDistance.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.marginal",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PrescribedMarginalDistance.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.marginal_probability",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedMarginalDistance.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.marginal_fixed",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedMarginalDistance.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.marginal_free",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedMarginalDistance.lean",
+      "line": 48
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.marginal_free_distance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedMarginalDistance.lean",
+      "line": 53
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.assembleRetained",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedAssembly.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.assembleRetained_fixed",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedAssembly.lean",
+      "line": 46
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.assembleRetained_free",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedAssembly.lean",
+      "line": 53
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.assembleRetained_range",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedAssembly.lean",
+      "line": 61
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.unusedRetainedEquiv",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedAssembly.lean",
+      "line": 81
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.remainingRetainedEquiv",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedAssembly.lean",
+      "line": 98
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.readRetained_eq_assembled",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedAssembly.lean",
+      "line": 104
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.freeValEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedChannel.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.retainedKernel",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedChannel.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.retained_probability",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedChannel.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.retainedKernel_joint",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedChannel.lean",
+      "line": 41
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.retainedKernel_stationary",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedChannel.lean",
+      "line": 68
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.retainedKernel_nonneg",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedChannel.lean",
+      "line": 81
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.retainedKernel_meanZeroBound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedChannel.lean",
+      "line": 91
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.mem_used_iff_range",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedImages.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.used_assembleRetained",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedImages.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.used_assembleRetained_of_subset",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedImages.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.used_assembleRetained_two_free",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedImages.lean",
+      "line": 51
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.used_assembleRetained_one_fixed",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedImages.lean",
+      "line": 60
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.RetainedPos",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedPositions.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.retainedCount",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedPositions.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.retainedEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedPositions.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.retained",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedPositions.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.readRetained",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedPositions.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.readRetained_retained",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedPositions.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.retainedEmbedding_ne",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedPositions.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.retainedCount_le_card",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedPositions.lean",
+      "line": 57
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.retained_room",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedPositions.lean",
+      "line": 60
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.retained_head_room",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedPositions.lean",
+      "line": 65
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.mean_retained",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PrescribedRetainedPositions.lean",
+      "line": 74
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.mean_pi_le_of_unit_tests",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/ProductMeanLoss.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.mean_freeVal_le_uniform_subset",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/PuncturedNeighborhood.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.abs_reusedObservationCount_sub_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/ReusedLawReplacement.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.InjectionChannel.anchorEvent_mass_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/SingleAnchorEvent.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.WeightedChannel.MeanZeroBound.two_large_sections",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/TwoLargeSections.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.twoRest",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/TwoPositionRemainder.lean",
+      "line": 15
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.mem_twoRest",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/TwoPositionRemainder.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.left_not_mem_twoRest",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/TwoPositionRemainder.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.right_not_mem_twoRest",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/TwoPositionRemainder.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.twoRest_union_pair",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/TwoPositionRemainder.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.card_twoRest_add_two",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/TwoPositionRemainder.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.union_twoRest_of_free",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/TwoPositionRemainder.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.union_twoRest_of_one_fixed",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/TwoPositionRemainder.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.readRetained_injective",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/TwoPositionRemainder.lean",
+      "line": 55
+    },
+    {
+      "name": "SingletonTransfer.PrescribedInjection.retainedValues",
+      "kind": "def",
+      "source": "SingletonTransfer/Weighted/TwoPositionRemainder.lean",
+      "line": 62
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.rowMass_allowed_eq_card",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/UniformDirectedKernel.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.columnMass_allowed_eq_card",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/UniformDirectedKernel.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.exists_uniform_directed_mixingKernel",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/UniformDirectedKernel.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.WeightedKernel.lawDistance_le_two_mul_of_unit_tests",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Weighted/VariationDistance.lean",
+      "line": 13
+    }
+  ],
+  "counts": {
+    "structure": 6,
+    "def": 153,
+    "theorem": 367,
+    "abbrev": 10
+  }
+}

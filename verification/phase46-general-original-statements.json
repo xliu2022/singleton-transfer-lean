@@ -1,0 +1,721 @@
+{
+  "schema_version": 1,
+  "phase": 46,
+  "owner": "general_transfer",
+  "created_utc": "2026-11-30T10:35:01.692370+00:00",
+  "scope": "Manuscript 4.1-4.20 and 6.12; literal 6.3 completion plus read-only 6.1/6.4/6.14 semantics audit",
+  "manuscript": {
+    "path": "../manuscript/forbidden_families.tex",
+    "sha256": "0e0c1c5adbb9f126451e52273f1c04539ae296c0dedd9851fefa3c3263d024a4"
+  },
+  "statements": [
+    {
+      "number": "4.1",
+      "manuscript_label": "fc-thm:main",
+      "status": "covered",
+      "parameter_scope": "Ordinary def returns an actual finite graph. Q=8T choose(T,k), T=2^20 h^2, h=max input orders. One output simultaneously serves every eligible S and actual minimum-codegree density; no extraction oracle.",
+      "alternative_proof": false,
+      "verification": "existing_artifacts_and_current_source_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.rationalSingletonAlgorithm",
+          "source": "SingletonTransfer/Theorems/GeneralEffectiveRationalSingleton.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.rationalSingletonAlgorithm_spec",
+          "source": "SingletonTransfer/Theorems/GeneralEffectiveRationalSingleton.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.manuscriptRationalSingletonBound",
+          "source": "SingletonTransfer/Theorems/GeneralRationalSingleton.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.2",
+      "manuscript_label": "fc-lem:foundations",
+      "status": "covered",
+      "parameter_scope": "Exact induced-subset parameters. Supersaturation now accepts every real d above the density, without the former d<=1 premise. Counts actual injective embeddings, including isolated input vertices.",
+      "alternative_proof": false,
+      "verification": "new_source_compile_and_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.KGraph.TestDense.induce_of_card_test_union",
+          "source": "SingletonTransfer/Density/OneFreeRestriction.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.TestDensity.exists_supersaturation_above_density",
+          "source": "SingletonTransfer/Density/ManuscriptSupersaturation.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.3",
+      "manuscript_label": "fc-lem:block-codegree",
+      "status": "covered",
+      "parameter_scope": "Full-block test density equals the limit of genuine finite minimum-codegree extremal densities.",
+      "alternative_proof": false,
+      "verification": "existing_artifacts_and_current_source_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.GeneralCodegreeDensity.density_eq_fullBlock",
+          "source": "SingletonTransfer/Density/FullBlockCodegreeIdentity.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.GeneralCodegreeDensity.tendsto_finiteDensity",
+          "source": "SingletonTransfer/Density/GeneralCodegreeSampling.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.4",
+      "manuscript_label": "fc-lem:general-co-complete-grid",
+      "status": "covered",
+      "parameter_scope": "Positive constants precede the relation and host. Produces globally injective grids and blowup copies, preserving isolated vertices.",
+      "alternative_proof": true,
+      "verification": "existing_artifacts_and_current_source_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.WeightedKernel.exists_dense_grid_count",
+          "source": "SingletonTransfer/Weighted/DenseGridCounts.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.KGraph.exists_blowup_copy_density",
+          "source": "SingletonTransfer/Theorems/BlowupSupersaturation.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.5",
+      "manuscript_label": "fc-thm:one-free-coordinate-join-capacity",
+      "status": "covered",
+      "parameter_scope": "Exact rational join-capacity transform, including q=0.",
+      "alternative_proof": false,
+      "verification": "existing_artifacts_and_current_source_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.JoinDensity.capacity_eq_psi",
+          "source": "SingletonTransfer/Density/JoinCapacityLower.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.JoinDensity.psi_le_density_of_outside",
+          "source": "SingletonTransfer/Density/JoinCapacityLower.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.6",
+      "manuscript_label": "fc-lem:higher-singleton-linear-box-hitter",
+      "status": "covered",
+      "parameter_scope": "Ordinary finite algorithm; order divisible by f; linearity and every side-size n/f box hit are proved.",
+      "alternative_proof": true,
+      "verification": "existing_artifacts_and_current_source_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.LinearBoxHitter.effectiveHitter",
+          "source": "SingletonTransfer/Constructions/EffectiveLinearHitter.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.LinearBoxHitter.effectiveHitter_spec",
+          "source": "SingletonTransfer/Constructions/EffectiveLinearHitter.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.LinearBoxHitter.dvd_hitterOrder",
+          "source": "SingletonTransfer/Constructions/LinearBoxHitter.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.7",
+      "manuscript_label": "fc-lem:higher-singleton-linear-constraint-counting",
+      "status": "covered",
+      "parameter_scope": "Actual finite constraints; exact p^e-e*zeta loss and choose(v,2)/N injectivity correction.",
+      "alternative_proof": false,
+      "verification": "existing_artifacts_and_current_source_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.FiniteConstraints.count_linear_constraints_lower",
+          "source": "SingletonTransfer/Constructions/LinearConstraints.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.FiniteConstraints.count_injective_linear_constraints_lower",
+          "source": "SingletonTransfer/Constructions/LinearConstraintInjectivity.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.8",
+      "manuscript_label": "fc-thm:higher-singleton-linear-tree-step",
+      "status": "covered",
+      "parameter_scope": "Actual mixed-tree construction with every root/child type, density identity and join obstruction. Generic finite-family packing permits the original max-order padding.",
+      "alternative_proof": false,
+      "verification": "existing_artifacts_and_current_source_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.MixedTree.step",
+          "source": "SingletonTransfer/Constructions/EffectiveMixedTree.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.MixedTree.density_graphFamily_eq_psi_one",
+          "source": "SingletonTransfer/Density/MixedTreeDensity.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.MixedTree.no_joinPartition_one",
+          "source": "SingletonTransfer/Constructions/MixedTreeObstruction.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.9",
+      "manuscript_label": "fc-cor:higher-singleton-linear-tree-iteration",
+      "status": "covered",
+      "parameter_scope": "One ordinary def constructs the entire iterated family before S. Includes q=0; arbitrary common padding supports max input order. The separate ordinal convenience wrapper uses a larger padding but is not the exactness endpoint.",
+      "alternative_proof": false,
+      "verification": "existing_artifacts_and_current_source_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.MixedTree.iterate",
+          "source": "SingletonTransfer/Constructions/EffectiveMixedTree.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.MixedTree.iterate_properties",
+          "source": "SingletonTransfer/Density/IteratedMixedTree.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.MixedTree.packed_iterate_properties",
+          "source": "SingletonTransfer/Density/RationalFamilyTransformation.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.10",
+      "manuscript_label": "fc-lem:k-complete-injection-channel",
+      "status": "covered",
+      "parameter_scope": "Exact sqrt(m/((n-1)(n-m))) centered norm, tensor bound, and (s-1)*epsilon joint moment. Handles m=0 and s=1 correctly.",
+      "alternative_proof": false,
+      "verification": "new_source_compile_and_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.InjectionChannel.exactError",
+          "source": "SingletonTransfer/Weighted/ExactInjectionChannel.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.InjectionChannel.normSq_outsideMean_eq",
+          "source": "SingletonTransfer/Weighted/ExactInjectionChannel.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.InjectionChannel.exact_meanZeroBound_pi",
+          "source": "SingletonTransfer/Weighted/ExactInjectionChannel.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.InjectionChannel.jointMean_common_order_abs_le",
+          "source": "SingletonTransfer/Weighted/ExactInjectionJointMoments.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.11",
+      "manuscript_label": "fc-lem:k-anchored-cross-edge",
+      "status": "covered",
+      "parameter_scope": "Original common-order epsilon, (m-1)*epsilon budget, 36r^2 cross threshold and 4epsilon^2/b+4epsilon^2/c tails; outputs an actual anchored edge.",
+      "alternative_proof": false,
+      "verification": "new_source_compile_and_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.KGraph.exists_anchored_cross_edge_manuscript",
+          "source": "SingletonTransfer/Hypergraph/ManuscriptProductSections.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.12",
+      "manuscript_label": "fc-lem:k-product-independent-mass",
+      "status": "covered",
+      "parameter_scope": "Exact r+sqrt(2)*epsilon*r^((1-m)/2) bound. The r+r^2/100 consequence uses explicit arithmetic tolerance e=min(1,r^(k-2)/(2(k-2)),r^(k+1)/20000), then M>2k/e and N=max(4k,M+1). This is an effective arithmetic bound; the public real-parameter cutoff API remains existential and is not a separately named ordinary executable def.",
+      "alternative_proof": false,
+      "verification": "new_source_compile_and_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.KGraph.Independent.product_mass_le_manuscript",
+          "source": "SingletonTransfer/Hypergraph/ManuscriptProductSections.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.KGraph.exists_product_independent_order",
+          "source": "SingletonTransfer/Hypergraph/ProductIndependentParameters.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.13",
+      "manuscript_label": "fc-lem:k-global-heavy-section",
+      "status": "covered",
+      "parameter_scope": "Original 1024, 128 and 1/64 constants; an actual coordinate section satisfies (1/64)(s/(3r))^(3/2).",
+      "alternative_proof": false,
+      "verification": "new_source_compile_and_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.KGraph.Independent.exists_product_heavy_section_manuscript",
+          "source": "SingletonTransfer/Hypergraph/ManuscriptProductSections.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.14",
+      "manuscript_label": "fc-lem:k-heavy-pins-one-coordinate",
+      "status": "covered",
+      "parameter_scope": "r0=min(1/12,tau/8), then common N before the number of factors. All k distinct heavy pins share one coordinate, and every other heavy pin has that same coordinate.",
+      "alternative_proof": false,
+      "verification": "new_source_compile_and_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.KGraph.heavyPinRadius",
+          "source": "SingletonTransfer/Hypergraph/ManuscriptHeavyPins.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.KGraph.exists_heavy_pin_concentration_order",
+          "source": "SingletonTransfer/Hypergraph/ManuscriptHeavyPins.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.15",
+      "manuscript_label": "fc-cor:k-root-closure-cylinder",
+      "status": "covered",
+      "parameter_scope": "tau=(1/128)(sigma/6)^(3/2) and radius fixed before r,xi; common N before arbitrary factor count. Actual k-1 distinct pins, neighborhood complement mass<=r, all outside sections<=xi. No new wrapper is needed.",
+      "alternative_proof": false,
+      "verification": "existing_artifacts_and_current_source_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.KGraph.productClosureThreshold",
+          "source": "SingletonTransfer/Hypergraph/ProductClosureParameters.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.KGraph.productClosureRadius",
+          "source": "SingletonTransfer/Hypergraph/ProductClosureParameters.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.KGraph.exists_product_closure_order",
+          "source": "SingletonTransfer/Hypergraph/ProductClosureParameters.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.16",
+      "manuscript_label": "fc-lem:root-concentration",
+      "status": "covered",
+      "parameter_scope": "Every n satisfying exactly the original twelve displayed/base inequalities; no additional cutoff. Lean m=k-3. Original r=2/(2q+1), xi=r^3, eta=(h-1)/T and bound 104eta+2r^2.",
+      "alternative_proof": false,
+      "verification": "new_source_compile_and_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.KGraph.ManuscriptRootOrderConditions",
+          "source": "SingletonTransfer/Hypergraph/ManuscriptRootOrderConditions.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.KGraph.manuscript_root_concentration_finite",
+          "source": "SingletonTransfer/Hypergraph/FiniteManuscriptRootConcentration.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.17",
+      "manuscript_label": "fc-lem:higher-face-palette-clique-marginals",
+      "status": "covered",
+      "parameter_scope": "Exact T*choose(T,k)*(r+choose(k-1,2)/n)<1 condition and uniform position marginals supported on actual palette cliques.",
+      "alternative_proof": false,
+      "verification": "existing_artifacts_and_current_source_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.FacePalette.uniformCliqueMarginals_of_averageCodegree",
+          "source": "SingletonTransfer/Palette/HigherFaceSampling.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.18",
+      "manuscript_label": "fc-lem:higher-face-palette-pruning",
+      "status": "covered",
+      "parameter_scope": "Actual nonempty subalphabets; exact max(1,choose(n-j,k-j)+choose(n-j,T-j)) bound; support and all admissible T-sets preserved; uniform clique law retained.",
+      "alternative_proof": false,
+      "verification": "existing_artifacts_and_current_source_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.FacePalette.bounded_alphabets",
+          "source": "SingletonTransfer/Palette/HigherFacePruning.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.FacePalette.UniformCliqueMarginals.pruned",
+          "source": "SingletonTransfer/Palette/HigherFaceCliqueMarginals.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.19",
+      "manuscript_label": "fc-lem:higher-linear-chromatic-witness",
+      "status": "covered",
+      "parameter_scope": "Ordinary finite algorithm for every s>=2,c>=1, including s=2 and c=1. Actual linear hypergraph with weak chromatic number greater than c.",
+      "alternative_proof": true,
+      "verification": "existing_artifacts_and_current_source_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.LinearChromatic.effectiveGraph",
+          "source": "SingletonTransfer/Constructions/LinearChromaticWitness.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.LinearChromatic.effectiveGraph_linear",
+          "source": "SingletonTransfer/Constructions/LinearChromaticWitness.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.LinearChromatic.effectiveGraph_monochromatic",
+          "source": "SingletonTransfer/Constructions/LinearChromaticWitness.lean"
+        }
+      ]
+    },
+    {
+      "number": "4.20",
+      "manuscript_label": "fc-prop:higher-face-palette-selector",
+      "status": "covered",
+      "parameter_scope": "Every n satisfying the manuscript finite list, exact zero/one-core type space and precise Q. Both medium and root-colour exclusions use sharp (m-1)*epsilon; no supplementary N. Existing full actual-face ColouredAdmissible implies the selector admissibility. Common-order type sets are normalized to one finite carrier.",
+      "alternative_proof": false,
+      "verification": "new_source_compile_and_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.SingleCoreAxis.Admissible.root_sections_forbid_tuple_exact",
+          "source": "SingletonTransfer/Theorems/FiniteSingleCoreAxisSelector.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.SingleCoreAxis.Admissible.exists_core_partition_of_regular_coordinate_exact",
+          "source": "SingletonTransfer/Theorems/FiniteSingleCoreAxisSelector.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.SingleCoreAxis.higher_face_product_selector_finite",
+          "source": "SingletonTransfer/Theorems/FiniteSingleCoreAxisSelector.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.SingleCoreAxis.admissible_of_coloured",
+          "source": "SingletonTransfer/Palette/SingleCoreAxisCompiler.lean"
+        }
+      ]
+    },
+    {
+      "number": "6.1",
+      "manuscript_label": "fh-prop:directed-representation",
+      "status": "covered",
+      "parameter_scope": "Read-only audit of root endpoints: exact actual-shadow incidence family in (ij,ik,jk) order, all input orders retained, correct two density comparison directions. Reverse vertex order supplies injective palette maps, not an assumed permutation invariance.",
+      "alternative_proof": false,
+      "verification": "existing_artifacts_and_current_source_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.CherryDensity.density_eq_directed_manuscript_incidence",
+          "source": "SingletonTransfer/Theorems/ManuscriptDirectedPhysicalCompiler.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.CherryDensity.density_le_of_manuscript_shadow_colouring",
+          "source": "SingletonTransfer/Theorems/ManuscriptDirectedPhysicalCompiler.lean"
+        }
+      ]
+    },
+    {
+      "number": "6.3",
+      "manuscript_label": "fh-lem:observation",
+      "status": "covered",
+      "parameter_scope": "Original shadow m, edge maximum E, and exact c=(((1-sigma/4)^m*s/2)^E)/2. For every Q there is n>=3, then for every N>=n and every model on Fin N, the literal all-input manuscript completion condition gives an increasing original target with literal manuscript count>=c. The same R_ijk, e^{ij}_k and pair laws appear in the hypothesis and direct count; only the internal proof model is reversed.",
+      "alternative_proof": false,
+      "verification": "new_source_compile_and_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.Cherry.EvaluationModel.reverseRelations",
+          "source": "SingletonTransfer/Cherry/ManuscriptEvaluationCoordinates.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.Cherry.EvaluationModel.manuscriptConstituent_triple",
+          "source": "SingletonTransfer/Cherry/ManuscriptEvaluationCoordinates.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.Cherry.EvaluationModel.manuscriptCompletionDense_iff_reverse",
+          "source": "SingletonTransfer/Cherry/ManuscriptEvaluationCoordinates.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.Cherry.EvaluationModel.countOn_reverseRelations",
+          "source": "SingletonTransfer/Cherry/ManuscriptEvaluationCoordinates.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.Cherry.exists_manuscript_evaluation_count_all_large_orders",
+          "source": "SingletonTransfer/Cherry/ManuscriptEvaluationObservation.lean"
+        }
+      ]
+    },
+    {
+      "number": "6.4",
+      "manuscript_label": "fh-lem:count-criterion",
+      "status": "covered",
+      "parameter_scope": "Read-only audit of root endpoint: seeds on literal manuscript shadow relation convert by simultaneous source/target position reversal. Completion weight includes equal inputs; unused pairs integrate to one; output is the underlying family density upper bound.",
+      "alternative_proof": false,
+      "verification": "existing_artifacts_and_current_source_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.CherryDensity.density_le_of_manuscript_incidence_count_seeds",
+          "source": "SingletonTransfer/Cherry/ManuscriptIncidenceObservation.lean"
+        }
+      ]
+    },
+    {
+      "number": "6.12",
+      "manuscript_label": "fh-thm:dir-guarded-selector",
+      "status": "covered",
+      "parameter_scope": "Arbitrary r with 0<r<r_star(h) and qr<1, every n satisfying the original nine inequalities. Exact guarded core multiplicity choose(q,2)+1. No fixed r(q), extra cutoff, or stronger q*(r+xi)<1 premise.",
+      "alternative_proof": false,
+      "verification": "new_source_compile_and_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.Palette.directedManuscriptRadius",
+          "source": "SingletonTransfer/Palette/DirectedManuscriptParameters.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.Palette.DirectedManuscriptOrderConditions",
+          "source": "SingletonTransfer/Palette/DirectedManuscriptParameters.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.Palette.directed_guarded_selector_manuscript",
+          "source": "SingletonTransfer/Theorems/ManuscriptDirectedGuardedSelector.lean"
+        }
+      ]
+    },
+    {
+      "number": "6.14",
+      "manuscript_label": "fh-lem:physical-compiler",
+      "status": "covered",
+      "parameter_scope": "Read-only audit of root endpoints: ordinary Nat.find plus finite-candidate minimum constructs an actual ordered graph and literal shadow homomorphism. Original outside-join premise proves search termination. Arbitrary q, including zero, with no large-q threshold. Input isolates and all orders retained; psi<=density(H)<=directed_density(R).",
+      "alternative_proof": false,
+      "verification": "existing_artifacts_and_current_source_semantic_audit",
+      "endpoints": [
+        {
+          "declaration": "SingletonTransfer.ManuscriptDirectedCompiler.order",
+          "source": "SingletonTransfer/Theorems/ManuscriptDirectedPhysicalCompiler.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.ManuscriptDirectedCompiler.graph",
+          "source": "SingletonTransfer/Theorems/ManuscriptDirectedPhysicalCompiler.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.ManuscriptDirectedCompiler.colouring",
+          "source": "SingletonTransfer/Theorems/ManuscriptDirectedPhysicalCompiler.lean"
+        },
+        {
+          "declaration": "SingletonTransfer.ManuscriptDirectedCompiler.graph_spec",
+          "source": "SingletonTransfer/Theorems/ManuscriptDirectedPhysicalCompiler.lean"
+        }
+      ]
+    }
+  ],
+  "new_modules": [
+    {
+      "path": "SingletonTransfer/Weighted/ExactInjectionChannel.lean",
+      "sha256": "42815317479185e04097aebfbd73edf811c01545a469bf3fa1248544cdea5870",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Weighted/ExactInjectionJointMoments.lean",
+      "sha256": "850a0b9fa79c0a4d25824620cdc884b11c481c3a9757414e804ee3d6cb1896c4",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Hypergraph/ExactAnchoredCrossEdge.lean",
+      "sha256": "22d75533e6e5ee8661e98b06a88a74ff2015f6b8e917b8ccc2a362cc9587cdbe",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Hypergraph/ExactProductIndependentMass.lean",
+      "sha256": "813ac7f69c66ba3c47da328dd44ddf51425c4229b2100a2ad1edde3ca817a7b2",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Hypergraph/ExactProductHeavySection.lean",
+      "sha256": "e838f7ae4ba043f7e6fa1f9acb2f054b7099d737bb3add8ceb46ec7a604d2eee",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Hypergraph/ManuscriptProductSections.lean",
+      "sha256": "7dd17d019418a212bb35cf2047d54826c120bc0f32343f1717d7c4fac27c642a",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Hypergraph/ManuscriptHeavyPins.lean",
+      "sha256": "31a2d6f9b75718f984ed2bbc9fb7fefbd226441d0fecf435776c186b5742ac25",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Hypergraph/ManuscriptRootConcentration.lean",
+      "sha256": "a3eae3ccd2760f4b70b981853751ff8db22cd1fe7aa05c9790ca6ba010db21fd",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Constructions/F32DoubleStarBounds.lean",
+      "sha256": "fa1a5e87b281d47a01833a0ee667f57320a0dd8b045bb2b0b83d97b16a8db142",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Constructions/F32DoubleStarImproved.lean",
+      "sha256": "f5e4f50e50baecd2dfff547387c250277ad6bd3592b858b076a820e9c7deee62",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Weighted/ManuscriptRootPartitionConcentration.lean",
+      "sha256": "eb0208e34444fc88d18921461ef87c028675d4cdc515d9dc7af4ca38dcaee9cb",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Palette/DirectedManuscriptParameters.lean",
+      "sha256": "9b0b7bd0bcf8e446077a3c9f00a5f7804ae57539d21ce7e4f063a15d36bf3fd1",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Palette/DirectedManuscriptConcentration.lean",
+      "sha256": "e2a6b42eb8d80052c6f8dd63b15cc456b9157aa1442671f37ea76d8c6fc656f1",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Theorems/ManuscriptDirectedGuardedSelector.lean",
+      "sha256": "8792eda946d6dafe90cd7203771c1297060c9a5dab53d6eaa7358e6eea6a98a6",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Hypergraph/ExactCoordinateClosure.lean",
+      "sha256": "1c577375bfded4e8384c0d574792e7c02c0ff771bae045fdf63c4f59ad9ed660",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Hypergraph/ExactFiniteProductClosure.lean",
+      "sha256": "1f5ee59bb110d5cec5f275aef6695afc15d19fd593b95bf26f7a6ff83cd47f05",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Hypergraph/ManuscriptRootOrderConditions.lean",
+      "sha256": "8869b7b8660b7d205d88fb75d0c297c97076050d74114c641f8e3cb472e2a87f",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Hypergraph/FiniteManuscriptRootConcentration.lean",
+      "sha256": "727950db8d1fddcc432b9ebcc2262d489bc449016bd97a398d040e77cb924ada",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Density/ManuscriptSupersaturation.lean",
+      "sha256": "d1a3cf3ec17f7dea6484cdcc71ab97341db6abb553a93ca4a5763d5d6c79be94",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Theorems/FiniteSingleCoreAxisSelector.lean",
+      "sha256": "77cca19650c4506693f08a9185ee0ffe9619f1f802db1d5ee07eed8f917b1c86",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Cherry/ManuscriptEvaluationCoordinates.lean",
+      "sha256": "56949b185d5e943e17792362f1c46c0647be18e425442ca13f7be00657ac4203",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    },
+    {
+      "path": "SingletonTransfer/Cherry/ManuscriptEvaluationObservation.lean",
+      "sha256": "10863a9c0a031cb183305d4adaf363674750d2515fcb538b686ccbfc6a8bff81",
+      "source_compile": "passed",
+      "warnings": 0,
+      "artifact_current": true
+    }
+  ],
+  "additional_results": [
+    {
+      "declaration": "SingletonTransfer.F32.StarWitness.doubleStar_load_le",
+      "source": "SingletonTransfer/Constructions/F32DoubleStarBounds.lean",
+      "scope": "F32 double-star Lemma 10 actual link load bound for every host vertex"
+    },
+    {
+      "declaration": "SingletonTransfer.F32.StarWitness.doubleStar_improved_load_le",
+      "source": "SingletonTransfer/Constructions/F32DoubleStarImproved.lean",
+      "scope": "F32 double-star Lemma 11, actual K4-free/no-longer-star hypotheses, every host vertex"
+    }
+  ],
+  "axiom_checks": {
+    "status": "passed",
+    "allowed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "selected_targets": [
+      "SingletonTransfer.InjectionChannel.exactError_le_error",
+      "SingletonTransfer.KGraph.Independent.no_coordinate_cross_completion_exact",
+      "SingletonTransfer.KGraph.Independent.exists_product_closure_cylinder_exact_tail",
+      "SingletonTransfer.KGraph.manuscript_root_concentration_finite",
+      "SingletonTransfer.SingleCoreAxis.Admissible.root_sections_forbid_tuple_exact",
+      "SingletonTransfer.SingleCoreAxis.Admissible.exists_core_partition_of_regular_coordinate_exact",
+      "SingletonTransfer.SingleCoreAxis.higher_face_product_selector_finite",
+      "SingletonTransfer.TestDensity.exists_supersaturation_above_density",
+      "SingletonTransfer.Palette.directed_guarded_selector_manuscript",
+      "SingletonTransfer.F32.StarWitness.doubleStar_load_le",
+      "SingletonTransfer.F32.StarWitness.doubleStar_improved_load_le",
+      "SingletonTransfer.Cherry.EvaluationModel.manuscriptCompletionDense_iff_reverse",
+      "SingletonTransfer.Cherry.EvaluationModel.countOn_reverseRelations",
+      "SingletonTransfer.Cherry.exists_manuscript_evaluation_count_all_large_orders"
+    ]
+  },
+  "remaining_items_in_scope": [],
+  "interface_boundaries": [
+    {
+      "number": "4.12",
+      "note": "No separately named ordinary def for the real-parameter cutoff N(k,r). The proof supplies explicit arithmetic tolerance and a natural bound above 2k/e; the quantitative statement and finite sufficient conditions are formalized."
+    }
+  ],
+  "integration": {
+    "umbrella_run_by_this_agent": false,
+    "global_checks_run_by_this_agent": false,
+    "status": "delegated_to_root"
+  },
+  "notes": [
+    "Older endpoints were audited from current source and existing artifacts; this report does not claim they were all recompiled by this agent in phase 46.",
+    "All twenty-two new production modules were individually source-compiled with exit code 0 and zero warnings.",
+    "No new axiom, sorry, admit, unsafe, native_decide, or unproved extraction premise was introduced.",
+    "Mathematical finite objects may use standard Classical.choice inside proofs; user-facing algorithms remain the existing ordinary defs."
+  ]
+}

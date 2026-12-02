@@ -1,0 +1,31 @@
+{
+  "phase": 44,
+  "status": "reviewed",
+  "verified_build_report_sha256": "e6f0caba67644d9671c820754f20ff370e47d04459a3ddbd8282d14ca080ff0b",
+  "checks": [
+    {
+      "subject": "Executable vertex-pair transfer",
+      "finding": "Ordinary computable cutoff, order and graph functions use proved finite source/hierarchy complexity, weighted removal, root repair, and bounded palette catalogue. The final computed graph has nonempty edges, the exact Phi transform of the input density and the full original root-face dichotomy."
+    },
+    {
+      "subject": "Effective source and removal bounds",
+      "finding": "Rational host-hierarchy and source-stabilization bounds precede the actual host. Actual partite and arbitrary-real-weight ternary removal moduli, root-repair and catalogue bounds are computed without an assumed oracle or an external complexity contract."
+    },
+    {
+      "subject": "K5 seed lower bound",
+      "finding": "The ternary F3 palette allows precisely triples whose sum is one. Double counting the ten triangle sums proves that K5^3 has no colouring in it. The actual weighted palette lower theorem yields cherry density at least 1/3."
+    },
+    {
+      "subject": "Executable seed sequence",
+      "finding": "An ordinary computable finite directed seed, its iterated tree and an actual finite pair-face compiler output give a graph for every r. Its proved density is Psi_r of the actual K5^3 density. Replacing that seed density by 1/3 still requires the missing upper bound."
+    },
+    {
+      "subject": "General rank extraction components",
+      "finding": "Pinned host coface density, source stabilization, weighted bad-prefix sampling and a coefficient uniform over bounded host geometries are proved. Final general-rank assembly remains outside the completed scope of this snapshot."
+    },
+    {
+      "subject": "Scope",
+      "finding": "Still open: general-rank final original-host catalogue/selector/compiler assembly; the K5^3 seed upper bound, hence its exact density 1/3 and the numerical explicit cherry sequence/palette corollary. All three specialized transfer branches now have executable finite-output algorithms. The K5^3 lower bound is proved and an executable sequence has exact Psi_r(actual K5^3 density); the numerical seed value has not been assumed. This snapshot is not a complete-manuscript claim."
+    }
+  ]
+}

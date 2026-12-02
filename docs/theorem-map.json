@@ -1,0 +1,2453 @@
+{
+  "schema_version": 1,
+  "phase": 46,
+  "review": "All 67 numbered manuscript conclusions: statement-level scope and exact declaration/source mapping; unified verification remains pending.",
+  "integrator": "check_chat_continuation",
+  "manuscript": {
+    "path": "docs/forbidden_families-original.tex",
+    "sha256": "0e0c1c5adbb9f126451e52273f1c04539ae296c0dedd9851fefa3c3263d024a4",
+    "modified_by_this_integration": false
+  },
+  "input_reviews": [
+    {
+      "path": "verification/phase46-baseline-statement-review.json",
+      "sha256": "f3470126beca5412553fc895cc38e058600ec094f1e597e651f83096defb54fe"
+    },
+    {
+      "path": "verification/phase46-general-original-statements.json",
+      "sha256": "9729176624081c6cc9cdbd44816cd17de7a91fdef16e695cef24a1ee05442d25"
+    },
+    {
+      "path": "verification/phase46-vertex-pair-original-statements.json",
+      "sha256": "4ba258f9342a8a99b44c7b9b92f1cb5f7e54241d2d5de821506712feebe145bd"
+    },
+    {
+      "path": "verification/phase46-face-directed-original-statements.json",
+      "sha256": "ed8b7594e288846323a47ee42a4740468f19c8b489f32bd93723e42fe79e11c1"
+    }
+  ],
+  "numbered_statement_count": 67,
+  "status_counts": {
+    "proved_and_independently_kernel_replayed": 66,
+    "corrected_with_formal_counterexample": 1
+  },
+  "rows": [
+    {
+      "number": "1.1",
+      "kind": "theorem",
+      "title": "The polynomial transformation",
+      "label": "paper-thm:polynomial",
+      "manuscript_line": 158,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.OrdinaryTransfer.effective_ordinary_transfer",
+        "SingletonTransfer.UniformPaletteTransfer.effective_uniform_transfer",
+        "SingletonTransfer.VertexPairPaletteTransfer.computedGraph_spec"
+      ],
+      "parameter_scope": "For k>=3 and a finite nonempty family with an edge in every member, every q beyond a common computable input-dependent threshold has actual ordinary and uniform output graphs with the Phi(q,k) identities; the vertex-pair branch is included for k=3. No density value is a construction input.",
+      "notes": [
+        "The three branches use their respective ordinary computable thresholds. Taking their maximum gives the common Q in the introduction; no density value is an input to any construction."
+      ],
+      "reviewer": "root",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.OrdinaryTransfer.effective_ordinary_transfer": "SingletonTransfer/Theorems/OrdinaryEffectiveTransfer.lean",
+        "SingletonTransfer.UniformPaletteTransfer.effective_uniform_transfer": "SingletonTransfer/Theorems/UniformTransfer.lean",
+        "SingletonTransfer.VertexPairPaletteTransfer.computedGraph_spec": "SingletonTransfer/Theorems/EffectiveVertexPairTransfer.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/OrdinaryEffectiveTransfer.lean",
+        "SingletonTransfer/Theorems/UniformTransfer.lean",
+        "SingletonTransfer/Theorems/EffectiveVertexPairTransfer.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/OrdinaryEffectiveTransfer.lean": "234dead000110720b93d9df0d78530b6cceedf04ec0e3d5335c9c4f37bfa7a74",
+        "SingletonTransfer/Theorems/UniformTransfer.lean": "5f14bd42a484ae912c03dd7f2c75b82115e90bf67524db4e64ea0ac2922a8d4f",
+        "SingletonTransfer/Theorems/EffectiveVertexPairTransfer.lean": "d18255764fd1890e70212af0dec0b6da409467d227334117baf390fc4a9d9bb5"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "1.2",
+      "kind": "theorem",
+      "title": "The rational transformation",
+      "label": "paper-thm:rational",
+      "manuscript_line": 176,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.rationalSingletonAlgorithm_spec",
+        "SingletonTransfer.ShadowCherryTransfer.computedGraph_spec"
+      ],
+      "parameter_scope": "For k>=3 and finite nonempty edge-containing inputs, one actual graph is fixed before every S with |union S|=k-1 and also realizes the minimum-codegree Psi identity. A separate actual graph gives the k=3 cherry clause. All thresholds and graphs depend only on finite input data and q.",
+      "notes": [
+        "The rational algorithm fixes one actual finite graph before quantifying over all S with |union S|=k-1, and proves the minimum-codegree identity for that same graph. The cherry clause uses its own actual graph, as in the manuscript."
+      ],
+      "reviewer": "root",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.rationalSingletonAlgorithm_spec": "SingletonTransfer/Theorems/GeneralEffectiveRationalSingleton.lean",
+        "SingletonTransfer.ShadowCherryTransfer.computedGraph_spec": "SingletonTransfer/Theorems/EffectiveShadowCherryTransfer.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/GeneralEffectiveRationalSingleton.lean",
+        "SingletonTransfer/Theorems/EffectiveShadowCherryTransfer.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/GeneralEffectiveRationalSingleton.lean": "6e0645c9f71d26a557a5ebe47767de695c783ce898640185041f97915ece0f42",
+        "SingletonTransfer/Theorems/EffectiveShadowCherryTransfer.lean": "8df029383df40342a397f7d24b0fac03a3786161b49409d40261cef553405869"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "1.3",
+      "kind": "corollary",
+      "title": "",
+      "label": "paper-cor:three",
+      "manuscript_line": 206,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.ThreeTestTransfer.algorithm_spec"
+      ],
+      "parameter_scope": "Every test system on Fin 3, including redundant or empty tests and arbitrary coordinate permutations; a single computable threshold independent of S; an actual output on Fin n with the corresponding Table 1 transform.",
+      "notes": [
+        "The executable algorithm returns an actual pair (n, H : KGraph 3 (Fin n)); its threshold depends on the forbidden orders and is independent of S. All nine reduced types and coordinate permutations are covered."
+      ],
+      "reviewer": "root",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.ThreeTestTransfer.algorithm_spec": "SingletonTransfer/Theorems/ThreeTestSystemTransfer.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/ThreeTestSystemTransfer.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/ThreeTestSystemTransfer.lean": "c16c3e9f730195669f49fc06ae8ccab9bb3d5ba41835f842151fb8336aad9861"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "2.1",
+      "kind": "lemma",
+      "title": "Reduction to maximal tests",
+      "label": "fu-lem:test-reduction",
+      "manuscript_line": 355,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.TestDensity.density_eq_maximal",
+        "SingletonTransfer.TestDensity.density_eq_erase_nonmaximal",
+        "SingletonTransfer.TestDensity.density_eq_erase_empty",
+        "SingletonTransfer.TestDensity.density_eq_permute"
+      ],
+      "parameter_scope": "Deletion of nonmaximal tests, deletion of the empty-coordinate test, and every coordinate permutation preserve the actual test-system density.",
+      "notes": [],
+      "reviewer": "root",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.TestDensity.density_eq_maximal": "SingletonTransfer/Density/TestReduction.lean",
+        "SingletonTransfer.TestDensity.density_eq_erase_nonmaximal": "SingletonTransfer/Density/TestReduction.lean",
+        "SingletonTransfer.TestDensity.density_eq_erase_empty": "SingletonTransfer/Density/TestReduction.lean",
+        "SingletonTransfer.TestDensity.density_eq_permute": "SingletonTransfer/Density/TestPermutation.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Density/TestReduction.lean",
+        "SingletonTransfer/Density/TestPermutation.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Density/TestReduction.lean": "13e6408ee1bd12285ffecd166cefc09efd98d499c1924bd84372feeeb64edadc",
+        "SingletonTransfer/Density/TestPermutation.lean": "dce344ad3c13ae63e8e30aec679df4533c7c776a5731d30d5ac611514de7846b"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "2.2",
+      "kind": "lemma",
+      "title": "Ordinary density",
+      "label": "fu-lem:ordinary-tests",
+      "manuscript_line": 369,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.TestDensity.density_empty_eq_ordinary",
+        "SingletonTransfer.TestDensity.density_singleton_eq_ordinary"
+      ],
+      "parameter_scope": "For k>=2 and finite forbidden families with edges, the empty test system and every single singleton-coordinate test have exactly ordinary density.",
+      "notes": [],
+      "reviewer": "root",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.TestDensity.density_empty_eq_ordinary": "SingletonTransfer/Density/EmptyTests.lean",
+        "SingletonTransfer.TestDensity.density_singleton_eq_ordinary": "SingletonTransfer/Density/SingletonTests.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Density/EmptyTests.lean",
+        "SingletonTransfer/Density/SingletonTests.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Density/EmptyTests.lean": "efb860e4982266ba506ff7639d8eb99b3c34a2d6d3d1158c50c0d859cddc5f3d",
+        "SingletonTransfer/Density/SingletonTests.lean": "b1bc0b2a459edffa9ee0a854776709b19477297d4f8ec73780b97280a847316e"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "2.3",
+      "kind": "proposition",
+      "title": "The zero-density cases",
+      "label": "fu-prop:zero-tests",
+      "manuscript_line": 397,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.TestDensity.density_fullFace_eq_zero",
+        "SingletonTransfer.TestDensity.density_eq_zero_of_full_mem"
+      ],
+      "parameter_scope": "For k>=2 and nonempty finite families with an edge in every member, the complete (k-1)-face test layer has density zero, as does any test system containing the full coordinate set. Instantiating the same results with one edge gives the stated single-edge replacement.",
+      "notes": [],
+      "reviewer": "root",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.TestDensity.density_fullFace_eq_zero": "SingletonTransfer/Density/FullFaceZero.lean",
+        "SingletonTransfer.TestDensity.density_eq_zero_of_full_mem": "SingletonTransfer/Density/FullFaceZero.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Density/FullFaceZero.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Density/FullFaceZero.lean": "b1806de3e53d3a58c45f54287369542503dd05263f3cccfb9530f461b40e3a33"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "3.1",
+      "kind": "lemma",
+      "title": "",
+      "label": "fu-lem:root-capacity",
+      "manuscript_line": 554,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Palette.rootClassCapacity_eq_phi",
+        "SingletonTransfer.Palette.ordinaryRootClassCapacity_eq_phi",
+        "SingletonTransfer.Palette.rootClassCapacity_lt_one",
+        "SingletonTransfer.Palette.ordinaryRootClassCapacity_lt_one"
+      ],
+      "parameter_scope": "Under the standing finite rainbow forbidden-family assumptions and q>0, the ordinary and face-palette root-class capacities equal Phi(q,k) of their deficient capacities; for k>=2 the capacities are strictly below one.",
+      "notes": [],
+      "reviewer": "root",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.Palette.rootClassCapacity_eq_phi": "SingletonTransfer/Theorems/RootClassCapacity.lean",
+        "SingletonTransfer.Palette.ordinaryRootClassCapacity_eq_phi": "SingletonTransfer/Theorems/RootClassCapacity.lean",
+        "SingletonTransfer.Palette.rootClassCapacity_lt_one": "SingletonTransfer/Theorems/RootClassGap.lean",
+        "SingletonTransfer.Palette.ordinaryRootClassCapacity_lt_one": "SingletonTransfer/Theorems/RootClassGap.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/RootClassCapacity.lean",
+        "SingletonTransfer/Theorems/RootClassGap.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/RootClassCapacity.lean": "419758468fd13fcadce369d37ce49975d5c54f561f5fa2dffbf6634668ab57b5",
+        "SingletonTransfer/Theorems/RootClassGap.lean": "497823d56dec69c2220f17e14ac2df74e887c02ea570e78038f34170687f2b3c"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "3.2",
+      "kind": "lemma",
+      "title": "A mixing kernel on a dense relation",
+      "label": "fu-lem:kernel",
+      "manuscript_line": 613,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.WeightedKernel.exists_mixingKernel",
+        "SingletonTransfer.WeightedKernel.exists_selfAdjoint_mixingKernel"
+      ],
+      "parameter_scope": "Any finite strictly positive probability weight; 0<epsilon<=1/3; missing row and column masses at most epsilon. Constructs an actual nonnegative supported doubly stochastic kernel with mean-zero norm at most 3*epsilon; symmetric support also has the self-adjoint version.",
+      "notes": [],
+      "reviewer": "root",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.WeightedKernel.exists_mixingKernel": "SingletonTransfer/Weighted/MixingKernel.lean",
+        "SingletonTransfer.WeightedKernel.exists_selfAdjoint_mixingKernel": "SingletonTransfer/Weighted/MixingKernel.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Weighted/MixingKernel.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Weighted/MixingKernel.lean": "815c0ae61218fb1cc61971bbab26662daf4aaa545f2a0017af4e99895fada2de"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "3.3",
+      "kind": "lemma",
+      "title": "Independent and cross-independent sets",
+      "label": "fu-lem:cross",
+      "manuscript_line": 649,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.WeightedKernel.cross_mass_le_pi",
+        "SingletonTransfer.WeightedKernel.independent_mass_le_pi"
+      ],
+      "parameter_scope": "Nonnegative weighted doubly stochastic kernels with a common mean-zero bound rho, including their actual finite products. Positive-mass cross-independent A,B satisfy mass(B)<=rho^2/mass(A); independent sets have mass at most rho/(1+rho), in particular throughout the original 0<=rho<1 range.",
+      "notes": [],
+      "reviewer": "root",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.WeightedKernel.cross_mass_le_pi": "SingletonTransfer/Weighted/ProductIndependentSets.lean",
+        "SingletonTransfer.WeightedKernel.independent_mass_le_pi": "SingletonTransfer/Weighted/ProductIndependentSets.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Weighted/ProductIndependentSets.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Weighted/ProductIndependentSets.lean": "3980675d62f788ced1d2f06cd48286bdf673cd90bcf9cd15d8f6bed2f331170a"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "3.4",
+      "kind": "lemma",
+      "title": "A heavy coordinate section",
+      "label": "fu-lem:heavy-section",
+      "manuscript_line": 666,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.WeightedKernel.exists_heavy_coordinate_section"
+      ],
+      "parameter_scope": "Actual finite weighted kernel products with 0<rho<1 and an independent set of mass alpha>=24*rho^2 have an actual coordinate section of mass at least (1/4)*(alpha/rho)^(3/2). No extra nonempty-index premise is required.",
+      "notes": [],
+      "reviewer": "root",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.WeightedKernel.exists_heavy_coordinate_section": "SingletonTransfer/Theorems/HeavySection.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/HeavySection.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/HeavySection.lean": "e3855278094c9b56a7f51a1e5d03ee20c56aa246a65e29f9f4531be00d37428a"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "3.5",
+      "kind": "lemma",
+      "title": "Exact clique marginals",
+      "label": "fu-lem:exact-marginals",
+      "manuscript_line": 695,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Palette.exists_exact_clique_marginals",
+        "SingletonTransfer.Palette.exists_exact_clique_marginals_of_optimal"
+      ],
+      "parameter_scope": "A finite rainbow k-ary palette, k>=2, u>=k, a probability weighting allowing zero weights, and supported average conditional degree at least 1-delta; k!*u*choose(u,k)*delta<1 gives a probability law on actual injective complete ordered u-tuples with the exact original weighting in every position.",
+      "notes": [],
+      "reviewer": "root",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.Palette.exists_exact_clique_marginals": "SingletonTransfer/Theorems/ExactCliqueMarginals.lean",
+        "SingletonTransfer.Palette.exists_exact_clique_marginals_of_optimal": "SingletonTransfer/Theorems/ExactCliqueMarginals.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/ExactCliqueMarginals.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/ExactCliqueMarginals.lean": "2103bbf353d3e6843db53e27a046505970b55741e6dd7062a163cdbc213c230e"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "3.6",
+      "kind": "lemma",
+      "title": "Moment bounds",
+      "label": "fu-lem:moments",
+      "manuscript_line": 755,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Palette.optimal_weight_moment_bounds_nat"
+      ],
+      "parameter_scope": "The original moment bound at q>=Q(k,h): k>=3, a rainbow palette with lagrangian above gamma=1-choose(k,2)/q+A/q^2, and an optimal probability weighting. The endpoint needs only the implied bounds q>=2*choose(k,2) and q>=2*A and gives max weight<k/q and sum of squared weights<1/q.",
+      "notes": [],
+      "reviewer": "root",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.Palette.optimal_weight_moment_bounds_nat": "SingletonTransfer/Theorems/OptimalMoments.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/OptimalMoments.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/OptimalMoments.lean": "65b8289b8c626d2d4fdb4d7ac5a0b596ecd4c1af8a4c3c40eeb8dd9ca53691f7"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "3.7",
+      "kind": "lemma",
+      "title": "Concentration on one coordinate",
+      "label": "fu-lem:budget",
+      "manuscript_line": 795,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.CoordinateBudget.exists_heavy_coordinate_of_min"
+      ],
+      "parameter_scope": "An arbitrary finite index set, real b>=1, nonnegative x with sum<=1, and 0<=s_i<=min(b*x_i,sqrt(x_i)); product(1-s_i)<=kappa<2^(-8*b^2) forces some x_j>=1-4*kappa.",
+      "notes": [],
+      "reviewer": "root",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.CoordinateBudget.exists_heavy_coordinate_of_min": "SingletonTransfer/Theorems/CoordinateBudget.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/CoordinateBudget.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/CoordinateBudget.lean": "f9bffec374b1a27a392a0d7006032094ea062a9abd0fb6c4435c10a4e3508c43"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "3.8",
+      "kind": "proposition",
+      "title": "Product lemma",
+      "label": "fu-prop:selector",
+      "manuscript_line": 823,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Palette.exists_rootClass_factor_of_product_hom"
+      ],
+      "parameter_scope": "At the original selector threshold q>=Q(k,h), rainbow input factors of lagrangian above gamma map into extensions covering every distinct pair. A product homomorphism to an actual root-class target forces an original factor itself to lie in that root class; this is stronger than merely a factor-to-target homomorphism.",
+      "notes": [],
+      "reviewer": "root",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.Palette.exists_rootClass_factor_of_product_hom": "SingletonTransfer/Theorems/ProductSelector.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/ProductSelector.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/ProductSelector.lean": "690e85bf0db6ed5ad91c77034b68edd1bd2f7843c1a5be3a01a8edf14fe83016"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "3.9",
+      "kind": "lemma",
+      "title": "Face-colouring realization",
+      "label": "fu-lem:face-compiler",
+      "manuscript_line": 1028,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.FinitePalette.faceCompiler",
+        "SingletonTransfer.FinitePalette.faceCompiler_properties"
+      ],
+      "parameter_scope": "A finite encoded palette mapping to no finite root-class target yields an actual computable finite graph, a colouring by the input palette, exclusion of every root-class palette in every order of the full vertex set, and the full root-face labelling dichotomy with an actual injective forbidden copy.",
+      "notes": [],
+      "reviewer": "root",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.FinitePalette.faceCompiler": "SingletonTransfer/Theorems/EffectiveFaceCompiler.lean",
+        "SingletonTransfer.FinitePalette.faceCompiler_properties": "SingletonTransfer/Theorems/EffectiveFaceCompiler.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/EffectiveFaceCompiler.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/EffectiveFaceCompiler.lean": "611ffa7ec6d5658f2d538d6e05cea10da79c28b8ab5d479f3da69bfd3597cbb9"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.1",
+      "kind": "theorem",
+      "title": "Simultaneous density transformation",
+      "label": "fc-thm:main",
+      "manuscript_line": 1122,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.rationalSingletonAlgorithm",
+        "SingletonTransfer.rationalSingletonAlgorithm_spec",
+        "SingletonTransfer.manuscriptRationalSingletonBound"
+      ],
+      "parameter_scope": "Ordinary def returns an actual finite graph. Q=8T choose(T,k), T=2^20 h^2, h=max input orders. One output simultaneously serves every eligible S and actual minimum-codegree density; no extraction oracle.",
+      "notes": [],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.rationalSingletonAlgorithm": "SingletonTransfer/Theorems/GeneralEffectiveRationalSingleton.lean",
+        "SingletonTransfer.rationalSingletonAlgorithm_spec": "SingletonTransfer/Theorems/GeneralEffectiveRationalSingleton.lean",
+        "SingletonTransfer.manuscriptRationalSingletonBound": "SingletonTransfer/Theorems/GeneralRationalSingleton.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/GeneralEffectiveRationalSingleton.lean",
+        "SingletonTransfer/Theorems/GeneralRationalSingleton.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/GeneralEffectiveRationalSingleton.lean": "6e0645c9f71d26a557a5ebe47767de695c783ce898640185041f97915ece0f42",
+        "SingletonTransfer/Theorems/GeneralRationalSingleton.lean": "2c6fc5eebc401116a06ce8623c75f33e0fcc3c052d4925ebada308ab974fc4cc"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.2",
+      "kind": "lemma",
+      "title": "Restriction and supersaturation",
+      "label": "fc-lem:foundations",
+      "manuscript_line": 1162,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.KGraph.TestDense.induce_of_card_test_union",
+        "SingletonTransfer.TestDensity.exists_supersaturation_above_density"
+      ],
+      "parameter_scope": "Exact induced-subset parameters. Supersaturation now accepts every real d above the density, without the former d<=1 premise. Counts actual injective embeddings, including isolated input vertices.",
+      "notes": [
+        "The restriction clause uses the subsection standing hypothesis |union S|=k-1. The supersaturation endpoint permits arbitrary S and supplies actual injective copy counts with constants fixed before the host graph."
+      ],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.KGraph.TestDense.induce_of_card_test_union": "SingletonTransfer/Density/OneFreeRestriction.lean",
+        "SingletonTransfer.TestDensity.exists_supersaturation_above_density": "SingletonTransfer/Density/ManuscriptSupersaturation.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Density/OneFreeRestriction.lean",
+        "SingletonTransfer/Density/ManuscriptSupersaturation.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Density/OneFreeRestriction.lean": "fd04438ac520a417b07eb18c160118d964599370ac2553834b185868693b2280",
+        "SingletonTransfer/Density/ManuscriptSupersaturation.lean": "d1a3cf3ec17f7dea6484cdcc71ab97341db6abb553a93ca4a5763d5d6c79be94"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.3",
+      "kind": "lemma",
+      "title": "Codegree and the full-block test",
+      "label": "fc-lem:block-codegree",
+      "manuscript_line": 1198,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.GeneralCodegreeDensity.density_eq_fullBlock",
+        "SingletonTransfer.GeneralCodegreeDensity.tendsto_finiteDensity"
+      ],
+      "parameter_scope": "Full-block test density equals the limit of genuine finite minimum-codegree extremal densities.",
+      "notes": [],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.GeneralCodegreeDensity.density_eq_fullBlock": "SingletonTransfer/Density/FullBlockCodegreeIdentity.lean",
+        "SingletonTransfer.GeneralCodegreeDensity.tendsto_finiteDensity": "SingletonTransfer/Density/GeneralCodegreeSampling.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Density/FullBlockCodegreeIdentity.lean",
+        "SingletonTransfer/Density/GeneralCodegreeSampling.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Density/FullBlockCodegreeIdentity.lean": "48036a35d8f52bf56646fe57af4c54e88d92b68e8d8d946fd46b4b22d2dc731e",
+        "SingletonTransfer/Density/GeneralCodegreeSampling.lean": "111c4559d47f193f8682738b99ee00fc2d0811a0f3cf8761abd22d905bb5543b"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.4",
+      "kind": "lemma",
+      "title": "Complete-grid supersaturation",
+      "label": "fc-lem:general-co-complete-grid",
+      "manuscript_line": 1246,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.WeightedKernel.exists_dense_grid_count",
+        "SingletonTransfer.KGraph.exists_blowup_copy_density"
+      ],
+      "parameter_scope": "Positive constants precede the relation and host. Produces globally injective grids and blowup copies, preserving isolated vertices.",
+      "notes": [],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": true,
+      "declaration_sources": {
+        "SingletonTransfer.WeightedKernel.exists_dense_grid_count": "SingletonTransfer/Weighted/DenseGridCounts.lean",
+        "SingletonTransfer.KGraph.exists_blowup_copy_density": "SingletonTransfer/Theorems/BlowupSupersaturation.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Weighted/DenseGridCounts.lean",
+        "SingletonTransfer/Theorems/BlowupSupersaturation.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Weighted/DenseGridCounts.lean": "301699f178c302a2eb255a41145c6f82483e127c3720d7e706f4911aae13e0d9",
+        "SingletonTransfer/Theorems/BlowupSupersaturation.lean": "b22155fac66c53d420af68f179a0972d25263a443ce490705d3f7dff69d7b9d0"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.5",
+      "kind": "theorem",
+      "title": "Density of the join construction",
+      "label": "fc-thm:one-free-coordinate-join-capacity",
+      "manuscript_line": 1316,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.JoinDensity.capacity_eq_psi",
+        "SingletonTransfer.JoinDensity.psi_le_density_of_outside"
+      ],
+      "parameter_scope": "Exact rational join-capacity transform, including q=0.",
+      "notes": [],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.JoinDensity.capacity_eq_psi": "SingletonTransfer/Density/JoinCapacityLower.lean",
+        "SingletonTransfer.JoinDensity.psi_le_density_of_outside": "SingletonTransfer/Density/JoinCapacityLower.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Density/JoinCapacityLower.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Density/JoinCapacityLower.lean": "40f728459146f2cb07d3482df77d2fbfa27cef6d14e2a3fb2b734474f59016f9"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.6",
+      "kind": "lemma",
+      "title": "A linear multipartite relation meeting large boxes",
+      "label": "fc-lem:higher-singleton-linear-box-hitter",
+      "manuscript_line": 1360,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.LinearBoxHitter.effectiveHitter",
+        "SingletonTransfer.LinearBoxHitter.effectiveHitter_spec",
+        "SingletonTransfer.LinearBoxHitter.hitterOrder_pos",
+        "SingletonTransfer.LinearBoxHitter.dvd_hitterOrder"
+      ],
+      "parameter_scope": "Ordinary finite algorithm; order divisible by f; linearity and every side-size n/f box hit are proved.",
+      "notes": [
+        "effectiveHitter_spec supplies linearity and all large-box hits. hitterOrder_pos and dvd_hitterOrder separately supply the positive order and f-divisibility required by the manuscript."
+      ],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": true,
+      "declaration_sources": {
+        "SingletonTransfer.LinearBoxHitter.effectiveHitter": "SingletonTransfer/Constructions/EffectiveLinearHitter.lean",
+        "SingletonTransfer.LinearBoxHitter.effectiveHitter_spec": "SingletonTransfer/Constructions/EffectiveLinearHitter.lean",
+        "SingletonTransfer.LinearBoxHitter.hitterOrder_pos": "SingletonTransfer/Constructions/LinearBoxHitter.lean",
+        "SingletonTransfer.LinearBoxHitter.dvd_hitterOrder": "SingletonTransfer/Constructions/LinearBoxHitter.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Constructions/EffectiveLinearHitter.lean",
+        "SingletonTransfer/Constructions/LinearBoxHitter.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Constructions/EffectiveLinearHitter.lean": "5d5b9185a74af1f55ebd1e6ace450b0f0c1217b74a99b85bad0e4c7651208c77",
+        "SingletonTransfer/Constructions/LinearBoxHitter.lean": "585b18684440d32d2129cee47cc6a836ee984eba73e347053013d72f1a73e6d7"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.7",
+      "kind": "lemma",
+      "title": "Linear constraints preserve positive copy density",
+      "label": "fc-lem:higher-singleton-linear-constraint-counting",
+      "manuscript_line": 1405,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.FiniteConstraints.count_linear_constraints_lower",
+        "SingletonTransfer.FiniteConstraints.count_injective_linear_constraints_lower"
+      ],
+      "parameter_scope": "Actual finite constraints; exact p^e-e*zeta loss and choose(v,2)/N injectivity correction.",
+      "notes": [],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.FiniteConstraints.count_linear_constraints_lower": "SingletonTransfer/Constructions/LinearConstraints.lean",
+        "SingletonTransfer.FiniteConstraints.count_injective_linear_constraints_lower": "SingletonTransfer/Constructions/LinearConstraintInjectivity.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Constructions/LinearConstraints.lean",
+        "SingletonTransfer/Constructions/LinearConstraintInjectivity.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Constructions/LinearConstraints.lean": "da34cb748e295f68c1f5afd9a5065055e01393152be76e3a87500e0b8407f6de",
+        "SingletonTransfer/Constructions/LinearConstraintInjectivity.lean": "55662a6c6c013c884fb5a41dcf18f2a40d91c2358d3dbf4773147757e266f8c6"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.8",
+      "kind": "theorem",
+      "title": "One-step transformation",
+      "label": "fc-thm:higher-singleton-linear-tree-step",
+      "manuscript_line": 1476,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.MixedTree.density_graphFamily_eq_psi_one",
+        "SingletonTransfer.MixedTree.no_joinPartition_one",
+        "SingletonTransfer.MixedTree.step"
+      ],
+      "parameter_scope": "Actual mixed-tree construction with every root/child type, density identity and join obstruction. Generic finite-family packing permits the original max-order padding.",
+      "notes": [],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.MixedTree.density_graphFamily_eq_psi_one": "SingletonTransfer/Density/MixedTreeDensity.lean",
+        "SingletonTransfer.MixedTree.no_joinPartition_one": "SingletonTransfer/Constructions/MixedTreeObstruction.lean",
+        "SingletonTransfer.MixedTree.step": "SingletonTransfer/Constructions/EffectiveMixedTree.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Density/MixedTreeDensity.lean",
+        "SingletonTransfer/Constructions/MixedTreeObstruction.lean",
+        "SingletonTransfer/Constructions/EffectiveMixedTree.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Density/MixedTreeDensity.lean": "7187099cff4a26af27fae5c45a2eb9853e4f9acb5977036ada96204ccd8b4253",
+        "SingletonTransfer/Constructions/MixedTreeObstruction.lean": "c9ca3b0eeb42afff3eb9bab0f2167228411fe071858a2a7fa34a08d8b86bb8d0",
+        "SingletonTransfer/Constructions/EffectiveMixedTree.lean": "48809ed8b996d7866cefd68da3d7815ede8fb069b09772683040c29dc1060b29"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.9",
+      "kind": "corollary",
+      "title": "Iteration",
+      "label": "fc-cor:higher-singleton-linear-tree-iteration",
+      "manuscript_line": 1571,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.MixedTree.iterate_properties",
+        "SingletonTransfer.MixedTree.packed_iterate_properties",
+        "SingletonTransfer.MixedTree.iterate"
+      ],
+      "parameter_scope": "One ordinary def constructs the entire iterated family before S. Includes q=0; arbitrary common padding supports max input order. The separate ordinal convenience wrapper uses a larger padding but is not the exactness endpoint.",
+      "notes": [],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.MixedTree.iterate_properties": "SingletonTransfer/Density/IteratedMixedTree.lean",
+        "SingletonTransfer.MixedTree.packed_iterate_properties": "SingletonTransfer/Density/RationalFamilyTransformation.lean",
+        "SingletonTransfer.MixedTree.iterate": "SingletonTransfer/Constructions/EffectiveMixedTree.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Density/IteratedMixedTree.lean",
+        "SingletonTransfer/Density/RationalFamilyTransformation.lean",
+        "SingletonTransfer/Constructions/EffectiveMixedTree.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Density/IteratedMixedTree.lean": "4e739177efb3b28b7b3e7c54c97f029c8966dacd9378816510d375bbc7df123c",
+        "SingletonTransfer/Density/RationalFamilyTransformation.lean": "95d617dee4c2734ceec19973130d58e699fa6718f74c711a16bb613d848bebf2",
+        "SingletonTransfer/Constructions/EffectiveMixedTree.lean": "48809ed8b996d7866cefd68da3d7815ede8fb069b09772683040c29dc1060b29"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.10",
+      "kind": "lemma",
+      "title": "Averaging outside a random injection",
+      "label": "fc-lem:k-complete-injection-channel",
+      "manuscript_line": 1652,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.InjectionChannel.normSq_outsideMean_eq",
+        "SingletonTransfer.InjectionChannel.exact_meanZeroBound_pi",
+        "SingletonTransfer.InjectionChannel.jointMean_common_order_abs_le",
+        "SingletonTransfer.InjectionChannel.exactError"
+      ],
+      "parameter_scope": "Exact sqrt(m/((n-1)(n-m))) centered norm, tensor bound, and (s-1)*epsilon joint moment. Handles m=0 and s=1 correctly.",
+      "notes": [],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.InjectionChannel.normSq_outsideMean_eq": "SingletonTransfer/Weighted/ExactInjectionChannel.lean",
+        "SingletonTransfer.InjectionChannel.exact_meanZeroBound_pi": "SingletonTransfer/Weighted/ExactInjectionChannel.lean",
+        "SingletonTransfer.InjectionChannel.jointMean_common_order_abs_le": "SingletonTransfer/Weighted/ExactInjectionJointMoments.lean",
+        "SingletonTransfer.InjectionChannel.exactError": "SingletonTransfer/Weighted/ExactInjectionChannel.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Weighted/ExactInjectionChannel.lean",
+        "SingletonTransfer/Weighted/ExactInjectionJointMoments.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Weighted/ExactInjectionChannel.lean": "42815317479185e04097aebfbd73edf811c01545a469bf3fa1248544cdea5870",
+        "SingletonTransfer/Weighted/ExactInjectionJointMoments.lean": "850a0b9fa79c0a4d25824620cdc884b11c481c3a9757414e804ee3d6cb1896c4"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.11",
+      "kind": "lemma",
+      "title": "Completing two sections to an edge",
+      "label": "fc-lem:k-anchored-cross-edge",
+      "manuscript_line": 1710,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.KGraph.exists_anchored_cross_edge_manuscript"
+      ],
+      "parameter_scope": "Original common-order epsilon, (m-1)*epsilon budget, 36r^2 cross threshold and 4epsilon^2/b+4epsilon^2/c tails; outputs an actual anchored edge.",
+      "notes": [],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.KGraph.exists_anchored_cross_edge_manuscript": "SingletonTransfer/Hypergraph/ManuscriptProductSections.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Hypergraph/ManuscriptProductSections.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Hypergraph/ManuscriptProductSections.lean": "7dd17d019418a212bb35cf2047d54826c120bc0f32343f1717d7c4fac27c642a"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.12",
+      "kind": "lemma",
+      "title": "Independent-set measure",
+      "label": "fc-lem:k-product-independent-mass",
+      "manuscript_line": 1745,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.KGraph.Independent.product_mass_le_manuscript",
+        "SingletonTransfer.KGraph.exists_product_independent_order"
+      ],
+      "parameter_scope": "Exact r+sqrt(2)*epsilon*r^((1-m)/2) bound. The r+r^2/100 consequence uses explicit arithmetic tolerance e=min(1,r^(k-2)/(2(k-2)),r^(k+1)/20000), then M>2k/e and N=max(4k,M+1). This is an effective arithmetic bound; the public real-parameter cutoff API remains existential and is not a separately named ordinary executable def.",
+      "notes": [
+        "The exact finite epsilon bound is formalized. For the r+r^2/100 consequence, the proof fixes e=min(1,r^(k-2)/(2*(k-2)),r^(k+1)/20000), chooses M>2*k/e, and takes N=max(4*k,M+1), before the alphabet and factor count. This is an effective arithmetic cutoff proof; the public real-parameter API is existential and no separate ordinary executable def for N(k,r) is declared.",
+        "No separately named ordinary def for the real-parameter cutoff N(k,r). The proof supplies explicit arithmetic tolerance and a natural bound above 2k/e; the quantitative statement and finite sufficient conditions are formalized."
+      ],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.KGraph.Independent.product_mass_le_manuscript": "SingletonTransfer/Hypergraph/ManuscriptProductSections.lean",
+        "SingletonTransfer.KGraph.exists_product_independent_order": "SingletonTransfer/Hypergraph/ProductIndependentParameters.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Hypergraph/ManuscriptProductSections.lean",
+        "SingletonTransfer/Hypergraph/ProductIndependentParameters.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Hypergraph/ManuscriptProductSections.lean": "7dd17d019418a212bb35cf2047d54826c120bc0f32343f1717d7c4fac27c642a",
+        "SingletonTransfer/Hypergraph/ProductIndependentParameters.lean": "7748e5d1bd8011d467109ecf0de02645704b3ebc5134771f83f5e8d78137697f"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.13",
+      "kind": "lemma",
+      "title": "A large coordinate section",
+      "label": "fc-lem:k-global-heavy-section",
+      "manuscript_line": 1784,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.KGraph.Independent.exists_product_heavy_section_manuscript"
+      ],
+      "parameter_scope": "Original 1024, 128 and 1/64 constants; an actual coordinate section satisfies (1/64)(s/(3r))^(3/2).",
+      "notes": [],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.KGraph.Independent.exists_product_heavy_section_manuscript": "SingletonTransfer/Hypergraph/ManuscriptProductSections.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Hypergraph/ManuscriptProductSections.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Hypergraph/ManuscriptProductSections.lean": "7dd17d019418a212bb35cf2047d54826c120bc0f32343f1717d7c4fac27c642a"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.14",
+      "kind": "lemma",
+      "title": "Concentration of heavy sections",
+      "label": "fc-lem:k-heavy-pins-one-coordinate",
+      "manuscript_line": 1880,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.KGraph.exists_heavy_pin_concentration_order",
+        "SingletonTransfer.KGraph.heavyPinRadius"
+      ],
+      "parameter_scope": "r0=min(1/12,tau/8), then common N before the number of factors. All k distinct heavy pins share one coordinate, and every other heavy pin has that same coordinate.",
+      "notes": [
+        "The explicit radius min(1/12,tau/8) is fixed first. The existential common order cutoff is chosen after k,tau,r and before the alphabet and number of factors. The conclusion includes every other heavy pin once k distinct heavy pins are present."
+      ],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.KGraph.exists_heavy_pin_concentration_order": "SingletonTransfer/Hypergraph/ManuscriptHeavyPins.lean",
+        "SingletonTransfer.KGraph.heavyPinRadius": "SingletonTransfer/Hypergraph/ManuscriptHeavyPins.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Hypergraph/ManuscriptHeavyPins.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Hypergraph/ManuscriptHeavyPins.lean": "31a2d6f9b75718f984ed2bbc9fb7fefbd226441d0fecf435776c186b5742ac25"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.15",
+      "kind": "corollary",
+      "title": "Concentration on one coordinate",
+      "label": "fc-cor:k-root-closure-cylinder",
+      "manuscript_line": 1959,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.KGraph.exists_product_closure_order",
+        "SingletonTransfer.KGraph.productClosureThreshold",
+        "SingletonTransfer.KGraph.productClosureRadius"
+      ],
+      "parameter_scope": "tau=(1/128)(sigma/6)^(3/2) and radius fixed before r,xi; common N before arbitrary factor count. Actual k-1 distinct pins, neighborhood complement mass<=r, all outside sections<=xi. No new wrapper is needed.",
+      "notes": [
+        "The explicit heavy threshold and radius depend only on sigma; they precede r and the requested tail error xi. The common order cutoff precedes the alphabet and factor count. The conclusion uses actual k-1 distinct pins and the actual neighborhood-complement cylinder."
+      ],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.KGraph.exists_product_closure_order": "SingletonTransfer/Hypergraph/ProductClosureParameters.lean",
+        "SingletonTransfer.KGraph.productClosureThreshold": "SingletonTransfer/Hypergraph/ProductClosureParameters.lean",
+        "SingletonTransfer.KGraph.productClosureRadius": "SingletonTransfer/Hypergraph/ProductClosureParameters.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Hypergraph/ProductClosureParameters.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Hypergraph/ProductClosureParameters.lean": "ca09c42cdeb68426c1529d17db48895462ce893a5ed2d6653e19ca856a8c5290"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.16",
+      "kind": "lemma",
+      "title": "Concentration of the independent parts",
+      "label": "fc-lem:root-concentration",
+      "manuscript_line": 2071,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.KGraph.manuscript_root_concentration_finite",
+        "SingletonTransfer.KGraph.ManuscriptRootOrderConditions"
+      ],
+      "parameter_scope": "Every n satisfying exactly the original twelve displayed/base inequalities; no additional cutoff. Lean m=k-3. Original r=2/(2q+1), xi=r^3, eta=(h-1)/T and bound 104eta+2r^2.",
+      "notes": [
+        "The endpoint assumes exactly the displayed finite manuscript order inequalities through ManuscriptRootOrderConditions, with Lean m=k-3. It preserves r=2/(2*q+1), xi=r^3, eta=(h-1)/T and the strict bound K*r<104*eta+2*r^2; it does not replace them by an additional eventual-order cutoff."
+      ],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.KGraph.manuscript_root_concentration_finite": "SingletonTransfer/Hypergraph/FiniteManuscriptRootConcentration.lean",
+        "SingletonTransfer.KGraph.ManuscriptRootOrderConditions": "SingletonTransfer/Hypergraph/ManuscriptRootOrderConditions.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Hypergraph/FiniteManuscriptRootConcentration.lean",
+        "SingletonTransfer/Hypergraph/ManuscriptRootOrderConditions.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Hypergraph/FiniteManuscriptRootConcentration.lean": "727950db8d1fddcc432b9ebcc2262d489bc449016bd97a398d040e77cb924ada",
+        "SingletonTransfer/Hypergraph/ManuscriptRootOrderConditions.lean": "8869b7b8660b7d205d88fb75d0c297c97076050d74114c641f8e3cb472e2a87f"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.17",
+      "kind": "lemma",
+      "title": "Uniform marginals of coloured cliques",
+      "label": "fc-lem:higher-face-palette-clique-marginals",
+      "manuscript_line": 2207,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.FacePalette.uniformCliqueMarginals_of_averageCodegree"
+      ],
+      "parameter_scope": "Exact T*choose(T,k)*(r+choose(k-1,2)/n)<1 condition and uniform position marginals supported on actual palette cliques.",
+      "notes": [],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.FacePalette.uniformCliqueMarginals_of_averageCodegree": "SingletonTransfer/Palette/HigherFaceSampling.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Palette/HigherFaceSampling.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Palette/HigherFaceSampling.lean": "a2d5e8b320f06352ff06b941148c1b0710c14574c28c7577109c36262af82f93"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.18",
+      "kind": "lemma",
+      "title": "Bounded face alphabets",
+      "label": "fc-lem:higher-face-palette-pruning",
+      "manuscript_line": 2245,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.FacePalette.bounded_alphabets",
+        "SingletonTransfer.FacePalette.UniformCliqueMarginals.pruned"
+      ],
+      "parameter_scope": "Actual nonempty subalphabets; exact max(1,choose(n-j,k-j)+choose(n-j,T-j)) bound; support and all admissible T-sets preserved; uniform clique law retained.",
+      "notes": [],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.FacePalette.bounded_alphabets": "SingletonTransfer/Palette/HigherFacePruning.lean",
+        "SingletonTransfer.FacePalette.UniformCliqueMarginals.pruned": "SingletonTransfer/Palette/HigherFaceCliqueMarginals.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Palette/HigherFacePruning.lean",
+        "SingletonTransfer/Palette/HigherFaceCliqueMarginals.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Palette/HigherFacePruning.lean": "cca60d6b1b5d260a810a2d4aa6948312e4298f26978dad237ae4ce4aa1b65074",
+        "SingletonTransfer/Palette/HigherFaceCliqueMarginals.lean": "75abd588f073eb783036d35e5ae3c4f6d81d9ddbf63850da5e9af6f9b79e24f9"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.19",
+      "kind": "lemma",
+      "title": "Effective linear hypergraphs of high chromatic number",
+      "label": "fc-lem:higher-linear-chromatic-witness",
+      "manuscript_line": 2283,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.LinearChromatic.effectiveGraph",
+        "SingletonTransfer.LinearChromatic.effectiveGraph_linear",
+        "SingletonTransfer.LinearChromatic.effectiveGraph_monochromatic"
+      ],
+      "parameter_scope": "Ordinary finite algorithm for every s>=2,c>=1, including s=2 and c=1. Actual linear hypergraph with weak chromatic number greater than c.",
+      "notes": [],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json"
+      ],
+      "alternative_proof": true,
+      "declaration_sources": {
+        "SingletonTransfer.LinearChromatic.effectiveGraph": "SingletonTransfer/Constructions/LinearChromaticWitness.lean",
+        "SingletonTransfer.LinearChromatic.effectiveGraph_linear": "SingletonTransfer/Constructions/LinearChromaticWitness.lean",
+        "SingletonTransfer.LinearChromatic.effectiveGraph_monochromatic": "SingletonTransfer/Constructions/LinearChromaticWitness.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Constructions/LinearChromaticWitness.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Constructions/LinearChromaticWitness.lean": "1c8f1bb02bc76542d0b27bc64feb352aa28e70bf1f58b5fd9e562a95ce67fd28"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.20",
+      "kind": "proposition",
+      "title": "Product lemma for face palettes",
+      "label": "fc-prop:higher-face-palette-selector",
+      "manuscript_line": 2341,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.SingleCoreAxis.Admissible.root_sections_forbid_tuple_exact",
+        "SingletonTransfer.SingleCoreAxis.Admissible.exists_core_partition_of_regular_coordinate_exact",
+        "SingletonTransfer.SingleCoreAxis.higher_face_product_selector_finite",
+        "SingletonTransfer.SingleCoreAxis.admissible_of_coloured"
+      ],
+      "parameter_scope": "k=m+3>=3; q at the exact general-face threshold; every finite n satisfying ManuscriptRootOrderConditions, without an additional N cutoff; at least two factors; exact zero/one-core axis type space; arbitrary finite input/core vertex sets.",
+      "notes": [
+        "The finite-n endpoint was supplied and compiled by general_transfer. It consumes the weaker shared-profile Admissible predicate, so the explicit admissible_of_coloured theorem transfers the full independently labelled actual-face hypothesis. Support degrees, exact clique marginals, clone witness multiplicity and prescribed links are the actual palette data, not new premises standing for missing constructions."
+      ],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.SingleCoreAxis.Admissible.root_sections_forbid_tuple_exact": "SingletonTransfer/Theorems/FiniteSingleCoreAxisSelector.lean",
+        "SingletonTransfer.SingleCoreAxis.Admissible.exists_core_partition_of_regular_coordinate_exact": "SingletonTransfer/Theorems/FiniteSingleCoreAxisSelector.lean",
+        "SingletonTransfer.SingleCoreAxis.higher_face_product_selector_finite": "SingletonTransfer/Theorems/FiniteSingleCoreAxisSelector.lean",
+        "SingletonTransfer.SingleCoreAxis.admissible_of_coloured": "SingletonTransfer/Palette/SingleCoreAxisCompiler.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/FiniteSingleCoreAxisSelector.lean",
+        "SingletonTransfer/Palette/SingleCoreAxisCompiler.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/FiniteSingleCoreAxisSelector.lean": "77cca19650c4506693f08a9185ee0ffe9619f1f802db1d5ee07eed8f917b1c86",
+        "SingletonTransfer/Palette/SingleCoreAxisCompiler.lean": "ef1a3e2754e3f015f7d0ac49b68d75c1f72db303b4e450d9d86f0f6d60ca979b"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.21",
+      "kind": "lemma",
+      "title": "Realization of the product types",
+      "label": "fc-lem:higher-face-axis-compiler",
+      "manuscript_line": 2425,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.CoreAxis.exists_coloured_universal_product_compiler",
+        "SingletonTransfer.CoreAxis.colouredUniversalOrder",
+        "SingletonTransfer.CoreAxis.colouredUniversalOrder_spec",
+        "SingletonTransfer.SingleCoreAxis.universalOrder_spec"
+      ],
+      "parameter_scope": "Every finite palette list and finite input family; all independently chosen labels on each actual source face; repeated type maps allowed whenever projected edges are legal; N precedes the chosen universal realizations.",
+      "notes": [
+        "The catalogue enumerates each entire source graph decoration, not one shared global profile. The fixed test graph embeds injectively into the actual product with core coordinates fixed. universalOrder is an ordinary executable natural-number definition. The exact manuscript Q is obtained with toAmbient from SingleCoreAxis.TypeSpace; no extension to multicore types is assumed."
+      ],
+      "reviewer": "restore_lean_runtime",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.CoreAxis.exists_coloured_universal_product_compiler": "SingletonTransfer/Palette/CoreAxisColouredCompiler.lean",
+        "SingletonTransfer.CoreAxis.colouredUniversalOrder": "SingletonTransfer/Palette/CoreAxisColouredComputation.lean",
+        "SingletonTransfer.CoreAxis.colouredUniversalOrder_spec": "SingletonTransfer/Palette/CoreAxisColouredComputation.lean",
+        "SingletonTransfer.SingleCoreAxis.universalOrder_spec": "SingletonTransfer/Palette/SingleCoreAxisCompiler.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Palette/CoreAxisColouredCompiler.lean",
+        "SingletonTransfer/Palette/CoreAxisColouredComputation.lean",
+        "SingletonTransfer/Palette/SingleCoreAxisCompiler.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Palette/CoreAxisColouredCompiler.lean": "1317b55b18a899429db03fb0fd741a7bfa903a40c1b056511956c42b8eac36d8",
+        "SingletonTransfer/Palette/CoreAxisColouredComputation.lean": "268b660ce4085134ae70cf7577233870a2f482b67bf0905de668273903ba10d4",
+        "SingletonTransfer/Palette/SingleCoreAxisCompiler.lean": "ef1a3e2754e3f015f7d0ac49b68d75c1f72db303b4e450d9d86f0f6d60ca979b"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.22",
+      "kind": "corollary",
+      "title": "A finite family of face palettes",
+      "label": "fc-cor:higher-face-fixed-list",
+      "manuscript_line": 2490,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.VariableFaceCatalogue.candidates",
+        "SingletonTransfer.VariableFaceCatalogue.mem_candidates",
+        "SingletonTransfer.VariableFaceCatalogue.candidates_nonempty",
+        "SingletonTransfer.VariableFaceCatalogue.exists_exact_representation",
+        "SingletonTransfer.VariableFaceCatalogue.exists_bounded_catalogue_representation",
+        "SingletonTransfer.VariableFaceCatalogue.exists_rational_threshold_equivalent",
+        "SingletonTransfer.VariableFaceCatalogue.familyCandidates",
+        "SingletonTransfer.VariableFaceCatalogue.repeatedMember_has_two",
+        "SingletonTransfer.SingleCoreAxis.computedRealizationProduct_spec"
+      ],
+      "parameter_scope": "Every proper typed face has its own size in 1..K_j(n,T). Arbitrary finite lists of prescribed cores; n>=T and d*n<=n-s (equivalently r*n>=s when d=1-r) give nonemptiness.",
+      "notes": [
+        "Alphabet representation uses bijections and retains each actual size, without padding to the maximum. CheckValid uses finite checks and the verified rational marginal-certificate algorithm. The enumerator accepts rational cutoffs; every fixed real d has exactly the same catalogue as q=ceil(d*n)/n for n>0, so no computational Real comparison is asserted. Explicit integer cutoffs are the finite data required for real thresholds. Concrete universal auxiliary types, face labels, realizations, product and common order are ordinary executable definitions. Duplicating a nonempty list supplies two factors when needed."
+      ],
+      "reviewer": "restore_lean_runtime",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.VariableFaceCatalogue.candidates": "SingletonTransfer/Palette/VariableFaceCatalogue.lean",
+        "SingletonTransfer.VariableFaceCatalogue.mem_candidates": "SingletonTransfer/Palette/VariableFaceCatalogue.lean",
+        "SingletonTransfer.VariableFaceCatalogue.candidates_nonempty": "SingletonTransfer/Palette/VariableFaceCatalogue.lean",
+        "SingletonTransfer.VariableFaceCatalogue.exists_exact_representation": "SingletonTransfer/Palette/VariableFaceCatalogueRepresentation.lean",
+        "SingletonTransfer.VariableFaceCatalogue.exists_bounded_catalogue_representation": "SingletonTransfer/Palette/VariableFaceCatalogueRepresentation.lean",
+        "SingletonTransfer.VariableFaceCatalogue.exists_rational_threshold_equivalent": "SingletonTransfer/Palette/VariableFaceCatalogueRealThreshold.lean",
+        "SingletonTransfer.VariableFaceCatalogue.familyCandidates": "SingletonTransfer/Palette/VariableFaceCatalogueFamily.lean",
+        "SingletonTransfer.VariableFaceCatalogue.repeatedMember_has_two": "SingletonTransfer/Palette/VariableFaceCatalogueFamily.lean",
+        "SingletonTransfer.SingleCoreAxis.computedRealizationProduct_spec": "SingletonTransfer/Palette/EffectiveCoreAxisRealizations.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Palette/VariableFaceCatalogue.lean",
+        "SingletonTransfer/Palette/VariableFaceCatalogueRepresentation.lean",
+        "SingletonTransfer/Palette/VariableFaceCatalogueRealThreshold.lean",
+        "SingletonTransfer/Palette/VariableFaceCatalogueFamily.lean",
+        "SingletonTransfer/Palette/EffectiveCoreAxisRealizations.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Palette/VariableFaceCatalogue.lean": "6bb5a1198354b9dd9755ce7c8cd83a5757fdefbf78a0e9989b61a386626a5188",
+        "SingletonTransfer/Palette/VariableFaceCatalogueRepresentation.lean": "32d39c1e7a2322cdab7897f94bdc724b1fe9b2e7eab8b94ee88afc3dafbc0372",
+        "SingletonTransfer/Palette/VariableFaceCatalogueRealThreshold.lean": "8fbf5d552c017de57f636bb968dcb1cc2871a96d090158622ea49c89cb1967dd",
+        "SingletonTransfer/Palette/VariableFaceCatalogueFamily.lean": "19281f92e5da0465e1ab7164efdd5cdf6239b2a11c05ff28cc9c8e5836245ff3",
+        "SingletonTransfer/Palette/EffectiveCoreAxisRealizations.lean": "166b9f3f958b2e7699c0131ca50297a2931a283d5fec4fcf6a3f048e5937c932"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.23",
+      "kind": "theorem",
+      "title": "Counting extensions of a core",
+      "label": "fc-thm:higher-fixed-complex-extraction",
+      "manuscript_line": 2684,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Regularity.RankHostGeometry.exists_pinned_counting_sample_at_manuscript_order",
+        "SingletonTransfer.Regularity.exists_variable_pinned_face_catalogue_extraction"
+      ],
+      "parameter_scope": "Arbitrary real d>=0, g>0, d+g<=1; k=r+2>=3; T>=k; exactly the displayed auxiliary-order and exponential-tail conditions, plus the displayed clique budget. The strict original d,g range is included. Every catalogue member p may have a separately fixed H p, type assignment and face assignment.",
+      "notes": [
+        "No extra auxiliary threshold n>=M is imposed. The later M is a host partition-class/order budget. The strengthened internal sampling margins a=d+7g/16 and zeta=3g/8 make the original n and tail bounds sufficient. eta,c,N are chosen before the host and before the exact core embedding f. The conclusion counts c*N_host^(H p) genuine injective realization embeddings, each extending this same f pointwise. Hmax affects only uniform counting parameters."
+      ],
+      "reviewer": "restore_lean_runtime",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.Regularity.RankHostGeometry.exists_pinned_counting_sample_at_manuscript_order": "SingletonTransfer/Regularity/PinnedCountingSampleAtOrder.lean",
+        "SingletonTransfer.Regularity.exists_variable_pinned_face_catalogue_extraction": "SingletonTransfer/Regularity/VariablePinnedFaceCatalogueExtraction.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Regularity/PinnedCountingSampleAtOrder.lean",
+        "SingletonTransfer/Regularity/VariablePinnedFaceCatalogueExtraction.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Regularity/PinnedCountingSampleAtOrder.lean": "f6260e8023125c648f098d404b961f96dae1bbf611bc3d7c5e1760af134b61a4",
+        "SingletonTransfer/Regularity/VariablePinnedFaceCatalogueExtraction.lean": "dfe54b5b6e92a3081bfb58aacecddef839ee1943e7c6a6fff11a4166483976ea"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.24",
+      "kind": "corollary",
+      "title": "Positive density of a realization",
+      "label": "fc-cor:higher-positive-fixed-realization",
+      "manuscript_line": 2877,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.KGraph.exists_many_dependent_fixed_core_extensions",
+        "SingletonTransfer.KGraph.exists_positive_dependent_realization",
+        "SingletonTransfer.Regularity.exists_variable_positive_realization"
+      ],
+      "parameter_scope": "The same real parameters and exact n conditions as 4.23; at least a*N_host^L distinct good labelled core embeddings; each realization may have a different auxiliary order H p.",
+      "notes": [
+        "The exact output coefficient is a*c/|P| and the exponent is L+H p=v(G_p). Full labelled extensions of different core maps are disjoint because restriction recovers the exact map. The theorem does not replace the dependent orders by one common realization order."
+      ],
+      "reviewer": "restore_lean_runtime",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.KGraph.exists_many_dependent_fixed_core_extensions": "SingletonTransfer/Constructions/DependentPinnedExtensionCounts.lean",
+        "SingletonTransfer.KGraph.exists_positive_dependent_realization": "SingletonTransfer/Constructions/DependentPinnedExtensionCounts.lean",
+        "SingletonTransfer.Regularity.exists_variable_positive_realization": "SingletonTransfer/Regularity/VariablePinnedPositiveRealization.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Constructions/DependentPinnedExtensionCounts.lean",
+        "SingletonTransfer/Regularity/VariablePinnedPositiveRealization.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Constructions/DependentPinnedExtensionCounts.lean": "2244a7c95d1e09f8a6afd1f4c62e6d18193539db79e42a0c0aa64273e9de5bf5",
+        "SingletonTransfer/Regularity/VariablePinnedPositiveRealization.lean": "4f18d61768c19977382148a5219058185630609c7a9e4de9c81941593b9321b8"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "4.25",
+      "kind": "theorem",
+      "title": "A direct codegree construction",
+      "label": "fc-thm:direct-q-root",
+      "manuscript_line": 2998,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Direct.graph",
+        "SingletonTransfer.Direct.density_direct_eq",
+        "SingletonTransfer.Direct.direct_codegree_transfer",
+        "SingletonTransfer.Direct.no_joinPartition",
+        "SingletonTransfer.Direct.vertex_card_zero",
+        "SingletonTransfer.Direct.vertex_card_succ",
+        "SingletonTransfer.Direct.graph_edges_card_succ"
+      ],
+      "parameter_scope": "Every natural q, including the manuscript q>=1 range, and every finite three-graph F with an edge. The literal recursive D_q(F) has codegree density Psi_q(density(F)), lies outside the q-part join class for F, and satisfies the actual vertex and edge recurrences. The F32 numerical seed and examples are supplementary unconditional endpoints.",
+      "notes": [
+        "The baseline constructs the literal recursive D_q(F), proves the codegree identity and exclusion from the q-part join class for every natural q (including q=0), and proves the actual vertex/edge recurrences. Thus it covers the manuscript q>=1 statement without an external numerical seed.",
+        "The phase46 supplemental numerical endpoints prove density(F32)=1/3 internally, hence density(D_q(F32))=(2*q+1)/(2*q+3) for every q, and the first graph has 135 vertices, 233 edges, and density 3/5. These new corollaries have source compilation and an independent semantic review; their final unified verification is tracked separately from the baseline status."
+      ],
+      "reviewer": "check_chat_continuation",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "additional_declarations": [
+        "SingletonTransfer.F32.f32_density",
+        "SingletonTransfer.Direct.f32_first_unconditional",
+        "SingletonTransfer.Direct.f32_family_density_unconditional"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.Direct.graph": "SingletonTransfer/Constructions/Direct.lean",
+        "SingletonTransfer.Direct.density_direct_eq": "SingletonTransfer/Theorems/DirectCodegree.lean",
+        "SingletonTransfer.Direct.direct_codegree_transfer": "SingletonTransfer/Theorems/DirectCodegree.lean",
+        "SingletonTransfer.Direct.no_joinPartition": "SingletonTransfer/Constructions/Direct.lean",
+        "SingletonTransfer.Direct.vertex_card_zero": "SingletonTransfer/Constructions/Direct.lean",
+        "SingletonTransfer.Direct.vertex_card_succ": "SingletonTransfer/Constructions/Direct.lean",
+        "SingletonTransfer.Direct.graph_edges_card_succ": "SingletonTransfer/Constructions/DirectCounts.lean",
+        "SingletonTransfer.F32.f32_density": "SingletonTransfer/Theorems/F32CodegreeDensity.lean",
+        "SingletonTransfer.Direct.f32_first_unconditional": "SingletonTransfer/Theorems/F32NumericalExamples.lean",
+        "SingletonTransfer.Direct.f32_family_density_unconditional": "SingletonTransfer/Theorems/F32NumericalExamples.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Constructions/Direct.lean",
+        "SingletonTransfer/Theorems/DirectCodegree.lean",
+        "SingletonTransfer/Constructions/DirectCounts.lean",
+        "SingletonTransfer/Theorems/F32CodegreeDensity.lean",
+        "SingletonTransfer/Theorems/F32NumericalExamples.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Constructions/Direct.lean": "7d6f2560eaebcbc997e7cc1ec5f817dc2bc0b1eae27f47addf2f0f80ed55d247",
+        "SingletonTransfer/Theorems/DirectCodegree.lean": "7e30af4b6a9ceb78cfd3c55f30379768520cbaf3419156e22e6ce3640429470b",
+        "SingletonTransfer/Constructions/DirectCounts.lean": "a62042016d1d44d62b7685c8c2908849d2d9e7ab14399157e36c00ce56c0f8c8",
+        "SingletonTransfer/Theorems/F32CodegreeDensity.lean": "d67f88ac5be87558243e04c679f5922ceed8b98e094c3711c8dd6e7324eaa99e",
+        "SingletonTransfer/Theorems/F32NumericalExamples.lean": "0ace83bf628e060c440b6eac19acd5621ffafc7ad706ede9afd92947801686d1"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "5.1",
+      "kind": "theorem",
+      "title": "Vertex--pair density transformation",
+      "label": "fv-thm:transfer",
+      "manuscript_line": 3103,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.VertexPairPaletteTransfer.computedGraph",
+        "SingletonTransfer.VertexPairPaletteTransfer.computedGraph_spec"
+      ],
+      "parameter_scope": "Finite nonempty family with an edge in each input; h=max(3,max choose(v(F),2)); q>=2^100*h^8. Ordinary def returns an actual graph on Fin(computedOrder); actual vertex-pair density equals phi(q,3,input density). The computation does not take the input density.",
+      "notes": [],
+      "reviewer": "check_chat_continuation",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-vertex-pair-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.VertexPairPaletteTransfer.computedGraph": "SingletonTransfer/Theorems/EffectiveVertexPairTransfer.lean",
+        "SingletonTransfer.VertexPairPaletteTransfer.computedGraph_spec": "SingletonTransfer/Theorems/EffectiveVertexPairTransfer.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/EffectiveVertexPairTransfer.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/EffectiveVertexPairTransfer.lean": "d18255764fd1890e70212af0dec0b6da409467d227334117baf390fc4a9d9bb5"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "5.2",
+      "kind": "lemma",
+      "title": "The palette characterization",
+      "label": "fv-lem:palette-formula",
+      "manuscript_line": 3120,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.VertexPairDensity.density_eq_deficientCoordinateCapacity",
+        "SingletonTransfer.Palette.exists_uniform_deficient_coordinateDegree_above",
+        "SingletonTransfer.Palette.uniform_deficient_coordinateDegree_le_capacity"
+      ],
+      "parameter_scope": "Actual finite-family vertex-pair density equals the full deficient coordinate-degree capacity. Uniform palettes have the same supremum by explicit cofinality and the reverse upper inequality; no prescribed palette-order cutoff is substituted.",
+      "notes": [],
+      "reviewer": "check_chat_continuation",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-vertex-pair-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.VertexPairDensity.density_eq_deficientCoordinateCapacity": "SingletonTransfer/Density/VertexPairUpper.lean",
+        "SingletonTransfer.Palette.exists_uniform_deficient_coordinateDegree_above": "SingletonTransfer/Palette/UniformCoordinateCapacity.lean",
+        "SingletonTransfer.Palette.uniform_deficient_coordinateDegree_le_capacity": "SingletonTransfer/Palette/UniformCoordinateCapacity.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Density/VertexPairUpper.lean",
+        "SingletonTransfer/Palette/UniformCoordinateCapacity.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Density/VertexPairUpper.lean": "b380591aaf5671e20e8f9b5d93d4528a1a95ebd24c1164e4d3f3bcf1ed57321c",
+        "SingletonTransfer/Palette/UniformCoordinateCapacity.lean": "0c7bdc766eb5d2d21e5ecceab6961386ee63723dca7060d9b8c35ee99cbcf732"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "5.3",
+      "kind": "lemma",
+      "title": "Capacity of the root construction",
+      "label": "fv-lem:capacity",
+      "manuscript_line": 3169,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Palette.Hom.coordinateDegreeCapacity_le",
+        "SingletonTransfer.Palette.rootCoordinateCapacity_eq_phi",
+        "SingletonTransfer.ternary_phi_zero_gap",
+        "SingletonTransfer.phi_mono"
+      ],
+      "parameter_scope": "Monotonicity under actual homomorphisms; exact root-class capacity for q>=5. The displayed strict beta>gamma+3/q^2 follows from ternary_phi_zero_gap and phi_mono using nonnegativity of deficient capacity.",
+      "notes": [],
+      "reviewer": "check_chat_continuation",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-vertex-pair-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.Palette.Hom.coordinateDegreeCapacity_le": "SingletonTransfer/Palette/CoordinateDegreePushforward.lean",
+        "SingletonTransfer.Palette.rootCoordinateCapacity_eq_phi": "SingletonTransfer/Constructions/RootCoordinateClassCapacity.lean",
+        "SingletonTransfer.ternary_phi_zero_gap": "SingletonTransfer/Transforms/TernaryDegreeBalance.lean",
+        "SingletonTransfer.phi_mono": "SingletonTransfer/Transforms/Phi.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Palette/CoordinateDegreePushforward.lean",
+        "SingletonTransfer/Constructions/RootCoordinateClassCapacity.lean",
+        "SingletonTransfer/Transforms/TernaryDegreeBalance.lean",
+        "SingletonTransfer/Transforms/Phi.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Palette/CoordinateDegreePushforward.lean": "ebec588631aed1a0e9a9ab0e6e73cce879e8a473f7f9d3e09a75c677ab76ac8a",
+        "SingletonTransfer/Constructions/RootCoordinateClassCapacity.lean": "6fe04f77405ca00ed49825b11f2f485974f0518579472be88506c4c688479920",
+        "SingletonTransfer/Transforms/TernaryDegreeBalance.lean": "70db8a25ec03e6aff35ca775b47c64bb51a05b3e469e78ac9213d51f3599f747",
+        "SingletonTransfer/Transforms/Phi.lean": "c1a5bdea6fd74949964a6480a2da166efc268c45c70d27a5c7a03c9851af39a0"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "5.4",
+      "kind": "lemma",
+      "title": "Weighted repair",
+      "label": "fv-lem:repair",
+      "manuscript_line": 3258,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Palette.effectiveRootRepairBound_spec",
+        "SingletonTransfer.Palette.effectiveRootClassRepairBound",
+        "SingletonTransfer.Palette.effectiveRootClassRepairBound_spec"
+      ],
+      "parameter_scope": "Computable cutoff for every positive rational theta, before host order and real weights; actual same-color tuple deletion, loss<=theta, and an actual map to the finite root class. Host palettes are represented on Fin(m), the project finite-palette representation.",
+      "notes": [],
+      "reviewer": "check_chat_continuation",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-vertex-pair-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.Palette.effectiveRootRepairBound_spec": "SingletonTransfer/Palette/EffectiveWeightedRootRepair.lean",
+        "SingletonTransfer.Palette.effectiveRootClassRepairBound": "SingletonTransfer/Palette/EffectiveWeightedRootRepair.lean",
+        "SingletonTransfer.Palette.effectiveRootClassRepairBound_spec": "SingletonTransfer/Palette/EffectiveWeightedRootRepair.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Palette/EffectiveWeightedRootRepair.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Palette/EffectiveWeightedRootRepair.lean": "6bacb73a0de1178e122e65d070cc2711c3f94d4193caa2537e3e6660c8a9a44c"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "5.5",
+      "kind": "lemma",
+      "title": "Forcing a root label",
+      "label": "fv-lem:pin",
+      "manuscript_line": 3401,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Palette.root_pinning_at_manuscript_parameters",
+        "SingletonTransfer.Palette.manuscriptRootPinningBudget"
+      ],
+      "parameter_scope": "Exact prescribed m_pin satisfying the manuscript dyadic tail; p=1+(q+1)m_pin and zeta=1/(24(q+1)^2*m_pin^2). The witness is an actual induced subpalette containing c, with card<=p, forcing a nonstar root label. The theorem works under the weaker general homomorphism input, and thus includes the stated deficient-subpalette case.",
+      "notes": [],
+      "reviewer": "check_chat_continuation",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-vertex-pair-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.Palette.root_pinning_at_manuscript_parameters": "SingletonTransfer/Constructions/ManuscriptRootPinning.lean",
+        "SingletonTransfer.Palette.manuscriptRootPinningBudget": "SingletonTransfer/Constructions/ManuscriptRootPinningBudget.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Constructions/ManuscriptRootPinning.lean",
+        "SingletonTransfer/Constructions/ManuscriptRootPinningBudget.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Constructions/ManuscriptRootPinning.lean": "a721089f468bc16c62628d81c761fcb3621309865857f1e4c766639851b22721",
+        "SingletonTransfer/Constructions/ManuscriptRootPinningBudget.lean": "f13a9b3543bec3973f34464cd642887b5b38b310c7c1b98c28c03c3b63a1dfc1"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "5.6",
+      "kind": "lemma",
+      "title": "Extension of the root labelling",
+      "label": "fv-lem:extension",
+      "manuscript_line": 3473,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Palette.exists_rootClass_obstruction_at_manuscript_bound",
+        "SingletonTransfer.Palette.manuscriptRootExtensionBound"
+      ],
+      "parameter_scope": "Exact S=q*p+choose(q,2), K=q*p+q^2, J=p+q*(K+1)+1, N*=S+H*J+3*K+3. Retains q>=100, q*kappa>=20000, the dyadic pinning choice, and all three rho upper bounds. Actual original G_i, data set W, subrelation P<=Q[W], normalized data weight, and full-shadow nonneighbors. Output is actual induced U with card<=N*, excluding every finite RootClass target.",
+      "notes": [],
+      "reviewer": "check_chat_continuation",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-vertex-pair-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.Palette.exists_rootClass_obstruction_at_manuscript_bound": "SingletonTransfer/Palette/ManuscriptRootExtension.lean",
+        "SingletonTransfer.Palette.manuscriptRootExtensionBound": "SingletonTransfer/Palette/ExactRootExtension.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Palette/ManuscriptRootExtension.lean",
+        "SingletonTransfer/Palette/ExactRootExtension.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Palette/ManuscriptRootExtension.lean": "1679a34c417bd61e098dbab6ada8427689eba9ef33a118b658fee5c00a564c73",
+        "SingletonTransfer/Palette/ExactRootExtension.lean": "b912b0904ddbfeee93430d1376831ddad3eb40878fed3447dca557f0b4542094"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "5.7",
+      "kind": "lemma",
+      "title": "Stability of the root construction",
+      "label": "fv-lem:stability",
+      "manuscript_line": 3562,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Palette.exists_manuscript_stable_blocks",
+        "SingletonTransfer.Palette.exists_manuscript_stable_blocks_of_rootClass_hom",
+        "SingletonTransfer.Palette.ManuscriptStableBlocks",
+        "SingletonTransfer.manuscript_stability_mass_estimates"
+      ],
+      "parameter_scope": "Literal z0=rho^4/(256*q), epsilon0=(z0/16)^2. All source layers compiled with zero warnings. Output packages actual original finite G_i and W, a deficient subrelation on the type W itself, the exact original conditioned weight, |mu(G_i)-s*/q|<=2rho, mu(W)>=1/(2sqrt(q)), data degree>=a-q*rho^2, and 36q^2*rho / 27q^3*rho missing-pair bounds. The hypothesis rho<=1/(100q) is weaker than the original three tolerances, not stronger.",
+      "notes": [],
+      "reviewer": "check_chat_continuation",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-vertex-pair-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.Palette.exists_manuscript_stable_blocks": "SingletonTransfer/Palette/ManuscriptRootStability.lean",
+        "SingletonTransfer.Palette.exists_manuscript_stable_blocks_of_rootClass_hom": "SingletonTransfer/Palette/ManuscriptRootStability.lean",
+        "SingletonTransfer.Palette.ManuscriptStableBlocks": "SingletonTransfer/Palette/ManuscriptStableBlocks.lean",
+        "SingletonTransfer.manuscript_stability_mass_estimates": "SingletonTransfer/Transforms/ManuscriptStabilityEstimates.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Palette/ManuscriptRootStability.lean",
+        "SingletonTransfer/Palette/ManuscriptStableBlocks.lean",
+        "SingletonTransfer/Transforms/ManuscriptStabilityEstimates.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Palette/ManuscriptRootStability.lean": "e9b79215fc9e55b6e72454d3c3a91fd797087fbec8cc23c39449084cbb620336",
+        "SingletonTransfer/Palette/ManuscriptStableBlocks.lean": "5b264177d93e39056713ea4bef6933d06facb83d834b2fd6ff257c965c7ec963",
+        "SingletonTransfer/Transforms/ManuscriptStabilityEstimates.lean": "686b21a9fda748b88f2efd0b1e4bae8b1021d62a4fa11fbe6fa413f474ae4872"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "5.8",
+      "kind": "proposition",
+      "title": "Bounded obstruction",
+      "label": "fv-prop:obstruction",
+      "manuscript_line": 3647,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Palette.effectiveVertexPairLocalBound",
+        "SingletonTransfer.Palette.effectiveVertexPairLocalBound_obstruction",
+        "SingletonTransfer.Palette.deficientCoordinateCapacity_le_one_sub_effectiveGap",
+        "SingletonTransfer.Palette.exists_vertexPair_bounded_rootClass_obstruction"
+      ],
+      "parameter_scope": "A genuine computable N depending only on the finite input and q, fixed before a and every palette, detects strict coordinate-capacity excess. Actual induced source palette; projection handles arbitrary non-rainbow palettes. The proposition statement does not prescribe N=max(N*,M); the existing executable bound is a different valid bound. Exact N* in Lemma 5.6 and exact epsilon0 in Lemma 5.7 are now separate direct endpoints.",
+      "notes": [],
+      "reviewer": "check_chat_continuation",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-vertex-pair-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.Palette.effectiveVertexPairLocalBound": "SingletonTransfer/Palette/EffectiveRootLocalToGlobal.lean",
+        "SingletonTransfer.Palette.effectiveVertexPairLocalBound_obstruction": "SingletonTransfer/Palette/EffectiveVertexPairObstruction.lean",
+        "SingletonTransfer.Palette.deficientCoordinateCapacity_le_one_sub_effectiveGap": "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+        "SingletonTransfer.Palette.exists_vertexPair_bounded_rootClass_obstruction": "SingletonTransfer/Palette/VertexPairBoundedObstruction.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Palette/EffectiveRootLocalToGlobal.lean",
+        "SingletonTransfer/Palette/EffectiveVertexPairObstruction.lean",
+        "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+        "SingletonTransfer/Palette/VertexPairBoundedObstruction.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Palette/EffectiveRootLocalToGlobal.lean": "e713e046b894bfa73b41408c92bb03fa2c77eeb1aece66876e06ebba8b2eeb23",
+        "SingletonTransfer/Palette/EffectiveVertexPairObstruction.lean": "a3e9f8dc91bf654b08c96d6d1143915633425923824d63df248f0503d2483b46",
+        "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean": "4f34e5294f0a1d5e97febe061dae7ef82d7fa741c304154697e392ec54da5e81",
+        "SingletonTransfer/Palette/VertexPairBoundedObstruction.lean": "d8f71877cd790614e70d5b93f1d43c2e356bd3ebd33d47beeb6285c63cb6f873"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "5.9",
+      "kind": "lemma",
+      "title": "Weighted product lemma",
+      "label": "fv-lem:selector",
+      "manuscript_line": 3687,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Palette.exists_rootClass_image_factor_of_general_dense_shadow_product_hom",
+        "SingletonTransfer.Palette.averageCoordinateDegree_rainbowBlowup_lower",
+        "SingletonTransfer.Palette.rootClass_hom_rainbowBlowup_iff"
+      ],
+      "parameter_scope": "Arbitrary finite product factors, with no factor Rainbow assumption; positive weights and only average coordinate degree above gamma=1-3/q+3/q^2. Returns an actual original factor mapping to a finite root-class target. Only the forbidden source palettes are rainbow, as is true for the manuscript face palettes; all input colors including isolates are retained.",
+      "notes": [],
+      "reviewer": "check_chat_continuation",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-vertex-pair-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.Palette.exists_rootClass_image_factor_of_general_dense_shadow_product_hom": "SingletonTransfer/Theorems/GeneralVertexPairProductSelector.lean",
+        "SingletonTransfer.Palette.averageCoordinateDegree_rainbowBlowup_lower": "SingletonTransfer/Palette/RainbowCoordinateDegrees.lean",
+        "SingletonTransfer.Palette.rootClass_hom_rainbowBlowup_iff": "SingletonTransfer/Palette/RainbowRootLabelling.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/GeneralVertexPairProductSelector.lean",
+        "SingletonTransfer/Palette/RainbowCoordinateDegrees.lean",
+        "SingletonTransfer/Palette/RainbowRootLabelling.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/GeneralVertexPairProductSelector.lean": "65d8a35e6561544ede506021211fe3d0c70523f0742bd5141e638a9bd46e76e3",
+        "SingletonTransfer/Palette/RainbowCoordinateDegrees.lean": "39cb8281a5c0e73638d2cf5ac70d801c8a19dfa516cc73f8531c0d33a9e6299d",
+        "SingletonTransfer/Palette/RainbowRootLabelling.lean": "5ca7528fd7ec49bbcc9d7dbc1a98a8655df73f6adbe6a4027582d0511a4dcb39"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "5.10",
+      "kind": "lemma",
+      "title": "A degree-preserving extension",
+      "label": "fv-lem:guard",
+      "manuscript_line": 3923,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Palette.averageGuardPrecision",
+        "SingletonTransfer.Palette.averageGuardSampleSize",
+        "SingletonTransfer.Palette.averageGuardDenominator",
+        "SingletonTransfer.Palette.exists_induced_average_degree_guard"
+      ],
+      "parameter_scope": "Only the manuscript supported average-degree assumption, not separate coordinate lower bounds. Ordinary integer m,D depend only on N,positive rational delta. Actual C contains B, has card<=N+m and lies in original positive support; actual induced Q[C] gets positive integer counts summing to D and strict average degree>gamma+delta/4. The construction uses a different valid computable m,D than the illustrative values in the proof; the lemma statement fixes no formula for them.",
+      "notes": [],
+      "reviewer": "check_chat_continuation",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-vertex-pair-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.Palette.averageGuardPrecision": "SingletonTransfer/Palette/InducedAverageDegreeGuard.lean",
+        "SingletonTransfer.Palette.averageGuardSampleSize": "SingletonTransfer/Palette/InducedAverageDegreeGuard.lean",
+        "SingletonTransfer.Palette.averageGuardDenominator": "SingletonTransfer/Palette/InducedAverageDegreeGuard.lean",
+        "SingletonTransfer.Palette.exists_induced_average_degree_guard": "SingletonTransfer/Palette/InducedAverageDegreeGuard.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Palette/InducedAverageDegreeGuard.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Palette/InducedAverageDegreeGuard.lean": "2ab621e50360ced1af7cbb59ddef7a98f86d131c356022011701c4635ac2f8d9"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "6.1",
+      "kind": "proposition",
+      "title": "Directed-incidence representation",
+      "label": "fh-prop:directed-representation",
+      "manuscript_line": 4052,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.CherryDensity.density_eq_directed_manuscript_incidence",
+        "SingletonTransfer.CherryDensity.density_le_of_manuscript_shadow_colouring"
+      ],
+      "parameter_scope": "Finite nonempty forbidden families with edges; every order of the full original vertex set, including isolated vertices; source palette restricted to the actual shadow. The homomorphism upper bound takes a rainbow directed relation and a graph with edges.",
+      "notes": [
+        "The final representation uses the literal manuscript ordered shadow-incidence relation (ij,ik,jk), with every original vertex ordering and every isolated vertex retained.",
+        "The homomorphism inequality concerns the actual original-host cherry density and a rainbow directed target; the coordinate convention is discharged by an explicit reverse-order construction, not assumed as an identification."
+      ],
+      "reviewer": "root; check_chat_continuation",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.CherryDensity.density_eq_directed_manuscript_incidence": "SingletonTransfer/Theorems/ManuscriptDirectedPhysicalCompiler.lean",
+        "SingletonTransfer.CherryDensity.density_le_of_manuscript_shadow_colouring": "SingletonTransfer/Theorems/ManuscriptDirectedPhysicalCompiler.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/ManuscriptDirectedPhysicalCompiler.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/ManuscriptDirectedPhysicalCompiler.lean": "3e045947b4177270ab738c481a4b57ccf45a305f5c2b3f41391aa7bb932965de"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "6.2",
+      "kind": "theorem",
+      "title": "Cherry density transformation",
+      "label": "fh-thm:cherry-transfer",
+      "manuscript_line": 4065,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.ShadowCherryTransfer.computedThreshold",
+        "SingletonTransfer.ShadowCherryTransfer.computedGraph",
+        "SingletonTransfer.ShadowCherryTransfer.computedGraph_spec",
+        "SingletonTransfer.ShadowCherryTransfer.cherry_transfer"
+      ],
+      "parameter_scope": "Every finite nonempty family of three-graphs with edges, arbitrary original vertex orders and isolates; every integer q>=2^100*h_*^8, h_*=max_i |edgeShadow_2(F_i)|.",
+      "notes": [
+        "The threshold is the true shadow size, not all ambient pairs. An ambient-pair bound enters only an output blowup that turns source homomorphisms into actual injective data obstructions. The returned graph and search are ordinary executable constructions on finitely encoded input. The theorem gives exact psi_q(cherry density) and actual pair-label obstruction."
+      ],
+      "reviewer": "restore_lean_runtime",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.ShadowCherryTransfer.computedThreshold": "SingletonTransfer/Theorems/EffectiveShadowCherryTransfer.lean",
+        "SingletonTransfer.ShadowCherryTransfer.computedGraph": "SingletonTransfer/Theorems/EffectiveShadowCherryTransfer.lean",
+        "SingletonTransfer.ShadowCherryTransfer.computedGraph_spec": "SingletonTransfer/Theorems/EffectiveShadowCherryTransfer.lean",
+        "SingletonTransfer.ShadowCherryTransfer.cherry_transfer": "SingletonTransfer/Theorems/EffectiveShadowCherryTransfer.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/EffectiveShadowCherryTransfer.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/EffectiveShadowCherryTransfer.lean": "8df029383df40342a397f7d24b0fac03a3786161b49409d40261cef553405869"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "6.3",
+      "kind": "lemma",
+      "title": "A count independent of the number of colours",
+      "label": "fh-lem:observation",
+      "manuscript_line": 4102,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Cherry.exists_manuscript_evaluation_count_all_large_orders"
+      ],
+      "parameter_scope": "For 0<sigma<1 and 0<s<=1, a finite ordered target family with edges, and palette-size-independent manuscript-incidence weighted seeds at degree d-sigma: for every Q there is n>=3 such that every N>=n, finite X, and actual EvaluationModel Q (Fin N) X with ManuscriptCompletionDense d has an increasing original-vertex embedding of some target with literal manuscript count at least c=(((1-sigma/4)^m*s/2)^E)/2, where m is the maximum actual two-shadow size and E the maximum edge count.",
+      "notes": [
+        "The final endpoint quantifies over all host orders N>=n, not only one selected order. Its hypotheses and conclusion use the same original weights, evaluations and relations with literal (ij,ik,jk) coordinates.",
+        "Unused ambient pair variables integrate to one. The explicit constant uses the true shadow and edge counts and is independent of Q; only the auxiliary index-order bound may use more conservative internal sampling precision.",
+        "The source proof reverses only the internal relation model and uses an order-preserving restriction to the selected finite order; the reported target count is the original literal count."
+      ],
+      "reviewer": "root; general_transfer; check_chat_continuation",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "additional_declarations": [
+        "SingletonTransfer.Cherry.exists_evaluation_count_of_manuscript_incidence_seeds"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.Cherry.exists_manuscript_evaluation_count_all_large_orders": "SingletonTransfer/Cherry/ManuscriptEvaluationObservation.lean",
+        "SingletonTransfer.Cherry.exists_evaluation_count_of_manuscript_incidence_seeds": "SingletonTransfer/Cherry/ManuscriptIncidenceObservation.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Cherry/ManuscriptEvaluationObservation.lean",
+        "SingletonTransfer/Cherry/ManuscriptIncidenceObservation.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Cherry/ManuscriptEvaluationObservation.lean": "10863a9c0a031cb183305d4adaf363674750d2515fcb538b686ccbfc6a8bff81",
+        "SingletonTransfer/Cherry/ManuscriptIncidenceObservation.lean": "6a5b8318ae9f2873462d01cea6500bda7383184dbfbeef21c9611d6bec782eed"
+      },
+      "individual_source_verification": "Final literal all-large-orders endpoint and the same-data coordinate bridge: source compilation exit 0, zero warnings, reported by general_transfer.",
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "6.4",
+      "kind": "lemma",
+      "title": "A counting criterion for cherry density",
+      "label": "fh-lem:count-criterion",
+      "manuscript_line": 4208,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.CherryDensity.density_le_of_manuscript_incidence_count_seeds"
+      ],
+      "parameter_scope": "For an arbitrary finite ordered target list with edges and real a, suppose that each s>a has a positive count seed c independent of all finite host palette sizes and probability weights, for palettes of all-input minimum completion degree at least s. Seeds use the literal manuscriptShadowPalette. Then the actual original-family cherry density is at most a.",
+      "notes": [
+        "No hypothesis identifies a with a directed density. A prescribed finite list of original vertex orders is sufficient; the statement does not add an all-order seed assumption.",
+        "The literal manuscript-incidence wrapper transports all weights and completion minima by the proved common position permutation and invokes the established counting criterion."
+      ],
+      "reviewer": "root; check_chat_continuation",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.CherryDensity.density_le_of_manuscript_incidence_count_seeds": "SingletonTransfer/Cherry/ManuscriptIncidenceObservation.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Cherry/ManuscriptIncidenceObservation.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Cherry/ManuscriptIncidenceObservation.lean": "6a5b8318ae9f2873462d01cea6500bda7383184dbfbeef21c9611d6bec782eed"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "6.5",
+      "kind": "lemma",
+      "title": "Directed supersaturation and blowups",
+      "label": "fh-lem:directed-foundations",
+      "manuscript_line": 4258,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.DirectedDensity.tendsto_finiteDensity",
+        "SingletonTransfer.DirectedDensity.exists_supersaturation",
+        "SingletonTransfer.Palette.homDensity_blowup_lower_finite",
+        "SingletonTransfer.DirectedDensity.density_blowup_eq",
+        "SingletonTransfer.DirectedDensity.singleton_density_le_of_hom"
+      ],
+      "parameter_scope": "Arbitrary finite forbidden directed families whose relations contain tuples; arbitrary source orders and isolates. Complete blowup factor L>0. Legal position-preserving homomorphisms are not assumed injective.",
+      "notes": [
+        "The extremal sequence divides codegree by n, exactly the section definition of pi_dir; the n-2 normalization appears only in the manuscript proof. Supersaturation has a uniform positive coefficient before every sufficiently large actual host and counts injective embeddings. Its stated d<=1 restriction is the nonvacuous normalized range; d>1 has no sufficiently large rainbow hosts. The weighted blowup bound is t(A(L),P)>=t(A,P)^(L^v(A)), with Rainbow source tuples; density invariance and homomorphism monotonicity are fully proved. No external sampling or supersaturation premise remains."
+      ],
+      "reviewer": "restore_lean_runtime",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.DirectedDensity.tendsto_finiteDensity": "SingletonTransfer/Density/DirectedConvergence.lean",
+        "SingletonTransfer.DirectedDensity.exists_supersaturation": "SingletonTransfer/Density/DirectedSupersaturation.lean",
+        "SingletonTransfer.Palette.homDensity_blowup_lower_finite": "SingletonTransfer/Palette/HomDensitySource.lean",
+        "SingletonTransfer.DirectedDensity.density_blowup_eq": "SingletonTransfer/Density/DirectedBlowup.lean",
+        "SingletonTransfer.DirectedDensity.singleton_density_le_of_hom": "SingletonTransfer/Density/DirectedBlowup.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Density/DirectedConvergence.lean",
+        "SingletonTransfer/Density/DirectedSupersaturation.lean",
+        "SingletonTransfer/Palette/HomDensitySource.lean",
+        "SingletonTransfer/Density/DirectedBlowup.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Density/DirectedConvergence.lean": "d04fbd134226cf6c044ee8489a4f591dc2ba05fada762204ce7f2213203ab95d",
+        "SingletonTransfer/Density/DirectedSupersaturation.lean": "1cf08f53845abe0a2e11a8027cdb1526786ca7eaa8094139a510226f2480020e",
+        "SingletonTransfer/Palette/HomDensitySource.lean": "381ac92fca9e446f27c77179afcdad29554509945c0a9499211de24e9c190a2b",
+        "SingletonTransfer/Density/DirectedBlowup.lean": "4e15ca4f5ad7af16ac3cf950a42694234235ce913dbe3b43477f21c4d6b0faf9"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "6.6",
+      "kind": "lemma",
+      "title": "Uniform positive counts in palettes",
+      "label": "fh-lem:palette-seeds",
+      "manuscript_line": 4299,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.CherryDensity.exists_weighted_manuscript_shadow_sum",
+        "SingletonTransfer.CherryDensity.exists_weighted_face_count",
+        "SingletonTransfer.CherryDensity.exists_weighted_face_sum",
+        "SingletonTransfer.DirectedDensity.exists_weighted_positive_count",
+        "SingletonTransfer.DirectedDensity.exists_weighted_positive_sum",
+        "SingletonTransfer.Palette.homDensity_finiteSupport",
+        "SingletonTransfer.Palette.homDensity_permutePositions",
+        "SingletonTransfer.Palette.permutePositions_reverse_reverse"
+      ],
+      "parameter_scope": "Every d above the corresponding actual cherry/direct density, including d>1 as a vacuous input-palette range; all finite weighted palettes, allowing repeated inputs and zero-weight colours.",
+      "notes": [
+        "Both constants precede every host palette size and weighting. The literal cherry endpoint sums the actual manuscriptShadowPalette over FaceFamily.Index, hence every ordering of the full original vertex types, with isolates retained. Its proof inputs P.permutePositions Fin.revPerm to the previous sum, transfers all completion degrees, and uses manuscriptShadow_homDensity_reverse term by term plus reverse involutivity. The output has the original P, the same probability weights and the same c; only actual shadow colours remain. Both sum and selected-target forms have explicit declarations."
+      ],
+      "reviewer": "restore_lean_runtime",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.CherryDensity.exists_weighted_manuscript_shadow_sum": "SingletonTransfer/Density/ManuscriptCherryWeightedSeeds.lean",
+        "SingletonTransfer.CherryDensity.exists_weighted_face_count": "SingletonTransfer/Density/CherryWeightedSeeds.lean",
+        "SingletonTransfer.CherryDensity.exists_weighted_face_sum": "SingletonTransfer/Density/CherryCountingCriterion.lean",
+        "SingletonTransfer.DirectedDensity.exists_weighted_positive_count": "SingletonTransfer/Density/DirectedWeightedSeeds.lean",
+        "SingletonTransfer.DirectedDensity.exists_weighted_positive_sum": "SingletonTransfer/Density/DirectedWeightedSeeds.lean",
+        "SingletonTransfer.Palette.homDensity_finiteSupport": "SingletonTransfer/Palette/HomDensitySupport.lean",
+        "SingletonTransfer.Palette.homDensity_permutePositions": "SingletonTransfer/Palette/PositionPermutationCounts.lean",
+        "SingletonTransfer.Palette.permutePositions_reverse_reverse": "SingletonTransfer/Density/ManuscriptCherryWeightedSeeds.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Density/ManuscriptCherryWeightedSeeds.lean",
+        "SingletonTransfer/Density/CherryWeightedSeeds.lean",
+        "SingletonTransfer/Density/CherryCountingCriterion.lean",
+        "SingletonTransfer/Density/DirectedWeightedSeeds.lean",
+        "SingletonTransfer/Palette/HomDensitySupport.lean",
+        "SingletonTransfer/Palette/PositionPermutationCounts.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Density/ManuscriptCherryWeightedSeeds.lean": "77552510fce06073014b935106c4d0354bf9f144bcf9cd0ee2333fb95b054f47",
+        "SingletonTransfer/Density/CherryWeightedSeeds.lean": "77f0d8cb91128f59732ba801746a93d4f59235cff0ddf96381bceb60bd028e99",
+        "SingletonTransfer/Density/CherryCountingCriterion.lean": "465f71d988c448212d14c9877a35890acc54c361902626509e5b5312fb98d3e8",
+        "SingletonTransfer/Density/DirectedWeightedSeeds.lean": "4e2f64175f15a2366d1b4e124959de932bc39109ceaff2f20c9fe5e8e94b070c",
+        "SingletonTransfer/Palette/HomDensitySupport.lean": "0bf636ef7e1ad6185712f648be6031cce7438f8ee150ae61b57a8bebdb9c5866",
+        "SingletonTransfer/Palette/PositionPermutationCounts.lean": "9afb38616cb24e95b98b55fbd102cdeec93caa07522d8635fb60af2a3d3e8056"
+      },
+      "individual_source_verification": "Literal manuscript wrapper source compilation exit 0, zero warnings; log verification/phase46-manuscript-cherry-weighted-seeds.log. Earlier core endpoint is included in the 19-declaration focal axiom audit.",
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "6.7",
+      "kind": "theorem",
+      "title": "A single forbidden directed relation",
+      "label": "fh-thm:directed-exact-singleton",
+      "manuscript_line": 4386,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.FiniteVariableDirectedFamily.directedSingleton",
+        "SingletonTransfer.FiniteVariableDirectedFamily.directedSingleton_spec",
+        "SingletonTransfer.Palette.encodedDirectedSingleton",
+        "SingletonTransfer.Palette.encodedDirectedSingleton_spec"
+      ],
+      "parameter_scope": "Every finite nonempty rainbow ternary input family with tuples and possibly different source orders; every q>=2^100*h^8 where h bounds all input relation orders.",
+      "notes": [
+        "Taking h equal to the maximum input order gives the original threshold. The output is a finite encoded relation, is genuinely outside the original root/data join class, and has exactly psi_q(pi_dir(input)). The guard-order search is executable and its termination is proved; no uncaptured density/effectivity assumption is supplied."
+      ],
+      "reviewer": "restore_lean_runtime",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.FiniteVariableDirectedFamily.directedSingleton": "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean",
+        "SingletonTransfer.FiniteVariableDirectedFamily.directedSingleton_spec": "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean",
+        "SingletonTransfer.Palette.encodedDirectedSingleton": "SingletonTransfer/Theorems/EncodedDirectedSingleton.lean",
+        "SingletonTransfer.Palette.encodedDirectedSingleton_spec": "SingletonTransfer/Theorems/EncodedDirectedSingleton.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean",
+        "SingletonTransfer/Theorems/EncodedDirectedSingleton.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean": "ff8f268ebcff4422559cbeebed121a60b78b8a39ca85eaa2037f3f46365cf269",
+        "SingletonTransfer/Theorems/EncodedDirectedSingleton.lean": "ca35cea5beb425e59b34bca180c1946ef8676d9c0f2e7a9e2a12517e290f2baa"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "6.8",
+      "kind": "lemma",
+      "title": "The recursive family",
+      "label": "fh-lem:directed-tree",
+      "manuscript_line": 4401,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.DirectedNormalization.directed_join_capacity_eq_psi",
+        "SingletonTransfer.DirectedNormalization.transformedFamily_specification",
+        "SingletonTransfer.FiniteVariableDirectedFamily.transformed",
+        "SingletonTransfer.FiniteVariableDirectedFamily.transformed_density",
+        "SingletonTransfer.FiniteVariableDirectedFamily.transformed_outside"
+      ],
+      "parameter_scope": "Every finite nonempty family of directed relations with tuples, all source orders and isolates, every q>=0.",
+      "notes": [
+        "The capacity is defined by actual arbitrarily large hosts in the partition class. The recursive family has the exact density and every member is outside the partition class for the original unnormalized input. The ordinary FiniteVariableDirectedFamily.transformed construction supplies the effective finite data; normalization affects neither density nor the required embeddings back to the original family."
+      ],
+      "reviewer": "restore_lean_runtime",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.DirectedNormalization.directed_join_capacity_eq_psi": "SingletonTransfer/Density/DirectedRationalFamily.lean",
+        "SingletonTransfer.DirectedNormalization.transformedFamily_specification": "SingletonTransfer/Density/DirectedRationalFamily.lean",
+        "SingletonTransfer.FiniteVariableDirectedFamily.transformed": "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean",
+        "SingletonTransfer.FiniteVariableDirectedFamily.transformed_density": "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean",
+        "SingletonTransfer.FiniteVariableDirectedFamily.transformed_outside": "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Density/DirectedRationalFamily.lean",
+        "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Density/DirectedRationalFamily.lean": "0263799b3425b9f3ad114869ddcd52083e05f965e18e89ea91eed1dc05d1fb9a",
+        "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean": "ff8f268ebcff4422559cbeebed121a60b78b8a39ca85eaa2037f3f46365cf269"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "6.9",
+      "kind": "lemma",
+      "title": "Two large sections and a small third section",
+      "label": "fh-lem:dir-cross-three",
+      "manuscript_line": 4480,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Palette.directedProduct_cross_three",
+        "SingletonTransfer.Palette.HasMinCodegree.permutePositions",
+        "SingletonTransfer.Palette.Rainbow.permutePositions"
+      ],
+      "parameter_scope": "Arbitrary finite products with all three completion minima; A,B,C may overlap; u>6r; epsilon can be any upper bound for the exact one-anchor channel error, which is 1/(n-1) for common order n>1.",
+      "notes": [
+        "The exact bound is 8*epsilon^2/u. The explicit r<=1/3 input is implied in the nonvacuous case by u>6r and mass(A)<=1. All specified role permutations are instances of the same theorem after permutePositions; both Rainbow and every completion minimum are preserved. No stronger asymptotic n cutoff is used."
+      ],
+      "reviewer": "restore_lean_runtime",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.Palette.directedProduct_cross_three": "SingletonTransfer/Palette/DirectedProductCrossThree.lean",
+        "SingletonTransfer.Palette.HasMinCodegree.permutePositions": "SingletonTransfer/Palette/PositionPermutation.lean",
+        "SingletonTransfer.Palette.Rainbow.permutePositions": "SingletonTransfer/Palette/PositionPermutation.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Palette/DirectedProductCrossThree.lean",
+        "SingletonTransfer/Palette/PositionPermutation.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Palette/DirectedProductCrossThree.lean": "7d5bf359b39675b72226d49db0905f94cba6ffb28e46b17fcc85d4ccef28a606",
+        "SingletonTransfer/Palette/PositionPermutation.lean": "82e4e89eea1e56b4446878df145b16622adca5660ebc4b76fe0cf5e26de336b0"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "6.10",
+      "kind": "lemma",
+      "title": "A heavy section of an independent product set",
+      "label": "fh-lem:dir-heavy-section",
+      "manuscript_line": 4501,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Palette.Independent.directed_product_firstEnergy_lower",
+        "SingletonTransfer.Palette.Independent.exists_directed_product_heavy_section"
+      ],
+      "parameter_scope": "Any finite number of equal-order factors; rho=3r>0, rho<=1/4; s>=1024*rho^2; epsilon<=s/16 with epsilon bounding the exact 1/(n-1) channel error.",
+      "notes": [
+        "The literal lower bound is (1/64)*(s/rho)^(3/2), with actual one-coordinate conditional mass. The directed kernels can be nonsymmetric. Separate vertex types of the common finite order are identified with a common finite ordinal, as in the finite product representation; no dependence on the number of factors appears in the constants."
+      ],
+      "reviewer": "restore_lean_runtime",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.Palette.Independent.directed_product_firstEnergy_lower": "SingletonTransfer/Palette/DirectedProductHeavySection.lean",
+        "SingletonTransfer.Palette.Independent.exists_directed_product_heavy_section": "SingletonTransfer/Palette/DirectedProductHeavySection.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Palette/DirectedProductHeavySection.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Palette/DirectedProductHeavySection.lean": "6f8e029f9a6a50c49f9a2ffd869f09aed86e58934df1833cef29df09ebbdaa8f"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "6.11",
+      "kind": "lemma",
+      "title": "Uniform sampling of complete subrelations",
+      "label": "fh-lem:dir-uniform-clique",
+      "manuscript_line": 4622,
+      "status": "corrected_with_formal_counterexample",
+      "declarations": [
+        "SingletonTransfer.Palette.exists_directed_complete_marginals",
+        "SingletonTransfer.Palette.exists_small_complete_marginals",
+        "SingletonTransfer.Palette.exists_directed_complete_marginals_bounded_order",
+        "SingletonTransfer.Palette.uniform_complete_marginals_missing_order_counterexample"
+      ],
+      "parameter_scope": "The original large-clique version is proved with n>0 and T>=3. The corrected version for all natural T assumes n>0 and T<=n, as well as the original rainbow, minimum-codegree and numerical-budget hypotheses; T=0,1,2 use an actual uniform random injection.",
+      "notes": [
+        "The unrestricted original statement is false and is not marked proved. The formal counterexample is the empty rainbow relation on n=1 with T=2 and r=1/2: its distinct-pair codegree requirement is vacuous and the numerical budget is 0<1, while no injective two-tuple probability law exists.",
+        "Adding only T>=3 is not the full documented repair: the proved large-clique theorem also assumes n>0. The all-order repair is n>0 together with T<=n. All main uses have nonempty order and T>=3.",
+        "The original manuscript is unchanged; the formal counterexample and both corrected scopes are recorded in verification/phase46-uniform-clique-erratum.md."
+      ],
+      "reviewer": "restore_lean_runtime",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "original_valid_range_declaration": "SingletonTransfer.Palette.exists_directed_complete_marginals",
+      "corrected_all_orders_declaration": "SingletonTransfer.Palette.exists_directed_complete_marginals_bounded_order",
+      "counterexample_declaration": "SingletonTransfer.Palette.uniform_complete_marginals_missing_order_counterexample",
+      "erratum": "verification/phase46-uniform-clique-erratum.md",
+      "declaration_sources": {
+        "SingletonTransfer.Palette.exists_directed_complete_marginals": "SingletonTransfer/Palette/DirectedCliqueMarginals.lean",
+        "SingletonTransfer.Palette.exists_small_complete_marginals": "SingletonTransfer/Palette/DirectedCliqueMarginalsSmallOrders.lean",
+        "SingletonTransfer.Palette.exists_directed_complete_marginals_bounded_order": "SingletonTransfer/Palette/DirectedCliqueMarginalsSmallOrders.lean",
+        "SingletonTransfer.Palette.uniform_complete_marginals_missing_order_counterexample": "SingletonTransfer/Palette/DirectedCliqueMarginalsSmallOrders.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Palette/DirectedCliqueMarginals.lean",
+        "SingletonTransfer/Palette/DirectedCliqueMarginalsSmallOrders.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Palette/DirectedCliqueMarginals.lean": "66d842a0a170066039c5b228a89437e5a7105f67e50db6428e9d70c66965315b",
+        "SingletonTransfer/Palette/DirectedCliqueMarginalsSmallOrders.lean": "ecd8a72b41f2f1bf4ca10680fe4c5dfe3bb9ff28a7396d514b75d70bbacaa63b"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "6.12",
+      "kind": "theorem",
+      "title": "Directed product lemma",
+      "label": "fh-thm:dir-guarded-selector",
+      "manuscript_line": 4690,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.Palette.directedManuscriptRadius",
+        "SingletonTransfer.Palette.DirectedManuscriptOrderConditions",
+        "SingletonTransfer.Palette.directed_guarded_selector_manuscript"
+      ],
+      "parameter_scope": "Every r in the original interval 0<r<r_*(h), qr<1; every n satisfying all nine displayed DirectedManuscriptOrderConditions; any positive number of factors including one; arbitrary core orders.",
+      "notes": [
+        "No additional asymptotic N cutoff, stronger capacity assumption, or common core order is imposed. The clone multiplicity is q.choose 2+1. GuardCompletionAtLeast is the actual all-three-position neighborhood condition on every distinct pair. The implementation even permits a specified core embedding without using a separate disjointness hypothesis, so it includes the manuscript disjoint-core case."
+      ],
+      "reviewer": "general_transfer",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-general-original-statements.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "alternative_proof": false,
+      "declaration_sources": {
+        "SingletonTransfer.Palette.directedManuscriptRadius": "SingletonTransfer/Palette/DirectedManuscriptParameters.lean",
+        "SingletonTransfer.Palette.DirectedManuscriptOrderConditions": "SingletonTransfer/Palette/DirectedManuscriptParameters.lean",
+        "SingletonTransfer.Palette.directed_guarded_selector_manuscript": "SingletonTransfer/Theorems/ManuscriptDirectedGuardedSelector.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Palette/DirectedManuscriptParameters.lean",
+        "SingletonTransfer/Theorems/ManuscriptDirectedGuardedSelector.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Palette/DirectedManuscriptParameters.lean": "9b0b7bd0bcf8e446077a3c9f00a5f7804ae57539d21ce7e4f063a15d36bf3fd1",
+        "SingletonTransfer/Theorems/ManuscriptDirectedGuardedSelector.lean": "8792eda946d6dafe90cd7203771c1297060c9a5dab53d6eaa7358e6eea6a98a6"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "6.13",
+      "kind": "lemma",
+      "title": "Lower bound from pair labels",
+      "label": "fh-lem:physical-lower",
+      "manuscript_line": 4867,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.CherryDensity.psi_le_density_of_pairRootDichotomy",
+        "SingletonTransfer.KGraph.pairRootDichotomy_iff_not_pairRootClass"
+      ],
+      "parameter_scope": "Every finite nonempty forbidden family with edges, arbitrary q>=0, and every actual graph H outside the physical pair root/data class.",
+      "notes": [
+        "The theorem uses the weaker all-star-on-edge-faces obstruction, not the stronger all-ambient-faces obstruction. PairRootClass tests all edge incidences; giving labels also to unused ambient pairs does not change those predicates. All isolated source vertices remain in the injective AllStarCopy. The H.edges.Nonempty argument of the density theorem follows from the outside-class hypothesis and the nonempty input edges (apply the dichotomy to the constant data label). The proof uses actual physical lower models, with no external lower-density seed."
+      ],
+      "reviewer": "restore_lean_runtime",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.CherryDensity.psi_le_density_of_pairRootDichotomy": "SingletonTransfer/Density/CherryPhysicalLower.lean",
+        "SingletonTransfer.KGraph.pairRootDichotomy_iff_not_pairRootClass": "SingletonTransfer/Hypergraph/PairRootClass.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Density/CherryPhysicalLower.lean",
+        "SingletonTransfer/Hypergraph/PairRootClass.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Density/CherryPhysicalLower.lean": "4b4222da9aa5bbdbd3c343ab2ee4e26ff6b55c35002e2c037f3332a936213982",
+        "SingletonTransfer/Hypergraph/PairRootClass.lean": "eb428fb44e9f0a5437ac2dd4fcc39dbbc7da6c314f1577c1c18d36bfe1780245"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "6.14",
+      "kind": "lemma",
+      "title": "Realization of a directed relation",
+      "label": "fh-lem:physical-compiler",
+      "manuscript_line": 4899,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.ManuscriptDirectedCompiler.graph",
+        "SingletonTransfer.ManuscriptDirectedCompiler.graph_spec"
+      ],
+      "parameter_scope": "Every finite rainbow directed relation outside the join class for the actual manuscript shadow-incidence family; arbitrary q and arbitrary original input orders and isolates.",
+      "notes": [
+        "The final endpoint returns an ordinary computable graph on a finite ordinal and a homomorphism from its literal manuscript shadow palette to the given finite rainbow directed relation.",
+        "The same graph lies outside the original physical pair root/data class and satisfies both actual density inequalities. The proof preserves original input orders and isolated vertices, constructs the needed injective data obstruction, and reverses the final vertex order explicitly."
+      ],
+      "reviewer": "root; check_chat_continuation",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.ManuscriptDirectedCompiler.graph": "SingletonTransfer/Theorems/ManuscriptDirectedPhysicalCompiler.lean",
+        "SingletonTransfer.ManuscriptDirectedCompiler.graph_spec": "SingletonTransfer/Theorems/ManuscriptDirectedPhysicalCompiler.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/ManuscriptDirectedPhysicalCompiler.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/ManuscriptDirectedPhysicalCompiler.lean": "3e045947b4177270ab738c481a4b57ccf45a305f5c2b3f41391aa7bb932965de"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "6.15",
+      "kind": "corollary",
+      "title": "",
+      "label": "paper-cor:cherry-sequence",
+      "manuscript_line": 4973,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.CherrySeed.sequenceGraph",
+        "SingletonTransfer.CherrySeed.explicit_cherry_sequence_spec",
+        "SingletonTransfer.CherrySeed.sequenceGraph_density_first_values",
+        "SingletonTransfer.CherrySeed.sequenceGraph_density_strictMono",
+        "SingletonTransfer.CherrySeed.sequenceGraph_density_tendsto_one"
+      ],
+      "parameter_scope": "Every integer r>=0, hence the manuscript r>=1 sequence; actual finite computed graphs and explicit finite rational weighted palettes.",
+      "notes": [
+        "The exact cherry density is (2r+1)/(2r+3); the explicit palette has this minimum completion degree with a line attaining it and excludes the graph in every full vertex ordering. The first values, strict increase and convergence to 1 are explicit theorems. The base K5 density 1/3 is unconditional in the project; no external K5 or F32 premise enters this sequence."
+      ],
+      "reviewer": "restore_lean_runtime",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json",
+        "verification/phase46-face-directed-original-statements.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.CherrySeed.sequenceGraph": "SingletonTransfer/Theorems/CherrySeedSequence.lean",
+        "SingletonTransfer.CherrySeed.explicit_cherry_sequence_spec": "SingletonTransfer/Theorems/ExplicitCherrySequence.lean",
+        "SingletonTransfer.CherrySeed.sequenceGraph_density_first_values": "SingletonTransfer/Theorems/ExplicitCherrySequence.lean",
+        "SingletonTransfer.CherrySeed.sequenceGraph_density_strictMono": "SingletonTransfer/Theorems/ExplicitCherrySequence.lean",
+        "SingletonTransfer.CherrySeed.sequenceGraph_density_tendsto_one": "SingletonTransfer/Theorems/ExplicitCherrySequence.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Theorems/CherrySeedSequence.lean",
+        "SingletonTransfer/Theorems/ExplicitCherrySequence.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Theorems/CherrySeedSequence.lean": "8d88c5227b1867afdd66a324e44249b515ff2f29b6653337879c304085ef52fa",
+        "SingletonTransfer/Theorems/ExplicitCherrySequence.lean": "42ff9022c6ba2b21bb87dd0b16d0fe17ad441fc7329ab93b42f3aada44a3db17"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "7.1",
+      "kind": "proposition",
+      "title": "",
+      "label": "paper-prop:arithmetic",
+      "manuscript_line": 5023,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.psi_strictMonoOn",
+        "SingletonTransfer.psi_inverse",
+        "SingletonTransfer.psi_comp",
+        "SingletonTransfer.psi_subfield_closure",
+        "SingletonTransfer.strictMonoOn_phi",
+        "SingletonTransfer.exists_unique_phi_inverse_root",
+        "SingletonTransfer.phi_inverse_formula",
+        "SingletonTransfer.isAlgebraic_phi_iff",
+        "SingletonTransfer.phi_algebraic_degree_bounds_real"
+      ],
+      "parameter_scope": "Psi_q is strictly increasing on inputs <=1, with the explicit inverse, rational-field equality and additive composition law. For k>=2, q>=k and (k-2)*(k-1)<q (implied by the manuscript parameter bound), Phi is strictly increasing on [0,1], has a unique relevant algebraic inverse parameter, preserves algebraicity both ways, and satisfies the factor-(k-1) algebraic-degree bounds.",
+      "notes": [
+        "Monotonicity and inverse statements are on the density domain. The Phi endpoints use k<=q and (k-2)*(k-1)<q, implied by the manuscript parameter bound. exists_unique_phi_inverse_root supplies existence and uniqueness of the inverse parameter, so phi_inverse_formula has no unproved root-existence premise."
+      ],
+      "reviewer": "root",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.psi_strictMonoOn": "SingletonTransfer/Transforms/Psi.lean",
+        "SingletonTransfer.psi_inverse": "SingletonTransfer/Transforms/Psi.lean",
+        "SingletonTransfer.psi_comp": "SingletonTransfer/Transforms/Psi.lean",
+        "SingletonTransfer.psi_subfield_closure": "SingletonTransfer/Transforms/PsiField.lean",
+        "SingletonTransfer.strictMonoOn_phi": "SingletonTransfer/Transforms/PhiMaximizer.lean",
+        "SingletonTransfer.exists_unique_phi_inverse_root": "SingletonTransfer/Transforms/PhiInverse.lean",
+        "SingletonTransfer.phi_inverse_formula": "SingletonTransfer/Transforms/PhiInverse.lean",
+        "SingletonTransfer.isAlgebraic_phi_iff": "SingletonTransfer/Transforms/PhiAlgebraicity.lean",
+        "SingletonTransfer.phi_algebraic_degree_bounds_real": "SingletonTransfer/Transforms/PhiAlgebraicity.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Transforms/Psi.lean",
+        "SingletonTransfer/Transforms/PsiField.lean",
+        "SingletonTransfer/Transforms/PhiMaximizer.lean",
+        "SingletonTransfer/Transforms/PhiInverse.lean",
+        "SingletonTransfer/Transforms/PhiAlgebraicity.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Transforms/Psi.lean": "6416114cba64727c8c9a7fd7550ad017424ceec175c5bb8515672985eacc9f3d",
+        "SingletonTransfer/Transforms/PsiField.lean": "43b6b420319a9219445f0879745d9d8e0a64655fcf15665c57077a04ffeae315",
+        "SingletonTransfer/Transforms/PhiMaximizer.lean": "00141ace4792a7e3a109f6ee2e8469cfad153efb973df66e282fe10e9f7e866f",
+        "SingletonTransfer/Transforms/PhiInverse.lean": "a80caff28321b39b5553932ce8ed143f4903f1ed8edab9de7be5a7aaa0714a4a",
+        "SingletonTransfer/Transforms/PhiAlgebraicity.lean": "c0629e77d8052fc44b171a1555aba28115cc0ce55567a08d844b5fc2b5081cc0"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    },
+    {
+      "number": "7.2",
+      "kind": "proposition",
+      "title": "Rational thresholds for three-graphs",
+      "label": "fu-prop:rational-threshold",
+      "manuscript_line": 5114,
+      "status": "proved_and_independently_kernel_replayed",
+      "declarations": [
+        "SingletonTransfer.rationalTernaryParameter",
+        "SingletonTransfer.rationalTernaryImage_spec",
+        "SingletonTransfer.exists_rational_ternary_threshold"
+      ],
+      "parameter_scope": "Every rational a in [0,1] and prescribed natural lower bound N have an ordinary computable q>=max(N,5) and rational b with Phi(q,3,a)=b. The concrete parameter and image require no algebraic-root oracle.",
+      "notes": [],
+      "reviewer": "root",
+      "review_records": [
+        "verification/phase46-baseline-statement-review.json"
+      ],
+      "declaration_sources": {
+        "SingletonTransfer.rationalTernaryParameter": "SingletonTransfer/Transforms/RationalTernaryThreshold.lean",
+        "SingletonTransfer.rationalTernaryImage_spec": "SingletonTransfer/Transforms/RationalTernaryThreshold.lean",
+        "SingletonTransfer.exists_rational_ternary_threshold": "SingletonTransfer/Transforms/RationalTernaryThreshold.lean"
+      },
+      "sources": [
+        "SingletonTransfer/Transforms/RationalTernaryThreshold.lean"
+      ],
+      "source_sha256": {
+        "SingletonTransfer/Transforms/RationalTernaryThreshold.lean": "be2391ecbfe3245e3d42228f12f1b921624ce8f94406b4ad3dda0555a1272f0a"
+      },
+      "verification": "verification/build-results.json; verification/kernel-replay.json"
+    }
+  ],
+  "declaration_source_audit": {
+    "method": "Read-only scan of current Lean namespace/section scopes and named declarations; no Lean process invoked.",
+    "distinct_declarations": 198,
+    "resolved_uniquely": 198,
+    "unresolved": [],
+    "ambiguous": {}
+  },
+  "verification": {
+    "status": "passed",
+    "performed_by": "root",
+    "source_build": "verification/build-results.json",
+    "statements": "verification/phase46-statement-audit.json",
+    "computability": "verification/phase46-computability-audit.json",
+    "kernel_replay": "verification/kernel-replay.json",
+    "replay_target_membership_check": "all declarations and numerical supplements are present",
+    "pending_individual_source_confirmation": []
+  },
+  "scope_boundaries": [
+    {
+      "number": "6.11",
+      "status": "corrected_with_formal_counterexample",
+      "note": "The unrestricted manuscript statement is false. The table records the proved n>0,T>=3 version, the all-order n>0,T<=n repair and the formal n=1,T=2,r=1/2 counterexample."
+    },
+    {
+      "number": "4.12",
+      "status": "interface_boundary_only",
+      "note": "The quantitative theorem and effective arithmetic cutoff proof are formalized; the public real-parameter N(k,r) API is existential, without a separately named ordinary executable def."
+    }
+  ],
+  "notes": [
+    "All rows have completed final source, axiom and statement checks plus independent empty-kernel replay. The original wording of 6.11 remains explicitly refuted.",
+    "Rows preserve the manuscript numbering, kind, title, primary label and source line from the 67-item draft. The manuscript itself has not been changed.",
+    "The F32 1/3 minimum-codegree seed and its 135-vertex/233-edge example are unconditional project theorems and are listed as numerical supplements to 4.25.",
+    "The K5 cherry seed and explicit cherry-density sequence are unconditional. No outside numerical seed is being silently retained.",
+    "This table does not claim all 67 unrestricted original statements are true: row 6.11 is explicitly an erratum with a formal counterexample."
+  ],
+  "status": "passed",
+  "numbered_results": 67,
+  "literal_original_statements_proved": 66,
+  "corrected_statements_with_counterexamples": 1,
+  "original_statement_errata": [
+    "6.11"
+  ],
+  "all_corrected_numbered_results_formalized": true,
+  "literal_original_statements_all_proved": false,
+  "independent_kernel_replay": "verification/kernel-replay.json",
+  "manuscript_sha256": "0e0c1c5adbb9f126451e52273f1c04539ae296c0dedd9851fefa3c3263d024a4",
+  "title": "Current authoritative map of the 67 numbered manuscript results",
+  "historical_implementation_map": "docs/theorem-map-through-phase45.json",
+  "new_implementation_declarations": "verification/phase46-declarations.json",
+  "additional_unconditional_results": {
+    "F32_density": "SingletonTransfer.F32.f32_density",
+    "F32_numerical_family": "SingletonTransfer.Direct.f32_family_density_unconditional",
+    "F32_first_example": "SingletonTransfer.Direct.f32_first_unconditional"
+  }
+}

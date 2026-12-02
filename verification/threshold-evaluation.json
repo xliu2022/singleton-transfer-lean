@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "returncode": 0,
+  "source_sha256": "7f8ac3b58095ed95fffdbe35d48f228d0c828165b69bb4d1a1e65d28ecd21d0a",
+  "verified_build_report_sha256": "8b263e1d33cd741d4160dc773c93e70ea4f99884b403e0443c446e3f599f9988",
+  "source_freshness_checked": true,
+  "warnings": 0,
+  "seconds": 1.158,
+  "environment": "Pinned Lean with hash-verified project artifacts in .lake/verification",
+  "executable_checks": 1,
+  "kernel_checked_examples": 0,
+  "expected_output": [
+    "15839991751976963806823433673071324580336218229146320284946628134179668986959706227282097995776"
+  ],
+  "actual_output": [
+    "15839991751976963806823433673071324580336218229146320284946628134179668986959706227282097995776"
+  ],
+  "all_expected_values_match": true
+}

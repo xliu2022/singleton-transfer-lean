@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "phase": 46,
+  "reviewer": "general_transfer",
+  "created_utc": "2026-11-30T10:35:01.730533+00:00",
+  "review_mode": "read_only_for_other_owners_production_sources",
+  "root_modules": [
+    {
+      "path": "SingletonTransfer/Hypergraph/ReverseFaceOrder.lean",
+      "sha256": "d9fdb58ea1654000934141e30108fee7e25d5cbbe6dfe9523d316893eef4e134"
+    },
+    {
+      "path": "SingletonTransfer/Palette/ManuscriptIncidenceFamily.lean",
+      "sha256": "7dd97defb57f001080a67142c568d5fe0c959575340f1d4d994a6e70beb656d6"
+    },
+    {
+      "path": "SingletonTransfer/Palette/PositionPermutationCounts.lean",
+      "sha256": "9afb38616cb24e95b98b55fbd102cdeec93caa07522d8635fb60af2a3d3e8056"
+    },
+    {
+      "path": "SingletonTransfer/Palette/ManuscriptIncidenceCounts.lean",
+      "sha256": "f20216e5439e1e406fc9ca0c36801930ff902f9c96dd123ba3bc2c3f24599c11"
+    },
+    {
+      "path": "SingletonTransfer/Cherry/ManuscriptIncidenceObservation.lean",
+      "sha256": "6a5b8318ae9f2873462d01cea6500bda7383184dbfbeef21c9611d6bec782eed"
+    },
+    {
+      "path": "SingletonTransfer/Theorems/ArbitraryDirectedPhysicalCompiler.lean",
+      "sha256": "821d7159347db607354ae46acc3872c90c52932829e146f4420d77c86f62b5f0"
+    },
+    {
+      "path": "SingletonTransfer/Theorems/ManuscriptDirectedPhysicalCompiler.lean",
+      "sha256": "3e045947b4177270ab738c481a4b57ccf45a305f5c2b3f41391aa7bb932965de"
+    }
+  ],
+  "findings": [
+    {
+      "topic": "literal_pair_order",
+      "status": "passed",
+      "detail": "For an increasing a<b<c, deletion positions are bc,ac,ab. Composing with Fin.rev gives ab,ac,bc, as proved by faceTuple_reverse_three. Vertex reversal gives actual injective palette maps in both directions, restricted to the actual edge shadow."
+    },
+    {
+      "topic": "indexed_family",
+      "status": "passed",
+      "detail": "reverseIndex is an involution on every original full vertex order. Isolated input vertices are retained in the ordering index; only unused pair colours are removed from palette support."
+    },
+    {
+      "topic": "density_and_join_directions",
+      "status": "passed",
+      "detail": "The two family embeddings supply the correct two density inequalities. Join data-freeness is transported by actual embedding composition. Reversing the physical output graph preserves its cherry density and pair-root obstruction."
+    },
+    {
+      "topic": "seed_conversion_6_3_and_6_4",
+      "status": "passed",
+      "detail": "Both source and target palette positions are reversed. HomDensity is exactly unchanged after unused source colours integrate to one; all-input completion weights, including repeated inputs, are preserved."
+    },
+    {
+      "topic": "evaluation_coordinate_gap_6_3",
+      "status": "resolved",
+      "detail": "The original root wrapper converted only seeds and still returned the deletion-order count. New ManuscriptEvaluationCoordinates provides a computable finite relation reversal keeping weight/evaluation unchanged, a literal ab/ac/bc constituent, the exact all-input completion equivalence, and the direct same-data manuscriptCountOn equality."
+    },
+    {
+      "topic": "all_large_orders_6_3",
+      "status": "resolved",
+      "detail": "New exists_manuscript_evaluation_count_all_large_orders quantifies every N>=n and restricts the internal model along Fin.castLEOrderEmb. The target embedding remains increasing and includes every original source vertex. The constant remains (((1-sigma/4)^m*s/2)^E)/2."
+    },
+    {
+      "topic": "physical_compiler_6_14",
+      "status": "passed",
+      "detail": "order/graph use ordinary Nat.find on finite decidable pairFaceRealizationTest, finite-candidate min, graphOfFaceColours, and finally an effective vertex reversal. Existence is proved and used only as termination proof; it is not supplied as an oracle. No lower bound on q is imposed; Rainbow is exactly the directed-relation hypothesis. Output inequalities are psi_q(input)<=cherry_density(output)<=directed_density(R)."
+    }
+  ],
+  "local_completion": {
+    "modules": [
+      {
+        "path": "SingletonTransfer/Cherry/ManuscriptEvaluationCoordinates.lean",
+        "sha256": "56949b185d5e943e17792362f1c46c0647be18e425442ca13f7be00657ac4203"
+      },
+      {
+        "path": "SingletonTransfer/Cherry/ManuscriptEvaluationObservation.lean",
+        "sha256": "10863a9c0a031cb183305d4adaf363674750d2515fcb538b686ccbfc6a8bff81"
+      }
+    ],
+    "endpoint": "SingletonTransfer.Cherry.exists_manuscript_evaluation_count_all_large_orders",
+    "source_compile": "passed",
+    "warnings": 0,
+    "selected_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "additional_extraction_review": {
+    "modules": [
+      {
+        "path": "SingletonTransfer/Regularity/PinnedManuscriptSamplingBudget.lean",
+        "sha256": "caed4678c5516aca7d949e8e7bb15aad509984b75752f653b3abade06d4f313d"
+      },
+      {
+        "path": "SingletonTransfer/Regularity/PinnedCountingSampleAtOrder.lean",
+        "sha256": "f6260e8023125c648f098d404b961f96dae1bbf611bc3d7c5e1760af134b61a4"
+      },
+      {
+        "path": "SingletonTransfer/Regularity/VariablePinnedFaceCatalogueExtraction.lean",
+        "sha256": "dfe54b5b6e92a3081bfb58aacecddef839ee1943e7c6a6fff11a4166483976ea"
+      },
+      {
+        "path": "SingletonTransfer/Regularity/VariablePinnedPositiveRealization.lean",
+        "sha256": "4f18d61768c19977382148a5219058185630609c7a9e4de9c81941593b9321b8"
+      },
+      {
+        "path": "SingletonTransfer/Palette/VariableFaceCatalogue.lean",
+        "sha256": "6bb5a1198354b9dd9755ce7c8cd83a5757fdefbf78a0e9989b61a386626a5188"
+      },
+      {
+        "path": "SingletonTransfer/Palette/VariableFaceCatalogueRepresentation.lean",
+        "sha256": "478dea749e0b1a73a3a0c9612449894f0c9747bde202e099f40585e2d9760334"
+      },
+      {
+        "path": "SingletonTransfer/Constructions/DependentPinnedExtensionCounts.lean",
+        "sha256": "2244a7c95d1e09f8a6afd1f4c62e6d18193539db79e42a0c0aa64273e9de5bf5"
+      }
+    ],
+    "status": "passed",
+    "scope": "4.23 and 4.24",
+    "findings": [
+      "The original n inequalities suffice. The omitted explicit 2k<=n is implied by g<=1 and n>=16(k-1)/g; no additional sample cutoff is introduced.",
+      "With a=d+7g/16 and zeta=3g/8 the sample retains d+g/16. The new exponential is at most the square of the original exponential, and (S+1)n^s<=(n^s+S+1)^2, so the original tail controls the old union budget.",
+      "Sampling/host constants precede the host and exact core embedding f. Every extension e fixes every vertex of f, and auxiliary classes avoid the pinned core.",
+      "Each face alphabet size ranges from 1 to its exact K_j bound. Representation gives actual alphabet bijections without padding. RealMember handles arbitrary real thresholds mathematically; candidates/checkValid is the ordinary executable rational-threshold catalogue.",
+      "Hmax calibrates counting parameters only; the local exponent is H(p). The positive-density argument first chooses a common p over core maps and then sums disjoint fixed-core fibers, yielding exactly a*c/card(catalogue) times N^(card(B)+H(p))."
+    ]
+  },
+  "remaining_semantic_gaps": []
+}

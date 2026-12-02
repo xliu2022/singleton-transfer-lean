@@ -1,0 +1,269 @@
+Reusing verified SingletonTransfer.Hypergraph.Basic
+Reusing verified SingletonTransfer.Hypergraph.Codegree
+Reusing verified SingletonTransfer.Density.Codegree
+Reusing verified SingletonTransfer.Density.Extremal
+Reusing verified SingletonTransfer.Hypergraph.Relation
+Reusing verified SingletonTransfer.Density.SampledGraph
+Reusing verified SingletonTransfer.Density.SamplingBounds
+Reusing verified SingletonTransfer.Density.SamplingCounting
+Reusing verified SingletonTransfer.Density.SamplingPair
+Reusing verified SingletonTransfer.Density.SamplingProbability
+Reusing verified SingletonTransfer.Density.SamplingConditional
+Reusing verified SingletonTransfer.Density.SamplingUnion
+Reusing verified SingletonTransfer.Density.SamplingExistence
+Reusing verified SingletonTransfer.Density.CodegreeSampling
+Reusing verified SingletonTransfer.Density.ExtremalNumber
+Reusing verified SingletonTransfer.Transforms.Psi
+Reusing verified SingletonTransfer.Constructions.CodegreeJoin
+Reusing verified SingletonTransfer.Constructions.Direct
+Reusing verified SingletonTransfer.Constructions.CodegreeJoinFree
+Reusing verified SingletonTransfer.Theorems.DirectLower
+Reusing verified SingletonTransfer.Hypergraph.Greedy
+Reusing verified SingletonTransfer.Constructions.DirectEmbedding
+Reusing verified SingletonTransfer.Theorems.DirectUpper
+Reusing verified SingletonTransfer.Theorems.DirectCodegree
+Reusing verified SingletonTransfer.Theorems.CodegreeLimit
+Reusing verified SingletonTransfer.Constructions.DirectCounts
+Reusing verified SingletonTransfer.Constructions.DirectExamples
+Reusing verified SingletonTransfer.Theorems.SingleEdge
+Reusing verified SingletonTransfer.Transforms.PsiField
+Reusing verified SingletonTransfer.Theorems.Examples
+Reusing verified SingletonTransfer.Palette.Basic
+Reusing verified SingletonTransfer.Palette.Product
+Reusing verified SingletonTransfer.Palette.Weight
+Reusing verified SingletonTransfer.Constructions.RootPalette
+Reusing verified SingletonTransfer.Transforms.RootBalance
+Reusing verified SingletonTransfer.Hypergraph.Uniform
+Reusing verified SingletonTransfer.Constructions.RootDistinctMass
+Reusing verified SingletonTransfer.Constructions.RootExpansion
+Reusing verified SingletonTransfer.Palette.Lagrangian
+Reusing verified SingletonTransfer.Transforms.Phi
+Reusing verified SingletonTransfer.Constructions.RootCapacity
+Reusing verified SingletonTransfer.Palette.Clone
+Reusing verified SingletonTransfer.Palette.Blowup
+Reusing verified SingletonTransfer.Palette.Collision
+Reusing verified SingletonTransfer.Constructions.OrdinaryRoot
+Reusing verified SingletonTransfer.Constructions.RootFamilyCapacity
+Reusing verified SingletonTransfer.Palette.FiniteModel
+Reusing verified SingletonTransfer.Palette.Induced
+Reusing verified SingletonTransfer.Palette.Forbidden
+Reusing verified SingletonTransfer.Palette.ClassCapacity
+Reusing verified SingletonTransfer.Constructions.RootClass
+Reusing verified SingletonTransfer.Constructions.RootClassRepresentation
+Reusing verified SingletonTransfer.Theorems.RootClassCapacity
+Reusing verified SingletonTransfer.Palette.RandomHom
+Reusing verified SingletonTransfer.Palette.ForbiddenGap
+Reusing verified SingletonTransfer.Theorems.RootClassGap
+Reusing verified SingletonTransfer.Palette.BoundedTransversal
+Reusing verified SingletonTransfer.Theorems.BoundedObstruction
+Reusing verified SingletonTransfer.Palette.SharpCollision
+Reusing verified SingletonTransfer.Constructions.SharpOrdinaryRoot
+Reusing verified SingletonTransfer.Palette.OptimalSupport
+Reusing verified SingletonTransfer.Palette.Stationarity
+Reusing verified SingletonTransfer.Palette.ConditionalDegreeBounds
+Reusing verified SingletonTransfer.Palette.RainbowCloning
+Reusing verified SingletonTransfer.Theorems.WeightedPreparation
+Reusing verified SingletonTransfer.Weighted.Kernel
+Reusing verified SingletonTransfer.Weighted.IndependentSets
+Reusing verified SingletonTransfer.Weighted.DenseRelation
+Reusing verified SingletonTransfer.Weighted.TransportDual
+Reusing verified SingletonTransfer.Weighted.FiniteTransport
+Reusing verified SingletonTransfer.Weighted.MixingOfTransport
+Reusing verified SingletonTransfer.Weighted.SymmetricMixing
+Reusing verified SingletonTransfer.Weighted.MixingKernel
+Reusing verified SingletonTransfer.Weighted.TensorKernel
+Reusing verified SingletonTransfer.Weighted.PiKernel
+Reusing verified SingletonTransfer.Weighted.ProductIndependentSets
+Reusing verified SingletonTransfer.Weighted.Sections
+Reusing verified SingletonTransfer.Weighted.HigherLevels
+Reusing verified SingletonTransfer.Weighted.SpectralLowerBound
+Reusing verified SingletonTransfer.Weighted.IndependentMoments
+Reusing verified SingletonTransfer.Weighted.HeavySectionNumeric
+Reusing verified SingletonTransfer.Theorems.HeavySection
+Reusing verified SingletonTransfer.Palette.Cliques
+Reusing verified SingletonTransfer.Weighted.FixedSampling
+Reusing verified SingletonTransfer.Weighted.SamplingRestriction
+Reusing verified SingletonTransfer.Palette.ConditionalSampling
+Reusing verified SingletonTransfer.Palette.CliqueSampling
+Reusing verified SingletonTransfer.Weighted.CliqueMarginals
+Reusing verified SingletonTransfer.Theorems.ExactCliqueMarginals
+Reusing verified SingletonTransfer.Weighted.MomentNumeric
+Reusing verified SingletonTransfer.Palette.MaxOptimalWeight
+Reusing verified SingletonTransfer.Palette.CollisionProbabilities
+Reusing verified SingletonTransfer.Palette.CollisionPairs
+Reusing verified SingletonTransfer.Palette.CollisionIntersections
+Reusing verified SingletonTransfer.Weighted.Bonferroni
+Reusing verified SingletonTransfer.Palette.CollisionMoments
+Reusing verified SingletonTransfer.Theorems.OptimalMoments
+Reusing verified SingletonTransfer.Theorems.OptimalMomentSubsets
+Reusing verified SingletonTransfer.Weighted.CoordinateBudgetBasic
+Reusing verified SingletonTransfer.Weighted.CoordinateBudgetLog
+Reusing verified SingletonTransfer.Theorems.CoordinateBudget
+Reusing verified SingletonTransfer.Weighted.CoordinateSlices
+Reusing verified SingletonTransfer.Theorems.OptimalCoordinateBudget
+Reusing verified SingletonTransfer.Palette.Compatibility
+Reusing verified SingletonTransfer.Palette.CompatibilityMass
+Reusing verified SingletonTransfer.Theorems.CompatibilityKernel
+Reusing verified SingletonTransfer.Weighted.SelectorParameters
+Reusing verified SingletonTransfer.Palette.SelectorGeometry
+Reusing verified SingletonTransfer.Weighted.SetSections
+Reusing verified SingletonTransfer.Theorems.SelectorFibers
+Reusing verified SingletonTransfer.Weighted.AlignedSampling
+Reusing verified SingletonTransfer.Palette.CliqueAvoidance
+Reusing verified SingletonTransfer.Theorems.SelectorSampling
+Reusing verified SingletonTransfer.Palette.CliqueCompletion
+Reusing verified SingletonTransfer.Theorems.SelectorProfiles
+Reusing verified SingletonTransfer.Weighted.HeavyAssignments
+Reusing verified SingletonTransfer.Weighted.SliceAssignments
+Reusing verified SingletonTransfer.Theorems.WeightedSelector
+Reusing verified SingletonTransfer.Theorems.ProductSelector
+Reusing verified SingletonTransfer.Palette.FiniteSearch
+Reusing verified SingletonTransfer.Palette.RationalWeights
+Reusing verified SingletonTransfer.Palette.FiniteCatalogue
+Reusing verified SingletonTransfer.Palette.PairGuards
+Reusing verified SingletonTransfer.Palette.GuardedCatalogue
+Reusing verified SingletonTransfer.Transforms.BernsteinCollision
+Reusing verified SingletonTransfer.Weighted.GuardGap
+Reusing verified SingletonTransfer.Theorems.CatalogueGap
+Reusing verified SingletonTransfer.Theorems.CatalogueCapacity
+Reusing verified SingletonTransfer.Weighted.EmpiricalSampling
+Reusing verified SingletonTransfer.Palette.EmpiricalWeights
+Reusing verified SingletonTransfer.Theorems.SmallDenseSubpalette
+Reusing verified SingletonTransfer.Theorems.DenseObstruction
+Reusing verified SingletonTransfer.Theorems.ProductObstruction
+Reusing verified SingletonTransfer.Theorems.OrdinaryObstruction
+Reusing verified SingletonTransfer.Hypergraph.EdgeDensity
+Reusing verified SingletonTransfer.Hypergraph.Blowup
+Reusing verified SingletonTransfer.Hypergraph.Relabel
+Reusing verified SingletonTransfer.Density.Ordinary
+Reusing verified SingletonTransfer.Hypergraph.CloneDensity
+Reusing verified SingletonTransfer.Density.OrdinaryLower
+Reusing verified SingletonTransfer.Weighted.BoxMean
+Reusing verified SingletonTransfer.Weighted.DenseSamples
+Reusing verified SingletonTransfer.Theorems.DenseCopies
+Reusing verified SingletonTransfer.Weighted.DenseBox
+Reusing verified SingletonTransfer.Density.OrdinaryUpper
+Reusing verified SingletonTransfer.Density.OrdinaryExtremal
+Reusing verified SingletonTransfer.Theorems.OrdinaryObstructionCapacity
+Reusing verified SingletonTransfer.Theorems.OrdinaryTransfer
+Reusing verified SingletonTransfer.Weighted.SelectorParametersComputable
+Reusing verified SingletonTransfer.Theorems.OrdinaryEffectiveTransfer
+Reusing verified SingletonTransfer.Hypergraph.Faces
+Reusing verified SingletonTransfer.Palette.FaceColouring
+Reusing verified SingletonTransfer.Palette.RootLabelling
+Reusing verified SingletonTransfer.Hypergraph.RootFaceLabels
+Reusing verified SingletonTransfer.Hypergraph.FaceLabelDecision
+Reusing verified SingletonTransfer.Hypergraph.FaceRealization
+Reusing verified SingletonTransfer.Hypergraph.FaceLabelWitnesses
+Reusing verified SingletonTransfer.Palette.FaceFamily
+Reusing verified SingletonTransfer.Palette.FaceObstruction
+Reusing verified SingletonTransfer.Palette.HomEnumeration
+Reusing verified SingletonTransfer.Ramsey.DisjointBlocks
+Reusing verified SingletonTransfer.Palette.FaceTemplate
+Reusing verified SingletonTransfer.Ramsey.PartiteStructures
+Reusing verified SingletonTransfer.Ramsey.FaceSeedBasic
+Reusing verified SingletonTransfer.Ramsey.FaceStructures
+Reusing verified SingletonTransfer.Ramsey.FaceSeed
+Reusing verified SingletonTransfer.Ramsey.Partite
+Reusing verified SingletonTransfer.Ramsey.PartiteConstruction
+Reusing verified SingletonTransfer.Ramsey.FiniteSets
+Reusing verified SingletonTransfer.Ramsey.FaceRamsey
+Reusing verified SingletonTransfer.Ramsey.CanonicalFaces
+Reusing verified SingletonTransfer.Theorems.FaceRootObstruction
+Reusing verified SingletonTransfer.Theorems.FaceCompiler
+Reusing verified SingletonTransfer.Theorems.EffectiveFaceCompiler
+Reusing verified SingletonTransfer.Hypergraph.TestSystem
+Reusing verified SingletonTransfer.Density.Test
+Reusing verified SingletonTransfer.Density.EmptyTests
+Reusing verified SingletonTransfer.Probability.WeightedMeasure
+Reusing verified SingletonTransfer.Probability.McDiarmidBasic
+Reusing verified SingletonTransfer.Probability.McDiarmid
+Reusing verified SingletonTransfer.Probability.BoundedDifferences
+Reusing verified SingletonTransfer.Probability.FiniteBoundedDifferences
+Reusing verified SingletonTransfer.Density.FaceSampling
+Reusing verified SingletonTransfer.Density.FaceInfluence
+Reusing verified SingletonTransfer.Density.FaceSamplingBounds
+Reusing verified SingletonTransfer.Density.Uniform
+Reusing verified SingletonTransfer.Density.FaceConcentration
+Reusing verified SingletonTransfer.Density.UniformPaletteLower
+Reusing verified SingletonTransfer.Palette.EncodedCatalogue
+Reusing verified SingletonTransfer.Theorems.UniformObstruction
+Reusing verified SingletonTransfer.Theorems.UniformPaletteTransfer
+Reusing verified SingletonTransfer.Theorems.UniformLowerTransfer
+Reusing verified SingletonTransfer.Reduced.Homogeneous
+Reusing verified SingletonTransfer.Reduced.Basic
+Reusing verified SingletonTransfer.Reduced.SamplingBasic
+Reusing verified SingletonTransfer.Reduced.Projection
+Reusing verified SingletonTransfer.Reduced.Extensions
+Reusing verified SingletonTransfer.Reduced.SamplingBounds
+Reusing verified SingletonTransfer.Reduced.SamplingProducts
+Reusing verified SingletonTransfer.Reduced.MixedRounds
+Reusing verified SingletonTransfer.Reduced.ExtensionTests
+Reusing verified SingletonTransfer.Reduced.RoundProfiles
+Reusing verified SingletonTransfer.Reduced.BadSetsInterpolation
+Reusing verified SingletonTransfer.Reduced.BadSets
+Reusing verified SingletonTransfer.Reduced.SimultaneousSampling
+Reusing verified SingletonTransfer.Reduced.RoundStep
+Reusing verified SingletonTransfer.Reduced.RoundIteration
+Reusing verified SingletonTransfer.Reduced.Restriction
+Reusing verified SingletonTransfer.Reduced.RoundConclusion
+Reusing verified SingletonTransfer.Reduced.Contraction
+Reusing verified SingletonTransfer.Reduced.Palette
+Reusing verified SingletonTransfer.Reduced.FixedCapacity
+Reusing verified SingletonTransfer.Reduced.Capacity
+Reusing verified SingletonTransfer.Hypergraph.CliqueTests
+Reusing verified SingletonTransfer.Density.Clique
+Reusing verified SingletonTransfer.Regularity.Relative
+Reusing verified SingletonTransfer.Regularity.CliqueRegular
+Reusing verified SingletonTransfer.Regularity.FiniteEnergy
+Reusing verified SingletonTransfer.Regularity.RefinementEnergy
+Reusing verified SingletonTransfer.Regularity.EnergyPartition
+Reusing verified SingletonTransfer.Regularity.FacePartition
+Reusing verified SingletonTransfer.Regularity.PolyadDensity
+Reusing verified SingletonTransfer.Regularity.PolyadRegularity
+Reusing verified SingletonTransfer.Regularity.Extraction
+Compiling SingletonTransfer.Regularity.FaceRefinement
+{"module": "SingletonTransfer.Regularity.FaceRefinement", "returncode": 0, "seconds": 1.44, "source_sha256": "0d319f5961e53107276dc14079a660c6853976856a040e17693b7e6f8076767c", "reused": false, "warnings": 0, "olean_sha256": "06b30b3245f91d9741000973f04a68180ea1da998188eb8ab4ee71be0f50fd01"}
+Compiling SingletonTransfer.Regularity.TrivialPartition
+{"module": "SingletonTransfer.Regularity.TrivialPartition", "returncode": 0, "seconds": 1.091, "source_sha256": "07cd2f2fe1d2ddb203cd1e20128a2e8316822893b478d2c49257ba750cf6d856", "reused": false, "warnings": 0, "olean_sha256": "db9b4adbef66dcdea1c2e75cd4198ed17db948391c09c4f4d0da79306f6ff892"}
+Compiling SingletonTransfer.Regularity.FaceRefinementEnergy
+{"module": "SingletonTransfer.Regularity.FaceRefinementEnergy", "returncode": 0, "seconds": 1.273, "source_sha256": "01b68371b68b102408520823767ea3734a050d50c4ce7558b8ec5df00031b7af", "reused": false, "warnings": 0, "olean_sha256": "eb5f8af1026044bdd8ec754325085184cd6f33d90cd300f352f6823f0e001eb9"}
+Compiling SingletonTransfer.Regularity.FaceRefinementFamily
+{"module": "SingletonTransfer.Regularity.FaceRefinementFamily", "returncode": 0, "seconds": 1.49, "source_sha256": "1c8bb76cd9bfaa6b6a3b9c1832363eb50ec4f0c73ea8eff77af479979cafe31a", "reused": false, "warnings": 0, "olean_sha256": "ad2ac823ef909bd8af8517fe4b5496b817957ec9f678afab3065c7cb99817628"}
+Compiling SingletonTransfer.Regularity.FaceRegularityBound
+{"module": "SingletonTransfer.Regularity.FaceRegularityBound", "returncode": 0, "seconds": 1.332, "source_sha256": "945d6090291f8bb15a7f4dd1242cd9970d883bd963fdd43a1713b91f3d57b366", "reused": false, "warnings": 0, "olean_sha256": "e386d5198a1d5f2f7725335d1bc38206410c2d27d782ae29921ff84a794f05ed"}
+Compiling SingletonTransfer.Regularity.CellEnergy
+{"module": "SingletonTransfer.Regularity.CellEnergy", "returncode": 0, "seconds": 1.448, "source_sha256": "853f9889fa9eaad0ca192b0663dce36e77182525912b6bae46277b340bf785b6", "reused": false, "warnings": 0, "olean_sha256": "985bd7ec0c3f33fdf7cee99452bf7d2af47c2f7583cc6e7518a2491e2a7bb148"}
+Compiling SingletonTransfer.Regularity.UniformCells
+{"module": "SingletonTransfer.Regularity.UniformCells", "returncode": 0, "seconds": 1.634, "source_sha256": "5ebf6de4790acbb0adf321c1815cc3f01af1ca008df7b23fc22b3aa6d946eef2", "reused": false, "warnings": 0, "olean_sha256": "81963bdec09fa6dac8b99edee6dcf5bf5c9c26e62d54a59b1236715be3f3df96"}
+Compiling SingletonTransfer.Regularity.FaceRegularityStep
+{"module": "SingletonTransfer.Regularity.FaceRegularityStep", "returncode": 0, "seconds": 1.993, "source_sha256": "fde4a11905e734ec76bfe624ab4000cdad62e570d976b9f2abb28386d4012bcd", "reused": false, "warnings": 0, "olean_sha256": "75682e8fdf8e6e806afef7999e469afa4e2f790ca68b18e404396ba0cf60a0e5"}
+Compiling SingletonTransfer.Regularity.FaceRegularity
+{"module": "SingletonTransfer.Regularity.FaceRegularity", "returncode": 0, "seconds": 1.51, "source_sha256": "99fb6de74a1c06c052482026364d709c444644b49a0e5567df65860e8fb5afe1", "reused": false, "warnings": 0, "olean_sha256": "9c3f5a3ca24aa250a42de9ad32462e00c851fe9d606845af4cd2af748865ad77"}
+Compiling SingletonTransfer.Regularity.SimultaneousFaceRegularity
+{"module": "SingletonTransfer.Regularity.SimultaneousFaceRegularity", "returncode": 0, "seconds": 1.748, "source_sha256": "590b571c598c46d04c682b2fc8968d9de217bade8832e5e8e3eb28c68cfeb124", "reused": false, "warnings": 0, "olean_sha256": "90f62ac9bf8cb106be26b2626351e6818482cd5a1a98b2da42d23725a81fad77"}
+Compiling SingletonTransfer.Regularity.FaceRegularityExistence
+{"module": "SingletonTransfer.Regularity.FaceRegularityExistence", "returncode": 0, "seconds": 1.406, "source_sha256": "7bae2bf5623dd0e828ba391825635cf9a18979c427caade91aa72d65747dd520", "reused": false, "warnings": 0, "olean_sha256": "20a4c4375e9a1f86de29673724697e5925248b4df764b93506633ff2ec24cc5c"}
+Compiling SingletonTransfer.Regularity.PartiteBasic
+{"module": "SingletonTransfer.Regularity.PartiteBasic", "returncode": 0, "seconds": 1.225, "source_sha256": "49864cc8878eb174acae808b529c7ab4d17f0022ab6fc688aec90e35e8cf24dd", "reused": false, "warnings": 0, "olean_sha256": "3f311b841e4648eab9402bbcbe63056de1185e842cb9ef115ae39426c030e907"}
+Compiling SingletonTransfer.Regularity.PartiteClique
+{"module": "SingletonTransfer.Regularity.PartiteClique", "returncode": 0, "seconds": 1.325, "source_sha256": "1e24716ea99ff7fdaf938aecfb882f9f60d10c590f50cd68944426333ba5b78d", "reused": false, "warnings": 0, "olean_sha256": "afe9e510cf6348494553590db4846d33dc893defa8883322fa2df79f47e0d310"}
+Compiling SingletonTransfer.Regularity.PartiteTests
+{"module": "SingletonTransfer.Regularity.PartiteTests", "returncode": 0, "seconds": 1.298, "source_sha256": "7d69fd4104e5252e24316c7b8df4dc9231a283490f8f06b55f0e8e40dc04153d", "reused": false, "warnings": 0, "olean_sha256": "4f027ef2b48a76eda8ba5da2504b08568fc39b7e14abb8b26ebf6322fc2c9ccf"}
+Compiling SingletonTransfer.Regularity.PartiteRegularity
+{"module": "SingletonTransfer.Regularity.PartiteRegularity", "returncode": 0, "seconds": 1.236, "source_sha256": "b66021a4dacef947130805ee921c0e952cc7d19dfcceb79351c10727a85b7c88", "reused": false, "warnings": 0, "olean_sha256": "2506fc249c470cb7aa95079f0f9f2017ead1f7349a828b770f3d39747825ee0b"}
+Compiling SingletonTransfer.Regularity.PartiteSupport
+{"module": "SingletonTransfer.Regularity.PartiteSupport", "returncode": 0, "seconds": 1.285, "source_sha256": "5eb400e5545ba81c79d4fd70c968fa03f1b957b9b11511737d21d0982f2b3ab3", "reused": false, "warnings": 0, "olean_sha256": "9c0bb7a30ce669d620a5f3f49b6acd8931c17306c2f6c533b47139c16d6f7d88"}
+Compiling SingletonTransfer.Regularity.FaceRefinementCliqueTests
+{"module": "SingletonTransfer.Regularity.FaceRefinementCliqueTests", "returncode": 0, "seconds": 1.229, "source_sha256": "5499607b04865ff14e4752c01e9334cd4e6ed25a8a1995043a26aedb29391e8f", "reused": false, "warnings": 0, "olean_sha256": "69d4e15d85e8ef34bfb6f3dc17e4e59e64512a26952a52c6bfa9bf4e5ed21dbd"}
+Compiling SingletonTransfer.Regularity.PolyadClique
+{"module": "SingletonTransfer.Regularity.PolyadClique", "returncode": 0, "seconds": 1.816, "source_sha256": "3768e548cf858290661edb42fddc8189d208109c5f26f5301408b20b075acf98", "reused": false, "warnings": 0, "olean_sha256": "0082663da2024a5d025d4136053190522fca5801e1dc42134fec2308958f9e65"}
+Compiling SingletonTransfer.Regularity.HostFaceRegularity
+{"module": "SingletonTransfer.Regularity.HostFaceRegularity", "returncode": 0, "seconds": 1.544, "source_sha256": "809f20c99b5fda3e83ac8cd39fe7fe90492f62cca853111fb024bfd0cb76202d", "reused": false, "warnings": 0, "olean_sha256": "8f366565061b44a4dc463d92ac09ff5610a876a106153c132afd0248bf22bfa5"}
+Compiling SingletonTransfer.Regularity.Cleaning
+{"module": "SingletonTransfer.Regularity.Cleaning", "returncode": 0, "seconds": 1.01, "source_sha256": "4b2fed7ffbb9a1171e59e818ddf6aeccac4f1216174a3d7e45258e82a7eab2b6", "reused": false, "warnings": 0, "olean_sha256": "c4efe321aff65a1340e72f660cc655aaa7ec29b809a8e04cf624b329e6010086"}
+Compiling SingletonTransfer.Regularity.CleaningTransversals
+{"module": "SingletonTransfer.Regularity.CleaningTransversals", "returncode": 0, "seconds": 0.828, "source_sha256": "dc03537486e62679785609aa01bff4113824b0e4a508a057c6cd16c2f5761bc7", "reused": false, "warnings": 0, "olean_sha256": "ca44c75fd850733b05196b5c0784abb97a56b04e4b7e6701282d7d853f7bb362"}
+Compiling SingletonTransfer
+{"module": "SingletonTransfer", "returncode": 0, "seconds": 1.583, "source_sha256": "4ed0706bb349e9f0c771c02262a4ad3a2861072bebd96f7fd0a8a810367f20e3", "reused": false, "warnings": 0, "olean_sha256": "291b8cdf8c062ef6785756770ad4f4f9645ed906531858564b51113d9e991957"}
+Project source verification and axiom audit passed.

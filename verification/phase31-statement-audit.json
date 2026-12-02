@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "returncode": 0,
+  "source": "verification/Statements.lean",
+  "source_sha256": "5f90312ca780e698b16fe60e0369e19fe3e3df736a8ed7c12a740d8678e969f8",
+  "verified_build_report_sha256": "a91d43b3e51fb16f32b026c6c9e47f61c52741c774245a7a8a8247dda2251133",
+  "source_freshness_checked": true,
+  "warnings": 0,
+  "seconds": 8.015,
+  "environment": "Pinned Lean with hash-verified project artifacts in .lake/verification",
+  "statement_queries": 2385
+}

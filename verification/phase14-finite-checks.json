@@ -1,0 +1,67 @@
+{
+  "status": "passed",
+  "warnings": 0,
+  "executable_checks": 3,
+  "kernel_checked_examples": 30,
+  "sources": [
+    {
+      "status": "passed",
+      "returncode": 0,
+      "source_sha256": "71cba607cac324533dd7f98c1bb4d28be4ff681bc5df463e8709991f39114283",
+      "verified_build_report_sha256": "0793acd099b67789ca6a7557f9cd02fcb56a5ec17ee3f2ace5e4fe5eca6a89b0",
+      "source_freshness_checked": true,
+      "warnings": 0,
+      "seconds": 2.668,
+      "environment": "Pinned Lean with hash-verified project artifacts in .lake/verification",
+      "source": "Phase14FiniteChecks.lean",
+      "executable_checks": 3,
+      "kernel_checked_examples": 13,
+      "expected_output": [
+        "((27, 6, 1), 6, 6, 1)",
+        "((27, 6, 1), 0)",
+        "((1, 1, 1), (1, 1, 1), 1, 1, 1)"
+      ],
+      "actual_output": [
+        "((27, 6, 1), 6, 6, 1)",
+        "((27, 6, 1), 0)",
+        "((1, 1, 1), (1, 1, 1), 1, 1, 1)"
+      ],
+      "all_expected_values_match": true
+    },
+    {
+      "status": "passed",
+      "returncode": 0,
+      "source_sha256": "0ad1210815b3281e2e92d3a4cd9ac82784df7296b073708de04422ab72c6bdc8",
+      "verified_build_report_sha256": "0793acd099b67789ca6a7557f9cd02fcb56a5ec17ee3f2ace5e4fe5eca6a89b0",
+      "source_freshness_checked": true,
+      "warnings": 0,
+      "seconds": 1.618,
+      "environment": "Pinned Lean with hash-verified project artifacts in .lake/verification",
+      "source": "Phase14EnergyChecks.lean",
+      "executable_checks": 0,
+      "kernel_checked_examples": 8,
+      "expected_output": [],
+      "actual_output": [],
+      "all_expected_values_match": true
+    },
+    {
+      "status": "passed",
+      "returncode": 0,
+      "source_sha256": "e3b673d8bb4fb71c80d0b32ed6ab0d91057161ae40f8df2d34c63c2ccb34bd6d",
+      "verified_build_report_sha256": "0793acd099b67789ca6a7557f9cd02fcb56a5ec17ee3f2ace5e4fe5eca6a89b0",
+      "source_freshness_checked": true,
+      "warnings": 0,
+      "seconds": 4.144,
+      "environment": "Pinned Lean with hash-verified project artifacts in .lake/verification",
+      "source": "Phase14PolyadChecks.lean",
+      "executable_checks": 0,
+      "kernel_checked_examples": 9,
+      "expected_output": [],
+      "actual_output": [],
+      "all_expected_values_match": true
+    }
+  ],
+  "verified_build_report_sha256": "0793acd099b67789ca6a7557f9cd02fcb56a5ec17ee3f2ace5e4fe5eca6a89b0",
+  "source_freshness_checked": true,
+  "all_expected_values_match": true
+}

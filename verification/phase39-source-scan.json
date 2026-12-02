@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "scope": "all production Lean modules; comments and strings excluded from token scan",
+  "counts": {
+    "sorry": 0,
+    "admit": 0,
+    "sorryAx": 0,
+    "axiom": 0,
+    "native_decide": 0,
+    "unsafe": 0
+  },
+  "matches": {
+    "sorry": [],
+    "admit": [],
+    "sorryAx": [],
+    "axiom": [],
+    "native_decide": [],
+    "unsafe": []
+  },
+  "verified_build_report_sha256": "5860c239b89e458bdcf283d65364f92080f1927f6c057556904ac40d010317f9"
+}

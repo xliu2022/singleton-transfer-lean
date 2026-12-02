@@ -1,0 +1,806 @@
+{
+  "manuscript_sha256": "0e0c1c5adbb9f126451e52273f1c04539ae296c0dedd9851fefa3c3263d024a4",
+  "rows": [
+    {
+      "number": "1.1",
+      "kind": "theorem",
+      "title": "The polynomial transformation",
+      "label": "paper-thm:polynomial",
+      "manuscript_line": 158,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.OrdinaryTransfer.effective_ordinary_transfer",
+        "SingletonTransfer.UniformPaletteTransfer.effective_uniform_transfer",
+        "SingletonTransfer.VertexPairPaletteTransfer.computedGraph_spec"
+      ],
+      "reviewer": "root",
+      "notes": [
+        "The three branches use their respective ordinary computable thresholds. Taking their maximum gives the common Q in the introduction; no density value is an input to any construction."
+      ]
+    },
+    {
+      "number": "1.2",
+      "kind": "theorem",
+      "title": "The rational transformation",
+      "label": "paper-thm:rational",
+      "manuscript_line": 176,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.rationalSingletonAlgorithm_spec",
+        "SingletonTransfer.ShadowCherryTransfer.computedGraph_spec"
+      ],
+      "reviewer": "root",
+      "notes": [
+        "The rational algorithm fixes one actual finite graph before quantifying over all S with |union S|=k-1, and proves the minimum-codegree identity for that same graph. The cherry clause uses its own actual graph, as in the manuscript."
+      ]
+    },
+    {
+      "number": "1.3",
+      "kind": "corollary",
+      "title": "",
+      "label": "paper-cor:three",
+      "manuscript_line": 206,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.ThreeTestTransfer.algorithm_spec"
+      ],
+      "reviewer": "root",
+      "notes": [
+        "The executable algorithm returns an actual pair (n, H : KGraph 3 (Fin n)); its threshold depends on the forbidden orders and is independent of S. All nine reduced types and coordinate permutations are covered."
+      ]
+    },
+    {
+      "number": "2.1",
+      "kind": "lemma",
+      "title": "Reduction to maximal tests",
+      "label": "fu-lem:test-reduction",
+      "manuscript_line": 355,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.TestDensity.density_eq_maximal",
+        "SingletonTransfer.TestDensity.density_eq_erase_nonmaximal",
+        "SingletonTransfer.TestDensity.density_eq_erase_empty",
+        "SingletonTransfer.TestDensity.density_eq_permute"
+      ],
+      "reviewer": "root"
+    },
+    {
+      "number": "2.2",
+      "kind": "lemma",
+      "title": "Ordinary density",
+      "label": "fu-lem:ordinary-tests",
+      "manuscript_line": 369,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.TestDensity.density_empty_eq_ordinary",
+        "SingletonTransfer.TestDensity.density_singleton_eq_ordinary"
+      ],
+      "reviewer": "root"
+    },
+    {
+      "number": "2.3",
+      "kind": "proposition",
+      "title": "The zero-density cases",
+      "label": "fu-prop:zero-tests",
+      "manuscript_line": 397,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.TestDensity.density_fullFace_eq_zero",
+        "SingletonTransfer.TestDensity.density_eq_zero_of_full_mem"
+      ],
+      "reviewer": "root"
+    },
+    {
+      "number": "3.1",
+      "kind": "lemma",
+      "title": "",
+      "label": "fu-lem:root-capacity",
+      "manuscript_line": 554,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.Palette.rootClassCapacity_eq_phi",
+        "SingletonTransfer.Palette.ordinaryRootClassCapacity_eq_phi",
+        "SingletonTransfer.Palette.rootClassCapacity_lt_one",
+        "SingletonTransfer.Palette.ordinaryRootClassCapacity_lt_one"
+      ],
+      "reviewer": "root"
+    },
+    {
+      "number": "3.2",
+      "kind": "lemma",
+      "title": "A mixing kernel on a dense relation",
+      "label": "fu-lem:kernel",
+      "manuscript_line": 613,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.WeightedKernel.exists_mixingKernel",
+        "SingletonTransfer.WeightedKernel.exists_selfAdjoint_mixingKernel"
+      ],
+      "reviewer": "root"
+    },
+    {
+      "number": "3.3",
+      "kind": "lemma",
+      "title": "Independent and cross-independent sets",
+      "label": "fu-lem:cross",
+      "manuscript_line": 649,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.WeightedKernel.cross_mass_le_pi",
+        "SingletonTransfer.WeightedKernel.independent_mass_le_pi"
+      ],
+      "reviewer": "root"
+    },
+    {
+      "number": "3.4",
+      "kind": "lemma",
+      "title": "A heavy coordinate section",
+      "label": "fu-lem:heavy-section",
+      "manuscript_line": 666,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.WeightedKernel.exists_heavy_coordinate_section"
+      ],
+      "reviewer": "root"
+    },
+    {
+      "number": "3.5",
+      "kind": "lemma",
+      "title": "Exact clique marginals",
+      "label": "fu-lem:exact-marginals",
+      "manuscript_line": 695,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.Palette.exists_exact_clique_marginals",
+        "SingletonTransfer.Palette.exists_exact_clique_marginals_of_optimal"
+      ],
+      "reviewer": "root"
+    },
+    {
+      "number": "3.6",
+      "kind": "lemma",
+      "title": "Moment bounds",
+      "label": "fu-lem:moments",
+      "manuscript_line": 755,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.Palette.optimal_weight_moment_bounds_nat"
+      ],
+      "reviewer": "root"
+    },
+    {
+      "number": "3.7",
+      "kind": "lemma",
+      "title": "Concentration on one coordinate",
+      "label": "fu-lem:budget",
+      "manuscript_line": 795,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.CoordinateBudget.exists_heavy_coordinate_of_min"
+      ],
+      "reviewer": "root"
+    },
+    {
+      "number": "3.8",
+      "kind": "proposition",
+      "title": "Product lemma",
+      "label": "fu-prop:selector",
+      "manuscript_line": 823,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.Palette.exists_rootClass_factor_of_product_hom"
+      ],
+      "reviewer": "root"
+    },
+    {
+      "number": "3.9",
+      "kind": "lemma",
+      "title": "Face-colouring realization",
+      "label": "fu-lem:face-compiler",
+      "manuscript_line": 1028,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.FinitePalette.faceCompiler",
+        "SingletonTransfer.FinitePalette.faceCompiler_properties"
+      ],
+      "reviewer": "root"
+    },
+    {
+      "number": "4.1",
+      "kind": "theorem",
+      "title": "Simultaneous density transformation",
+      "label": "fc-thm:main",
+      "manuscript_line": 1122,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.rationalSingletonAlgorithm",
+        "SingletonTransfer.rationalSingletonAlgorithm_spec"
+      ],
+      "reviewer": "general_transfer"
+    },
+    {
+      "number": "4.2",
+      "kind": "lemma",
+      "title": "Restriction and supersaturation",
+      "label": "fc-lem:foundations",
+      "manuscript_line": 1162,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.KGraph.TestDense.induce_of_card_test_union",
+        "SingletonTransfer.TestDensity.exists_supersaturation_above_density"
+      ],
+      "reviewer": "general_transfer",
+      "notes": [
+        "The restriction clause uses the subsection standing hypothesis |union S|=k-1. The supersaturation endpoint permits arbitrary S and supplies actual injective copy counts with constants fixed before the host graph."
+      ]
+    },
+    {
+      "number": "4.3",
+      "kind": "lemma",
+      "title": "Codegree and the full-block test",
+      "label": "fc-lem:block-codegree",
+      "manuscript_line": 1198,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.GeneralCodegreeDensity.density_eq_fullBlock",
+        "SingletonTransfer.GeneralCodegreeDensity.tendsto_finiteDensity"
+      ],
+      "reviewer": "general_transfer"
+    },
+    {
+      "number": "4.4",
+      "kind": "lemma",
+      "title": "Complete-grid supersaturation",
+      "label": "fc-lem:general-co-complete-grid",
+      "manuscript_line": 1246,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.WeightedKernel.exists_dense_grid_count",
+        "SingletonTransfer.KGraph.exists_blowup_copy_density"
+      ],
+      "reviewer": "general_transfer"
+    },
+    {
+      "number": "4.5",
+      "kind": "theorem",
+      "title": "Density of the join construction",
+      "label": "fc-thm:one-free-coordinate-join-capacity",
+      "manuscript_line": 1316,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.JoinDensity.capacity_eq_psi",
+        "SingletonTransfer.JoinDensity.psi_le_density_of_outside"
+      ],
+      "reviewer": "general_transfer"
+    },
+    {
+      "number": "4.6",
+      "kind": "lemma",
+      "title": "A linear multipartite relation meeting large boxes",
+      "label": "fc-lem:higher-singleton-linear-box-hitter",
+      "manuscript_line": 1360,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.LinearBoxHitter.effectiveHitter",
+        "SingletonTransfer.LinearBoxHitter.effectiveHitter_spec",
+        "SingletonTransfer.LinearBoxHitter.hitterOrder_pos",
+        "SingletonTransfer.LinearBoxHitter.dvd_hitterOrder"
+      ],
+      "reviewer": "general_transfer",
+      "notes": [
+        "effectiveHitter_spec supplies linearity and all large-box hits. hitterOrder_pos and dvd_hitterOrder separately supply the positive order and f-divisibility required by the manuscript."
+      ]
+    },
+    {
+      "number": "4.7",
+      "kind": "lemma",
+      "title": "Linear constraints preserve positive copy density",
+      "label": "fc-lem:higher-singleton-linear-constraint-counting",
+      "manuscript_line": 1405,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.FiniteConstraints.count_linear_constraints_lower",
+        "SingletonTransfer.FiniteConstraints.count_injective_linear_constraints_lower"
+      ],
+      "reviewer": "general_transfer"
+    },
+    {
+      "number": "4.8",
+      "kind": "theorem",
+      "title": "One-step transformation",
+      "label": "fc-thm:higher-singleton-linear-tree-step",
+      "manuscript_line": 1476,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.MixedTree.density_graphFamily_eq_psi_one",
+        "SingletonTransfer.MixedTree.no_joinPartition_one"
+      ],
+      "reviewer": "general_transfer"
+    },
+    {
+      "number": "4.9",
+      "kind": "corollary",
+      "title": "Iteration",
+      "label": "fc-cor:higher-singleton-linear-tree-iteration",
+      "manuscript_line": 1571,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.MixedTree.iterate_properties",
+        "SingletonTransfer.MixedTree.packed_iterate_properties"
+      ],
+      "reviewer": "general_transfer"
+    },
+    {
+      "number": "4.10",
+      "kind": "lemma",
+      "title": "Averaging outside a random injection",
+      "label": "fc-lem:k-complete-injection-channel",
+      "manuscript_line": 1652,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.InjectionChannel.normSq_outsideMean_eq",
+        "SingletonTransfer.InjectionChannel.exact_meanZeroBound_pi",
+        "SingletonTransfer.InjectionChannel.jointMean_common_order_abs_le"
+      ],
+      "reviewer": "general_transfer"
+    },
+    {
+      "number": "4.11",
+      "kind": "lemma",
+      "title": "Completing two sections to an edge",
+      "label": "fc-lem:k-anchored-cross-edge",
+      "manuscript_line": 1710,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.KGraph.exists_anchored_cross_edge_manuscript"
+      ],
+      "reviewer": "general_transfer"
+    },
+    {
+      "number": "4.12",
+      "kind": "lemma",
+      "title": "Independent-set measure",
+      "label": "fc-lem:k-product-independent-mass",
+      "manuscript_line": 1745,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.KGraph.Independent.product_mass_le_manuscript",
+        "SingletonTransfer.KGraph.exists_product_independent_order"
+      ],
+      "reviewer": "general_transfer",
+      "notes": [
+        "The exact finite epsilon bound is formalized. For the r+r^2/100 consequence, the proof fixes e=min(1,r^(k-2)/(2*(k-2)),r^(k+1)/20000), chooses M>2*k/e, and takes N=max(4*k,M+1), before the alphabet and factor count. This is an effective arithmetic cutoff proof; the public real-parameter API is existential and no separate ordinary executable def for N(k,r) is declared."
+      ]
+    },
+    {
+      "number": "4.13",
+      "kind": "lemma",
+      "title": "A large coordinate section",
+      "label": "fc-lem:k-global-heavy-section",
+      "manuscript_line": 1784,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.KGraph.Independent.exists_product_heavy_section_manuscript"
+      ],
+      "reviewer": "general_transfer"
+    },
+    {
+      "number": "4.14",
+      "kind": "lemma",
+      "title": "Concentration of heavy sections",
+      "label": "fc-lem:k-heavy-pins-one-coordinate",
+      "manuscript_line": 1880,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.KGraph.exists_heavy_pin_concentration_order"
+      ],
+      "reviewer": "general_transfer",
+      "notes": [
+        "The explicit radius min(1/12,tau/8) is fixed first. The existential common order cutoff is chosen after k,tau,r and before the alphabet and number of factors. The conclusion includes every other heavy pin once k distinct heavy pins are present."
+      ]
+    },
+    {
+      "number": "4.15",
+      "kind": "corollary",
+      "title": "Concentration on one coordinate",
+      "label": "fc-cor:k-root-closure-cylinder",
+      "manuscript_line": 1959,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.KGraph.exists_product_closure_order"
+      ],
+      "reviewer": "general_transfer",
+      "notes": [
+        "The explicit heavy threshold and radius depend only on sigma; they precede r and the requested tail error xi. The common order cutoff precedes the alphabet and factor count. The conclusion uses actual k-1 distinct pins and the actual neighborhood-complement cylinder."
+      ]
+    },
+    {
+      "number": "4.16",
+      "kind": "lemma",
+      "title": "Concentration of the independent parts",
+      "label": "fc-lem:root-concentration",
+      "manuscript_line": 2071,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.KGraph.manuscript_root_concentration_finite"
+      ],
+      "reviewer": "general_transfer",
+      "notes": [
+        "The endpoint assumes exactly the displayed finite manuscript order inequalities through ManuscriptRootOrderConditions, with Lean m=k-3. It preserves r=2/(2*q+1), xi=r^3, eta=(h-1)/T and the strict bound K*r<104*eta+2*r^2; it does not replace them by an additional eventual-order cutoff."
+      ]
+    },
+    {
+      "number": "4.17",
+      "kind": "lemma",
+      "title": "Uniform marginals of coloured cliques",
+      "label": "fc-lem:higher-face-palette-clique-marginals",
+      "manuscript_line": 2207,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.FacePalette.uniformCliqueMarginals_of_averageCodegree"
+      ],
+      "reviewer": "general_transfer"
+    },
+    {
+      "number": "4.18",
+      "kind": "lemma",
+      "title": "Bounded face alphabets",
+      "label": "fc-lem:higher-face-palette-pruning",
+      "manuscript_line": 2245,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.FacePalette.bounded_alphabets",
+        "SingletonTransfer.FacePalette.UniformCliqueMarginals.pruned"
+      ],
+      "reviewer": "general_transfer"
+    },
+    {
+      "number": "4.19",
+      "kind": "lemma",
+      "title": "Effective linear hypergraphs of high chromatic number",
+      "label": "fc-lem:higher-linear-chromatic-witness",
+      "manuscript_line": 2283,
+      "status": "statement_reviewed_awaiting_unified_verification",
+      "declarations": [
+        "SingletonTransfer.LinearChromatic.effectiveGraph",
+        "SingletonTransfer.LinearChromatic.effectiveGraph_linear",
+        "SingletonTransfer.LinearChromatic.effectiveGraph_monochromatic"
+      ],
+      "reviewer": "general_transfer"
+    },
+    {
+      "number": "4.20",
+      "kind": "proposition",
+      "title": "Product lemma for face palettes",
+      "label": "fc-prop:higher-face-palette-selector",
+      "manuscript_line": 2341,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "4.21",
+      "kind": "lemma",
+      "title": "Realization of the product types",
+      "label": "fc-lem:higher-face-axis-compiler",
+      "manuscript_line": 2425,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "4.22",
+      "kind": "corollary",
+      "title": "A finite family of face palettes",
+      "label": "fc-cor:higher-face-fixed-list",
+      "manuscript_line": 2490,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "4.23",
+      "kind": "theorem",
+      "title": "Counting extensions of a core",
+      "label": "fc-thm:higher-fixed-complex-extraction",
+      "manuscript_line": 2684,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "4.24",
+      "kind": "corollary",
+      "title": "Positive density of a realization",
+      "label": "fc-cor:higher-positive-fixed-realization",
+      "manuscript_line": 2877,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "4.25",
+      "kind": "theorem",
+      "title": "A direct codegree construction",
+      "label": "fc-thm:direct-q-root",
+      "manuscript_line": 2998,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.Direct.graph",
+        "SingletonTransfer.Direct.density_direct_eq",
+        "SingletonTransfer.Direct.direct_codegree_transfer",
+        "SingletonTransfer.Direct.no_joinPartition",
+        "SingletonTransfer.Direct.vertex_card_zero",
+        "SingletonTransfer.Direct.vertex_card_succ",
+        "SingletonTransfer.Direct.graph_edges_card_succ"
+      ],
+      "reviewer": "check_chat_continuation",
+      "additional_declarations": [
+        "SingletonTransfer.F32.f32_density",
+        "SingletonTransfer.Direct.f32_first_unconditional",
+        "SingletonTransfer.Direct.f32_family_density_unconditional"
+      ],
+      "notes": [
+        "The baseline constructs the literal recursive D_q(F), proves the codegree identity and exclusion from the q-part join class for every natural q (including q=0), and proves the actual vertex/edge recurrences. Thus it covers the manuscript q>=1 statement without an external numerical seed.",
+        "The phase46 supplemental numerical endpoints prove density(F32)=1/3 internally, hence density(D_q(F32))=(2*q+1)/(2*q+3) for every q, and the first graph has 135 vertices, 233 edges, and density 3/5. These new corollaries have source compilation and an independent semantic review; their final unified verification is tracked separately from the baseline status."
+      ]
+    },
+    {
+      "number": "5.1",
+      "kind": "theorem",
+      "title": "Vertex--pair density transformation",
+      "label": "fv-thm:transfer",
+      "manuscript_line": 3103,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "5.2",
+      "kind": "lemma",
+      "title": "The palette characterization",
+      "label": "fv-lem:palette-formula",
+      "manuscript_line": 3120,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "5.3",
+      "kind": "lemma",
+      "title": "Capacity of the root construction",
+      "label": "fv-lem:capacity",
+      "manuscript_line": 3169,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "5.4",
+      "kind": "lemma",
+      "title": "Weighted repair",
+      "label": "fv-lem:repair",
+      "manuscript_line": 3258,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "5.5",
+      "kind": "lemma",
+      "title": "Forcing a root label",
+      "label": "fv-lem:pin",
+      "manuscript_line": 3401,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "5.6",
+      "kind": "lemma",
+      "title": "Extension of the root labelling",
+      "label": "fv-lem:extension",
+      "manuscript_line": 3473,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "5.7",
+      "kind": "lemma",
+      "title": "Stability of the root construction",
+      "label": "fv-lem:stability",
+      "manuscript_line": 3562,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "5.8",
+      "kind": "proposition",
+      "title": "Bounded obstruction",
+      "label": "fv-prop:obstruction",
+      "manuscript_line": 3647,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "5.9",
+      "kind": "lemma",
+      "title": "Weighted product lemma",
+      "label": "fv-lem:selector",
+      "manuscript_line": 3687,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "5.10",
+      "kind": "lemma",
+      "title": "A degree-preserving extension",
+      "label": "fv-lem:guard",
+      "manuscript_line": 3923,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "6.1",
+      "kind": "proposition",
+      "title": "Directed-incidence representation",
+      "label": "fh-prop:directed-representation",
+      "manuscript_line": 4052,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "6.2",
+      "kind": "theorem",
+      "title": "Cherry density transformation",
+      "label": "fh-thm:cherry-transfer",
+      "manuscript_line": 4065,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "6.3",
+      "kind": "lemma",
+      "title": "A count independent of the number of colours",
+      "label": "fh-lem:observation",
+      "manuscript_line": 4102,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "6.4",
+      "kind": "lemma",
+      "title": "A counting criterion for cherry density",
+      "label": "fh-lem:count-criterion",
+      "manuscript_line": 4208,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "6.5",
+      "kind": "lemma",
+      "title": "Directed supersaturation and blowups",
+      "label": "fh-lem:directed-foundations",
+      "manuscript_line": 4258,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "6.6",
+      "kind": "lemma",
+      "title": "Uniform positive counts in palettes",
+      "label": "fh-lem:palette-seeds",
+      "manuscript_line": 4299,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "6.7",
+      "kind": "theorem",
+      "title": "A single forbidden directed relation",
+      "label": "fh-thm:directed-exact-singleton",
+      "manuscript_line": 4386,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "6.8",
+      "kind": "lemma",
+      "title": "The recursive family",
+      "label": "fh-lem:directed-tree",
+      "manuscript_line": 4401,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "6.9",
+      "kind": "lemma",
+      "title": "Two large sections and a small third section",
+      "label": "fh-lem:dir-cross-three",
+      "manuscript_line": 4480,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "6.10",
+      "kind": "lemma",
+      "title": "A heavy section of an independent product set",
+      "label": "fh-lem:dir-heavy-section",
+      "manuscript_line": 4501,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "6.11",
+      "kind": "lemma",
+      "title": "Uniform sampling of complete subrelations",
+      "label": "fh-lem:dir-uniform-clique",
+      "manuscript_line": 4622,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "6.12",
+      "kind": "theorem",
+      "title": "Directed product lemma",
+      "label": "fh-thm:dir-guarded-selector",
+      "manuscript_line": 4690,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "6.13",
+      "kind": "lemma",
+      "title": "Lower bound from pair labels",
+      "label": "fh-lem:physical-lower",
+      "manuscript_line": 4867,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "6.14",
+      "kind": "lemma",
+      "title": "Realization of a directed relation",
+      "label": "fh-lem:physical-compiler",
+      "manuscript_line": 4899,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "6.15",
+      "kind": "corollary",
+      "title": "",
+      "label": "paper-cor:cherry-sequence",
+      "manuscript_line": 4973,
+      "status": "awaiting_final_statement_review",
+      "declarations": []
+    },
+    {
+      "number": "7.1",
+      "kind": "proposition",
+      "title": "",
+      "label": "paper-prop:arithmetic",
+      "manuscript_line": 5023,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.psi_strictMonoOn",
+        "SingletonTransfer.psi_inverse",
+        "SingletonTransfer.psi_comp",
+        "SingletonTransfer.psi_subfield_closure",
+        "SingletonTransfer.strictMonoOn_phi",
+        "SingletonTransfer.exists_unique_phi_inverse_root",
+        "SingletonTransfer.phi_inverse_formula",
+        "SingletonTransfer.isAlgebraic_phi_iff",
+        "SingletonTransfer.phi_algebraic_degree_bounds_real"
+      ],
+      "reviewer": "root",
+      "notes": [
+        "Monotonicity and inverse statements are on the density domain. The Phi endpoints use k<=q and (k-2)*(k-1)<q, implied by the manuscript parameter bound. exists_unique_phi_inverse_root supplies existence and uniqueness of the inverse parameter, so phi_inverse_formula has no unproved root-existence premise."
+      ]
+    },
+    {
+      "number": "7.2",
+      "kind": "proposition",
+      "title": "Rational thresholds for three-graphs",
+      "label": "fu-prop:rational-threshold",
+      "manuscript_line": 5114,
+      "status": "statement_reviewed_baseline_kernel_verified",
+      "declarations": [
+        "SingletonTransfer.rationalTernaryParameter",
+        "SingletonTransfer.rationalTernaryImage_spec",
+        "SingletonTransfer.exists_rational_ternary_threshold"
+      ],
+      "reviewer": "root"
+    }
+  ]
+}

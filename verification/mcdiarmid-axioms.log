@@ -1,0 +1,9 @@
+'SingletonTransfer.Probability.hoeffding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Probability.mcdiarmid_inequality_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Probability.mcdiarmid_inequality_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Probability.bounded_differences_lower_tail_pi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Probability.bounded_differences_upper_tail_pi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,1010 @@
+{
+  "phase": 32,
+  "modules": [
+    "SingletonTransfer/Regularity/BalancedProfileMarginals.lean",
+    "SingletonTransfer/Regularity/CardinalUniformEnergyCostRebalance.lean",
+    "SingletonTransfer/Regularity/CardinalUniformFamilyRefinement.lean",
+    "SingletonTransfer/Regularity/CardinalUniformFiberColourApproximation.lean",
+    "SingletonTransfer/Regularity/CardinalUniformSourceRebalance.lean",
+    "SingletonTransfer/Regularity/FamilyAverageEditBudget.lean",
+    "SingletonTransfer/Regularity/FixedHostPatchStabilization.lean",
+    "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+    "SingletonTransfer/Regularity/HierarchyFaceEncodingExact.lean",
+    "SingletonTransfer/Regularity/HostEdgeWeight.lean",
+    "SingletonTransfer/Regularity/HostEnergyIncrement.lean",
+    "SingletonTransfer/Regularity/HostPartitionEnergy.lean",
+    "SingletonTransfer/Regularity/HostRankTwoFullDomain.lean",
+    "SingletonTransfer/Regularity/HostSourceExtension.lean",
+    "SingletonTransfer/Regularity/HostSubfaceEditMass.lean",
+    "SingletonTransfer/Regularity/HostTripleEnergyIncrement.lean",
+    "SingletonTransfer/Regularity/InjectedPartitionEnergy.lean",
+    "SingletonTransfer/Regularity/InjectiveSourceExtension.lean",
+    "SingletonTransfer/Regularity/JointDecodedPartitionEnergy.lean",
+    "SingletonTransfer/Regularity/NormalizedRankSourceEdits.lean",
+    "SingletonTransfer/Regularity/PartitionEnergyTransport.lean",
+    "SingletonTransfer/Regularity/RankExtensionRecovery.lean",
+    "SingletonTransfer/Regularity/RankThreeColourApproximation.lean",
+    "SingletonTransfer/Regularity/RankThreeEncodedBoundary.lean",
+    "SingletonTransfer/Regularity/RankThreeHostAlternative.lean",
+    "SingletonTransfer/Regularity/RankThreeSourceEnergyAlternative.lean",
+    "SingletonTransfer/Regularity/RankTwoBoundaryVolumes.lean",
+    "SingletonTransfer/Regularity/RankTwoFutureAlphabet.lean",
+    "SingletonTransfer/Regularity/RetainedRankEditBudget.lean",
+    "SingletonTransfer/Regularity/SigmaPartitionEnergy.lean",
+    "SingletonTransfer/Regularity/TripleHostMassBudget.lean",
+    "SingletonTransfer/Regularity/WeightedColourEnergy.lean"
+  ],
+  "public_declarations": [
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.profile_restriction_fiber_fraction",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/BalancedProfileMarginals.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.profile_restriction_preimage_eq_cylinder",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/BalancedProfileMarginals.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.BalancedProfiles.restrict",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/BalancedProfileMarginals.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_cardinal_uniform_energy_cost_rebalance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CardinalUniformEnergyCostRebalance.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.exists_cardinal_uniform_family_refinement_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CardinalUniformFamilyRefinement.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_cardinal_uniform_hierarchy_face_refinement_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CardinalUniformFamilyRefinement.lean",
+      "line": 61
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RandomSplit.exists_fiber_colour_approximation_before_index_tests",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CardinalUniformFiberColourApproximation.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_cardinal_uniform_weak_face_colour_rebalance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CardinalUniformSourceRebalance.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_cardinal_uniform_face_colour_rebalance_actual",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CardinalUniformSourceRebalance.lean",
+      "line": 157
+    },
+    {
+      "name": "SingletonTransfer.Regularity.sum_family_errors_le_of_sum_sq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FamilyAverageEditBudget.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.Regularity.sum_family_edits_le_of_sum_sq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FamilyAverageEditBudget.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.Regularity.sum_family_sqrt_errors_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FamilyAverageEditBudget.lean",
+      "line": 69
+    },
+    {
+      "name": "SingletonTransfer.Regularity.sum_family_edits_le_of_average_gap",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FamilyAverageEditBudget.lean",
+      "line": 79
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FixedHostState",
+      "kind": "structure",
+      "source": "SingletonTransfer/Regularity/FixedHostPatchStabilization.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FixedHostState.patch",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/FixedHostPatchStabilization.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FixedHostState.energy",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/FixedHostPatchStabilization.lean",
+      "line": 47
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FixedHostState.Step",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/FixedHostPatchStabilization.lean",
+      "line": 51
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FixedHostState.Step.energy_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FixedHostPatchStabilization.lean",
+      "line": 58
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FixedHostState.Step.raw_gain_nonneg",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FixedHostPatchStabilization.lean",
+      "line": 71
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FixedHostState.energy_mem_Icc",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FixedHostPatchStabilization.lean",
+      "line": 81
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FixedHostState.step_patch",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FixedHostPatchStabilization.lean",
+      "line": 95
+    },
+    {
+      "name": "SingletonTransfer.Regularity.exists_bounded_fixed_host_stable_step",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FixedHostPatchStabilization.lean",
+      "line": 126
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.profileAlphabetEquiv",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.profileAlphabetEquiv_apply_val",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 43
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.changeAlphabet",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.label_changeAlphabet_val",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 54
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.ofAssignment_changeAlphabet",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 59
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.changeAlphabet_refines",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.refines_changeAlphabet",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 69
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.changeAlphabet_truncate",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 75
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.changeAlphabet_restrict",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 83
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.restrictProfile_changeAlphabet",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 91
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.topLabel_changeAlphabet_val",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 100
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.fiber_changeAlphabet",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 108
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.relation_changeAlphabet",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 117
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.lowerDomain_changeAlphabet",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 128
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.BalancedProfiles.changeAlphabet",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 135
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.EquitableCells.changeAlphabet",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 148
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.ApproxEquitableCells.changeAlphabet",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 160
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.RegularCells.changeAlphabet",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyAlphabetTransport.lean",
+      "line": 171
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.asFacePartition_profile_eq_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyFaceEncodingExact.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.asFacePartition_cell_eq_fiber",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyFaceEncodingExact.lean",
+      "line": 47
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_asFacePartition_cell_eq_relation",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyFaceEncodingExact.lean",
+      "line": 57
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.partitionEnergy_asFacePartition",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyFaceEncodingExact.lean",
+      "line": 69
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.familyEnergy_asFacePartition",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyFaceEncodingExact.lean",
+      "line": 88
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.hierarchyColourEnergy_absorbFacePartition",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyFaceEncodingExact.lean",
+      "line": 98
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.hostEdgeWeight",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HostEdgeWeight.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.hostEdgeWeight_nonneg",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostEdgeWeight.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.sum_hostEdgeWeight",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostEdgeWeight.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.sum_hostEdgeWeight_le_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostEdgeWeight.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.hostEdgeWeight_embeddedAssignmentEdge",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostEdgeWeight.lean",
+      "line": 63
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.sum_hostEdgeWeight_image_assignments",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostEdgeWeight.lean",
+      "line": 71
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.sum_hostEdgeWeight_changed_liftFaceSource",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostEdgeWeight.lean",
+      "line": 81
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.partitionColourEnergy_host_patch_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostEnergyIncrement.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.partitionColourEnergy_host_profile_patch_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostEnergyIncrement.lean",
+      "line": 72
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.partitionColourEnergy_host_profile_patch_sub",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostEnergyIncrement.lean",
+      "line": 93
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.hostAssignmentEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HostPartitionEnergy.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.patchHostFacePartition",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HostPartitionEnergy.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.host_partitionColourEnergy_le_card",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostPartitionEnergy.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.partitionColourEnergy_host_patch_joint_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostPartitionEnergy.lean",
+      "line": 61
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.patchHostHierarchyPartition",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HostPartitionEnergy.lean",
+      "line": 112
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.partitionColourEnergy_host_hierarchy_joint_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostPartitionEnergy.lean",
+      "line": 118
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_host_rankTwo_full_domain_before_errors",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostRankTwoFullDomain.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.embeddedAssignmentEdge",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HostSourceExtension.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.card_embeddedAssignmentEdge",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostSourceExtension.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.embeddedAssignmentEdge_injective",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostSourceExtension.lean",
+      "line": 41
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.liftFaceSource",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HostSourceExtension.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.liftFaceSource_apply",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostSourceExtension.lean",
+      "line": 61
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.liftFaceSource_eq_of_no_assignment",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostSourceExtension.lean",
+      "line": 68
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.card_changedLabels_sigma_source",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostSourceExtension.lean",
+      "line": 77
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.changedLabels_liftFaceSource_eq_image",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostSourceExtension.lean",
+      "line": 85
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.card_changedLabels_liftFaceSource",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostSourceExtension.lean",
+      "line": 96
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.card_changedLabels_liftFaceSources",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostSourceExtension.lean",
+      "line": 105
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.cofaceClosure",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HostSubfaceEditMass.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.mem_cofaceClosure",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostSubfaceEditMass.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.card_cofaceClosure_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostSubfaceEditMass.lean",
+      "line": 48
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.normalized_cofaceClosure_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostSubfaceEditMass.lean",
+      "line": 59
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.sourceEditGraph",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HostSubfaceEditMass.lean",
+      "line": 80
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.card_sourceEditGraph_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostSubfaceEditMass.lean",
+      "line": 86
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.normalized_coface_source_edits_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostSubfaceEditMass.lean",
+      "line": 94
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.partitionColourEnergy_host_hierarchy_patch_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostTripleEnergyIncrement.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.partitionColourEnergy_host_asFacePartition",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostTripleEnergyIncrement.lean",
+      "line": 57
+    },
+    {
+      "name": "SingletonTransfer.Regularity.VertexRefinement.partitionColourEnergy_host_triple_gain_of_hierarchy_gap",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HostTripleEnergyIncrement.lean",
+      "line": 72
+    },
+    {
+      "name": "SingletonTransfer.Regularity.patchPartition",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/InjectedPartitionEnergy.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Regularity.patchPartition_apply",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InjectedPartitionEnergy.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Regularity.decode_patchPartition",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InjectedPartitionEnergy.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.Regularity.collapseOutsidePartition",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/InjectedPartitionEnergy.lean",
+      "line": 47
+    },
+    {
+      "name": "SingletonTransfer.Regularity.collapseOutsidePartition_apply",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InjectedPartitionEnergy.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Regularity.changedLabels_decode_patchPartition",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InjectedPartitionEnergy.lean",
+      "line": 57
+    },
+    {
+      "name": "SingletonTransfer.Regularity.changedLabels_decode_collapseOutsidePartition_subset",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InjectedPartitionEnergy.lean",
+      "line": 66
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionColourEnergy_patch_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InjectedPartitionEnergy.lean",
+      "line": 87
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionColourEnergy_collapseOutside_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InjectedPartitionEnergy.lean",
+      "line": 102
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionColourEnergy_uniform_patch_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InjectedPartitionEnergy.lean",
+      "line": 124
+    },
+    {
+      "name": "SingletonTransfer.Regularity.changedLabels_extend_eq_image",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InjectiveSourceExtension.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.Regularity.card_changedLabels_extend",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InjectiveSourceExtension.lean",
+      "line": 44
+    },
+    {
+      "name": "SingletonTransfer.Regularity.changedLabels_two_extensions_eq_image",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InjectiveSourceExtension.lean",
+      "line": 53
+    },
+    {
+      "name": "SingletonTransfer.Regularity.card_changedLabels_two_extensions",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/InjectiveSourceExtension.lean",
+      "line": 74
+    },
+    {
+      "name": "SingletonTransfer.Regularity.changedLabels_postcomp_subset",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/JointDecodedPartitionEnergy.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionColourEnergy_patch_joint_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/JointDecodedPartitionEnergy.lean",
+      "line": 37
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionColourEnergy_collapseOutside_joint_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/JointDecodedPartitionEnergy.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.normalized_rank_decoded_parentSource_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/NormalizedRankSourceEdits.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.normalized_liftFaceSource_le_retained",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/NormalizedRankSourceEdits.lean",
+      "line": 90
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionEnergy_eq_sum_cells",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartitionEnergyTransport.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionEnergy_scale_weight",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartitionEnergyTransport.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionEnergy_constant_weight",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartitionEnergyTransport.lean",
+      "line": 51
+    },
+    {
+      "name": "SingletonTransfer.Regularity.outsideWeight",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PartitionEnergyTransport.lean",
+      "line": 70
+    },
+    {
+      "name": "SingletonTransfer.Regularity.labelCell_patchPartition_inr",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartitionEnergyTransport.lean",
+      "line": 73
+    },
+    {
+      "name": "SingletonTransfer.Regularity.labelCell_patchPartition_inl",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartitionEnergyTransport.lean",
+      "line": 87
+    },
+    {
+      "name": "SingletonTransfer.Regularity.pushWeight_patchPartition_inr",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartitionEnergyTransport.lean",
+      "line": 99
+    },
+    {
+      "name": "SingletonTransfer.Regularity.pushWeight_patchPartition_inl",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartitionEnergyTransport.lean",
+      "line": 108
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionEnergy_patchPartition",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartitionEnergyTransport.lean",
+      "line": 124
+    },
+    {
+      "name": "SingletonTransfer.Regularity.indicator_labelCell_comp",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartitionEnergyTransport.lean",
+      "line": 137
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionColourEnergy_patchPartition",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartitionEnergyTransport.lean",
+      "line": 143
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionColourEnergy_constant_weight",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartitionEnergyTransport.lean",
+      "line": 154
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.extend_truncate_topLabel",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankExtensionRecovery.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.EquitableCells.of_truncate_and_top_sizes",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankExtensionRecovery.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_rankThree_colour_approximation_before_index_tests",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankThreeColourApproximation.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.BalancedProfiles.rankThree_encoded_cell_volume",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankThreeEncodedBoundary.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_rankThree_extension_or_average_energy_increment",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankThreeHostAlternative.lean",
+      "line": 43
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_rankThree_source_with_energy_cost",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankThreeSourceEnergyAlternative.lean",
+      "line": 54
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.exists_rankThree_source_or_average_energy_increment",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankThreeSourceEnergyAlternative.lean",
+      "line": 157
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.BalancedProfiles.local_fiber_nonempty",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankTwoBoundaryVolumes.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.BalancedProfiles.rankTwo_local_fiber_estimate",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankTwoBoundaryVolumes.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.BalancedProfiles.rankTwo_local_fiber_bounds",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankTwoBoundaryVolumes.lean",
+      "line": 68
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rankTwoTripleDensityFloor",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RankTwoBoundaryVolumes.lean",
+      "line": 80
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rankTwoTripleDensityFloor_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankTwoBoundaryVolumes.lean",
+      "line": 82
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.BalancedProfiles.rankTwo_triple_labelCell_volume",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankTwoBoundaryVolumes.lean",
+      "line": 88
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.BalancedProfiles.rankTwo_triple_boundary_estimate",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankTwoBoundaryVolumes.lean",
+      "line": 107
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rankThreeAlphabet",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RankTwoFutureAlphabet.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rankThreeAlphabet_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankTwoFutureAlphabet.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rankThreeAlphabet_two",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankTwoFutureAlphabet.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rankThreeAlphabet_three",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankTwoFutureAlphabet.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rankTwoAlphabet_eq_rankThree_through_two",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankTwoFutureAlphabet.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.prepareRankThree",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RankTwoFutureAlphabet.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.label_prepareRankThree_val",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankTwoFutureAlphabet.lean",
+      "line": 54
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.topLabel_prepareRankThree",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankTwoFutureAlphabet.lean",
+      "line": 61
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.Labeling.prepareRankThree_unary_refines",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankTwoFutureAlphabet.lean",
+      "line": 70
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.BalancedProfiles.prepareRankThree",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankTwoFutureAlphabet.lean",
+      "line": 80
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.RegularCells.prepareRankThree",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankTwoFutureAlphabet.lean",
+      "line": 85
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.EquitableCells.prepareRankThree",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankTwoFutureAlphabet.lean",
+      "line": 90
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.ApproxEquitableCells.prepareRankThree",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankTwoFutureAlphabet.lean",
+      "line": 94
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rank_error_budget_of_ratio",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RetainedRankEditBudget.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.Regularity.retained_rank_edit_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RetainedRankEditBudget.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Regularity.original_pair_edit_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RetainedRankEditBudget.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.Regularity.sigmaPartition",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/SigmaPartitionEnergy.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.sigmaPartition_apply",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/SigmaPartitionEnergy.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.Regularity.pushWeight_sigmaPartition",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/SigmaPartitionEnergy.lean",
+      "line": 37
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionEnergy_sigmaPartition",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/SigmaPartitionEnergy.lean",
+      "line": 59
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionColourEnergy_sigmaPartition",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/SigmaPartitionEnergy.lean",
+      "line": 69
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionColourEnergy_sigmaPartition_constant",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/SigmaPartitionEnergy.lean",
+      "line": 86
+    },
+    {
+      "name": "SingletonTransfer.Regularity.six_choose_three_lower_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/TripleHostMassBudget.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.Regularity.triple_crossing_mass_lower_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/TripleHostMassBudget.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.Regularity.triple_crossing_mass_lower_bound_of_discard",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/TripleHostMassBudget.lean",
+      "line": 61
+    },
+    {
+      "name": "SingletonTransfer.Regularity.triple_host_gain_of_average_family_gap",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/TripleHostMassBudget.lean",
+      "line": 71
+    },
+    {
+      "name": "SingletonTransfer.Regularity.triple_host_gain_floor_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/TripleHostMassBudget.lean",
+      "line": 95
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionColourEnergy",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/WeightedColourEnergy.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Regularity.sum_mass_colour_symmDiff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/WeightedColourEnergy.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Regularity.abs_partitionColourEnergy_source_sub_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/WeightedColourEnergy.lean",
+      "line": 57
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionColourEnergy_nonneg",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/WeightedColourEnergy.lean",
+      "line": 71
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionColourEnergy_le_card_mul_mass",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/WeightedColourEnergy.lean",
+      "line": 78
+    },
+    {
+      "name": "SingletonTransfer.Regularity.partitionColourEnergy_le_of_decoder_source_edit",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/WeightedColourEnergy.lean",
+      "line": 96
+    }
+  ],
+  "counts": {
+    "theorem": 139,
+    "structure": 1,
+    "def": 21
+  }
+}

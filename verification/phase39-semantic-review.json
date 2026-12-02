@@ -1,0 +1,35 @@
+{
+  "phase": 39,
+  "status": "reviewed",
+  "verified_build_report_sha256": "5860c239b89e458bdcf283d65364f92080f1927f6c057556904ac40d010317f9",
+  "checks": [
+    {
+      "subject": "Directed thresholds and counts",
+      "finding": "Actual injective prefix samples have a quantitative positive mass. Double counting actual embeddings, retaining all source vertices, gives uniform positive copy density above the threshold. Complete grids force actual directed blowups and hence legal homomorphism monotonicity. All positions are preserved."
+    },
+    {
+      "subject": "Real weighted palette seeds",
+      "finding": "All-input completion masses and all genuine homomorphism probabilities are continuous in the actual finite weight vector. Uniform rational clones of arbitrarily large order realize the approximations exactly. Removing repeated positions loses at most two completions. Directed supersaturation chooses the positive lower bound before the palette size and weights. Full weighted blowups satisfy the proved Jensen exponent."
+    },
+    {
+      "subject": "Root repair, pinning and stability",
+      "finding": "Weighted mixed-arity testing and genuine weighted labelled removal yield an actual repaired subpalette in the root class with small deleted tuple mass. Bounded root pinning is derived from actual finite witnesses. The mass inequalities have an exact unique optimum; compactness gives uniform stability before the varying scalar density. The final exact extension and vertex-pair transfer are not asserted here."
+    },
+    {
+      "subject": "Prescribed injections and product sections",
+      "finding": "Actual prescribed completions are in bijection with injections between the unused positions and unused values. Restricting free positions has the exact uniform injection law. Fixed positions are constant, the remaining channel has an explicit 2k/n centered bound and point-law variation at most the pinned fraction. Actual codegrees yield the dimension-independent heavy-section theorem."
+    },
+    {
+      "subject": "Finite rule compiler",
+      "finding": "A tagged finite linear CSP lift realizes every typed pattern under every coloring, including repeated types. Its actual supports meet in at most one vertex, so all dependent face labels of size at least two glue consistently. The compiler endpoint proves genuine rule admissibility; later product-root selection and integration remain open."
+    },
+    {
+      "subject": "Cherry analytics",
+      "finding": "Typed product-cut approximation, completion-degree preservation, thresholding and linear counting are proved for actual weighted tensors. Finite observation laws admit simultaneous Ramsey homogenization. Reservoir two-slot laws yield the actual empirical block variance bounds, and the fresh/reused count inequality is proved by finite Jensen. The full reservoir assembly and directed-incidence representation are not asserted complete."
+    },
+    {
+      "subject": "Completion boundary",
+      "finding": "Previously verified ordinary and full uniform branches, direct ternary singleton codegrees, simultaneous rational finite-family transformations, removal, general codegree identities and the vertex-pair characterization remain complete. Newly complete are directed extremal convergence, supersaturation, homomorphism monotonicity, blowup invariance, arbitrary-real-weight positive seeds; full weighted root-class repair, bounded pinning and uniform scalar repair stability; prescribed injection laws; actual product heavy sections and a finite typed face-rule compiler. Still open: the general rational final selector and compiler integration; vertex-pair exact root-label extension and full transfer; complete cherry observation/counting and representation, directed recursive capacity and product singleton construction, and cherry transfer; remaining test-system reductions and zero-density conclusions; explicit ternary radical rewriting. This is not a complete-manuscript claim."
+    }
+  ]
+}

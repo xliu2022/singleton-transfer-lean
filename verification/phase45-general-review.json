@@ -1,0 +1,256 @@
+{
+  "phase": 45,
+  "reviewer": "general_transfer",
+  "created_utc": "2026-11-30T08:10:22.637626+00:00",
+  "scope": "General rank transfer, exact manuscript threshold, executable singleton endpoint, and independent explicit seed review",
+  "status": "pass",
+  "source_inventory": {
+    "restored_by_this_agent": [
+      "SingletonTransfer/Palette/FaceUniversalOrdinal.lean",
+      "SingletonTransfer/Theorems/HigherFaceUniversalProduct.lean",
+      "SingletonTransfer/Constructions/CloneConstraintFaces.lean",
+      "SingletonTransfer/Palette/HigherFaceCloneCatalogue.lean",
+      "SingletonTransfer/Palette/HigherFaceCatalogueScalars.lean",
+      "SingletonTransfer/Regularity/PinnedCountingSample.lean",
+      "SingletonTransfer/Regularity/PinnedCatalogueRealizationCount.lean",
+      "SingletonTransfer/Palette/BoundedFaceCatalogueExtraction.lean",
+      "SingletonTransfer/Regularity/PinnedFaceCatalogueExtraction.lean",
+      "SingletonTransfer/Density/GoodCoreCounts.lean",
+      "SingletonTransfer/Density/GoodCoreParameters.lean",
+      "SingletonTransfer/Density/FaceCatalogueUpper.lean",
+      "SingletonTransfer/Density/TestProductUpper.lean",
+      "SingletonTransfer/Theorems/HigherFaceCatalogueProduct.lean",
+      "SingletonTransfer/Theorems/RationalSingleton.lean",
+      "SingletonTransfer/Regularity/EffectivePinnedCountingSample.lean",
+      "SingletonTransfer/Regularity/EffectivePinnedFaceCatalogueExtraction.lean",
+      "SingletonTransfer/Density/EffectiveFaceCatalogueUpper.lean",
+      "SingletonTransfer/Constructions/PinnedExtensionCounts.lean"
+    ],
+    "new_by_this_agent": [
+      "SingletonTransfer/Palette/GeneralFiniteRealization.lean",
+      "SingletonTransfer/Palette/GeneralFaceCatalogueComputation.lean",
+      "SingletonTransfer/Theorems/GeneralFaceCatalogueProduct.lean",
+      "SingletonTransfer/Theorems/GeneralRationalSingleton.lean",
+      "SingletonTransfer/Theorems/GeneralEffectiveCatalogueProduct.lean",
+      "SingletonTransfer/Theorems/GeneralEffectiveRationalSingleton.lean"
+    ],
+    "new_by_scalar_collaborator": [
+      "SingletonTransfer/Palette/GeneralFaceSelectorScalars.lean",
+      "SingletonTransfer/Theorems/GeneralFaceUniversalProduct.lean"
+    ],
+    "independently_reviewed_root_sources": [
+      "SingletonTransfer/Cherry/ExplicitSeedPalette.lean",
+      "SingletonTransfer/Theorems/ExplicitCherrySequenceLower.lean"
+    ],
+    "old_workspace_source_count": 1498,
+    "old_workspace_missing_sources": [],
+    "old_workspace_changed_common_sources_preserved": [
+      "SingletonTransfer/Cherry/K5OrderedCoordinates.lean",
+      "SingletonTransfer/Cherry/K5TripleSections.lean"
+    ],
+    "old_workspace_coverage": "Every old SingletonTransfer Lean source is present, including all 52 additions beyond the phase44 archive.",
+    "sha256": {
+      "SingletonTransfer/Palette/FaceUniversalOrdinal.lean": "ebaf05f7bc39ab22ec0d277a444b03334ae55fe9e6306c1aaf3ceb74734bbd4d",
+      "SingletonTransfer/Theorems/HigherFaceUniversalProduct.lean": "fb704518012e3cc4c2ec992ed7be19369e60e8096bcfa41845c3fc82ff115e85",
+      "SingletonTransfer/Constructions/CloneConstraintFaces.lean": "5a0d51cfad59597eb1fca0d804ec6ad44d5736396a84a1129875b52f79849bd2",
+      "SingletonTransfer/Palette/HigherFaceCloneCatalogue.lean": "8fa7a6abe865cea35a90b7fcd1f50d28c6d0934f8147f55028e378816c09d8e0",
+      "SingletonTransfer/Palette/HigherFaceCatalogueScalars.lean": "0e32e290bcb5bc51754def5a5bfb5b1ee8416a3e9768f54e864352951bb0bf30",
+      "SingletonTransfer/Regularity/PinnedCountingSample.lean": "d79a53737ecbf4ba409bba549b8b4c66b4d4e92b7f438fe7a2585a48ea9842b7",
+      "SingletonTransfer/Regularity/PinnedCatalogueRealizationCount.lean": "3978cc74e7c3b42d9e17449d8e3ad4f37efb55e2278086243a5af084434acc91",
+      "SingletonTransfer/Palette/BoundedFaceCatalogueExtraction.lean": "75aeae1e24fa03f307770b9e1aac55fb1e5364a879a4e2109c03186060600490",
+      "SingletonTransfer/Regularity/PinnedFaceCatalogueExtraction.lean": "c0ac93623bcd3c0b65e8e92957d026666fa4ceca4a1b4e436935097180e7d571",
+      "SingletonTransfer/Density/GoodCoreCounts.lean": "12baf1eac7ff203e9b4c007628e950819e49e44e3aa15299d5a4fad1f5c305b2",
+      "SingletonTransfer/Density/GoodCoreParameters.lean": "f5bc00730cfc965a68fff8c27706c9a2a18f084778084c7ef5e618abea15a515",
+      "SingletonTransfer/Density/FaceCatalogueUpper.lean": "829348a2ff70093e98fb369362cba942f22e16614dc1b6c27376a95fce87a995",
+      "SingletonTransfer/Density/TestProductUpper.lean": "ffd8fc4d17f413e405487a93af536cb647c326c28196f21f2b6065c66f5d2022",
+      "SingletonTransfer/Theorems/HigherFaceCatalogueProduct.lean": "5e0d5e564df2d6eedce37e803f6d902a142374d8edf5bcc7c21c235c8bb493e9",
+      "SingletonTransfer/Theorems/RationalSingleton.lean": "479d53aee98455a157b784e3f892fadca2e3c8a0a4ef78fbb9fac931955e3506",
+      "SingletonTransfer/Regularity/EffectivePinnedCountingSample.lean": "158fa1bbdf320bfa91034501ba0968e739fcc41ea7d47986769059a0929796d1",
+      "SingletonTransfer/Regularity/EffectivePinnedFaceCatalogueExtraction.lean": "a205900ad1624b80f3fc9d3e61a885e7ca82d9e5fc8f8ab5976386a0ba743046",
+      "SingletonTransfer/Density/EffectiveFaceCatalogueUpper.lean": "0de7a75a6045228243d929ed4383dc1dc60dc20422ef710d181f067a12e80ad8",
+      "SingletonTransfer/Constructions/PinnedExtensionCounts.lean": "ffd0a03724e23f14833164d645c012ae022679b5c3ef7b336b3f46fbf64e36fd",
+      "SingletonTransfer/Palette/GeneralFiniteRealization.lean": "937dfcb9378b63361a0556790f9ace1faa2f7a64af86ae47d381cd9c4b2021b8",
+      "SingletonTransfer/Palette/GeneralFaceCatalogueComputation.lean": "bae809b3886abfb4158dd183756ae4d2001b3cb0d06a2e29d74ce4429adca537",
+      "SingletonTransfer/Theorems/GeneralFaceCatalogueProduct.lean": "4fe1f8cdf5d055ec53e2c5117adbf1ddeb240834eb34a42d14cff7e4d23722d7",
+      "SingletonTransfer/Theorems/GeneralRationalSingleton.lean": "2c6fc5eebc401116a06ce8623c75f33e0fcc3c052d4925ebada308ab974fc4cc",
+      "SingletonTransfer/Theorems/GeneralEffectiveCatalogueProduct.lean": "13b207e90c9cfdc5e473314712eb0a019b076cc59a33f83cff9b60da415c89d5",
+      "SingletonTransfer/Theorems/GeneralEffectiveRationalSingleton.lean": "6e0645c9f71d26a557a5ebe47767de695c783ce898640185041f97915ece0f42",
+      "SingletonTransfer/Palette/GeneralFaceSelectorScalars.lean": "027919b666823dfe585a8b8acf038c7361bdb301f0f879c8941df6327987de61",
+      "SingletonTransfer/Theorems/GeneralFaceUniversalProduct.lean": "a52ce8738c9cb6e84d0562182df8c5f36c66172558066d67e4724356bda4b9ff",
+      "SingletonTransfer/Cherry/ExplicitSeedPalette.lean": "90cdd3261dd370330d3d37dc6a44b52ac8e99e49dc86e118f7f679b3f764f3ce",
+      "SingletonTransfer/Theorems/ExplicitCherrySequenceLower.lean": "25cf6a8ea2ca9bb844b27fd3aeb3467ac8c0e65592098399ccb117af0822a04e"
+    }
+  },
+  "source_compilation": {
+    "launcher": "python3 /workspace/scratch/c4f412e5a782/runtime/run_lean.py -j1",
+    "directly_compiled_successfully_without_warnings": [
+      "SingletonTransfer/Palette/FaceUniversalOrdinal.lean",
+      "SingletonTransfer/Theorems/HigherFaceUniversalProduct.lean",
+      "SingletonTransfer/Constructions/CloneConstraintFaces.lean",
+      "SingletonTransfer/Palette/HigherFaceCloneCatalogue.lean",
+      "SingletonTransfer/Palette/HigherFaceCatalogueScalars.lean",
+      "SingletonTransfer/Regularity/PinnedCountingSample.lean",
+      "SingletonTransfer/Regularity/PinnedCatalogueRealizationCount.lean",
+      "SingletonTransfer/Palette/BoundedFaceCatalogueExtraction.lean",
+      "SingletonTransfer/Regularity/PinnedFaceCatalogueExtraction.lean",
+      "SingletonTransfer/Density/GoodCoreCounts.lean",
+      "SingletonTransfer/Density/GoodCoreParameters.lean",
+      "SingletonTransfer/Density/FaceCatalogueUpper.lean",
+      "SingletonTransfer/Density/TestProductUpper.lean",
+      "SingletonTransfer/Theorems/HigherFaceCatalogueProduct.lean",
+      "SingletonTransfer/Theorems/RationalSingleton.lean",
+      "SingletonTransfer/Regularity/EffectivePinnedCountingSample.lean",
+      "SingletonTransfer/Regularity/EffectivePinnedFaceCatalogueExtraction.lean",
+      "SingletonTransfer/Density/EffectiveFaceCatalogueUpper.lean",
+      "SingletonTransfer/Constructions/PinnedExtensionCounts.lean",
+      "SingletonTransfer/Palette/GeneralFiniteRealization.lean",
+      "SingletonTransfer/Palette/GeneralFaceCatalogueComputation.lean",
+      "SingletonTransfer/Theorems/GeneralFaceCatalogueProduct.lean",
+      "SingletonTransfer/Theorems/GeneralRationalSingleton.lean",
+      "SingletonTransfer/Theorems/GeneralEffectiveCatalogueProduct.lean",
+      "SingletonTransfer/Theorems/GeneralEffectiveRationalSingleton.lean",
+      "SingletonTransfer/Cherry/ExplicitSeedPalette.lean",
+      "SingletonTransfer/Theorems/ExplicitCherrySequenceLower.lean"
+    ],
+    "collaborator_reported_compiled_without_warnings": [
+      "SingletonTransfer/Palette/GeneralFaceSelectorScalars.lean",
+      "SingletonTransfer/Theorems/GeneralFaceUniversalProduct.lean"
+    ],
+    "source_edits_to_existing_modules_by_this_agent": [],
+    "note": "The root umbrella, shared Axioms, and shared Statements files were not edited."
+  },
+  "endpoint": {
+    "ordinary_def": "SingletonTransfer.rationalSingletonAlgorithm",
+    "correctness_theorem": "SingletonTransfer.rationalSingletonAlgorithm_spec",
+    "existence_theorem": "SingletonTransfer.exists_rational_singleton_manuscript_bound",
+    "output_type": "Sigma (v : Nat), KGraph k (Fin v)",
+    "input_assumptions": [
+      "3 <= k",
+      "0 < l",
+      "Each actual input KGraph has a nonempty edge set",
+      "q >= 8*T*(T.choose k), where h=max input order and T=2^20*h^2"
+    ],
+    "output_guarantees": [
+      "Nonempty actual edge set",
+      "Outside KGraph.JoinPartition F G (Fin q)",
+      "The same G simultaneously satisfies density G S = psi q (density F S) for every S with union cardinality k-1",
+      "Actual GeneralCodegreeDensity of G equals psi q of the input-family GeneralCodegreeDensity"
+    ],
+    "semantics": [
+      "No supplied auxiliary A, regularity theorem, extraction oracle, or catalogue-realization assumption remains in the final API.",
+      "The input h is the maximum individual order, not the sum of the orders.",
+      "The Q is exactly the manuscript threshold, without the additional old 2^100*h^8 maximum.",
+      "Isolated vertices are retained in actual finite graph realizations and relabellings."
+    ],
+    "algorithm": "Finite exact rational catalogue enumeration; encoded ordering; Encodable.choose implemented by Nat.find over finite realization labels and decidable JoinPartition tests. Selector proves termination. Effective extraction proves correctness of every accepted witness.",
+    "computation_boundary": "The ordinary definitions compile. Classical axioms occur in erased existence/correctness proofs. No full enormous singleton output was evaluated, and no practical complexity bound is claimed."
+  },
+  "axiom_audit": {
+    "SingletonTransfer.exists_rational_singleton_manuscript_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.GeneralSingletonSearch.exists_valid": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.GeneralSingletonSearch.valid_product_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.rationalSingletonAlgorithm_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.rationalSingletonAlgorithm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.CherrySeed.explicitSeedPalette_completionDegree_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.CherrySeed.explicitSeedPalette_sequence_deficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.CherrySeed.explicitSeedPalette_no_sequence_colouring": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.CherrySeed.sequenceGraph_explicit_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "general_execution_checks": {
+    "status": "pass",
+    "audit_exit_code": 0,
+    "two_factor_product_of_one_three_edge_graph_has_edges": 6,
+    "join_partition_for_sample_edge_zero_roots": false,
+    "join_partition_for_sample_edge_one_root": true,
+    "manuscript_bound_k3_h3": 10575679708069906081275445248,
+    "audit_source": "import SingletonTransfer.Theorems.GeneralEffectiveRationalSingleton\n\n#print axioms SingletonTransfer.exists_rational_singleton_manuscript_bound\n#print axioms SingletonTransfer.GeneralSingletonSearch.exists_valid\n#print axioms SingletonTransfer.GeneralSingletonSearch.valid_product_spec\n#print axioms SingletonTransfer.rationalSingletonAlgorithm_spec\n#print axioms SingletonTransfer.rationalSingletonAlgorithm\n\nopen SingletonTransfer\n\ndef sampleEdge : KGraph 3 (Fin 3) where\n  edges := {Finset.univ}\n  uniform := by\n    intro E hE\n    simpa only [Finset.mem_singleton, Finset.card_univ, Fintype.card_fin] using\n      congrArg Finset.card (Finset.mem_singleton.mp hE)\n\n#eval (KGraph.finiteProduct (fun _ : Fin 2 => sampleEdge)).edges.card\n#eval decide (KGraph.finiteJoinPartitionTest (fun _ : Unit => sampleEdge) sampleEdge (Fin 0))\n#eval decide (KGraph.finiteJoinPartitionTest (fun _ : Unit => sampleEdge) sampleEdge (Fin 1))\n#eval manuscriptRationalSingletonBound 3 (fun _ : Fin 1 => 3)\n"
+  },
+  "explicit_seed_independent_review": {
+    "status": "pass",
+    "manuscript_location": "paper-cor:cherry-sequence proof, explicit weighted palette paragraph",
+    "tuple_rule": "Colours are ZMod 3 sum Fin q. All-data tuples are allowed iff their sum is 1. Tuples containing a root are all allowed except constant tuples at a single root. Repeated roots are correctly allowed when the whole triple is not constant.",
+    "rational_weights": "Every data colour has weight 1/(2q+3); every root has weight 2/(2q+3). All weights are nonnegative and the total is 1.",
+    "completion_cases": {
+      "two_data_inputs": "One data completion and every root: mass (2q+1)/(2q+3).",
+      "two_equal_root_inputs": "Every colour except that root: mass (2q+1)/(2q+3).",
+      "at_least_one_root_but_not_two_equal_roots": "Every colour: mass 1."
+    },
+    "exactness": "The two-data-input witness attains the lower mass for every q, including q=0.",
+    "all_orders": "FaceFamily.Index enumerates every full vertex relabelling; fullPairRootDichotomy transports to every relabelling; FaceFamily.not_colouring_of_deficient yields the stated arbitrary LinearOrder exclusion.",
+    "obstruction": "An all-data K5^3 colouring would sum ten triangle equations over F3; every pair occurs three times, so 0=10=1. The root labels otherwise give the actual JoinPartition forbidden by sequenceGraph_spec.",
+    "q_zero": "The root type is empty; the palette is the ternary sum=1 palette and each of three data colours has weight 1/3. The exact completion witness remains available.",
+    "no_seed_upper_assumption": "The lower construction and all-order exclusion use the actual sequence dichotomy and F3 obstruction, and do not assume the K5^3 cherry-density upper bound.",
+    "execution_checks": {
+      "audit_exit_code": 0,
+      "q_values": [
+        0,
+        1,
+        2
+      ],
+      "tuple_counts": [
+        9,
+        45,
+        105
+      ],
+      "total_rational_weights": [
+        "1",
+        "1",
+        "1"
+      ],
+      "all_rational_completion_mass_values": [
+        [
+          "1/3"
+        ],
+        [
+          "3/5",
+          "1"
+        ],
+        [
+          "5/7",
+          "1"
+        ]
+      ],
+      "repeated_root_with_data_allowed": true,
+      "monochromatic_root_allowed": false,
+      "all_zero_data_allowed": false
+    },
+    "audit_source": "import SingletonTransfer.Theorems.ExplicitCherrySequenceLower\n\nopen SingletonTransfer SingletonTransfer.CherrySeed SingletonTransfer.TestSystem\nopen scoped BigOperators\n\n#print axioms explicitSeedPalette_completionDegree_exact\n#print axioms explicitSeedPalette_sequence_deficient\n#print axioms explicitSeedPalette_no_sequence_colouring\n#print axioms sequenceGraph_explicit_lower_bound\n\ndef rationalCompletionMass (q : ℕ)\n    (x : OtherPositions (0 : Fin 3) → SeedRootColor q) : ℚ :=\n  ∑ c, if seedRootAllowed q (completeTuple 0 x c) then explicitSeedRationalWeight q c else 0\n\ndef rationalCompletionMassValues (q : ℕ) : List ℚ :=\n  ((Finset.univ : Finset (OtherPositions (0 : Fin 3) → SeedRootColor q)).image\n    (rationalCompletionMass q)).sort (· ≤ ·)\n\n#eval (List.range 3).map fun q => (explicitSeedPalette q).tuples.card\n#eval (List.range 3).map fun q => ∑ c, explicitSeedRationalWeight q c\n#eval (List.range 3).map rationalCompletionMassValues\n#eval decide (seedRootAllowed 1 (fun i => if i = 2 then Sum.inl 0 else Sum.inr 0))\n#eval decide (seedRootAllowed 1 (fun _ => Sum.inr 0))\n#eval decide (seedRootAllowed 0 (fun _ => Sum.inl 0))\n"
+  },
+  "global_integration": "Ready for root unified rebuild and package; no branch expansion requested."
+}

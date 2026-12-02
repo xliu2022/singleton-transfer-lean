@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "warnings": 0,
+  "executable_checks": 0,
+  "kernel_checked_examples": 12,
+  "sources": [
+    {
+      "status": "passed",
+      "returncode": 0,
+      "source_sha256": "01d2bc10a2a7ada7a34d735b6355ad0215300841672100a8d2b656c366ddd640",
+      "verified_build_report_sha256": "597a8c9946d4086047a46dda28bf54ee497e055ecd951fe576057cdc004002f1",
+      "source_freshness_checked": true,
+      "warnings": 0,
+      "seconds": 2.323,
+      "environment": "Pinned Lean with hash-verified project artifacts in .lake/verification",
+      "source": "Phase23ComplexLabelEditChecks.lean",
+      "executable_checks": 0,
+      "kernel_checked_examples": 4,
+      "expected_output": [],
+      "actual_output": [],
+      "all_expected_values_match": true
+    },
+    {
+      "status": "passed",
+      "returncode": 0,
+      "source_sha256": "e14e84f179698f09cfa199d13fb110bf16b964887ed376eab11068b85bf232cf",
+      "verified_build_report_sha256": "597a8c9946d4086047a46dda28bf54ee497e055ecd951fe576057cdc004002f1",
+      "source_freshness_checked": true,
+      "warnings": 0,
+      "seconds": 1.655,
+      "environment": "Pinned Lean with hash-verified project artifacts in .lake/verification",
+      "source": "Phase23InitialPartitionChecks.lean",
+      "executable_checks": 0,
+      "kernel_checked_examples": 3,
+      "expected_output": [],
+      "actual_output": [],
+      "all_expected_values_match": true
+    },
+    {
+      "status": "passed",
+      "returncode": 0,
+      "source_sha256": "9932449ff4eea2dbf85021d4dffada3f254cb42fa40238c1ca829901da0f4ed6",
+      "verified_build_report_sha256": "597a8c9946d4086047a46dda28bf54ee497e055ecd951fe576057cdc004002f1",
+      "source_freshness_checked": true,
+      "warnings": 0,
+      "seconds": 1.697,
+      "environment": "Pinned Lean with hash-verified project artifacts in .lake/verification",
+      "source": "Phase23VertexRestrictionChecks.lean",
+      "executable_checks": 0,
+      "kernel_checked_examples": 5,
+      "expected_output": [],
+      "actual_output": [],
+      "all_expected_values_match": true
+    }
+  ],
+  "verified_build_report_sha256": "597a8c9946d4086047a46dda28bf54ee497e055ecd951fe576057cdc004002f1",
+  "source_freshness_checked": true,
+  "all_expected_values_match": true
+}

@@ -1,0 +1,3351 @@
+{
+  "phase": 43,
+  "modules": [
+    "SingletonTransfer/Algorithms/FiniteDistributionSolver.lean",
+    "SingletonTransfer/Algorithms/RationalLinearSolver.lean",
+    "SingletonTransfer/Algorithms/RationalLinearSystem.lean",
+    "SingletonTransfer/Algorithms/UniformTupleLawSolver.lean",
+    "SingletonTransfer/Constructions/CloneLinearConstraints.lean",
+    "SingletonTransfer/Constructions/DirectedJoinSupportedData.lean",
+    "SingletonTransfer/Constructions/EffectiveDirectedNormalization.lean",
+    "SingletonTransfer/Constructions/EffectiveMixedCSPTestability.lean",
+    "SingletonTransfer/Constructions/EffectiveRootPinning.lean",
+    "SingletonTransfer/Constructions/PairRootJoinFreeness.lean",
+    "SingletonTransfer/Constructions/TypedPatternGraphMembership.lean",
+    "SingletonTransfer/Density/CherryPhysicalLower.lean",
+    "SingletonTransfer/Density/CountingHypergraphRemoval.lean",
+    "SingletonTransfer/Density/DirectedPsiLowerModels.lean",
+    "SingletonTransfer/Density/EffectiveDirectedCatalogueUpper.lean",
+    "SingletonTransfer/Density/EffectiveDirectedPinnedSampling.lean",
+    "SingletonTransfer/Density/FullFaceCounting.lean",
+    "SingletonTransfer/Density/FullFaceZero.lean",
+    "SingletonTransfer/Density/PairRootLowerModels.lean",
+    "SingletonTransfer/Density/RationalHypergraphRemoval.lean",
+    "SingletonTransfer/Density/RationalSamplingPrefix.lean",
+    "SingletonTransfer/Density/RationalWeightedRemoval.lean",
+    "SingletonTransfer/Density/RemovalThresholds.lean",
+    "SingletonTransfer/Density/SamplingBoundedProbability.lean",
+    "SingletonTransfer/Density/SamplingWeightedPrefixConditional.lean",
+    "SingletonTransfer/Density/SamplingWeightedPrefixExistence.lean",
+    "SingletonTransfer/Density/SingletonTests.lean",
+    "SingletonTransfer/Hypergraph/FaceEmbeddings.lean",
+    "SingletonTransfer/Hypergraph/PairRootClass.lean",
+    "SingletonTransfer/Hypergraph/PairRootWeakTransport.lean",
+    "SingletonTransfer/Palette/BoundedFaceCatalogue.lean",
+    "SingletonTransfer/Palette/BoundedFaceCatalogueDecision.lean",
+    "SingletonTransfer/Palette/BoundedHigherFacePalette.lean",
+    "SingletonTransfer/Palette/CompleteHigherFacePalette.lean",
+    "SingletonTransfer/Palette/CoreAxisFormalProjection.lean",
+    "SingletonTransfer/Palette/CoreAxisProfileCompiler.lean",
+    "SingletonTransfer/Palette/CoreAxisProjectionEmbedding.lean",
+    "SingletonTransfer/Palette/CoreAxisUniversalCompiler.lean",
+    "SingletonTransfer/Palette/CoreAxisUniversalEmbedding.lean",
+    "SingletonTransfer/Palette/CoreFaceAlphabetMap.lean",
+    "SingletonTransfer/Palette/CoreFaceRealization.lean",
+    "SingletonTransfer/Palette/CoreFaceRealizationLift.lean",
+    "SingletonTransfer/Palette/DirectedCatalogueSearch.lean",
+    "SingletonTransfer/Palette/EffectiveRootPatternTestability.lean",
+    "SingletonTransfer/Palette/EffectiveRootRepairCore.lean",
+    "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+    "SingletonTransfer/Palette/EncodedFaceFamily.lean",
+    "SingletonTransfer/Palette/ExtendSupportedEmbedding.lean",
+    "SingletonTransfer/Palette/FaceRealization.lean",
+    "SingletonTransfer/Palette/FaceRealizationUniversal.lean",
+    "SingletonTransfer/Palette/FaceUniversalEmbedding.lean",
+    "SingletonTransfer/Palette/HigherFaceMaps.lean",
+    "SingletonTransfer/Palette/HigherFaceMarginalDecision.lean",
+    "SingletonTransfer/Palette/HigherFaceRelabel.lean",
+    "SingletonTransfer/Palette/HigherFaceSelectorScalars.lean",
+    "SingletonTransfer/Palette/JoinPartitionDecision.lean",
+    "SingletonTransfer/Regularity/BoundedRankSourceRebalance.lean",
+    "SingletonTransfer/Regularity/ComputableFiniteSchedules.lean",
+    "SingletonTransfer/Regularity/EffectiveSourceStabilization.lean",
+    "SingletonTransfer/Regularity/ExplicitCardinalEnergyCost.lean",
+    "SingletonTransfer/Regularity/ExplicitCoarseFaceRebalance.lean",
+    "SingletonTransfer/Regularity/ExplicitCoarseRebalance.lean",
+    "SingletonTransfer/Regularity/ExplicitRankTwoColourApproximation.lean",
+    "SingletonTransfer/Regularity/ExplicitScheduledRankTwoApproximation.lean",
+    "SingletonTransfer/Regularity/ExplicitSelectedCoarseRebalance.lean",
+    "SingletonTransfer/Regularity/ExplicitTotalColourApproximation.lean",
+    "SingletonTransfer/Regularity/ExplicitVolumeFreeFaceRebalance.lean",
+    "SingletonTransfer/Regularity/ExplicitVolumeFreeScheduledRebalance.lean",
+    "SingletonTransfer/Regularity/HierarchyFacePalette.lean",
+    "SingletonTransfer/Regularity/HierarchyFaceProfiles.lean",
+    "SingletonTransfer/Regularity/HostHierarchyConstructionBound.lean",
+    "SingletonTransfer/Regularity/OriginalHostColouredSourceStabilization.lean",
+    "SingletonTransfer/Regularity/RankHostCapturedSets.lean",
+    "SingletonTransfer/Regularity/RationalAlphabetDensity.lean",
+    "SingletonTransfer/Regularity/RationalCopyBudget.lean",
+    "SingletonTransfer/Regularity/RationalCountingBudgets.lean",
+    "SingletonTransfer/Regularity/RationalCountingInstances.lean",
+    "SingletonTransfer/Regularity/RationalFaceRegularityBounds.lean",
+    "SingletonTransfer/Regularity/RationalFixedBoundaryCounting.lean",
+    "SingletonTransfer/Regularity/RationalHostColourApproximation.lean",
+    "SingletonTransfer/Regularity/RationalParentBlocks.lean",
+    "SingletonTransfer/Regularity/RationalRankCountingParameters.lean",
+    "SingletonTransfer/Regularity/RationalRankIterationBudget.lean",
+    "SingletonTransfer/Regularity/RationalRankIterationReal.lean",
+    "SingletonTransfer/Regularity/RationalRankTwoHostBounds.lean",
+    "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+    "SingletonTransfer/Regularity/RationalRebalanceTolerance.lean",
+    "SingletonTransfer/Regularity/RationalReducedCounting.lean",
+    "SingletonTransfer/Regularity/RationalReducedCountingParameters.lean",
+    "SingletonTransfer/Regularity/RationalRemovalSchedules.lean",
+    "SingletonTransfer/Regularity/RationalStrongCounting.lean",
+    "SingletonTransfer/Regularity/RationalTypedCounting.lean",
+    "SingletonTransfer/Regularity/SourceStabilizationBound.lean",
+    "SingletonTransfer/Theorems/EffectiveCherryTransfer.lean",
+    "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean",
+    "SingletonTransfer/Theorems/EncodedDirectedSingleton.lean",
+    "SingletonTransfer/Theorems/HigherFaceProductSelector.lean",
+    "SingletonTransfer/Transforms/EffectiveTernaryRepairStability.lean",
+    "SingletonTransfer/Transforms/RationalPolynomialGrid.lean",
+    "SingletonTransfer/Transforms/RationalPolynomialGridSearch.lean",
+    "SingletonTransfer/Transforms/RationalPolynomialOperations.lean",
+    "SingletonTransfer/Transforms/TernaryPolynomialApproximation.lean",
+    "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+    "SingletonTransfer/Transforms/TernaryPolynomialSemantics.lean"
+  ],
+  "public_declarations": [
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.equalitySystem",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/FiniteDistributionSolver.lean",
+      "line": 10
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.holds_append_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/FiniteDistributionSolver.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.holds_equalitySystem_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/FiniteDistributionSolver.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.nonnegativeSystem",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/FiniteDistributionSolver.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.holds_nonnegativeSystem_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/FiniteDistributionSolver.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.supportSystem",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/FiniteDistributionSolver.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.holds_supportSystem_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/FiniteDistributionSolver.lean",
+      "line": 45
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.distributionSystem",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/FiniteDistributionSolver.lean",
+      "line": 62
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.holds_distributionSystem_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/FiniteDistributionSolver.lean",
+      "line": 67
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.solveDistribution",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/FiniteDistributionSolver.lean",
+      "line": 76
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.solveDistribution_isSome_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/FiniteDistributionSolver.lean",
+      "line": 80
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.solveDistribution_some_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/FiniteDistributionSolver.lean",
+      "line": 88
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.feasible",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSolver.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.feasible_iff_exists",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSolver.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.real_feasible_iff_rat",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSolver.lean",
+      "line": 48
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.solve",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSolver.lean",
+      "line": 59
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.solve_isSome_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSolver.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.solve_isSome_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSolver.lean",
+      "line": 72
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.solve_some_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSolver.lean",
+      "line": 76
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.ofMatrix",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSolver.lean",
+      "line": 83
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.holds_ofMatrix_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSolver.lean",
+      "line": 86
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.solveMatrix",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSolver.lean",
+      "line": 91
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.solveMatrix_isSome_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSolver.lean",
+      "line": 94
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.solveMatrix_some_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSolver.lean",
+      "line": 100
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.Row",
+      "kind": "structure",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSystem.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.System",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSystem.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.Row.tail",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSystem.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.Row.combine",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSystem.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.Row.Holds",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSystem.lean",
+      "line": 41
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.Row.boundary",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSystem.lean",
+      "line": 44
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.Row.holds_cons",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSystem.lean",
+      "line": 48
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.Row.holds_cons_zero",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSystem.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.Row.holds_cons_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSystem.lean",
+      "line": 61
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.Row.holds_cons_neg",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSystem.lean",
+      "line": 66
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.Row.combine_holds_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSystem.lean",
+      "line": 71
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.eliminate",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSystem.lean",
+      "line": 79
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.Holds",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSystem.lean",
+      "line": 86
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.holds_eliminate_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSystem.lean",
+      "line": 89
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.exists_between_finite_bounds",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSystem.lean",
+      "line": 98
+    },
+    {
+      "name": "SingletonTransfer.RationalLinearProgram.exists_head_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/RationalLinearSystem.lean",
+      "line": 116
+    },
+    {
+      "name": "SingletonTransfer.UniformTupleLaw.code",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/UniformTupleLawSolver.lean",
+      "line": 12
+    },
+    {
+      "name": "SingletonTransfer.UniformTupleLaw.tuple",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/UniformTupleLawSolver.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.UniformTupleLaw.tuple_code",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/UniformTupleLawSolver.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.UniformTupleLaw.code_tuple",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/UniformTupleLawSolver.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.UniformTupleLaw.support",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/UniformTupleLawSolver.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.UniformTupleLaw.mem_support",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/UniformTupleLawSolver.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.UniformTupleLaw.coordinate",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/UniformTupleLawSolver.lean",
+      "line": 37
+    },
+    {
+      "name": "SingletonTransfer.UniformTupleLaw.coefficient",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/UniformTupleLawSolver.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.UniformTupleLaw.rightHandSide",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/UniformTupleLawSolver.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.UniformTupleLaw.Holds",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/UniformTupleLawSolver.lean",
+      "line": 44
+    },
+    {
+      "name": "SingletonTransfer.UniformTupleLaw.total_sum",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/UniformTupleLawSolver.lean",
+      "line": 48
+    },
+    {
+      "name": "SingletonTransfer.UniformTupleLaw.row_sum",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/UniformTupleLawSolver.lean",
+      "line": 54
+    },
+    {
+      "name": "SingletonTransfer.UniformTupleLaw.coded_holds_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/UniformTupleLawSolver.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.UniformTupleLaw.solve",
+      "kind": "def",
+      "source": "SingletonTransfer/Algorithms/UniformTupleLawSolver.lean",
+      "line": 92
+    },
+    {
+      "name": "SingletonTransfer.UniformTupleLaw.solve_isSome_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/UniformTupleLawSolver.lean",
+      "line": 95
+    },
+    {
+      "name": "SingletonTransfer.UniformTupleLaw.solve_some_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Algorithms/UniformTupleLawSolver.lean",
+      "line": 105
+    },
+    {
+      "name": "SingletonTransfer.KGraph.cloneClass",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/CloneLinearConstraints.lean",
+      "line": 15
+    },
+    {
+      "name": "SingletonTransfer.KGraph.cloneConstraints",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/CloneLinearConstraints.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.KGraph.mem_cloneConstraints",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/CloneLinearConstraints.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.KGraph.cloneConstraints_linear",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/CloneLinearConstraints.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.KGraph.blowup_edge_meets_clone_constraint",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/CloneLinearConstraints.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.exists_data_embedding",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/DirectedJoinSupportedData.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.EffectiveDirectedNormalization.variableFamily",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/EffectiveDirectedNormalization.lean",
+      "line": 15
+    },
+    {
+      "name": "SingletonTransfer.EffectiveDirectedNormalization.density_variableFamily",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/EffectiveDirectedNormalization.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.EffectiveDirectedNormalization.variableFamily_order",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/EffectiveDirectedNormalization.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.EffectiveDirectedNormalization.outside_original_of_encoded",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/EffectiveDirectedNormalization.lean",
+      "line": 45
+    },
+    {
+      "name": "SingletonTransfer.FiniteCSP.effectiveMixedCSPTestabilityBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/EffectiveMixedCSPTestability.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.FiniteCSP.effectiveMixedCSPTestabilityBound_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/EffectiveMixedCSPTestability.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.FiniteCSP.effectiveMixedCSPTestabilityBound_weighted_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/EffectiveMixedCSPTestability.lean",
+      "line": 76
+    },
+    {
+      "name": "SingletonTransfer.Palette.rootPinningDenominator",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/EffectiveRootPinning.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveRootPinningSize",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/EffectiveRootPinning.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveRootPinningTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Constructions/EffectiveRootPinning.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveRootPinningSize_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/EffectiveRootPinning.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveRootPinningTolerance_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/EffectiveRootPinning.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Palette.rootPinningDenominator_bounds",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/EffectiveRootPinning.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveRootPinning_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/EffectiveRootPinning.lean",
+      "line": 51
+    },
+    {
+      "name": "SingletonTransfer.DirectedJoin.free_face_of_pairRootDichotomy",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/PairRootJoinFreeness.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.TypedPattern.mem_graph_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Constructions/TypedPatternGraphMembership.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.CherryDensity.psi_le_density_of_pairRootDichotomy",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/CherryPhysicalLower.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.KGraph.partiteRemovalAt_of_counting_sourceBound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/CountingHypergraphRemoval.lean",
+      "line": 15
+    },
+    {
+      "name": "SingletonTransfer.DirectedDensity.psi_admissible_le_density_of_lower_models",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedPsiLowerModels.lean",
+      "line": 10
+    },
+    {
+      "name": "SingletonTransfer.DirectedDensity.psi_le_density_of_lower_models",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/DirectedPsiLowerModels.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.Palette.DirectedGuardCatalogue.rationalGuardLevel",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/EffectiveDirectedCatalogueUpper.lean",
+      "line": 8
+    },
+    {
+      "name": "SingletonTransfer.Palette.DirectedGuardCatalogue.rationalGuardSampleLevel",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/EffectiveDirectedCatalogueUpper.lean",
+      "line": 10
+    },
+    {
+      "name": "SingletonTransfer.Palette.DirectedGuardCatalogue.rationalGuardLevel_cast",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/EffectiveDirectedCatalogueUpper.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.Palette.DirectedGuardCatalogue.rationalGuardSampleLevel_cast",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/EffectiveDirectedCatalogueUpper.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.Palette.DirectedGuardCatalogue.catalogueGuardBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/EffectiveDirectedCatalogueUpper.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.Palette.DirectedGuardCatalogue.catalogueGuardBound_ge_two",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/EffectiveDirectedCatalogueUpper.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Palette.DirectedGuardCatalogue.catalogueGuardBound_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/EffectiveDirectedCatalogueUpper.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Palette.pinnedPatternCountBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/EffectiveDirectedPinnedSampling.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.Palette.pinnedPatternCount_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/EffectiveDirectedPinnedSampling.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.Palette.pinnedDirectedGuardBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/EffectiveDirectedPinnedSampling.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.Palette.pinnedDirectedGuardBound_ge_two",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/EffectiveDirectedPinnedSampling.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Palette.pinnedDirectedGuardBound_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/EffectiveDirectedPinnedSampling.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.FiniteConstraints.card_section_reindex",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/FullFaceCounting.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.FiniteConstraints.image_assemble_reindex",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/FullFaceCounting.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.FiniteConstraints.supportedOn_edge",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/FullFaceCounting.lean",
+      "line": 55
+    },
+    {
+      "name": "SingletonTransfer.FiniteConstraints.count_insert_fullFace_constraint",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/FullFaceCounting.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.FiniteConstraints.edgeSolutions",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/FullFaceCounting.lean",
+      "line": 118
+    },
+    {
+      "name": "SingletonTransfer.FiniteConstraints.fullFace_count_lower",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/FullFaceCounting.lean",
+      "line": 121
+    },
+    {
+      "name": "SingletonTransfer.KGraph.fullFace_embedding_count_lower",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/FullFaceZero.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.KGraph.exists_fullFace_forcing",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/FullFaceZero.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.TestDensity.density_fullFace_eq_zero",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/FullFaceZero.lean",
+      "line": 81
+    },
+    {
+      "name": "SingletonTransfer.TestDensity.density_eq_zero_of_full_mem",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/FullFaceZero.lean",
+      "line": 97
+    },
+    {
+      "name": "SingletonTransfer.DirectedDensity.realizable_below_psi_of_pairRootDichotomy",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/PairRootLowerModels.lean",
+      "line": 15
+    },
+    {
+      "name": "SingletonTransfer.KGraph.partiteRemovalAt_of_rational_sourceBound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/RationalHypergraphRemoval.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.SamplingBounds.prefixSampleThreshold",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/RationalSamplingPrefix.lean",
+      "line": 8
+    },
+    {
+      "name": "SingletonTransfer.SamplingBounds.prefixSampleBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/RationalSamplingPrefix.lean",
+      "line": 12
+    },
+    {
+      "name": "SingletonTransfer.SamplingBounds.prefixSampleBound_gt",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/RationalSamplingPrefix.lean",
+      "line": 15
+    },
+    {
+      "name": "SingletonTransfer.SamplingBounds.prefixSampleBound_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/RationalSamplingPrefix.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.WeightedPartite.rationalWeightedRemovalModulus",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/RationalWeightedRemoval.lean",
+      "line": 10
+    },
+    {
+      "name": "SingletonTransfer.WeightedPartite.rationalWeightedRemovalModulus_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/RationalWeightedRemoval.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.WeightedPartite.weightedRemovalAt_of_rational_sourceBound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/RationalWeightedRemoval.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.KGraph.PartiteRemovalAt",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/RemovalThresholds.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.WeightedPartite.UniformRemovalAt",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/RemovalThresholds.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.WeightedPartite.PartitionRemovalAt",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/RemovalThresholds.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.WeightedPartite.WeightedRemovalAt",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/RemovalThresholds.lean",
+      "line": 45
+    },
+    {
+      "name": "SingletonTransfer.WeightedPartite.uniformRemovalAt_of_partiteRemovalAt",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/RemovalThresholds.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.WeightedPartite.partitionRemovalAt_of_uniformRemovalAt",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/RemovalThresholds.lean",
+      "line": 82
+    },
+    {
+      "name": "SingletonTransfer.WeightedPartite.weightedRemovalAt_of_partitionRemovalAt",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/RemovalThresholds.lean",
+      "line": 109
+    },
+    {
+      "name": "SingletonTransfer.WeightedPartite.weightedRemovalAt_of_partiteRemovalAt",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/RemovalThresholds.lean",
+      "line": 129
+    },
+    {
+      "name": "SingletonTransfer.SamplingProbability.integral_bounded_uniform",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/SamplingBoundedProbability.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.SamplingProbability.centered_weight_subgaussian",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/SamplingBoundedProbability.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.SamplingProbability.iid_weights_lower_tail",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/SamplingBoundedProbability.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.SamplingProbability.finiteProb_weights_lower_tail",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/SamplingBoundedProbability.lean",
+      "line": 90
+    },
+    {
+      "name": "SingletonTransfer.SamplingProbability.outsideWeight",
+      "kind": "def",
+      "source": "SingletonTransfer/Density/SamplingWeightedPrefixConditional.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.SamplingProbability.finiteProb_deficient_weighted_prefix",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/SamplingWeightedPrefixConditional.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.SamplingProbability.finiteProb_deficient_weighted_prefix_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/SamplingWeightedPrefixExistence.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.SamplingProbability.exists_injective_weighted_prefix_sample",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/SamplingWeightedPrefixExistence.lean",
+      "line": 62
+    },
+    {
+      "name": "SingletonTransfer.TestDensity.realizable_singleton_of_lt_lagrangian",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/SingletonTests.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.TestDensity.lagrangian_le_singleton_density",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/SingletonTests.lean",
+      "line": 79
+    },
+    {
+      "name": "SingletonTransfer.TestDensity.density_singleton_eq_ordinary",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Density/SingletonTests.lean",
+      "line": 94
+    },
+    {
+      "name": "SingletonTransfer.KGraph.Embedding.facePaletteEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/FaceEmbeddings.lean",
+      "line": 11
+    },
+    {
+      "name": "SingletonTransfer.Palette.FaceFamily.exists_index_of_embedding",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/FaceEmbeddings.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.KGraph.PairRootClass",
+      "kind": "def",
+      "source": "SingletonTransfer/Hypergraph/PairRootClass.lean",
+      "line": 10
+    },
+    {
+      "name": "SingletonTransfer.KGraph.pairRootDichotomy_iff_not_pairRootClass",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/PairRootClass.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.KGraph.AllStarCopy.map",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/PairRootWeakTransport.lean",
+      "line": 10
+    },
+    {
+      "name": "SingletonTransfer.KGraph.pairRootDichotomy.relabel",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Hypergraph/PairRootWeakTransport.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.Alphabet",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogue.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.AuxiliaryCode",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogue.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.Code",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogue.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.decode",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogue.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.Valid",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogue.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.Member",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogue.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.completeCode",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogue.lean",
+      "line": 44
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.completeCode_valid",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogue.lean",
+      "line": 48
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.member_nonempty",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogue.lean",
+      "line": 68
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.Family",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogue.lean",
+      "line": 76
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.family_nonempty",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogue.lean",
+      "line": 83
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.finiteSupport",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogueDecision.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.finiteSupport_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogueDecision.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.CheckValid",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogueDecision.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.checkValid_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogueDecision.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.candidates",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogueDecision.lean",
+      "line": 61
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.mem_candidates",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogueDecision.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.FaceCatalogue.candidates_nonempty",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/BoundedFaceCatalogueDecision.lean",
+      "line": 68
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.alphabetBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/BoundedHigherFacePalette.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.BoundedAlphabet",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Palette/BoundedHigherFacePalette.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.boundedEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/BoundedHigherFacePalette.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.bounded",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/BoundedHigherFacePalette.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.bounded_support",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/BoundedHigherFacePalette.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.bounded_cliqueTuples",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/BoundedHigherFacePalette.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.UniformCliqueMarginals.bounded",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/BoundedHigherFacePalette.lean",
+      "line": 44
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.boundedMap",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/BoundedHigherFacePalette.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.complete",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/CompleteHigherFacePalette.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.complete_isClique",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CompleteHigherFacePalette.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.mem_complete_support",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CompleteHigherFacePalette.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.complete_support_minCodegree",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CompleteHigherFacePalette.lean",
+      "line": 37
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.complete_uniformCliqueMarginals",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CompleteHigherFacePalette.lean",
+      "line": 54
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.AuxiliaryVertex",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Palette/CoreAxisFormalProjection.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.formalType",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/CoreAxisFormalProjection.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.formalProjection",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/CoreAxisFormalProjection.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.formalProjection_aux",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CoreAxisFormalProjection.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.formalProjection_type",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CoreAxisFormalProjection.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.formalProjection_eq_inr",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CoreAxisFormalProjection.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.formalProjection_aux_separates",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CoreAxisFormalProjection.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.mem_formalProjection_toRight",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CoreAxisFormalProjection.lean",
+      "line": 58
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.formalProjection_toRight_subset",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CoreAxisFormalProjection.lean",
+      "line": 63
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.CompilerVertex",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Palette/CoreAxisProfileCompiler.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.compilerGraph",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/CoreAxisProfileCompiler.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.compiler_forces_admissible",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CoreAxisProfileCompiler.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.exists_compiler_edge_profiles",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CoreAxisProfileCompiler.lean",
+      "line": 46
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.formalLabels",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/CoreAxisProjectionEmbedding.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.profile_coordinate_edge",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CoreAxisProjectionEmbedding.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.formalHom",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/CoreAxisProjectionEmbedding.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.formalProductEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/CoreAxisProjectionEmbedding.lean",
+      "line": 67
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.exists_universal_product_compiler",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CoreAxisUniversalCompiler.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.exists_embedding_in_universal_product",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CoreAxisUniversalEmbedding.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.CoreFacePalette.replaceAux",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/CoreFaceAlphabetMap.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.CoreFacePalette.alphabetMapRealizationEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/CoreFaceAlphabetMap.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.CoreFacePalette.alphabetMapRealizationEmbedding_apply",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CoreFaceAlphabetMap.lean",
+      "line": 47
+    },
+    {
+      "name": "SingletonTransfer.CoreFacePalette.realizationGraph",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/CoreFaceRealization.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.CoreFacePalette.mem_realizationGraph",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CoreFaceRealization.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.CoreFacePalette.realizationEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/CoreFaceRealization.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.CoreFacePalette.realizationEmbedding_core",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CoreFaceRealization.lean",
+      "line": 73
+    },
+    {
+      "name": "SingletonTransfer.CoreFacePalette.image_sumMap",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CoreFaceRealizationLift.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.CoreFacePalette.realization_edge_of_profile",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/CoreFaceRealizationLift.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.Palette.DirectedGuardCatalogue.ObstructedCatalogueTest",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/DirectedCatalogueSearch.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.Palette.DirectedGuardCatalogue.exists_obstructed_catalogue_order",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedCatalogueSearch.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.Palette.DirectedGuardCatalogue.firstObstructedCatalogueOrder",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/DirectedCatalogueSearch.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Palette.DirectedGuardCatalogue.firstObstructedCatalogueOrder_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/DirectedCatalogueSearch.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveRootPatternBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/EffectiveRootPatternTestability.lean",
+      "line": 12
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveRootPatternBound_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/EffectiveRootPatternTestability.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveRootRepairCoreTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/EffectiveRootRepairCore.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveRootRepairCoreTolerance_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/EffectiveRootRepairCore.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveRootRepairCoreTolerance_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/EffectiveRootRepairCore.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.Palette.forbiddenTupleCount",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveForbiddenGap",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.Palette.forbiddenTupleCount_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Palette.tupleCard_le_forbiddenTupleCount",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveForbiddenGap_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveForbiddenGap_le_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveForbiddenGap_le_inv",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+      "line": 44
+    },
+    {
+      "name": "SingletonTransfer.Palette.deficientCoordinateCapacity_le_one_sub_effectiveGap",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+      "line": 51
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveRootCrossTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+      "line": 62
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveRootCrossTolerance_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveRootCrossTolerance_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+      "line": 67
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveVertexPairPinningSize",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+      "line": 77
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveVertexPairPinningTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+      "line": 80
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveVertexPairRepairTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+      "line": 83
+    },
+    {
+      "name": "SingletonTransfer.Palette.effectiveVertexPairRepairTolerance_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/EffectiveVertexPairParameters.lean",
+      "line": 88
+    },
+    {
+      "name": "SingletonTransfer.Palette.FaceFamily.finiteEquivEncoding",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/EncodedFaceFamily.lean",
+      "line": 10
+    },
+    {
+      "name": "SingletonTransfer.Palette.exists_embedding_extending",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/ExtendSupportedEmbedding.lean",
+      "line": 15
+    },
+    {
+      "name": "SingletonTransfer.Palette.exists_embedding_of_supported_embedding",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/ExtendSupportedEmbedding.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.HasFaceProfile",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/FaceRealization.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.RealizationAllows",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/FaceRealization.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.realizationGraph",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/FaceRealization.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.mem_realizationGraph",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/FaceRealization.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.RealizationAllows.map",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/FaceRealization.lean",
+      "line": 46
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.realizationEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/FaceRealization.lean",
+      "line": 67
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.FinitePattern",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Palette/FaceRealizationUniversal.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.UniversalVertex",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Palette/FaceRealizationUniversal.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.universalType",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/FaceRealizationUniversal.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.blockEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/FaceRealizationUniversal.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.blockSupport",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/FaceRealizationUniversal.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.blockSupport_disjoint",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/FaceRealizationUniversal.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.blockPull",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/FaceRealizationUniversal.lean",
+      "line": 43
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.blockPull_image",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/FaceRealizationUniversal.lean",
+      "line": 48
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.Universal",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/FaceRealizationUniversal.lean",
+      "line": 58
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.exists_universal_labels",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/FaceRealizationUniversal.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.Universal.on_finite",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/FaceUniversalEmbedding.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.AlphabetMap",
+      "kind": "structure",
+      "source": "SingletonTransfer/Palette/HigherFaceMaps.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.AlphabetMap.graphOfProfile",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/HigherFaceMaps.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.AlphabetMap.realizationEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/HigherFaceMaps.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.restrictAlphabetMap",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/HigherFaceMaps.lean",
+      "line": 46
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.decodeAlphabetMap",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/HigherFaceMaps.lean",
+      "line": 51
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.AlphabetMap.comp",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/HigherFaceMaps.lean",
+      "line": 60
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.cliqueDecision",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/HigherFaceMarginalDecision.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.cliqueDecision_eq_true",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/HigherFaceMarginalDecision.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.finiteCliqueTuples",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/HigherFaceMarginalDecision.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.finiteCliqueTuples_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/HigherFaceMarginalDecision.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.uniformCliqueMarginals_iff_tupleLaw",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/HigherFaceMarginalDecision.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.marginalCertificate",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/HigherFaceMarginalDecision.lean",
+      "line": 51
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.marginalCertificate_isSome_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/HigherFaceMarginalDecision.lean",
+      "line": 54
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.marginalCertificate_some_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/HigherFaceMarginalDecision.lean",
+      "line": 63
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.relabel",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/HigherFaceRelabel.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.mem_relabel",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/HigherFaceRelabel.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.support_relabel",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/HigherFaceRelabel.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.IsClique.relabel",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/HigherFaceRelabel.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.decodeAlphabet",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/HigherFaceRelabel.lean",
+      "line": 45
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.decodeAlphabet_apply",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/HigherFaceRelabel.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.decode_local_relabel",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/HigherFaceRelabel.lean",
+      "line": 53
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.graphOfProfile_relabel_decodes",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/HigherFaceRelabel.lean",
+      "line": 59
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.IsClique.of_relabel",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/HigherFaceRelabel.lean",
+      "line": 70
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.cliqueTuples_relabel",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/HigherFaceRelabel.lean",
+      "line": 79
+    },
+    {
+      "name": "SingletonTransfer.FacePalette.UniformCliqueMarginals.relabel",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/HigherFaceRelabel.lean",
+      "line": 85
+    },
+    {
+      "name": "SingletonTransfer.Palette.higherFaceSelectorBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/HigherFaceSelectorScalars.lean",
+      "line": 8
+    },
+    {
+      "name": "SingletonTransfer.Palette.productClosureRadius_half_lower",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/HigherFaceSelectorScalars.lean",
+      "line": 11
+    },
+    {
+      "name": "SingletonTransfer.Palette.higher_face_selector_scalars",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/HigherFaceSelectorScalars.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.Palette.JoinPartitionTest",
+      "kind": "def",
+      "source": "SingletonTransfer/Palette/JoinPartitionDecision.lean",
+      "line": 15
+    },
+    {
+      "name": "SingletonTransfer.Palette.joinPartitionTest_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Palette/JoinPartitionDecision.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Regularity.CardinalEnergyCostAt",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/BoundedRankSourceRebalance.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.HierarchyFaceRefinementAt",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/BoundedRankSourceRebalance.lean",
+      "line": 48
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rank_source_with_energy_cost_of_bounds",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/BoundedRankSourceRebalance.lean",
+      "line": 58
+    },
+    {
+      "name": "SingletonTransfer.Regularity.computableTestScheduleBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/ComputableFiniteSchedules.lean",
+      "line": 10
+    },
+    {
+      "name": "SingletonTransfer.Regularity.computableTestScheduleBound_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComputableFiniteSchedules.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.Regularity.computableScheduledFaceRefinementBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/ComputableFiniteSchedules.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.Regularity.computableScheduledFaceRefinementBound_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComputableFiniteSchedules.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.computableComplexityBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/ComputableFiniteSchedules.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.Regularity.computableComplexityBound_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComputableFiniteSchedules.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.SourceStepBoundsWith",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/EffectiveSourceStabilization.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.sourceForwardComplexity",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/EffectiveSourceStabilization.lean",
+      "line": 53
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.source_stabilization_from_given_bounds",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/EffectiveSourceStabilization.lean",
+      "line": 60
+    },
+    {
+      "name": "SingletonTransfer.Regularity.explicit_cardinal_uniform_energy_cost_rebalance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ExplicitCardinalEnergyCost.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Regularity.explicit_coarse_rebalance_face_parameters",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ExplicitCoarseFaceRebalance.lean",
+      "line": 11
+    },
+    {
+      "name": "SingletonTransfer.Regularity.coarseRebalanceTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/ExplicitCoarseRebalance.lean",
+      "line": 11
+    },
+    {
+      "name": "SingletonTransfer.Regularity.explicit_coarse_rebalance_parameters",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ExplicitCoarseRebalance.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.explicit_rankTwo_colour_approximation_before_index_tests",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ExplicitRankTwoColourApproximation.lean",
+      "line": 12
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rankTwoSourceSchedule",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/ExplicitScheduledRankTwoApproximation.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.explicit_rankTwo_source_schedule_before_tests",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ExplicitScheduledRankTwoApproximation.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.Regularity.explicit_weak_face_colour_rebalance_fixed_energy_on_coarse_cells",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ExplicitSelectedCoarseRebalance.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RandomSplit.colourSourceTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/ExplicitTotalColourApproximation.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RandomSplit.colourSourceTolerance_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ExplicitTotalColourApproximation.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RandomSplit.colourSourceTolerance_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ExplicitTotalColourApproximation.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RandomSplit.explicit_total_colour_approximation_before_index_tests",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ExplicitTotalColourApproximation.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Regularity.volumeFreeSourceTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/ExplicitVolumeFreeFaceRebalance.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.Regularity.explicit_volume_free_face_colour_rebalance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ExplicitVolumeFreeFaceRebalance.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.volumeFreeSourceSchedule",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/ExplicitVolumeFreeScheduledRebalance.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.explicit_volume_free_scheduled_face_colour_rebalance_counts",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ExplicitVolumeFreeScheduledRebalance.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.explicit_volume_free_scheduled_face_colour_rebalance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ExplicitVolumeFreeScheduledRebalance.lean",
+      "line": 84
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.hierarchyFacePalette",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HierarchyFacePalette.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.mem_hierarchyFacePalette",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyFacePalette.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.mem_hierarchyFacePalette_restrict",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyFacePalette.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.hierarchyFacePalette_mono_tolerance",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyFacePalette.lean",
+      "line": 66
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.faceAlphabet",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Regularity/HierarchyFaceProfiles.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.toFaceProfile",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HierarchyFaceProfiles.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.ofFaceProfile",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HierarchyFaceProfiles.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.ofFaceProfile_apply_proper",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyFaceProfiles.lean",
+      "line": 43
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.toFaceProfile_ofFaceProfile",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyFaceProfiles.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.ofFaceProfile_toFaceProfile",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyFaceProfiles.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.faceProfileEquiv",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HierarchyFaceProfiles.lean",
+      "line": 69
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.relation_ofFaceProfile_congr",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyFaceProfiles.lean",
+      "line": 78
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.faceProfileCell",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HierarchyFaceProfiles.lean",
+      "line": 96
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.mem_faceProfileCell",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyFaceProfiles.lean",
+      "line": 104
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.faceProfileCell_restrict",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/HierarchyFaceProfiles.lean",
+      "line": 114
+    },
+    {
+      "name": "SingletonTransfer.Regularity.HostHierarchyConstructionBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/HostHierarchyConstructionBound.lean",
+      "line": 11
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.exists_original_host_coloured_source_stabilization",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/OriginalHostColouredSourceStabilization.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.classImage",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RankHostCapturedSets.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.mem_classImage",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankHostCapturedSets.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.classImage_card",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankHostCapturedSets.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.classImage_disjoint",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankHostCapturedSets.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.CapturesSet",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RankHostCapturedSets.lean",
+      "line": 43
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.capturedClasses",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RankHostCapturedSets.lean",
+      "line": 46
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.mem_capturedClasses",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankHostCapturedSets.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.capturedClasses_union",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankHostCapturedSets.lean",
+      "line": 55
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.capturedClasses_volume",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankHostCapturedSets.lean",
+      "line": 76
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.capturedClasses_card_lower",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankHostCapturedSets.lean",
+      "line": 84
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.capturedClasses_density_lower",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankHostCapturedSets.lean",
+      "line": 95
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.avoids_captured_small_set",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankHostCapturedSets.lean",
+      "line": 115
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.membershipColour",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RankHostCapturedSets.lean",
+      "line": 127
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.capturesSet_of_membershipColour",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RankHostCapturedSets.lean",
+      "line": 131
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalAlphabetDensity",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalAlphabetDensity.lean",
+      "line": 8
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalAlphabetDensity_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalAlphabetDensity.lean",
+      "line": 10
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalAlphabetDensity_le_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalAlphabetDensity.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalAlphabetDensity_cast",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalAlphabetDensity.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalLowerProduct_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalAlphabetDensity.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalReducedLowerTolerance_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalAlphabetDensity.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalBoundedCopyCoefficient",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalCopyBudget.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalOriginalHostCopyCoefficient",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalCopyBudget.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalBoundedCopyCoefficient_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalCopyBudget.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalOriginalHostCopyCoefficient_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalCopyBudget.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalBoundedCopyCoefficient_cast",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalCopyBudget.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalOriginalHostCopyCoefficient_cast",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalCopyBudget.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalTopAmplitude",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalCountingBudgets.lean",
+      "line": 12
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalTopTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalCountingBudgets.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalLowerTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalCountingBudgets.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalAmplificationCount",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalCountingBudgets.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalOutsideProduct",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalCountingBudgets.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalCommonTestCount",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalCountingBudgets.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalTopAmplitude_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalCountingBudgets.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalTopTolerance_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalCountingBudgets.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalLowerTolerance_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalCountingBudgets.lean",
+      "line": 41
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalLowerTolerance_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalCountingBudgets.lean",
+      "line": 45
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalAmplificationCount_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalCountingBudgets.lean",
+      "line": 60
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalAmplificationCount_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalCountingBudgets.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalOutsideProduct_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalCountingBudgets.lean",
+      "line": 87
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalCommonTestCount_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalCountingBudgets.lean",
+      "line": 91
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalAmplificationCount_le_common",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalCountingBudgets.lean",
+      "line": 94
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalTopAmplitude_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalCountingBudgets.lean",
+      "line": 104
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalRankCountingParameters_tests_fin",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalCountingInstances.lean",
+      "line": 12
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rational_sourceBound_to_counting",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalCountingInstances.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalTwoScaleStepBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalFaceRegularityBounds.lean",
+      "line": 15
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalTwoScaleStepBound_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalFaceRegularityBounds.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalHierarchyTwoScaleBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalFaceRegularityBounds.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalHierarchyTwoScaleBound_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalFaceRegularityBounds.lean",
+      "line": 41
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rational_fixedBoundary_counting",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalFixedBoundaryCounting.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalHostColourBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalHostColourApproximation.lean",
+      "line": 12
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalHostColourBound_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalHostColourApproximation.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rational_host_colour_regular_approximation_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalHostColourApproximation.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ParentBlocks.rationalParentBlockCount",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalParentBlocks.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ParentBlocks.rationalParentCountBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalParentBlocks.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ParentBlocks.rationalParentBlockCount_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalParentBlocks.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ParentBlocks.rationalParentBlockCount_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalParentBlocks.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ParentBlocks.rationalParentBlockCount_discard",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalParentBlocks.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ParentBlocks.ParentBlockBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalParentBlocks.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ParentBlocks.parentBlockBound_of_budgets",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalParentBlocks.lean",
+      "line": 70
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ParentBlocks.rationalParentCountBound_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalParentBlocks.lean",
+      "line": 118
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalRankCountingParameters",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankCountingParameters.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalRankRepairedGain",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankIterationBudget.lean",
+      "line": 8
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalRankRepairedGain_cast",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankIterationBudget.lean",
+      "line": 11
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalRankRepairedGain_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankIterationBudget.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalRankIterationLength",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankIterationBudget.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalRankRepairTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankIterationBudget.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalRankMinClasses",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankIterationBudget.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalRankDiscardTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankIterationBudget.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rational_linear_repair_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankIterationBudget.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalRankIterationBudget_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankIterationBudget.lean",
+      "line": 53
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalRankIterationBudget_real",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankIterationReal.lean",
+      "line": 7
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalHostAlphabetBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoHostBounds.lean",
+      "line": 8
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalHostAlphabetBound_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoHostBounds.lean",
+      "line": 11
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalHostParentBlockScale",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoHostBounds.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalHostChildBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoHostBounds.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalHostParentBlockScale_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoHostBounds.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalHostChildBound_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoHostBounds.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalHostSourceLowerError",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoHostBounds.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalHostSourceLowerError_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoHostBounds.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalHostSourceLowerError_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoHostBounds.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalHostSourceTestCount",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoHostBounds.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalHostSourceTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoHostBounds.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalHostSourceTolerance_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoHostBounds.lean",
+      "line": 46
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalRankTwoSourceHostBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoHostBounds.lean",
+      "line": 51
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalRankTwoSourceHostBound_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoHostBounds.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalRankTwoSourceChildBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoHostBounds.lean",
+      "line": 60
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalRankTwoSourceChildBound_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoHostBounds.lean",
+      "line": 65
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalFiniteLowerBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalFiniteLowerBound_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalFiniteLowerBound_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalColourSourceTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalColourSourceTolerance_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalColourSourceTolerance_cast",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalRankTwoSourceSchedule",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 45
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalRankTwoSourceSchedule_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalRankTwoSourceSchedule_cast",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 54
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalPairParentSourceTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 62
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalPairParentSourceTolerance_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 65
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalPairParentSourceTolerance_cast",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 70
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalVolumeFreeSourceTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 76
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalVolumeFreeSourceTolerance_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 79
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalVolumeFreeSourceTolerance_cast",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 84
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalVolumeFreeSourceSchedule",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 90
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalVolumeFreeSourceSchedule_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 95
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalVolumeFreeSourceSchedule_cast",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRankTwoSchedules.lean",
+      "line": 101
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalCoarseRebalanceTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRebalanceTolerance.lean",
+      "line": 8
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalCoarseRebalanceTolerance_cast",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRebalanceTolerance.lean",
+      "line": 11
+    },
+    {
+      "name": "SingletonTransfer.Regularity.rationalCoarseRebalanceTolerance_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRebalanceTolerance.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalReducedCountingCutoff",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalReducedCounting.lean",
+      "line": 15
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rational_reduced_embedding_counting",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalReducedCounting.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalCountingFaces",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalReducedCountingParameters.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalCountingFaces_eq",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalReducedCountingParameters.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalLowerProduct",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalReducedCountingParameters.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalReducedLowerTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalReducedCountingParameters.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalReducedTestCount",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalReducedCountingParameters.lean",
+      "line": 31
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalRemovalScale",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRemovalSchedules.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalRemovalScale_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRemovalSchedules.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalRemovalScale_parent",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRemovalSchedules.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalRemovalScale_le_half",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRemovalSchedules.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalRemovalScale_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRemovalSchedules.lean",
+      "line": 37
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalRemovalPerturbation",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRemovalSchedules.lean",
+      "line": 45
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalRemovalSourceError",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRemovalSchedules.lean",
+      "line": 48
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalRemovalPerturbation_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRemovalSchedules.lean",
+      "line": 51
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalRemovalSourceError_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRemovalSchedules.lean",
+      "line": 57
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalPartiteRemovalModulus",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRemovalSchedules.lean",
+      "line": 63
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.rationalPartiteRemovalModulus_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalRemovalSchedules.lean",
+      "line": 66
+    },
+    {
+      "name": "SingletonTransfer.Regularity.ComplexPartition.RationalRemovalSourceBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalRemovalSchedules.lean",
+      "line": 77
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rational_strong_counting",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalStrongCounting.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalTypedCountingCutoff",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/RationalTypedCounting.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalTypedCountingCutoff_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalTypedCounting.lean",
+      "line": 16
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rationalTypedCountingCutoff_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalTypedCounting.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.rational_strong_typed_counting",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/RationalTypedCounting.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.SourceStabilizationBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/SourceStabilizationBound.lean",
+      "line": 14
+    },
+    {
+      "name": "SingletonTransfer.Regularity.RankHostGeometry.exists_sourceStabilizationBound_of_construction",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/SourceStabilizationBound.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.CherryTransfer.effectivePalette",
+      "kind": "def",
+      "source": "SingletonTransfer/Theorems/EffectiveCherryTransfer.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.CherryTransfer.effectivePalette_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Theorems/EffectiveCherryTransfer.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.CherryTransfer.effectiveOrder",
+      "kind": "def",
+      "source": "SingletonTransfer/Theorems/EffectiveCherryTransfer.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.CherryTransfer.effectiveGraph",
+      "kind": "def",
+      "source": "SingletonTransfer/Theorems/EffectiveCherryTransfer.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.CherryTransfer.effectiveGraph_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Theorems/EffectiveCherryTransfer.lean",
+      "line": 45
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.transformed",
+      "kind": "def",
+      "source": "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean",
+      "line": 12
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.transformed_density",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean",
+      "line": 15
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.transformed_outside",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.singleton_search_terminates",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.singletonGuardOrder",
+      "kind": "def",
+      "source": "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.singletonGuardOrder_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.selectedProduct_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean",
+      "line": 46
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.directedSingleton",
+      "kind": "def",
+      "source": "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean",
+      "line": 70
+    },
+    {
+      "name": "SingletonTransfer.FiniteVariableDirectedFamily.directedSingleton_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Theorems/EffectiveDirectedSingleton.lean",
+      "line": 77
+    },
+    {
+      "name": "SingletonTransfer.Palette.encodedDirectedSingleton",
+      "kind": "def",
+      "source": "SingletonTransfer/Theorems/EncodedDirectedSingleton.lean",
+      "line": 12
+    },
+    {
+      "name": "SingletonTransfer.Palette.encodedDirectedSingleton_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Theorems/EncodedDirectedSingleton.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.CoreAxis.exists_higher_face_product_selector_order",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Theorems/HigherFaceProductSelector.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.effectiveTernaryRepairTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/EffectiveTernaryRepairStability.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.effectiveTernaryRepairTolerance_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/EffectiveTernaryRepairStability.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.effectiveTernaryRepairTolerance_le_half",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/EffectiveTernaryRepairStability.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.effectiveTernaryRepairTolerance_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/EffectiveTernaryRepairStability.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.commonLipschitz",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGrid.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.commonLipschitz_nonneg",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGrid.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.source_lipschitz_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGrid.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.target_lipschitz_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGrid.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.gridPoint",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGrid.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.gridPoint_mem",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGrid.lean",
+      "line": 41
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.exists_grid_approx",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGrid.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.GridCertificate",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGrid.lean",
+      "line": 76
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.GridCertificate.sound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGrid.lean",
+      "line": 88
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.constraintPenalty",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGridSearch.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.continuous_constraintPenalty",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGridSearch.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.constraints_of_penalty_nonpos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGridSearch.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.exists_gridCertificate",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGridSearch.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.certificateIndex",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGridSearch.lean",
+      "line": 109
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.certificateIndex_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGridSearch.lean",
+      "line": 115
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.certificateTolerance",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGridSearch.lean",
+      "line": 122
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.certificateTolerance_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGridSearch.lean",
+      "line": 128
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.certificateTolerance_spec",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialGridSearch.lean",
+      "line": 135
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.pow",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialOperations.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.evalReal_add",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialOperations.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.evalReal_neg",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialOperations.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.evalReal_sub",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialOperations.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.evalReal_mul",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialOperations.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.evalReal_const",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialOperations.lean",
+      "line": 38
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.evalReal_ofNat",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialOperations.lean",
+      "line": 41
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.evalReal_zero",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialOperations.lean",
+      "line": 46
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.evalReal_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialOperations.lean",
+      "line": 49
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.evalReal_two",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialOperations.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.evalReal_var",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialOperations.lean",
+      "line": 55
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.evalReal_pow",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialOperations.lean",
+      "line": 58
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.sumFin",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialOperations.lean",
+      "line": 66
+    },
+    {
+      "name": "SingletonTransfer.RationalPolynomial.evalReal_sumFin",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/RationalPolynomialOperations.lean",
+      "line": 70
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.point",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialApproximation.lean",
+      "line": 10
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.eval_root_point",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialApproximation.lean",
+      "line": 13
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.eval_a_point",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialApproximation.lean",
+      "line": 18
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.eval_s_point",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialApproximation.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.eval_z_point",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialApproximation.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.eval_error_point",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialApproximation.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.point_mem",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialApproximation.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.inputs_lowerBound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialApproximation.lean",
+      "line": 55
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.Poly",
+      "kind": "abbrev",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 17
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.root",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 19
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.scalar",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.a",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 21
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.s",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 22
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.z",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.error",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.mass",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.squares",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.rootDegree",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.gap",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 32
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.rootAvailable",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.mixedAvailable",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.inputs",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.outputCount",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.outputs",
+      "kind": "def",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 54
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.eval_mass",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 72
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.eval_squares",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 75
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.eval_rootDegree",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 79
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.eval_gap",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 86
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.eval_rootAvailable",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 92
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.eval_mixedAvailable",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 98
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.forall_append_values",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 103
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.forall_fin_pair",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialConditions.lean",
+      "line": 109
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.outputs_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialSemantics.lean",
+      "line": 10
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.inputs_nonneg_iff",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialSemantics.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.TernaryPolynomial.zero_inputs_imply_outputs",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Transforms/TernaryPolynomialSemantics.lean",
+      "line": 50
+    }
+  ],
+  "counts": {
+    "def": 200,
+    "theorem": 324,
+    "structure": 2,
+    "abbrev": 13
+  }
+}

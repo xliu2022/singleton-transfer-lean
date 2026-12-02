@@ -1,0 +1,331 @@
+{
+  "review": "Original numbered conclusions in manuscript Section 5, checked against current source rather than historical theorem-map statuses",
+  "manuscript": "../manuscript/forbidden_families.tex",
+  "items": [
+    {
+      "number": "5.1",
+      "label": "fv-thm:transfer",
+      "files": [
+        "Theorems/EffectiveVertexPairTransfer.lean"
+      ],
+      "declarations": [
+        "VertexPairPaletteTransfer.computedGraph",
+        "VertexPairPaletteTransfer.computedGraph_spec"
+      ],
+      "status": "compiled",
+      "scope": "Finite nonempty family with an edge in each input; h=max(3,max choose(v(F),2)); q>=2^100*h^8. Ordinary def returns an actual graph on Fin(computedOrder); actual vertex-pair density equals phi(q,3,input density). The computation does not take the input density.",
+      "source_sha256": {
+        "Theorems/EffectiveVertexPairTransfer.lean": "d18255764fd1890e70212af0dec0b6da409467d227334117baf390fc4a9d9bb5"
+      }
+    },
+    {
+      "number": "5.2",
+      "label": "fv-lem:palette-formula",
+      "files": [
+        "Density/VertexPairUpper.lean",
+        "Palette/UniformCoordinateCapacity.lean"
+      ],
+      "declarations": [
+        "VertexPairDensity.density_eq_deficientCoordinateCapacity",
+        "Palette.exists_uniform_deficient_coordinateDegree_above",
+        "Palette.uniform_deficient_coordinateDegree_le_capacity"
+      ],
+      "status": "compiled",
+      "scope": "Actual finite-family vertex-pair density equals the full deficient coordinate-degree capacity. Uniform palettes have the same supremum by explicit cofinality and the reverse upper inequality; no prescribed palette-order cutoff is substituted.",
+      "source_sha256": {
+        "Density/VertexPairUpper.lean": "b380591aaf5671e20e8f9b5d93d4528a1a95ebd24c1164e4d3f3bcf1ed57321c",
+        "Palette/UniformCoordinateCapacity.lean": "0c7bdc766eb5d2d21e5ecceab6961386ee63723dca7060d9b8c35ee99cbcf732"
+      }
+    },
+    {
+      "number": "5.3",
+      "label": "fv-lem:capacity",
+      "files": [
+        "Palette/CoordinateDegreePushforward.lean",
+        "Constructions/RootCoordinateClassCapacity.lean",
+        "Transforms/TernaryDegreeBalance.lean"
+      ],
+      "declarations": [
+        "Palette.Hom.coordinateDegreeCapacity_le",
+        "Palette.rootCoordinateCapacity_eq_phi",
+        "ternary_phi_zero_gap",
+        "phi_mono"
+      ],
+      "status": "compiled",
+      "scope": "Monotonicity under actual homomorphisms; exact root-class capacity for q>=5. The displayed strict beta>gamma+3/q^2 follows from ternary_phi_zero_gap and phi_mono using nonnegativity of deficient capacity.",
+      "source_sha256": {
+        "Palette/CoordinateDegreePushforward.lean": "ebec588631aed1a0e9a9ab0e6e73cce879e8a473f7f9d3e09a75c677ab76ac8a",
+        "Constructions/RootCoordinateClassCapacity.lean": "6fe04f77405ca00ed49825b11f2f485974f0518579472be88506c4c688479920",
+        "Transforms/TernaryDegreeBalance.lean": "70db8a25ec03e6aff35ca775b47c64bb51a05b3e469e78ac9213d51f3599f747"
+      }
+    },
+    {
+      "number": "5.4",
+      "label": "fv-lem:repair",
+      "files": [
+        "Palette/EffectiveWeightedRootRepair.lean"
+      ],
+      "declarations": [
+        "Palette.effectiveRootRepairBound_spec",
+        "Palette.effectiveRootClassRepairBound",
+        "Palette.effectiveRootClassRepairBound_spec"
+      ],
+      "status": "compiled",
+      "scope": "Computable cutoff for every positive rational theta, before host order and real weights; actual same-color tuple deletion, loss<=theta, and an actual map to the finite root class. Host palettes are represented on Fin(m), the project finite-palette representation.",
+      "source_sha256": {
+        "Palette/EffectiveWeightedRootRepair.lean": "6bacb73a0de1178e122e65d070cc2711c3f94d4193caa2537e3e6660c8a9a44c"
+      }
+    },
+    {
+      "number": "5.5",
+      "label": "fv-lem:pin",
+      "files": [
+        "Constructions/ManuscriptRootPinning.lean",
+        "Constructions/ManuscriptRootPinningBudget.lean"
+      ],
+      "declarations": [
+        "Palette.root_pinning_at_manuscript_parameters",
+        "Palette.manuscriptRootPinningBudget"
+      ],
+      "status": "compiled_zero_warnings",
+      "scope": "Exact prescribed m_pin satisfying the manuscript dyadic tail; p=1+(q+1)m_pin and zeta=1/(24(q+1)^2*m_pin^2). The witness is an actual induced subpalette containing c, with card<=p, forcing a nonstar root label. The theorem works under the weaker general homomorphism input, and thus includes the stated deficient-subpalette case.",
+      "source_sha256": {
+        "Constructions/ManuscriptRootPinning.lean": "a721089f468bc16c62628d81c761fcb3621309865857f1e4c766639851b22721",
+        "Constructions/ManuscriptRootPinningBudget.lean": "f13a9b3543bec3973f34464cd642887b5b38b310c7c1b98c28c03c3b63a1dfc1"
+      }
+    },
+    {
+      "number": "5.6",
+      "label": "fv-lem:extension",
+      "files": [
+        "Palette/ManuscriptRootExtension.lean",
+        "Palette/ExactRootExtension.lean"
+      ],
+      "declarations": [
+        "Palette.exists_rootClass_obstruction_at_manuscript_bound",
+        "Palette.manuscriptRootExtensionBound"
+      ],
+      "status": "compiled_zero_warnings",
+      "scope": "Exact S=q*p+choose(q,2), K=q*p+q^2, J=p+q*(K+1)+1, N*=S+H*J+3*K+3. Retains q>=100, q*kappa>=20000, the dyadic pinning choice, and all three rho upper bounds. Actual original G_i, data set W, subrelation P<=Q[W], normalized data weight, and full-shadow nonneighbors. Output is actual induced U with card<=N*, excluding every finite RootClass target.",
+      "source_sha256": {
+        "Palette/ManuscriptRootExtension.lean": "1679a34c417bd61e098dbab6ada8427689eba9ef33a118b658fee5c00a564c73",
+        "Palette/ExactRootExtension.lean": "b912b0904ddbfeee93430d1376831ddad3eb40878fed3447dca557f0b4542094"
+      }
+    },
+    {
+      "number": "5.7",
+      "label": "fv-lem:stability",
+      "files": [
+        "Palette/ManuscriptRootStability.lean",
+        "Palette/ManuscriptStableBlocks.lean",
+        "Transforms/ManuscriptStabilityEstimates.lean"
+      ],
+      "declarations": [
+        "Palette.exists_manuscript_stable_blocks",
+        "Palette.exists_manuscript_stable_blocks_of_rootClass_hom",
+        "Palette.ManuscriptStableBlocks",
+        "manuscript_stability_mass_estimates"
+      ],
+      "status": "compiled_zero_warnings",
+      "scope": "Literal z0=rho^4/(256*q), epsilon0=(z0/16)^2. All source layers compiled with zero warnings. Output packages actual original finite G_i and W, a deficient subrelation on the type W itself, the exact original conditioned weight, |mu(G_i)-s*/q|<=2rho, mu(W)>=1/(2sqrt(q)), data degree>=a-q*rho^2, and 36q^2*rho / 27q^3*rho missing-pair bounds. The hypothesis rho<=1/(100q) is weaker than the original three tolerances, not stronger.",
+      "source_sha256": {
+        "Palette/ManuscriptRootStability.lean": "e9b79215fc9e55b6e72454d3c3a91fd797087fbec8cc23c39449084cbb620336",
+        "Palette/ManuscriptStableBlocks.lean": "5b264177d93e39056713ea4bef6933d06facb83d834b2fd6ff257c965c7ec963",
+        "Transforms/ManuscriptStabilityEstimates.lean": "686b21a9fda748b88f2efd0b1e4bae8b1021d62a4fa11fbe6fa413f474ae4872"
+      }
+    },
+    {
+      "number": "5.8",
+      "label": "fv-prop:obstruction",
+      "files": [
+        "Palette/EffectiveVertexPairObstruction.lean",
+        "Palette/EffectiveRootLocalToGlobal.lean",
+        "Palette/EffectiveVertexPairParameters.lean",
+        "Palette/VertexPairBoundedObstruction.lean"
+      ],
+      "declarations": [
+        "Palette.effectiveVertexPairLocalBound",
+        "Palette.effectiveVertexPairLocalBound_obstruction",
+        "Palette.deficientCoordinateCapacity_le_one_sub_effectiveGap",
+        "Palette.exists_vertexPair_bounded_rootClass_obstruction"
+      ],
+      "status": "compiled",
+      "scope": "A genuine computable N depending only on the finite input and q, fixed before a and every palette, detects strict coordinate-capacity excess. Actual induced source palette; projection handles arbitrary non-rainbow palettes. The proposition statement does not prescribe N=max(N*,M); the existing executable bound is a different valid bound. Exact N* in Lemma 5.6 and exact epsilon0 in Lemma 5.7 are now separate direct endpoints.",
+      "source_sha256": {
+        "Palette/EffectiveVertexPairObstruction.lean": "a3e9f8dc91bf654b08c96d6d1143915633425923824d63df248f0503d2483b46",
+        "Palette/EffectiveRootLocalToGlobal.lean": "e713e046b894bfa73b41408c92bb03fa2c77eeb1aece66876e06ebba8b2eeb23",
+        "Palette/EffectiveVertexPairParameters.lean": "4f34e5294f0a1d5e97febe061dae7ef82d7fa741c304154697e392ec54da5e81",
+        "Palette/VertexPairBoundedObstruction.lean": "d8f71877cd790614e70d5b93f1d43c2e356bd3ebd33d47beeb6285c63cb6f873"
+      }
+    },
+    {
+      "number": "5.9",
+      "label": "fv-lem:selector",
+      "files": [
+        "Theorems/GeneralVertexPairProductSelector.lean",
+        "Palette/RainbowCoordinateDegrees.lean",
+        "Palette/RainbowRootLabelling.lean"
+      ],
+      "declarations": [
+        "Palette.exists_rootClass_image_factor_of_general_dense_shadow_product_hom",
+        "Palette.averageCoordinateDegree_rainbowBlowup_lower",
+        "Palette.rootClass_hom_rainbowBlowup_iff"
+      ],
+      "status": "compiled_zero_warnings",
+      "scope": "Arbitrary finite product factors, with no factor Rainbow assumption; positive weights and only average coordinate degree above gamma=1-3/q+3/q^2. Returns an actual original factor mapping to a finite root-class target. Only the forbidden source palettes are rainbow, as is true for the manuscript face palettes; all input colors including isolates are retained.",
+      "source_sha256": {
+        "Theorems/GeneralVertexPairProductSelector.lean": "65d8a35e6561544ede506021211fe3d0c70523f0742bd5141e638a9bd46e76e3",
+        "Palette/RainbowCoordinateDegrees.lean": "39cb8281a5c0e73638d2cf5ac70d801c8a19dfa516cc73f8531c0d33a9e6299d",
+        "Palette/RainbowRootLabelling.lean": "5ca7528fd7ec49bbcc9d7dbc1a98a8655df73f6adbe6a4027582d0511a4dcb39"
+      }
+    },
+    {
+      "number": "5.10",
+      "label": "fv-lem:guard",
+      "files": [
+        "Palette/InducedAverageDegreeGuard.lean",
+        "Palette/RelativeEmpiricalDegree.lean"
+      ],
+      "declarations": [
+        "Palette.averageGuardPrecision",
+        "Palette.averageGuardSampleSize",
+        "Palette.averageGuardDenominator",
+        "Palette.exists_induced_average_degree_guard"
+      ],
+      "status": "compiled_zero_warnings",
+      "scope": "Only the manuscript supported average-degree assumption, not separate coordinate lower bounds. Ordinary integer m,D depend only on N,positive rational delta. Actual C contains B, has card<=N+m and lies in original positive support; actual induced Q[C] gets positive integer counts summing to D and strict average degree>gamma+delta/4. The construction uses a different valid computable m,D than the illustrative values in the proof; the lemma statement fixes no formula for them.",
+      "source_sha256": {
+        "Palette/InducedAverageDegreeGuard.lean": "2ab621e50360ced1af7cbb59ddef7a98f86d131c356022011701c4635ac2f8d9",
+        "Palette/RelativeEmpiricalDegree.lean": "7938d179f5bed1ddf5566b6b4413f94cb0759d2e8532b41b08af9a744b351cdb"
+      }
+    }
+  ],
+  "remaining_in_scope": [],
+  "excluded_scope": "This review covers Section 5 only, not the 67 numbered conclusions of the whole manuscript.",
+  "axiom_audit": {
+    "status": "passed",
+    "endpoint_count": 5,
+    "only_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log": "phase46-vertex-pair-endpoint-axioms.txt"
+  },
+  "new_sources": [
+    {
+      "path": "SingletonTransfer/Palette/RainbowCoordinateDegrees.lean",
+      "sha256": "39cb8281a5c0e73638d2cf5ac70d801c8a19dfa516cc73f8531c0d33a9e6299d",
+      "lines": 78,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Palette/RainbowRootLabelling.lean",
+      "sha256": "5ca7528fd7ec49bbcc9d7dbc1a98a8655df73f6adbe6a4027582d0511a4dcb39",
+      "lines": 87,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Theorems/GeneralVertexPairProductSelector.lean",
+      "sha256": "65d8a35e6561544ede506021211fe3d0c70523f0742bd5141e638a9bd46e76e3",
+      "lines": 70,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Palette/RelativeEmpiricalDegree.lean",
+      "sha256": "7938d179f5bed1ddf5566b6b4413f94cb0759d2e8532b41b08af9a744b351cdb",
+      "lines": 142,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Palette/InducedAverageDegreeGuard.lean",
+      "sha256": "2ab621e50360ced1af7cbb59ddef7a98f86d131c356022011701c4635ac2f8d9",
+      "lines": 206,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Palette/ExactRootAnchorWitnesses.lean",
+      "sha256": "5c9809601939c66d6555218a064247c01e6c560f19858bc96f72decb94b2663f",
+      "lines": 114,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Palette/ExactRootLabelWitnesses.lean",
+      "sha256": "bc4adb9cf3ddbe246f39f8882d22ce32b25388e07e9f48ba0c39cb55cf6a75e8",
+      "lines": 156,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Constructions/PrescribedRootPinning.lean",
+      "sha256": "3f74c6ebdb0c13902c40d0e534d90a9b39ebf9cd5f0ef08ffc59a8f88cb0e8bc",
+      "lines": 70,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Palette/ExactRootExtension.lean",
+      "sha256": "b912b0904ddbfeee93430d1376831ddad3eb40878fed3447dca557f0b4542094",
+      "lines": 189,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Transforms/QuantitativeTernaryMassStability.lean",
+      "sha256": "980fbf1b7e4562d2ac24c12ae8c15ce247e702e1eefd4821ae702e12b1fc76a1",
+      "lines": 120,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Constructions/ManuscriptRootPinningBudget.lean",
+      "sha256": "f13a9b3543bec3973f34464cd642887b5b38b310c7c1b98c28c03c3b63a1dfc1",
+      "lines": 64,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Transforms/ManuscriptTernaryStability.lean",
+      "sha256": "a0b9db458bb71baa91289ea91c7339558e9377680e43d11abbeb18b9d155aa00",
+      "lines": 68,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Transforms/RootLinkPerturbation.lean",
+      "sha256": "0d51f8fbe1a1ccaf5e91ca74af4defe0948c7c0183c9d52b38eb949209736109",
+      "lines": 75,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Transforms/ManuscriptRootTolerances.lean",
+      "sha256": "4488a3676ce021f9c6c22d5357bb8248f7744b04ed57cbc72acb547825288409",
+      "lines": 51,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Palette/ManuscriptRootExtension.lean",
+      "sha256": "1679a34c417bd61e098dbab6ada8427689eba9ef33a118b658fee5c00a564c73",
+      "lines": 137,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Transforms/ManuscriptStabilityEstimates.lean",
+      "sha256": "686b21a9fda748b88f2efd0b1e4bae8b1021d62a4fa11fbe6fa413f474ae4872",
+      "lines": 180,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Palette/ManuscriptStableBlocks.lean",
+      "sha256": "5b264177d93e39056713ea4bef6933d06facb83d834b2fd6ff257c965c7ec963",
+      "lines": 183,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Palette/ManuscriptRootStability.lean",
+      "sha256": "e9b79215fc9e55b6e72454d3c3a91fd797087fbec8cc23c39449084cbb620336",
+      "lines": 94,
+      "compilation": "exit_0_zero_warnings"
+    },
+    {
+      "path": "SingletonTransfer/Constructions/ManuscriptRootPinning.lean",
+      "sha256": "a721089f468bc16c62628d81c761fcb3621309865857f1e4c766639851b22721",
+      "lines": 33,
+      "compilation": "exit_0_zero_warnings"
+    }
+  ]
+}

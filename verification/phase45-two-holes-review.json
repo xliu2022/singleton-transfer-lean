@@ -1,0 +1,50 @@
+{
+  "phase": 45,
+  "reviewer": "general_transfer",
+  "status": "pass",
+  "new_source": "SingletonTransfer/Cherry/K5TwoHoles.lean",
+  "sha256": "f2e911ae1f3cefed7726341358b8810ad08fc04444b3fcba5ef6338f54d3bd75",
+  "compiled_from_source": true,
+  "warnings": 0,
+  "audit_exit_code": 0,
+  "main_theorem": "SingletonTransfer.Cherry.PairSystem.exists_two_disjoint_holes",
+  "public_helpers": [
+    "SingletonTransfer.Cherry.PairSystem.CompletionDense.le_one_of_three",
+    "SingletonTransfer.Cherry.PairSystem.exists_ordered_three_blocks",
+    "SingletonTransfer.Cherry.PairSystem.exists_inhabited_blocks"
+  ],
+  "quantifiers": "For every t and positive epsilon,error, there is an N chosen before the index type, finite alphabet, probability law, system and original finite subset J.",
+  "assumptions": [
+    "Actual normalized nonnegative finite probability law",
+    "J.card >= N",
+    "Actual CompletionDense at 1/3+epsilon",
+    "No actual FiveWitness"
+  ],
+  "conclusion": "There are K subset J with K.card=t and actual symmetric PairSets Phi,Psi that are error-holes of width 1/3+epsilon and are epsilon-disjoint on every distinct pair of K.",
+  "edge_cases": [
+    "t=0 is included by restricting the positive-block construction.",
+    "No upper bound on epsilon is assumed: an impossible density above 1 is eliminated using an actual triple of indices and the finite probability upper bound."
+  ],
+  "proof_route": [
+    "Take two finite probability averages of completion density.",
+    "Apply the established inhabited-transversal theorem with the empty exceptional relation.",
+    "Extract three ordered blocks and extend sampled pair functions back to the original index type.",
+    "Use Corollary4.8 to obtain actual link holes and at least two disjoint link pairs.",
+    "Pick endpoints in two nonempty blocks, then restrict the remaining block to exactly t indices."
+  ],
+  "source_reference": {
+    "url": "https://www.math.uni-hamburg.de/home/schacht/2025/pieeK5.pdf",
+    "result": "Lemma4.12",
+    "printed_pages": [
+      20,
+      21
+    ]
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "audit_source": "import SingletonTransfer.Cherry.K5TwoHoles\n\n#print axioms SingletonTransfer.Cherry.PairSystem.CompletionDense.le_one_of_three\n#print axioms SingletonTransfer.Cherry.PairSystem.exists_inhabited_blocks\n#print axioms SingletonTransfer.Cherry.PairSystem.exists_two_disjoint_holes\n",
+  "created_utc": "2026-11-30T08:17:31.388039+00:00"
+}

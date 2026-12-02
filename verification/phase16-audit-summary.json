@@ -1,0 +1,31 @@
+{
+  "verified_modules": 263,
+  "new_modules": [
+    "SingletonTransfer.Regularity.ScheduledFaceBound",
+    "SingletonTransfer.Regularity.ScheduledFaceRegularity",
+    "SingletonTransfer.Regularity.ScheduledHostRegularity",
+    "SingletonTransfer.Regularity.AssignmentFibers",
+    "SingletonTransfer.Regularity.ComplexDomains",
+    "SingletonTransfer.Regularity.CompleteComplexFaces",
+    "SingletonTransfer.Regularity.FiberFaceTests",
+    "SingletonTransfer.Regularity.ComplexCountingStep",
+    "SingletonTransfer.Regularity.CountingTelescope",
+    "SingletonTransfer.Regularity.CountingDeletions",
+    "SingletonTransfer.Regularity.ComplexCounting",
+    "SingletonTransfer.Regularity.ComplexCliqueDomains",
+    "SingletonTransfer.Regularity.ComplexRegularity",
+    "SingletonTransfer.Regularity.ComplexCountingTests",
+    "SingletonTransfer.Regularity.CompleteComplexCounts",
+    "SingletonTransfer.Regularity.PartiteEmbedding",
+    "SingletonTransfer.Regularity.ComplexEmbedding"
+  ],
+  "unchanged_baseline_math_modules": 245,
+  "source_lines": 35634,
+  "principal_exports": 1066,
+  "statement_queries": 1074,
+  "compiled_this_run": 18,
+  "reused_verified_modules": 245,
+  "executable_checks": 0,
+  "kernel_examples": 32,
+  "verified_build_report_sha256": "b1415934a3533b4e43d0fa8439af48bfcc8ba509de5027865f5cce00b9070698"
+}

@@ -1,0 +1,25 @@
+{
+  "verified_modules": 332,
+  "new_modules": [
+    "SingletonTransfer.Regularity.UnionAmplification",
+    "SingletonTransfer.Regularity.AmplificationParameters",
+    "SingletonTransfer.Regularity.DensityIndependentDiscrepancy",
+    "SingletonTransfer.Regularity.AmplifiedCountingStep",
+    "SingletonTransfer.Regularity.HierarchyFaceEncoding",
+    "SingletonTransfer.Regularity.HierarchyFaceAbsorption",
+    "SingletonTransfer.Regularity.HierarchyFaceRegularity",
+    "SingletonTransfer.Regularity.ActualCellTransport",
+    "SingletonTransfer.Regularity.HierarchyHostRegularity",
+    "SingletonTransfer.Regularity.RefinedBoundaryRegularity",
+    "SingletonTransfer.Regularity.RefinedBoundarySplit"
+  ],
+  "unchanged_baseline_math_modules": 320,
+  "source_lines": 44996,
+  "principal_exports": 1599,
+  "statement_queries": 1607,
+  "compiled_this_run": 12,
+  "reused_verified_modules": 320,
+  "executable_checks": 0,
+  "kernel_examples": 43,
+  "verified_build_report_sha256": "7f437e0ed624afa3121000addd3700cc574e4a9a85ee02289f8a81cdef0517ab"
+}

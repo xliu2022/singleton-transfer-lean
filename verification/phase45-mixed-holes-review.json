@@ -1,0 +1,136 @@
+{
+  "phase": 45,
+  "reviewer": "general_transfer",
+  "status": "pass",
+  "new_sources": [
+    {
+      "path": "SingletonTransfer/Cherry/K5CommonTransversalSets.lean",
+      "sha256": "d9a195ba80e7ffa2b5050080b4e31e6b291a34885ea931813fe211192ad6744a",
+      "compiled_from_source": true,
+      "warnings": 0
+    },
+    {
+      "path": "SingletonTransfer/Cherry/K5MixedNeighbourhoods.lean",
+      "sha256": "e5652b0b5dbb574bd504645b7d6b3a81ba0860b5e4399172dd7597bd489af09e",
+      "compiled_from_source": true,
+      "warnings": 0
+    },
+    {
+      "path": "SingletonTransfer/Cherry/K5MixedLinkConfigurations.lean",
+      "sha256": "bde42a24eab3dd4547b5a8ab14d648ca25361b3864a8ca893f9c27c1df7191f0",
+      "compiled_from_source": true,
+      "warnings": 0
+    },
+    {
+      "path": "SingletonTransfer/Cherry/K5LeftMixedHoles.lean",
+      "sha256": "b4dc3f936030642ededbbe77e1109dcba499b6f7fcbc9b56bbcecef0b51ce307",
+      "compiled_from_source": true,
+      "warnings": 0
+    },
+    {
+      "path": "SingletonTransfer/Cherry/K5MiddleLinkConfigurations.lean",
+      "sha256": "717a5aea8f01b8ec1c84238a5f6894af82ce90377e10f0ea41961cbffa0bbb8b",
+      "compiled_from_source": true,
+      "warnings": 0
+    },
+    {
+      "path": "SingletonTransfer/Cherry/K5MiddleMixedHoles.lean",
+      "sha256": "f00c7f2c88c73238635dd46fc60ccf2ad71e5b83768d253f2949ade121a249a3",
+      "compiled_from_source": true,
+      "warnings": 0
+    },
+    {
+      "path": "SingletonTransfer/Cherry/K5AnchoredMixedHoles.lean",
+      "sha256": "70fc5b2223686adbdadd8c41311f7c6f00433ea5983d5558a2f00e1e3ebafcbf",
+      "compiled_from_source": true,
+      "warnings": 0
+    }
+  ],
+  "main_theorems": [
+    "SingletonTransfer.Cherry.PairSystem.exists_left_mixed_link_sparse",
+    "SingletonTransfer.Cherry.PairSystem.exists_middle_mixed_link_sparse"
+  ],
+  "dependencies_proved_this_phase": [
+    "K5CommonTransversals.exists_common_inhabited_finite (root)",
+    "K5CommonTransversalSets.exists_common_inhabited_sets (general_transfer)",
+    "K5LinkPreprocessing.exists_preprocessed_links (check_chat_continuation)",
+    "K5HoleClasses.exists_two_hole_classes (root)"
+  ],
+  "quantifiers": "For all positive epsilon,nu and every natural t, the bound N precedes the ordered index type, finite alphabet, probability law, actual PairSystem, original finite set and prescribed transversals.",
+  "actual_semantics": {
+    "left_assumption": "For all i<j<k<l in J: mass(N(Qik,Qjk) intersection N(Ril,Rjl)) >= epsilon.",
+    "left_conclusion": "Same extracted t-set K: for every i<j<k<l, actual triple mass e(N(Qij,Rik),N(Qij,Ril),N(Qik,Ril)) <= nu.",
+    "middle_assumptions": [
+      "For all i<j<k<l in J: mass(N(Qij,Qik) intersection N(Sjl,Skl)) >= epsilon.",
+      "For all i<j<k<l in J: mass(N(Sik,Sil) intersection N(Sjk,Sjl)) >= epsilon."
+    ],
+    "middle_conclusion": "Same extracted t-set K: for every i<x<j<y<k, actual triple mass e(N(Qix,Sxj),N(Qix,Sxk),N(Qjy,Syk)) <= nu.",
+    "symmetry": "Only actual PairSystem/PairSet symmetry is used; prescribed full pair functions need no global symmetry.",
+    "remaining_external_mathematical_hypotheses": []
+  },
+  "edge_cases": [
+    "Every natural t, including zero, is covered.",
+    "All positive epsilon,nu; density above one is eliminated using an actual triple."
+  ],
+  "proof_route": [
+    "Ordered tuple Ramsey on actual four- or five-vertex restricted triple masses.",
+    "Actual common transversals from the proved multiple-parameter finite weighted averaging theorem.",
+    "Four successive link classifications (left) or full link-hole preprocessings (middle).",
+    "Three-set probability mass inequality forces the first T,U intersection.",
+    "The left case forces the second U,V intersection by the same inequality.",
+    "The middle case uses four actual link holes and the proved two-class equivalence theorem to rule out the forced separation pattern."
+  ],
+  "source_reference": {
+    "url": "https://www.math.uni-hamburg.de/home/schacht/2025/pieeK5.pdf",
+    "results": [
+      "Lemma 4.15, formula (4.20)",
+      "Lemma 4.16, formula (4.22)"
+    ],
+    "printed_pages": [
+      24,
+      25,
+      26,
+      27
+    ]
+  },
+  "audit_exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "audit_source": "import SingletonTransfer.Cherry.K5LeftMixedHoles\nimport SingletonTransfer.Cherry.K5MiddleMixedHoles\nimport SingletonTransfer.Cherry.K5AnchoredMixedHoles\nimport SingletonTransfer.Cherry.K5HoleGrowthConstruction\n\n#print axioms SingletonTransfer.Cherry.K5Averaging.exists_common_inhabited_sets\n#print axioms SingletonTransfer.Cherry.PairSystem.exists_order_four_mixed_links\n#print axioms SingletonTransfer.Cherry.PairSystem.exists_left_mixed_link_sparse\n#print axioms SingletonTransfer.Cherry.PairSystem.exists_four_hole_pattern_obstruction\n#print axioms SingletonTransfer.Cherry.PairSystem.exists_order_middle_mixed_links\n#print axioms SingletonTransfer.Cherry.PairSystem.exists_middle_mixed_link_sparse\n#print axioms SingletonTransfer.Cherry.PairSystem.exists_left_anchored_growth_hole\n#print axioms SingletonTransfer.Cherry.PairSystem.exists_middle_anchored_growth_hole\n#print axioms SingletonTransfer.Cherry.PairSystem.exists_union_growth_step\n#print axioms SingletonTransfer.Cherry.PairSystem.exists_growth_hole_from_transversals\n#check SingletonTransfer.Cherry.PairSystem.exists_left_mixed_link_sparse\n#check SingletonTransfer.Cherry.PairSystem.exists_middle_mixed_link_sparse\n",
+  "created_utc": "2026-11-30T08:35:32.050251+00:00",
+  "anchored_endpoints": {
+    "theorems": [
+      "SingletonTransfer.Cherry.PairSystem.exists_left_anchored_growth_hole",
+      "SingletonTransfer.Cherry.PairSystem.exists_middle_anchored_growth_hole"
+    ],
+    "inputs": "The original respective mixed-link intersection conditions, plus actual ordered triple neighbourhood mass outside Phi union Psi at least gamma/2. Gamma may be any real number.",
+    "output": "A true symmetric PairSet Omega on a common t-subset K, with Hole error and width 1/3+epsilon on all distinct triples, and outside mass at least gamma/2 on every distinct pair.",
+    "construction": "A first anchor for the left case; an actual interlaced index embedding with one anchor after each retained vertex for the middle case.",
+    "extra_hypotheses": []
+  },
+  "collaborative_growth_construction": {
+    "path": "SingletonTransfer/Cherry/K5HoleGrowthConstruction.lean",
+    "sha256": "1bda73cfbaba970831ec5def2d4693dc79e9a49bd44c1ad535107f85aad4714b",
+    "original_author": "restore_lean_runtime",
+    "compiled_and_repaired_by": "general_transfer",
+    "compiled_from_source": true,
+    "warnings": 0,
+    "public_endpoints": [
+      "exists_union_growth_step",
+      "exists_growth_hole_from_transversals"
+    ],
+    "changes": [
+      "Removed unused Fintype section instance from the finite-set mass identity.",
+      "Used the direct cardinality inequality under OrderDual instead of arithmetic atom normalization."
+    ],
+    "interfaces_unchanged": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

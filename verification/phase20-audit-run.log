@@ -1,0 +1,25 @@
+{
+  "verified_modules": 321,
+  "new_modules": [
+    "SingletonTransfer.Regularity.HierarchyBudgets",
+    "SingletonTransfer.Regularity.FiberLabeling",
+    "SingletonTransfer.Regularity.FiberRegularSplit",
+    "SingletonTransfer.Regularity.BoundaryVolumes",
+    "SingletonTransfer.Regularity.RankTruncation",
+    "SingletonTransfer.Regularity.RankExtension",
+    "SingletonTransfer.Regularity.RankRegularity",
+    "SingletonTransfer.Regularity.RankEquitability",
+    "SingletonTransfer.Regularity.RankExtensionExistence",
+    "SingletonTransfer.Regularity.HierarchyExistence",
+    "SingletonTransfer.Regularity.HierarchyExtension"
+  ],
+  "unchanged_baseline_math_modules": 309,
+  "source_lines": 43170,
+  "principal_exports": 1528,
+  "statement_queries": 1536,
+  "compiled_this_run": 12,
+  "reused_verified_modules": 309,
+  "executable_checks": 0,
+  "kernel_examples": 35,
+  "verified_build_report_sha256": "9b69b7284b9b2f3346f199cafed5308d7268443bd7556a2eb12eeabac8290704"
+}

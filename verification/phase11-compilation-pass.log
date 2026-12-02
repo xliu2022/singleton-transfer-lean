@@ -1,0 +1,762 @@
+Reusing verified SingletonTransfer.Hypergraph.Basic
+Reusing verified SingletonTransfer.Hypergraph.Codegree
+Reusing verified SingletonTransfer.Density.Codegree
+Reusing verified SingletonTransfer.Density.Extremal
+Reusing verified SingletonTransfer.Hypergraph.Relation
+Reusing verified SingletonTransfer.Density.SampledGraph
+Reusing verified SingletonTransfer.Density.SamplingBounds
+Reusing verified SingletonTransfer.Density.SamplingCounting
+Reusing verified SingletonTransfer.Density.SamplingPair
+Reusing verified SingletonTransfer.Density.SamplingProbability
+Reusing verified SingletonTransfer.Density.SamplingConditional
+Reusing verified SingletonTransfer.Density.SamplingUnion
+Reusing verified SingletonTransfer.Density.SamplingExistence
+Reusing verified SingletonTransfer.Density.CodegreeSampling
+Reusing verified SingletonTransfer.Density.ExtremalNumber
+Reusing verified SingletonTransfer.Transforms.Psi
+Reusing verified SingletonTransfer.Constructions.CodegreeJoin
+Reusing verified SingletonTransfer.Constructions.Direct
+Reusing verified SingletonTransfer.Constructions.CodegreeJoinFree
+Reusing verified SingletonTransfer.Theorems.DirectLower
+Reusing verified SingletonTransfer.Hypergraph.Greedy
+Reusing verified SingletonTransfer.Constructions.DirectEmbedding
+Reusing verified SingletonTransfer.Theorems.DirectUpper
+Reusing verified SingletonTransfer.Theorems.DirectCodegree
+Reusing verified SingletonTransfer.Theorems.CodegreeLimit
+Reusing verified SingletonTransfer.Constructions.DirectCounts
+Reusing verified SingletonTransfer.Constructions.DirectExamples
+Reusing verified SingletonTransfer.Theorems.SingleEdge
+Reusing verified SingletonTransfer.Transforms.PsiField
+Reusing verified SingletonTransfer.Theorems.Examples
+Reusing verified SingletonTransfer.Palette.Basic
+Reusing verified SingletonTransfer.Palette.Product
+Reusing verified SingletonTransfer.Palette.Weight
+Reusing verified SingletonTransfer.Constructions.RootPalette
+Reusing verified SingletonTransfer.Transforms.RootBalance
+Reusing verified SingletonTransfer.Hypergraph.Uniform
+Reusing verified SingletonTransfer.Constructions.RootDistinctMass
+Reusing verified SingletonTransfer.Constructions.RootExpansion
+Reusing verified SingletonTransfer.Palette.Lagrangian
+Reusing verified SingletonTransfer.Transforms.Phi
+Reusing verified SingletonTransfer.Constructions.RootCapacity
+Reusing verified SingletonTransfer.Palette.Clone
+Reusing verified SingletonTransfer.Palette.Blowup
+Reusing verified SingletonTransfer.Palette.Collision
+Reusing verified SingletonTransfer.Constructions.OrdinaryRoot
+Reusing verified SingletonTransfer.Constructions.RootFamilyCapacity
+Reusing verified SingletonTransfer.Palette.FiniteModel
+Reusing verified SingletonTransfer.Palette.Induced
+Reusing verified SingletonTransfer.Palette.Forbidden
+Reusing verified SingletonTransfer.Palette.ClassCapacity
+Reusing verified SingletonTransfer.Constructions.RootClass
+Reusing verified SingletonTransfer.Constructions.RootClassRepresentation
+Reusing verified SingletonTransfer.Theorems.RootClassCapacity
+Reusing verified SingletonTransfer.Palette.RandomHom
+Reusing verified SingletonTransfer.Palette.ForbiddenGap
+Reusing verified SingletonTransfer.Theorems.RootClassGap
+Reusing verified SingletonTransfer.Palette.BoundedTransversal
+Reusing verified SingletonTransfer.Theorems.BoundedObstruction
+Reusing verified SingletonTransfer.Palette.SharpCollision
+Reusing verified SingletonTransfer.Constructions.SharpOrdinaryRoot
+Reusing verified SingletonTransfer.Palette.OptimalSupport
+Reusing verified SingletonTransfer.Palette.Stationarity
+Reusing verified SingletonTransfer.Palette.ConditionalDegreeBounds
+Reusing verified SingletonTransfer.Palette.RainbowCloning
+Reusing verified SingletonTransfer.Theorems.WeightedPreparation
+Reusing verified SingletonTransfer.Weighted.Kernel
+Reusing verified SingletonTransfer.Weighted.IndependentSets
+Reusing verified SingletonTransfer.Weighted.DenseRelation
+Reusing verified SingletonTransfer.Weighted.TransportDual
+Reusing verified SingletonTransfer.Weighted.FiniteTransport
+Reusing verified SingletonTransfer.Weighted.MixingOfTransport
+Reusing verified SingletonTransfer.Weighted.SymmetricMixing
+Reusing verified SingletonTransfer.Weighted.MixingKernel
+Reusing verified SingletonTransfer.Weighted.TensorKernel
+Reusing verified SingletonTransfer.Weighted.PiKernel
+Reusing verified SingletonTransfer.Weighted.ProductIndependentSets
+Reusing verified SingletonTransfer.Weighted.Sections
+Reusing verified SingletonTransfer.Weighted.HigherLevels
+Reusing verified SingletonTransfer.Weighted.SpectralLowerBound
+Reusing verified SingletonTransfer.Weighted.IndependentMoments
+Reusing verified SingletonTransfer.Weighted.HeavySectionNumeric
+Reusing verified SingletonTransfer.Theorems.HeavySection
+Reusing verified SingletonTransfer.Palette.Cliques
+Reusing verified SingletonTransfer.Weighted.FixedSampling
+Reusing verified SingletonTransfer.Weighted.SamplingRestriction
+Reusing verified SingletonTransfer.Palette.ConditionalSampling
+Reusing verified SingletonTransfer.Palette.CliqueSampling
+Reusing verified SingletonTransfer.Weighted.CliqueMarginals
+Reusing verified SingletonTransfer.Theorems.ExactCliqueMarginals
+Reusing verified SingletonTransfer.Weighted.MomentNumeric
+Reusing verified SingletonTransfer.Palette.MaxOptimalWeight
+Reusing verified SingletonTransfer.Palette.CollisionProbabilities
+Reusing verified SingletonTransfer.Palette.CollisionPairs
+Reusing verified SingletonTransfer.Palette.CollisionIntersections
+Reusing verified SingletonTransfer.Weighted.Bonferroni
+Reusing verified SingletonTransfer.Palette.CollisionMoments
+Reusing verified SingletonTransfer.Theorems.OptimalMoments
+Reusing verified SingletonTransfer.Theorems.OptimalMomentSubsets
+Reusing verified SingletonTransfer.Weighted.CoordinateBudgetBasic
+Reusing verified SingletonTransfer.Weighted.CoordinateBudgetLog
+Reusing verified SingletonTransfer.Theorems.CoordinateBudget
+Reusing verified SingletonTransfer.Weighted.CoordinateSlices
+Reusing verified SingletonTransfer.Theorems.OptimalCoordinateBudget
+Reusing verified SingletonTransfer.Palette.Compatibility
+Reusing verified SingletonTransfer.Palette.CompatibilityMass
+Reusing verified SingletonTransfer.Theorems.CompatibilityKernel
+Reusing verified SingletonTransfer.Weighted.SelectorParameters
+Reusing verified SingletonTransfer.Palette.SelectorGeometry
+Reusing verified SingletonTransfer.Weighted.SetSections
+Reusing verified SingletonTransfer.Theorems.SelectorFibers
+Reusing verified SingletonTransfer.Weighted.AlignedSampling
+Reusing verified SingletonTransfer.Palette.CliqueAvoidance
+Reusing verified SingletonTransfer.Theorems.SelectorSampling
+Reusing verified SingletonTransfer.Palette.CliqueCompletion
+Reusing verified SingletonTransfer.Theorems.SelectorProfiles
+Reusing verified SingletonTransfer.Weighted.HeavyAssignments
+Reusing verified SingletonTransfer.Weighted.SliceAssignments
+Reusing verified SingletonTransfer.Theorems.WeightedSelector
+Reusing verified SingletonTransfer.Theorems.ProductSelector
+Reusing verified SingletonTransfer.Palette.FiniteSearch
+Reusing verified SingletonTransfer.Palette.RationalWeights
+Reusing verified SingletonTransfer.Palette.FiniteCatalogue
+Reusing verified SingletonTransfer.Palette.PairGuards
+Reusing verified SingletonTransfer.Palette.GuardedCatalogue
+Reusing verified SingletonTransfer.Transforms.BernsteinCollision
+Reusing verified SingletonTransfer.Weighted.GuardGap
+Reusing verified SingletonTransfer.Theorems.CatalogueGap
+Reusing verified SingletonTransfer.Theorems.CatalogueCapacity
+Reusing verified SingletonTransfer.Weighted.EmpiricalSampling
+Reusing verified SingletonTransfer.Palette.EmpiricalWeights
+Reusing verified SingletonTransfer.Theorems.SmallDenseSubpalette
+Reusing verified SingletonTransfer.Theorems.DenseObstruction
+Reusing verified SingletonTransfer.Theorems.ProductObstruction
+Reusing verified SingletonTransfer.Theorems.OrdinaryObstruction
+Reusing verified SingletonTransfer.Hypergraph.EdgeDensity
+Reusing verified SingletonTransfer.Hypergraph.Blowup
+Reusing verified SingletonTransfer.Hypergraph.Relabel
+Reusing verified SingletonTransfer.Density.Ordinary
+Reusing verified SingletonTransfer.Hypergraph.CloneDensity
+Reusing verified SingletonTransfer.Density.OrdinaryLower
+Reusing verified SingletonTransfer.Weighted.BoxMean
+Reusing verified SingletonTransfer.Weighted.DenseSamples
+Reusing verified SingletonTransfer.Theorems.DenseCopies
+Reusing verified SingletonTransfer.Weighted.DenseBox
+Reusing verified SingletonTransfer.Density.OrdinaryUpper
+Reusing verified SingletonTransfer.Density.OrdinaryExtremal
+Reusing verified SingletonTransfer.Theorems.OrdinaryObstructionCapacity
+Reusing verified SingletonTransfer.Theorems.OrdinaryTransfer
+Reusing verified SingletonTransfer.Weighted.SelectorParametersComputable
+Reusing verified SingletonTransfer.Theorems.OrdinaryEffectiveTransfer
+Compiling SingletonTransfer.Hypergraph.Faces
+{"module": "SingletonTransfer.Hypergraph.Faces", "returncode": 0, "seconds": 0.994, "source_sha256": "949a7903df910a58c4c6c63dac09da806f46a3a8264b3a85a58d5533e91fce1d", "reused": false, "warnings": 0, "olean_sha256": "fd381d7b2ee44abc0e8a3dbca022b5baba1b99fceaccfea5d3c8a2386e2e86e8"}
+Compiling SingletonTransfer.Palette.FaceColouring
+{"module": "SingletonTransfer.Palette.FaceColouring", "returncode": 0, "seconds": 1.322, "source_sha256": "0c631533220ee112d8194fead3c54e0550b16d3a43da083c5df7ef485aef4d87", "reused": false, "warnings": 0, "olean_sha256": "393d07c426b28834dbb61e49b6cddbab0e642939f750b214fc76df7d692f6acc"}
+Compiling SingletonTransfer.Palette.RootLabelling
+{"module": "SingletonTransfer.Palette.RootLabelling", "returncode": 0, "seconds": 1.268, "source_sha256": "45570081430861f09e85865e765d6537259ccf8c5a9e924b3a6af2d44cd4982f", "reused": false, "warnings": 0, "olean_sha256": "b4afaaf7624beeade2c80b57afab9d1016a37e2ff2c08e1eafea010c93f7695a"}
+Compiling SingletonTransfer.Hypergraph.RootFaceLabels
+{"module": "SingletonTransfer.Hypergraph.RootFaceLabels", "returncode": 0, "seconds": 1.229, "source_sha256": "5f4e73c80c69c21037f50a02ec33dc5715881686252d40591d460ebc6bffb30e", "reused": false, "warnings": 0, "olean_sha256": "0c881b5dd54cee4fd544c3b6dd09623fc2b085286ac4e8c1851e9212d5231805"}
+Compiling SingletonTransfer.Hypergraph.FaceLabelDecision
+{"module": "SingletonTransfer.Hypergraph.FaceLabelDecision", "returncode": 0, "seconds": 1.161, "source_sha256": "2943a5a88f707ccc9c1414f074004e7495b2dde1643ca677ecb602bbd1130442", "reused": false, "warnings": 0, "olean_sha256": "dfae26e9eddbca758361e9c521e1468965cd7f984c6f6f0cd308bbd39e2dfbae"}
+Compiling SingletonTransfer.Hypergraph.FaceRealization
+{"module": "SingletonTransfer.Hypergraph.FaceRealization", "returncode": 0, "seconds": 1.022, "source_sha256": "f0256780d41ae3f1c7de234e6023ea25ad93cd17ff5afa64ec647e50ff272305", "reused": false, "warnings": 0, "olean_sha256": "4b04d674f4117eb9e2e7f4f30a666e5efc87471b8c1905865cc6e833261cab4c"}
+Compiling SingletonTransfer.Hypergraph.FaceLabelWitnesses
+{"module": "SingletonTransfer.Hypergraph.FaceLabelWitnesses", "returncode": 0, "seconds": 1.069, "source_sha256": "bffe0fc593468f8d1ceddf2d6e4e7390ce01554f7f52cb6d0ad8a5ccf3a27da5", "reused": false, "warnings": 0, "olean_sha256": "14ea742972c07554ec0e8614842c11776bc97735d9ecef33375e5f2dc6c7edc5"}
+Compiling SingletonTransfer.Palette.FaceFamily
+{"module": "SingletonTransfer.Palette.FaceFamily", "returncode": 0, "seconds": 0.941, "source_sha256": "ab8de25e56da79c95ff68534e3048d22e91beefb2dcec8bbec612d9e5bd8ce37", "reused": false, "warnings": 0, "olean_sha256": "fa0b34767265b04fe9a93ad8e59c48ac00e4bf17693090ac520a37bfe083c5eb"}
+Compiling SingletonTransfer.Palette.FaceObstruction
+{"module": "SingletonTransfer.Palette.FaceObstruction", "returncode": 0, "seconds": 0.992, "source_sha256": "2f2ae1f8606751a055f572b9813f8af693a350ca525cd0fcef65dafbf28c848d", "reused": false, "warnings": 0, "olean_sha256": "4e6a4b0c4f2a27ff34e1350a4dcb36ac00f8dbba50f93ac704975b5c09123bd5"}
+Compiling SingletonTransfer.Palette.HomEnumeration
+{"module": "SingletonTransfer.Palette.HomEnumeration", "returncode": 0, "seconds": 0.835, "source_sha256": "6f088b53543855d9d6b81d7cea7363f837b496bd23da16c07ec5ba20682b0070", "reused": false, "warnings": 0, "olean_sha256": "eb05bfcf8e1ac8916edfe525a40d2c8d98949599330334aa22fdcd78f7520848"}
+Compiling SingletonTransfer.Ramsey.DisjointBlocks
+{"module": "SingletonTransfer.Ramsey.DisjointBlocks", "returncode": 0, "seconds": 0.738, "source_sha256": "4d1dc954c80c503fb866e63bfaf463bcab5755b245a21bf7f899785f8bb592c1", "reused": false, "warnings": 0, "olean_sha256": "a56277d5b74064377e89d113c2ea4d7db87500eac335f35047cc0b51cbc4ca77"}
+Compiling SingletonTransfer.Palette.FaceTemplate
+{"module": "SingletonTransfer.Palette.FaceTemplate", "returncode": 0, "seconds": 1.121, "source_sha256": "fa548a449f60314c156d73b59b8552eefffbeff82b1bc1bdf567f5a1def172bf", "reused": false, "warnings": 0, "olean_sha256": "22b08441bd0ad4ff608927d8c59857876a675f49a361c071f693ffa072e9561a"}
+Compiling SingletonTransfer.Ramsey.PartiteStructures
+{"module": "SingletonTransfer.Ramsey.PartiteStructures", "returncode": 0, "seconds": 1.018, "source_sha256": "ece07cbf4124c7b5d08288d646972e0464de97a2555e2d13444f87d643f6c48d", "reused": false, "warnings": 0, "olean_sha256": "d0f5a19f56551d989197c2611911e3e587995f42099f1e6a280ff5a22cbe6f37"}
+Compiling SingletonTransfer.Ramsey.FaceSeedBasic
+{"module": "SingletonTransfer.Ramsey.FaceSeedBasic", "returncode": 0, "seconds": 0.965, "source_sha256": "8908e7e96c6046c336fad5f2f4e8dbd5004bf07a99d438c8fd1bbec611640be0", "reused": false, "warnings": 0, "olean_sha256": "21f3a4e5f38f295919146c4f4f5809e5f6df61549448de70be53bd945d2ed5a8"}
+Compiling SingletonTransfer.Ramsey.FaceStructures
+{"module": "SingletonTransfer.Ramsey.FaceStructures", "returncode": 0, "seconds": 0.892, "source_sha256": "0b6ce52d65835ec25882c3af14c0373b49bdb1664b31acc14f785e817a0cea9c", "reused": false, "warnings": 0, "olean_sha256": "f05868cfd5dcfa0f97d9c4f565c2bca1dc1903dc03ae594dd3405c07098b1117"}
+Compiling SingletonTransfer.Ramsey.FaceSeed
+{"module": "SingletonTransfer.Ramsey.FaceSeed", "returncode": 0, "seconds": 0.704, "source_sha256": "21342fe29de3fbea64a9e13347ef5fc767ec277aa46ef826215436826d701763", "reused": false, "warnings": 0, "olean_sha256": "eb2bf0734278ba86ae5ed6b7f75209b51a18a81518e6d0e71388a6519859bb10"}
+Compiling SingletonTransfer.Ramsey.Partite
+{"module": "SingletonTransfer.Ramsey.Partite", "returncode": 0, "seconds": 0.945, "source_sha256": "49f69702c0d63e12137f6c36a6b9c73583085f2ce433d50835398bac37f6e285", "reused": false, "warnings": 0, "olean_sha256": "9b93592ebf1e87f6479516c98835f5f8c57dd2aa51cdb5f6fc5ea3be154b6245"}
+Compiling SingletonTransfer.Ramsey.PartiteConstruction
+{"module": "SingletonTransfer.Ramsey.PartiteConstruction", "returncode": 0, "seconds": 0.803, "source_sha256": "40a5a2de66bc453ad04d938f9ccd3d37addea8d8fdd0e78407e38208a39a9e8e", "reused": false, "warnings": 0, "olean_sha256": "fbdc4fc08de9b4e040e8f2d7edaf6676f9e1c395ac742fd24c0f1880ac59c61a"}
+Compiling SingletonTransfer.Ramsey.FiniteSets
+{"module": "SingletonTransfer.Ramsey.FiniteSets", "returncode": 0, "seconds": 0.982, "source_sha256": "95490c8176b0b4c592e0c1f2c651dd884c866bd4b887936a2b1cdcf3deeb7c34", "reused": false, "warnings": 0, "olean_sha256": "be96f4e72ee74e5fa819638c1430339707562a290912d519128bb1ea1cca69e1"}
+Compiling SingletonTransfer.Ramsey.FaceRamsey
+{"module": "SingletonTransfer.Ramsey.FaceRamsey", "returncode": 0, "seconds": 0.807, "source_sha256": "6807d40a45b2008de0f4388113e4c65b7325ccc90a91be706c0e827756f861bd", "reused": false, "warnings": 0, "olean_sha256": "6f92eb9d966fd2bca0fe8c76a5fd132d2f44e7cba00230c1a02e609bee1ce2b9"}
+Compiling SingletonTransfer.Ramsey.CanonicalFaces
+{"module": "SingletonTransfer.Ramsey.CanonicalFaces", "returncode": 0, "seconds": 0.84, "source_sha256": "c574810a450da33f44415f2d98671782126c6374222b3814b2883628ae3a42a8", "reused": false, "warnings": 0, "olean_sha256": "e18d56821c0427c241f4af424ffb510a0f98409eb04bcca8ba6fe3d1c35b2f30"}
+Compiling SingletonTransfer.Theorems.FaceRootObstruction
+{"module": "SingletonTransfer.Theorems.FaceRootObstruction", "returncode": 0, "seconds": 0.917, "source_sha256": "9f73c148985110507eafbc51f8333f61c0cd01d8cd4000f72ff1f6133ea9d008", "reused": false, "warnings": 0, "olean_sha256": "63061f9dab7998a7d6597f3b18245a4253f37290b56174b16cd5920ff6f66eab"}
+Compiling SingletonTransfer.Theorems.FaceCompiler
+{"module": "SingletonTransfer.Theorems.FaceCompiler", "returncode": 0, "seconds": 1.031, "source_sha256": "76c1a0e6666dfa8aced9117c5c1fb59c50e017b307be0e259d09a043d3af33f5", "reused": false, "warnings": 0, "olean_sha256": "f84d444e9dddf9aaa73eadb81903d8540b4719b3862bbd3dac431992b3d63cf1"}
+Compiling SingletonTransfer.Theorems.EffectiveFaceCompiler
+{"module": "SingletonTransfer.Theorems.EffectiveFaceCompiler", "returncode": 0, "seconds": 1.145, "source_sha256": "611ffa7ec6d5658f2d538d6e05cea10da79c28b8ab5d479f3da69bfd3597cbb9", "reused": false, "warnings": 0, "olean_sha256": "212f10039c89d6e7bba0a1926c07a37977300dff337bc93c8a3c106f01bf795d"}
+Compiling SingletonTransfer
+{"module": "SingletonTransfer", "returncode": 0, "seconds": 4.784, "source_sha256": "dcac9f8df3368c5544fe79b528457305b99d2359c5b14212c3b2f8d6739101d7", "reused": false, "warnings": 0, "olean_sha256": "ad026cdf8d4e463f2352af08298ca4a3ad97993b8f952e56f190d41fc0300d2b"}
+'SingletonTransfer.Direct.density_direct_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Direct.direct_codegree_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Direct.direct_codegree_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Direct.no_joinPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Direct.graph_edges_card_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Direct.singleEdge_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Direct.singleEdge_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Direct.f32_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Direct.f32_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.psi_strictMonoOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.psi_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.psi_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.psi_subfield_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.isAlgebraic_psi_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.CodegreeSampling.sampling_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.CodegreeDensity.finiteDensity_eq_extremalNumber_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.CodegreeDensity.tendsto_extremalNumber_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.weightedValue_toPalette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.homPiEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.Hom.lagrangian_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.RootBalance.elementary_le_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.rootPolynomial_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.lagrangian_rootExtension_eq_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.weightedValue_simpleRootExtension_blowup_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_simpleRootExtension_blowup_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.exists_rootBlowup_lagrangian_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.familyCapacity_rootExtension_eq_phi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.ordinaryRootFamilyCapacity_eq_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.phi_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.lipschitzWith_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.bernstein_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.exists_hom_of_card_mul_missing_weight_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.HomFree.lagrangian_le_one_sub_inv_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.deficientCapacity_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.ordinaryDeficientCapacity_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.rootClass_iff_exists_rootExtension_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.rootClassCapacity_eq_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.ordinaryRootClassCapacity_eq_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.rootClassCapacity_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.ordinaryRootClassCapacity_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.BoundedTransversal.exists_bounded_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.exists_bounded_induced_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.rootClass_iff_small_induced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.collisionMass_le_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.lagrangian_rainbowBlowup_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.weightedValue_simpleRootExtension_blowup_ge_choose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_pairCovered_induced_optimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.sum_weight_mul_totalDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.hasDerivAt_weightedValue_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.average_conditionalDegree_eq_lagrangian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.lagrangian_le_one_sub_weight_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.exists_pairCovered_rainbow_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.schur_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.dense_deficit_hall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.hall_dual_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.exists_transport_of_hall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.exists_mixingKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.exists_symmetric_mixingKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.exists_selfAdjoint_mixingKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.cross_mass_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.cross_mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.independent_mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.meanZeroBound_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.MeanZeroBound.comap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.DoublyStochastic.pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.meanZeroBound_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.cross_mass_le_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.independent_mass_le_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.normSq_firstLevel_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.higherLevel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.fourthMoment_coordinateSum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.indicator_holder_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.inner_apply_firstLevel_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.independent_spectral_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.heavySection_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.exists_heavy_coordinate_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.isProbabilityWeight_fixedWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.IsCompleteTuple.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.sum_fixedFailure_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.fixedSuccess_completeTuples_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.mem_convexHull_tupleEmpirical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.exists_exact_marginals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.exists_exact_clique_marginals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.exists_exact_clique_marginals_of_optimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.MomentBounds.max_weight_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.MomentBounds.second_moment_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.optimal_weight_lt_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.optimal_power_sums_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.twoTerm_bonferroni' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.pairEqualityMass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.pairEqualityIntersectionMass_shared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.pairEqualityIntersectionMass_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.CollisionPairs.adjacent_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.CollisionPairs.disjointPairs_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.pair_intersection_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.weightedValue_add_collisionMass_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.collisionMass_ge_two_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.weightedValue_le_collision_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.optimal_weight_moment_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.optimal_weight_moment_bounds_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.optimal_subset_weight_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.optimal_subset_weight_le_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.CoordinateBudget.one_sub_sum_le_prod_one_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.CoordinateBudget.heavy_coordinate_product_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.CoordinateBudget.no_heavy_section_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.CoordinateBudget.two_rpow_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.CoordinateBudget.exp_lower_bound_of_no_heavy_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.CoordinateBudget.product_lower_bound_of_no_heavy_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.CoordinateBudget.exists_heavy_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.CoordinateBudget.exists_heavy_coordinate_of_min' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.mass_coordinateSliceUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.coordinateSliceUnion_mass_ge_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_coordinate_with_large_optimal_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_coordinate_with_large_optimal_budget_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_coordinate_with_large_optimal_budget_of_slice_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_coordinate_with_large_optimal_budget_of_slice_coverage_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.compatibility_missing_mass_le_of_optimal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_compatibilityKernel_on_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.IsCompleteTuple.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.root_ne_of_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.root_ne_of_pair_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.rootClass_of_pair_covered_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.rootClass_of_clique_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.card_positions_outside_lt_of_homFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.aligned_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.mean_card_alignedPositions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.aligned_mass_le_of_count_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.data_mass_le_of_complete_marginals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_complete_profiles_avoiding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.mass_coordinateSection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.mass_off_coordinate_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.exists_heavy_slice_assignment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.selectorFiber_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.selectorSections_crossIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.selectorBadLines_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.selectorSection_badLines_crossIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.selectorBadLines_mass_le_of_heavy_section' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.card_assignedColors_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.sum_card_assignedRoots_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.coordinateSliceUnion_mass_ge_of_assignment_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.mass_biUnion_le_of_large_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.SelectorParameters.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.SelectorParameters.kernel_deficit_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.SelectorParameters.heavy_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.SelectorParameters.heavy_section_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.SelectorParameters.q_mul_error_le_eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.SelectorParameters.three_eta_lt_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.SelectorParameters.eta_mul_q_rho_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.SelectorParameters.clique_failure_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.SelectorParameters.outside_mass_lt_eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.SelectorParameters.two_mul_h_le_t' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.exists_rootClass_factor_of_weighted_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_rootClass_factor_of_product_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.pairCollisionMass_eq_secondMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.collisionMass_le_choose_secondMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.bernstein_ge_one_sub_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.SelectorParameters.guard_gap_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.SelectorParameters.guard_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.threshold_add_collision_lt_rootClassCapacity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.threshold_add_collision_lt_ordinaryRootClassCapacity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.one_sub_choose_div_le_descFactorial_div_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.mean_weightedValue_empiricalWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.weightedValue_sub_choose_div_le_mean_empirical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.sum_empiricalCount_sampleSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.weightedValue_empiricalWeight_induce' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_small_dense_subpalette_of_weighted_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_small_dense_subpalette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.MomentBounds.rationalThreshold_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.rationalWeightedValue_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.hasDenominatorWeight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.HasDenominatorWeight.lagrangian_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.HasDenominatorWeight.map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.rootDeletionTest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.BaseCatalogue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.exists_baseCatalogue_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.exists_bounded_dense_induced_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_dense_obstruction_catalogue_of_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_dense_obstruction_catalogue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.PairGuard.card_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.PairGuard.rainbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.PairGuard.coversPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.PairGuard.options_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.PairGuard.exists_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.PairGuard.symmetricPalette_rainbow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.PairGuard.symmetricPalette_symmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.PairGuard.symmetricPalette_coversPairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.PairGuard.exists_symmetric_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.exists_extension_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.product_hom_of_base_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.product_symmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.capacity_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.capacity_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.threshold_lt_sub_sample_loss_of_capacity_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.exists_factor_hom_of_capacity_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.product_hom_of_capacity_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.index_nonempty_of_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.product_not_hom_to_rootClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.product_rainbow_of_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.general_product_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.ordinary_product_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.ordinaryGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.ordinaryGraph_toPalette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.ordinaryGraph_not_hom_to_rootClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.ordinaryGraph_hom_of_capacity_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.ordinary_graph_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.clone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.cloneProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.toPalette_clone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.Hom.nonempty_embedding_blowup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.hom_iff_embedding_blowup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.blowupEmbeddingOfTransversals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.Hom.nonempty_embedding_of_transversals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.card_edges_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.card_edges_induce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.homFreeFamily_iff_deficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.uniformValue_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.uniformValue_eq_edgeDensity_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.edgeDensity_sub_choose_div_le_uniformValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.uniformValue_clone_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.mean_uniformValue_clone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.weightedValue_sub_choose_div_le_mean_clone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.exists_clone_density_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.pow_mean_le_boxMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.mean_noninjective_le_choose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.exists_injective_box_of_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.exists_dense_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.exists_dense_box_fintype' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.WeightedKernel.mass_superlevel_outside_bad_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.WeightedKernel.exists_fiber_mass_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.embeddingFunctions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.embeddingOfMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.exists_dense_many_embeddings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.OrdinaryDensity.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.OrdinaryDensity.eventually_embeds_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.OrdinaryDensity.realizable_of_lt_weightedValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.OrdinaryDensity.lagrangian_le_density_of_homFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.OrdinaryDensity.ordinaryDeficientCapacity_le_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.OrdinaryDensity.eventually_embeds_of_hom_forcing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.OrdinaryDensity.density_le_ordinaryDeficientCapacity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.OrdinaryDensity.density_eq_ordinaryDeficientCapacity_of_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.OrdinaryDensity.density_eq_ordinaryDeficientCapacity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.sum_card_edges_induce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.sum_edgeDensity_induce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.exists_induce_edgeDensity_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.OrdinaryDensity.extremalNumber_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.OrdinaryDensity.finiteDensity_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.OrdinaryDensity.tendsto_extremalNumber_div_choose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.ordinaryGraph_edges_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.GuardedCatalogue.ordinaryGraph_ordinaryDeficientCapacity_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.OrdinaryTransfer.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.OrdinaryTransfer.graph_edges_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.OrdinaryTransfer.density_graph_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.OrdinaryTransfer.graph_not_hom_to_rootClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.OrdinaryTransfer.tendsto_extremalNumber_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.OrdinaryTransfer.ordinary_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.SelectorParameters.computedQ' depends on axioms: [propext]
+'SingletonTransfer.SelectorParameters.eta_eq_one_div_M' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.SelectorParameters.t_eq_mul_M' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.SelectorParameters.Qbound_eq_cast_computedQ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.SelectorParameters.computedQ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.OrdinaryTransfer.computedThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.OrdinaryTransfer.computedThreshold_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.OrdinaryTransfer.effectiveGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.OrdinaryTransfer.effectiveGraph_edges_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.OrdinaryTransfer.density_effectiveGraph_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.OrdinaryTransfer.tendsto_extremalNumber_effectiveGraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.OrdinaryTransfer.effective_ordinary_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Face.card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.faceTuple_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.faceTuple_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.facePalette_rainbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.faceColouring_relabel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.graphOfFaceColours_colouring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.FaceFamily.card_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.FaceFamily.deficient_iff_no_colouring_any_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.rootLabellingHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.Hom.exists_rootLabelling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.exists_rootClass_hom_iff_rootLabelling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.rootLabelling_forbidden_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Ramsey.exists_mono_line_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Ramsey.exists_partite_power_ramsey_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Ramsey.exists_partite_power_ramsey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Partite.exists_focused_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Partite.exists_projection_canonical_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Partite.Embedding.map_faceColour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Ramsey.exists_mono_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Ramsey.exists_mono_faces_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Ramsey.exists_ordered_face_ramsey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Ramsey.exists_canonical_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Ramsey.exists_disjoint_blocks_with_cross_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.FaceTemplate.exists_template' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.FaceColouring.embedding_graphOfFaceColours' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.generated_edge_of_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.repeatedRoot_iff_not_noRepeatedRootLabels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.AllStarCopy.exists_data_colouring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.not_faceColouring_any_order_of_rootFace_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.AllStarCopy.of_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.repeatedRoot_of_orderEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.edges_nonempty_of_rootFace_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.tuples_nonempty_of_face_root_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.exists_face_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.exists_face_compiler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.allStarCopyTest_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+verification/Axioms.lean:316:14: error(lean.unknownIdentifier): Unknown constant `SingletonTransfer.KGraph.instDecidableRepeatedRootOfFintypeOfDecidableEq`
+verification/Axioms.lean:317:14: error(lean.unknownIdentifier): Unknown constant `SingletonTransfer.KGraph.instDecidableAllStarCopyOfDecidableEqOfFintype`
+verification/Axioms.lean:318:14: error(lean.unknownIdentifier): Unknown constant `SingletonTransfer.KGraph.instDecidableRootFaceDichotomyOfDecidableEqOfFintype`
+verification/Axioms.lean:319:14: error(lean.unknownIdentifier): Unknown constant `SingletonTransfer.Palette.instDecidableFaceRealizationTestOfFintypeOfDecidableEq`
+'SingletonTransfer.Palette.faceRealizationCandidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.mem_faceRealizationCandidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.firstFaceRealizationSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.firstFaceRealizationSize_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.firstFaceRealizationSize_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.searchFaceRealizationColours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.searchFaceRealizationColours_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.FinitePalette.faceCompiler_search_terminates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.FinitePalette.faceCompilerOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.FinitePalette.faceCompilerColours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.FinitePalette.faceCompiler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.FinitePalette.faceCompiler_colouring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.FinitePalette.faceCompiler_edges_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.FinitePalette.faceCompiler_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.FinitePalette.faceCompilerOrder_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.FinitePalette.faceCompiler_not_faceColouring_any_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.FinitePalette.faceCompiler_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+

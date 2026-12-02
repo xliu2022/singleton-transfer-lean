@@ -1,0 +1,899 @@
+{
+  "modules": [
+    "SingletonTransfer/Regularity/AssignmentFibers.lean",
+    "SingletonTransfer/Regularity/CompleteComplexCounts.lean",
+    "SingletonTransfer/Regularity/CompleteComplexFaces.lean",
+    "SingletonTransfer/Regularity/ComplexCliqueDomains.lean",
+    "SingletonTransfer/Regularity/ComplexCounting.lean",
+    "SingletonTransfer/Regularity/ComplexCountingStep.lean",
+    "SingletonTransfer/Regularity/ComplexCountingTests.lean",
+    "SingletonTransfer/Regularity/ComplexDomains.lean",
+    "SingletonTransfer/Regularity/ComplexEmbedding.lean",
+    "SingletonTransfer/Regularity/ComplexRegularity.lean",
+    "SingletonTransfer/Regularity/CountingDeletions.lean",
+    "SingletonTransfer/Regularity/CountingTelescope.lean",
+    "SingletonTransfer/Regularity/FiberFaceTests.lean",
+    "SingletonTransfer/Regularity/PartiteEmbedding.lean",
+    "SingletonTransfer/Regularity/ScheduledFaceBound.lean",
+    "SingletonTransfer/Regularity/ScheduledFaceRegularity.lean",
+    "SingletonTransfer/Regularity/ScheduledHostRegularity.lean"
+  ],
+  "public_declarations": [
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.globalRestrict",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.globalRestrict_apply",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.restrict_globalRestrict",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.joinGlobal",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.globalRestrict_joinGlobal_left",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.globalRestrict_joinGlobal_right",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 46
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.joinGlobal_globalRestrict",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.globalRestrict_joinGlobal_of_subset",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 57
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.splitGlobalEquiv",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.card_global_eq_mul",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 73
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.fiber",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 80
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.mem_fiber",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 85
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.fiber_univ",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 91
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.fiber_empty",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 97
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.fiber_mono",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 103
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.fiber_inter",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 109
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.card_fiber_eq_card_filter",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 116
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.sum_card_fiber",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 135
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.sum_cast_card_fiber",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 143
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.globalDomain",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 148
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.mem_globalDomain",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 153
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.globalDomain_empty",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 159
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.globalDomain_mono",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 165
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.globalDomain_insert",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 170
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.fiber_globalDomain_insert",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 177
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.fiber_globalDomain_restrict_mem",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/AssignmentFibers.lean",
+      "line": 184
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.relative_bounds_of_abs_budget",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexCounts.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_globalDomain_relative_bounds",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexCounts.lean",
+      "line": 37
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_completeDomain_approx_product",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexCounts.lean",
+      "line": 54
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_completeDomain_bounds",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexCounts.lean",
+      "line": 77
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_completeDomain_relative_bounds",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexCounts.lean",
+      "line": 96
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.completeDomain_nonempty_of_error_lt_product",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexCounts.lean",
+      "line": 115
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_completeDomain_approx_product_of_discrepancy",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexCounts.lean",
+      "line": 133
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_completeDomain_relative_bounds_of_discrepancy",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexCounts.lean",
+      "line": 156
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.completeDomain_nonempty_of_discrepancy_error_lt_product",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexCounts.lean",
+      "line": 175
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_completeDomain_approx_product_from_two_of_discrepancy",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexCounts.lean",
+      "line": 197
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_completeDomain_approx_product_of_clique_regularity",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexCounts.lean",
+      "line": 263
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_completeDomain_relative_bounds_of_clique_regularity",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexCounts.lean",
+      "line": 291
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.completeFaces",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/CompleteComplexFaces.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.mem_completeFaces",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexFaces.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.completeFaces_positive",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexFaces.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.completeFaces_downClosed",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexFaces.lean",
+      "line": 37
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.completeFaces_zero",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexFaces.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.completeFaces_mono",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexFaces.lean",
+      "line": 47
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.completeFaces_filter_card",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexFaces.lean",
+      "line": 54
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_completeFaces_filter",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexFaces.lean",
+      "line": 67
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.prod_completeFaces_by_card",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexFaces.lean",
+      "line": 73
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.sum_completeFaces_by_card",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexFaces.lean",
+      "line": 85
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.prod_completeFaces_by_card_from_two",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexFaces.lean",
+      "line": 97
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.sum_completeFaces_by_card_from_two",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CompleteComplexFaces.lean",
+      "line": 114
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.lowerDomain_eq_cliqueDomain",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCliqueDomains.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.image_lowerDomain_eq_cliqueGraph",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCliqueDomains.lean",
+      "line": 63
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_lowerDomain_eq_card_cliqueGraph",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCliqueDomains.lean",
+      "line": 74
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_globalDomain_approx_product_of_discrepancy",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCounting.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_globalDomain_approx_product",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCounting.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_globalDomain_approx_product_full_of_discrepancy",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCounting.lean",
+      "line": 81
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_globalDomain_approx_product_full",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCounting.lean",
+      "line": 104
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_globalDomain_lower_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCounting.lean",
+      "line": 126
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.globalDomain_nonempty_of_error_lt_product",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCounting.lean",
+      "line": 142
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.globalDomain_nonempty_of_discrepancy_error_lt_product",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCounting.lean",
+      "line": 161
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_globalDomain_approx_product_uniform",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCounting.lean",
+      "line": 180
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.globalDomain_insert_discrepancy_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCountingStep.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.globalDomain_insert_discrepancy_le_full",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCountingStep.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.erase_max_discrepancy_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCountingStep.lean",
+      "line": 84
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.FaceTest.of_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCountingTests.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.regularOn_faceTest_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCountingTests.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.discrepancyOn_faceTest_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCountingTests.lean",
+      "line": 48
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_globalDomain_approx_product_of_test_counts",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCountingTests.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.card_globalDomain_approx_product_of_clique_regularity",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexCountingTests.lean",
+      "line": 82
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.DownClosed",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/ComplexDomains.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.downClosed_empty",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexDomains.lean",
+      "line": 28
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.not_subset_of_max_card_mem_erase",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexDomains.lean",
+      "line": 33
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.DownClosed.erase_max",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexDomains.lean",
+      "line": 42
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.DownClosed.proper_mem_erase",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexDomains.lean",
+      "line": 53
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.lowerDomain",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/ComplexDomains.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.mem_lowerDomain",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexDomains.lean",
+      "line": 70
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.lowerDomain_eq_univ_of_card_le_one",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexDomains.lean",
+      "line": 79
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.lowerDomain_mono",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexDomains.lean",
+      "line": 87
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.globalRestrict_mem_lowerDomain",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexDomains.lean",
+      "line": 99
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.fiber_subset_lowerDomain",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexDomains.lean",
+      "line": 111
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.DownClosed.fiber_erase_subset_lowerDomain",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexDomains.lean",
+      "line": 124
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.exists_embedding_of_regular_complex",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexEmbedding.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.exists_embedding_of_discrepancy_complex",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexEmbedding.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.exists_indexed_embedding_of_regular_complex",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexEmbedding.lean",
+      "line": 77
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.exists_indexed_embedding_of_discrepancy_complex",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexEmbedding.lean",
+      "line": 96
+    },
+    {
+      "name": "SingletonTransfer.Regularity.faceTest_iff_cliqueUnion_of_subset",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexRegularity.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.regularOn_faceTest_iff_cliqueUnion",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexRegularity.lean",
+      "line": 41
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.regularOn_lowerDomain_iff_cliqueUnion",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexRegularity.lean",
+      "line": 57
+    },
+    {
+      "name": "SingletonTransfer.Regularity.host_faceTest_regularity_iff_cliqueRegular",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexRegularity.lean",
+      "line": 75
+    },
+    {
+      "name": "SingletonTransfer.Regularity.PartiteComplex.host_lowerDomain_regularity_iff_cliqueRegular",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ComplexRegularity.lean",
+      "line": 108
+    },
+    {
+      "name": "SingletonTransfer.Regularity.Counting.abs_sub_mul_le_of_step",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CountingDeletions.lean",
+      "line": 20
+    },
+    {
+      "name": "SingletonTransfer.Regularity.Counting.approx_product_of_admissible_deletions",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CountingDeletions.lean",
+      "line": 40
+    },
+    {
+      "name": "SingletonTransfer.Regularity.Counting.lower_bound_of_admissible_deletions",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CountingDeletions.lean",
+      "line": 65
+    },
+    {
+      "name": "SingletonTransfer.Regularity.Counting.positive_of_admissible_deletions",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CountingDeletions.lean",
+      "line": 77
+    },
+    {
+      "name": "SingletonTransfer.Regularity.Counting.constraintsDomain",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/CountingTelescope.lean",
+      "line": 25
+    },
+    {
+      "name": "SingletonTransfer.Regularity.Counting.mem_constraintsDomain",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CountingTelescope.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Regularity.Counting.constraintsDomain_subset",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CountingTelescope.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Regularity.Counting.constraintsDomain_empty",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CountingTelescope.lean",
+      "line": 39
+    },
+    {
+      "name": "SingletonTransfer.Regularity.Counting.constraintsDomain_insert",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CountingTelescope.lean",
+      "line": 43
+    },
+    {
+      "name": "SingletonTransfer.Regularity.Counting.constraintsDomain_antitone",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CountingTelescope.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Regularity.Counting.card_approx_product",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CountingTelescope.lean",
+      "line": 60
+    },
+    {
+      "name": "SingletonTransfer.Regularity.Counting.card_approx_product_of_erase",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CountingTelescope.lean",
+      "line": 106
+    },
+    {
+      "name": "SingletonTransfer.Regularity.Counting.card_lower_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CountingTelescope.lean",
+      "line": 120
+    },
+    {
+      "name": "SingletonTransfer.Regularity.Counting.nonempty_of_product_gt_error",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CountingTelescope.lean",
+      "line": 131
+    },
+    {
+      "name": "SingletonTransfer.Regularity.Counting.card_approx_product_uniform",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/CountingTelescope.lean",
+      "line": 145
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.witnessUnion_one_eq_cliqueDomain",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FiberFaceTests.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.faceTest_one_iff_cliqueDomain",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FiberFaceTests.lean",
+      "line": 35
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.faceTest_one_univ",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FiberFaceTests.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.faceTest_one_inter",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FiberFaceTests.lean",
+      "line": 57
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.faceTest_one_finite_inter",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FiberFaceTests.lean",
+      "line": 66
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.faceTest_one_of_restrict_factors",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FiberFaceTests.lean",
+      "line": 84
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.globalRestrict_joinGlobal_eq_of_erase",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FiberFaceTests.lean",
+      "line": 115
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.fiber_singleton_isFaceTest",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FiberFaceTests.lean",
+      "line": 130
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.fiber_globalDomain_isFaceTest",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/FiberFaceTests.lean",
+      "line": 146
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.globalVertexMap",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PartiteEmbedding.lean",
+      "line": 26
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.globalVertexMap_fst",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartiteEmbedding.lean",
+      "line": 30
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.image_globalVertexMap",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartiteEmbedding.lean",
+      "line": 36
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.embeddingOfAssignment",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PartiteEmbedding.lean",
+      "line": 52
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.embeddingOfAssignment_fst",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartiteEmbedding.lean",
+      "line": 62
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.exists_embedding_of_globalDomain_nonempty",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartiteEmbedding.lean",
+      "line": 72
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.nonempty_embedding_of_globalDomain_nonempty",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartiteEmbedding.lean",
+      "line": 85
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.exists_embedding_of_globalDomain_card_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartiteEmbedding.lean",
+      "line": 95
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.clusterEmbedding",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PartiteEmbedding.lean",
+      "line": 112
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.clusterEmbedding_fst",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartiteEmbedding.lean",
+      "line": 122
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.embeddingOfIndexedAssignment",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/PartiteEmbedding.lean",
+      "line": 128
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.embeddingOfIndexedAssignment_fst",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartiteEmbedding.lean",
+      "line": 140
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.exists_indexed_embedding_of_globalDomain_nonempty",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartiteEmbedding.lean",
+      "line": 150
+    },
+    {
+      "name": "SingletonTransfer.Regularity.LocalVertices.exists_indexed_embedding_of_globalDomain_card_pos",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/PartiteEmbedding.lean",
+      "line": 165
+    },
+    {
+      "name": "SingletonTransfer.Regularity.testScheduleBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceBound.lean",
+      "line": 23
+    },
+    {
+      "name": "SingletonTransfer.Regularity.testSchedule_le",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceBound.lean",
+      "line": 27
+    },
+    {
+      "name": "SingletonTransfer.Regularity.testScheduleBound_mono",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceBound.lean",
+      "line": 34
+    },
+    {
+      "name": "SingletonTransfer.Regularity.testScheduleBound_const",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceBound.lean",
+      "line": 41
+    },
+    {
+      "name": "SingletonTransfer.Regularity.scheduledFaceRefinementBound",
+      "kind": "def",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceBound.lean",
+      "line": 50
+    },
+    {
+      "name": "SingletonTransfer.Regularity.scheduledFaceRefinementBound_zero",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceBound.lean",
+      "line": 57
+    },
+    {
+      "name": "SingletonTransfer.Regularity.scheduledFaceRefinementBound_succ",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceBound.lean",
+      "line": 60
+    },
+    {
+      "name": "SingletonTransfer.Regularity.scheduledFaceRefinementBound_le_succ",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceBound.lean",
+      "line": 66
+    },
+    {
+      "name": "SingletonTransfer.Regularity.scheduledFaceRefinementBound_monotone",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceBound.lean",
+      "line": 74
+    },
+    {
+      "name": "SingletonTransfer.Regularity.le_scheduledFaceRefinementBound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceBound.lean",
+      "line": 78
+    },
+    {
+      "name": "SingletonTransfer.Regularity.scheduledFaceRefinementBound_const",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceBound.lean",
+      "line": 83
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.exists_scheduled_refinement_or_energy",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceRegularity.lean",
+      "line": 29
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.exists_bounded_scheduled_face_regularity",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceRegularity.lean",
+      "line": 64
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.exists_scheduled_face_regularity_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledFaceRegularity.lean",
+      "line": 82
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.exists_scheduled_face_regularity_bound_counts",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledHostRegularity.lean",
+      "line": 24
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.exists_scheduled_host_face_regularity_bound_counts",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledHostRegularity.lean",
+      "line": 56
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.exists_scheduled_host_face_regularity_bound_clique_counts",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledHostRegularity.lean",
+      "line": 90
+    },
+    {
+      "name": "SingletonTransfer.Regularity.FacePartition.exists_scheduled_host_face_regularity_bound",
+      "kind": "theorem",
+      "source": "SingletonTransfer/Regularity/ScheduledHostRegularity.lean",
+      "line": 118
+    }
+  ]
+}

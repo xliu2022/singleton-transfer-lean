@@ -1,0 +1,63 @@
+{
+  "phase": 45,
+  "reviewer": "general_transfer",
+  "status": "pass",
+  "new_sources": [
+    {
+      "path": "SingletonTransfer/Cherry/K5GeneralForcing.lean",
+      "sha256": "a17076b62d49bc7c19827fa9baec7377b2b335b3bc034277d0810e36252f253e",
+      "compiled_from_source": true,
+      "warnings": 0
+    },
+    {
+      "path": "SingletonTransfer/Cherry/K5GeneralReduced.lean",
+      "sha256": "92a980ac233a0010ef18fd9092d3bccd80204165f21d2f12e8b79bba2fda89d0",
+      "compiled_from_source": true,
+      "warnings": 0
+    }
+  ],
+  "public_endpoints": [
+    "SingletonTransfer.Cherry.PairSystem.exists_general_five_bound",
+    "SingletonTransfer.Cherry.exists_reduced_five_finite_bound",
+    "SingletonTransfer.Cherry.exists_reduced_five_bound"
+  ],
+  "quantifiers": "For each real epsilon>0, N is fixed before the ordered finite index type, finite colour alphabet, probability law, pair system or ReducedGraph.",
+  "original_hypotheses": {
+    "pair_system": [
+      "card I >= N",
+      "A genuine finite probability law mu",
+      "Actual CompletionDense mu (1/3+epsilon) for every distinct triple and every pair of colours"
+    ],
+    "reduced_graph": [
+      "card I >= N, or the fixed Fin N interface",
+      "Actual R.CompletionDense (1/3+epsilon)"
+    ]
+  },
+  "conclusion": "An actual PairSystem.FiveWitness, respectively a ReducedGraph.Embedding of KGraph.cliqueFive into the original reduced graph.",
+  "no_external_hypotheses": [
+    "No prescribed colouring",
+    "No assumed two-hole existence",
+    "No assumed hole-growth alternative",
+    "No assumed FewBadCherries conclusion",
+    "No external regularity or selector hypothesis"
+  ],
+  "proof_route": [
+    "Assume the original pair system has no actual five-witness.",
+    "Apply the proved two-hole construction and bounded union-growth iteration to obtain real holes with few bad cherries at gamma=epsilon/12.",
+    "Reindex the same selected finite set, holes, completion condition and actual bad-cherry masses to Fin t.",
+    "Invoke the proved cleaning and sampling theorem to construct a real bicoloured finite pair system with monochromatic completion density at least 1/3+epsilon/8 and no five-witness.",
+    "Apply the proved bicoloured five-bound to that actual system, a contradiction.",
+    "For reduced graphs, use the actual common pair-sample law and exact completion-mass identity, then project the ten-edge witness to a true reduced embedding."
+  ],
+  "fixed_host_interface": "exists_reduced_five_bound hEpsilon : exists N, 3 <= N and forall R : ReducedGraph 3 (Fin N), R.CompletionDense (1/3+epsilon) -> Nonempty (ReducedGraph.Embedding KGraph.cliqueFive R)",
+  "audit_exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "audit_source": "import SingletonTransfer.Cherry.K5GeneralReduced\n\n#print axioms SingletonTransfer.Cherry.PairSystem.exists_general_five_bound\n#print axioms SingletonTransfer.Cherry.exists_reduced_five_finite_bound\n#print axioms SingletonTransfer.Cherry.exists_reduced_five_bound\n#check SingletonTransfer.Cherry.PairSystem.exists_general_five_bound\n#check SingletonTransfer.Cherry.exists_reduced_five_finite_bound\n#check SingletonTransfer.Cherry.exists_reduced_five_bound\n",
+  "dependency_status": "K5HoleGrowth, K5FewBadHoles and K5HoleBicolourization were compiled from their actual source before these final endpoints.",
+  "scope_note": "These files close the uncoloured reduced forcing result. The host-density criterion and final numerical equality are owned and integrated by root. No claim about every separate manuscript refinement is made here.",
+  "created_utc": "2026-11-30T08:52:21.796819+00:00"
+}
