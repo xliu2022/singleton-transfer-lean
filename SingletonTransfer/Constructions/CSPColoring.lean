@@ -1,9 +1,13 @@
-import SingletonTransfer.Constructions.CSPLinearSatisfiability
-import SingletonTransfer.Constructions.CSPClauseSupports
-import SingletonTransfer.Hypergraph.Uniform
-import Mathlib.Combinatorics.Pigeonhole
+module
+
+public import SingletonTransfer.Constructions.CSPLinearSatisfiability
+public import SingletonTransfer.Constructions.CSPClauseSupports
+public import SingletonTransfer.Hypergraph.Uniform
+public import Mathlib.Combinatorics.Pigeonhole
 
 /-! Complete coloring constraints and the actual hypergraph of clause supports. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP

@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.PairHostGeometryRepair
-import SingletonTransfer.Regularity.RankThreeSourceSuccess
-import SingletonTransfer.Regularity.RankThreeIterationBudget
+module
+
+public import SingletonTransfer.Regularity.PairHostGeometryRepair
+public import SingletonTransfer.Regularity.RankThreeSourceSuccess
+public import SingletonTransfer.Regularity.RankThreeIterationBudget
 
 /-!
 # Actual fixed-source progress between geometric pair states
@@ -10,6 +12,8 @@ real nested vertex embedding with its local discarded count, and the
 strict original-host energy gain.  Successful states contain an actual
 regular source, not an assumed small gap.
 -/
+
+@[expose] public section
 
 noncomputable section
 

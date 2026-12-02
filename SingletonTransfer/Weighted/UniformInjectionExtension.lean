@@ -1,6 +1,8 @@
-import SingletonTransfer.Weighted.InjectionChannel
-import SingletonTransfer.Weighted.UniformSigmaSampling
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+
+public import SingletonTransfer.Weighted.InjectionChannel
+public import SingletonTransfer.Weighted.UniformSigmaSampling
+public import Mathlib.Logic.Equiv.Fin.Basic
 
 /-!
 # Exact disintegration of uniform injections
@@ -9,6 +11,8 @@ An injection on `m+1` labelled positions is an injection on its last `m`
 positions and a uniformly chosen vertex outside its image. This is an actual
 equivalence of finite sample spaces with constant fiber cardinalities.
 -/
+
+@[expose] public section
 
 noncomputable section
 

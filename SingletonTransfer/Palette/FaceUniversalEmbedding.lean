@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.FaceRealizationUniversal
+module
+
+public import SingletonTransfer.Palette.FaceRealizationUniversal
 
 /-! # Universal realizations accept every finite auxiliary vertex type -/
+
+@[expose] public section
 
 noncomputable section
 

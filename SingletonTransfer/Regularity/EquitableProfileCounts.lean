@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ComplexBoundaryCells
-import SingletonTransfer.Regularity.CompleteConditionalCounts
+module
+
+public import SingletonTransfer.Regularity.ComplexBoundaryCells
+public import SingletonTransfer.Regularity.CompleteConditionalCounts
 
 /-!
 # Uniform volumes of actual complete profiles
@@ -9,6 +11,8 @@ to the size of its alphabet. Complete-complex counting then gives the same
 nominal volume to every full profile. Positivity proves that all independent
 label choices are actually realized.
 -/
+
+@[expose] public section
 
 noncomputable section
 

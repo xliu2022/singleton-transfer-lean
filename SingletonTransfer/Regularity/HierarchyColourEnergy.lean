@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RestrictedDecodedEnergy
-import SingletonTransfer.Regularity.ChangedSourceFamilyEnergy
+module
+
+public import SingletonTransfer.Regularity.RestrictedDecodedEnergy
+public import SingletonTransfer.Regularity.ChangedSourceFamilyEnergy
 
 /-!
 # Actual face-family energy on a coherent hierarchy
@@ -9,6 +11,8 @@ colouring is allowed to vary independently on each constituent. A single
 compatible hierarchy decoder and actual source edits give a quantified
 energy comparison between hierarchies with different alphabets.
 -/
+
+@[expose] public section
 
 noncomputable section
 

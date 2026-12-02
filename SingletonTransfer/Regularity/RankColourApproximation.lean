@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RankExtensionExistence
-import SingletonTransfer.Regularity.UniformColourApproximation
+module
+
+public import SingletonTransfer.Regularity.RankExtensionExistence
+public import SingletonTransfer.Regularity.UniformColourApproximation
 
 /-!
 # A regular equitable rank approximating prescribed old colours
@@ -9,6 +11,8 @@ profile boundary. Their decoders depend only on that local lower profile.
 Gluing the new labels extends the hierarchy by one rank while preserving
 all existing labels exactly.
 -/
+
+@[expose] public section
 
 noncomputable section
 

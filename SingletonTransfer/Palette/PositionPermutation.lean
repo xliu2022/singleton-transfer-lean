@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.CompletionDegree
+module
+
+public import SingletonTransfer.Palette.CompletionDegree
 
 /-! Permuting the named positions preserves every ordered completion minimum. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

@@ -1,8 +1,12 @@
-import SingletonTransfer.Regularity.RankHostFacePaletteDensity
-import SingletonTransfer.Density.CofaceAndSetSampling
-import SingletonTransfer.Palette.HigherFaceIndexRestriction
+module
+
+public import SingletonTransfer.Regularity.RankHostFacePaletteDensity
+public import SingletonTransfer.Density.CofaceAndSetSampling
+public import SingletonTransfer.Palette.HigherFaceIndexRestriction
 
 /-! # Actual dense face palettes sampled from a pinned original-host geometry -/
+
+@[expose] public section
 
 noncomputable section
 

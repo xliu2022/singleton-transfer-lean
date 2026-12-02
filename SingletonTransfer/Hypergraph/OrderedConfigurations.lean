@@ -1,6 +1,10 @@
-import SingletonTransfer.Hypergraph.Faces
+module
+
+public import SingletonTransfer.Hypergraph.Faces
 
 /-! Increasing finite configurations and their distinguished pair positions. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer

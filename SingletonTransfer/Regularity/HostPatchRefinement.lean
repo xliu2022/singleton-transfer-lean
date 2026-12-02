@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HostPartitionEnergy
-import SingletonTransfer.Regularity.HierarchyFaceEncoding
+module
+
+public import SingletonTransfer.Regularity.HostPartitionEnergy
+public import SingletonTransfer.Regularity.HierarchyFaceEncoding
 
 /-!
 # Genuine raw refinement on the fixed original host
@@ -9,6 +11,8 @@ hierarchy-capturing face refinement into exact refinement of the patched
 original-host partitions. The statement is about actual partition maps,
 not only a comparison of their energies.
 -/
+
+@[expose] public section
 
 noncomputable section
 

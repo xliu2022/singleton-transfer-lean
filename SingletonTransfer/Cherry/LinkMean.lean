@@ -1,9 +1,13 @@
-import SingletonTransfer.Cherry.StarColours
-import SingletonTransfer.Density.CherryLinks
-import SingletonTransfer.Hypergraph.TripleCollisions
-import SingletonTransfer.Weighted.BoxMean
+module
+
+public import SingletonTransfer.Cherry.StarColours
+public import SingletonTransfer.Density.CherryLinks
+public import SingletonTransfer.Hypergraph.TripleCollisions
+public import SingletonTransfer.Weighted.BoxMean
 
 /-! Every rectangular link has the expected completion density after its centre star is fixed. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

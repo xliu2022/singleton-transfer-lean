@@ -1,6 +1,10 @@
-import SingletonTransfer.Hypergraph.PairRootLabels
+module
+
+public import SingletonTransfer.Hypergraph.PairRootLabels
 
 /-! The literal physical root/data class is the complement of the face-label obstruction. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

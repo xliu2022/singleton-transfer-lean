@@ -1,4 +1,6 @@
-import SingletonTransfer.Probability.McDiarmid
+module
+
+public import SingletonTransfer.Probability.McDiarmid
 
 /-!
 # Bounded differences for a finite product measure
@@ -7,6 +9,8 @@ This is the direct product-space interface used for random face colourings.
 The coordinate functions are the actual projections, so their independence
 is supplied by the finite product measure rather than by a caller premise.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Probability
 

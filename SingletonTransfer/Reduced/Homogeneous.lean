@@ -1,6 +1,8 @@
-import SingletonTransfer.Ramsey.FiniteSets
-import SingletonTransfer.Palette.Lagrangian
-import Mathlib.Order.Fin.Basic
+module
+
+public import SingletonTransfer.Ramsey.FiniteSets
+public import SingletonTransfer.Palette.Lagrangian
+public import Mathlib.Order.Fin.Basic
 
 /-!
 # Homogeneous palettes in finite reduced systems
@@ -10,6 +12,8 @@ palette on that set. Finite Ramsey theory selects an increasing set of indices
 on which all constituents are one palette. Every constituent density bound is
 retained, so the selected palette's Lagrangian is at least that density.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ReducedConstituents
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.RootForcing
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Palette.RootForcing
+public import SingletonTransfer.Weighted.SetSections
 
 /-!
 # Actual common shadow neighbors and root-anchor transversals
@@ -8,6 +10,8 @@ A finite weighted union bound selects a common neighbor. Repeatedly
 applying it constructs a genuine transversal whose colors pairwise
 cooccur, with no sampling or selection hypothesis left over.
 -/
+
+@[expose] public section
 
 noncomputable section
 

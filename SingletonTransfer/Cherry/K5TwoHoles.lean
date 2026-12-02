@@ -1,5 +1,7 @@
-import SingletonTransfer.Cherry.K5LinkPreprocessing
-import SingletonTransfer.Cherry.K5PairTransversals
+module
+
+public import SingletonTransfer.Cherry.K5LinkPreprocessing
+public import SingletonTransfer.Cherry.K5PairTransversals
 
 /-!
 # Two disjoint wide holes from an actual wicked pair system
@@ -9,6 +11,8 @@ Completion density supplies actual inhabited transversals. Three ordered
 blocks and the proved simultaneous link preprocessing then supply two
 disjoint holes. All thresholds precede the alphabet and probability law.
 -/
+
+@[expose] public section
 
 noncomputable section
 

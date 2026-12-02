@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.ColourApproximationRegularity
+module
+
+public import SingletonTransfer.Regularity.ColourApproximationRegularity
 
 /-!
 A finite nonempty source checks the whole colour-approximation composition,
 including an empty old colour, a nonzero quotient-and-remainder correction,
 the numerical concentration budget, and nonempty output colours.
 -/
+
+@[expose] public section
 
 noncomputable section
 

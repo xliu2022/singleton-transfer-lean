@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.ConditionalFirstEnergy
+module
+
+public import SingletonTransfer.Weighted.ConditionalFirstEnergy
 
 /-! # Event-restricted transfer of actual first-level energy -/
+
+@[expose] public section
 
 noncomputable section
 

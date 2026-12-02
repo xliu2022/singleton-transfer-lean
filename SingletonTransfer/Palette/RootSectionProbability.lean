@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.ShadowSelectorFibers
+module
+
+public import SingletonTransfer.Palette.ShadowSelectorFibers
 
 /-!
 # Actual root probabilities on a coordinate line
@@ -6,6 +8,8 @@ import SingletonTransfer.Palette.ShadowSelectorFibers
 The root fibers are disjoint. Their section masses sum to exactly the
 probability of the line landing in the specified root set.
 -/
+
+@[expose] public section
 
 noncomputable section
 

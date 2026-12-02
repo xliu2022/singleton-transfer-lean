@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.DirectedAnchoredLinks
-import SingletonTransfer.Palette.CoordinateDegreeSections
+module
+
+public import SingletonTransfer.Palette.DirectedAnchoredLinks
+public import SingletonTransfer.Palette.CoordinateDegreeSections
 
 /-! Original directed completion minima imply the exact uniform fixed-color degree bound. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

@@ -1,8 +1,12 @@
-import SingletonTransfer.Hypergraph.AnchoredLinks
-import SingletonTransfer.Weighted.PuncturedNeighborhood
-import SingletonTransfer.Weighted.UniformDenseKernel
+module
+
+public import SingletonTransfer.Hypergraph.AnchoredLinks
+public import SingletonTransfer.Weighted.PuncturedNeighborhood
+public import SingletonTransfer.Weighted.UniformDenseKernel
 
 /-! # Actual links and one-sided neighborhoods at arbitrary finite partial injections -/
+
+@[expose] public section
 
 noncomputable section
 

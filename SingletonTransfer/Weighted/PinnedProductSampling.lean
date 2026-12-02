@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.PrescribedMarginalDistance
-import SingletonTransfer.Reduced.SamplingProducts
+module
+
+public import SingletonTransfer.Weighted.PrescribedMarginalDistance
+public import SingletonTransfer.Reduced.SamplingProducts
 
 /-!
 # The actual simultaneous experiment for distinct coordinate pins
@@ -8,6 +10,8 @@ Each coordinate is a uniformly chosen injection completing its prescribed
 values. The number of prescribed values over all coordinates is exactly
 the number of pins, independently of the number of factors.
 -/
+
+@[expose] public section
 
 noncomputable section
 

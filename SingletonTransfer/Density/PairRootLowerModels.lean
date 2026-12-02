@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.PairRootJoinFreeness
-import SingletonTransfer.Density.DirectedJoinLower
+module
+
+public import SingletonTransfer.Constructions.PairRootJoinFreeness
+public import SingletonTransfer.Density.DirectedJoinLower
 
 /-! Rounded directed joins provide actual avoiding models for the original pair-root condition. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.DirectedDensity

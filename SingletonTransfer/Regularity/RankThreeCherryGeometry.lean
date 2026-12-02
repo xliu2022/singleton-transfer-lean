@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.RankThreeCherryExtraction
-import SingletonTransfer.Regularity.RankThreeFinalParameters
-import SingletonTransfer.Regularity.RankThreeEmbeddingParameters
-import SingletonTransfer.Regularity.PairHostSourceProgress
+module
+
+public import SingletonTransfer.Regularity.RankThreeCherryExtraction
+public import SingletonTransfer.Regularity.RankThreeFinalParameters
+public import SingletonTransfer.Regularity.RankThreeEmbeddingParameters
+public import SingletonTransfer.Regularity.PairHostSourceProgress
 
 /-!
 # Constructed pair geometry gives cherry completion-pair control
@@ -10,6 +12,8 @@ The actual source and counting hierarchy produce common finite reduced
 constituents with few low-degree input pairs, retaining every forbidden
 family exclusion of the original host.
 -/
+
+@[expose] public section
 
 noncomputable section
 

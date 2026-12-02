@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.PinnedPatterns
+module
+
+public import SingletonTransfer.Density.PinnedPatterns
 
 /-! Actual completion neighborhoods after deleting the fixed core, and their sampled guard counts. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.SamplingProbability

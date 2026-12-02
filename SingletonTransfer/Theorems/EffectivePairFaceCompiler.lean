@@ -1,8 +1,12 @@
-import SingletonTransfer.Hypergraph.PairLabelDecision
-import SingletonTransfer.Theorems.PairFaceCompiler
-import Mathlib.Logic.Encodable.Pi
+module
+
+public import SingletonTransfer.Hypergraph.PairLabelDecision
+public import SingletonTransfer.Theorems.PairFaceCompiler
+public import Mathlib.Logic.Encodable.Pi
 
 /-! Executable Ramsey realization for the literal independent-root join obstruction. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

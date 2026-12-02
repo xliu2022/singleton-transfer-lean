@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.Cliques
-import SingletonTransfer.Palette.Induced
-import Mathlib.Data.Fintype.EquivFin
+module
+
+public import SingletonTransfer.Palette.Cliques
+public import SingletonTransfer.Palette.Induced
+public import Mathlib.Data.Fintype.EquivFin
 
 /-!
 # Complete tuples and a forbidden induced palette
@@ -9,6 +11,8 @@ A rainbow palette maps into every complete tuple with enough positions. Thus,
 under a homomorphism, fewer than its number of colors can lie in an induced
 palette that forbids it.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

@@ -1,9 +1,13 @@
-import SingletonTransfer.Cherry.K5HoleCleaning
-import SingletonTransfer.Cherry.K5HoleUnion
-import SingletonTransfer.Cherry.K5MixedNeighbourhoods
+module
+
+public import SingletonTransfer.Cherry.K5HoleCleaning
+public import SingletonTransfer.Cherry.K5HoleUnion
+public import SingletonTransfer.Cherry.K5MixedNeighbourhoods
 
 /-! Actual bad-cherry masses and simultaneous avoidance used in the
 hole growth argument of Lemma 4.17. -/
+
+@[expose] public section
 
 noncomputable section
 

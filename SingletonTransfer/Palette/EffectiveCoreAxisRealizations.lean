@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.SingleCoreAxisCompiler
-import SingletonTransfer.Palette.EffectiveFaceUniversalRealization
+module
+
+public import SingletonTransfer.Palette.SingleCoreAxisCompiler
+public import SingletonTransfer.Palette.EffectiveFaceUniversalRealization
 
 /-!
 # Computed realizations of an entire finite face-palette list
@@ -8,6 +10,8 @@ The common compiler order and all finite realizations are ordinary
 executable definitions. Alphabet sizes and auxiliary orders may vary
 between factors. The output uses exactly the manuscript axis type space.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.SingleCoreAxis
 

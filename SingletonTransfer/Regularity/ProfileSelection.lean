@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.PolyadDensity
+module
+
+public import SingletonTransfer.Regularity.PolyadDensity
 
 /-!
 # Restricting actual clique domains to selected profiles
@@ -7,6 +9,8 @@ A union of profile fibers is an actual subset of the host assignments. Its
 cells, dense profiles and irregular mass are inherited from the original
 partition. All identities keep the original cell cardinalities.
 -/
+
+@[expose] public section
 
 noncomputable section
 

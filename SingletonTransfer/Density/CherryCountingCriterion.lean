@@ -1,6 +1,8 @@
-import SingletonTransfer.Density.CherryUpper
-import SingletonTransfer.Palette.RepeatCompletion
-import SingletonTransfer.Density.DirectedHomomorphism
+module
+
+public import SingletonTransfer.Density.CherryUpper
+public import SingletonTransfer.Palette.RepeatCompletion
+public import SingletonTransfer.Density.DirectedHomomorphism
 
 /-!
 # The general weighted-count criterion for cherry density
@@ -11,6 +13,8 @@ ordered target list may contain just the prescribed orders: the complete
 face family contains these orders and gives the underlying forbidden
 family without discarding isolated vertices.
 -/
+
+@[expose] public section
 
 noncomputable section
 

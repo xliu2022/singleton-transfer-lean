@@ -1,9 +1,13 @@
-import SingletonTransfer.Weighted.DenseBox
-import SingletonTransfer.Weighted.FiniteRounding
-import SingletonTransfer.Cherry.K5Averaging
+module
+
+public import SingletonTransfer.Weighted.DenseBox
+public import SingletonTransfer.Weighted.FiniteRounding
+public import SingletonTransfer.Cherry.K5Averaging
 
 /-! A common choice from dense fibres over a large parameter box.
 The choice bound precedes the alphabet and the probability law. -/
+
+@[expose] public section
 
 noncomputable section
 

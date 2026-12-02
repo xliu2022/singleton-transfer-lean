@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.ChannelCorrelation
+module
+
+public import SingletonTransfer.Weighted.ChannelCorrelation
 
 /-! # Cross-independent bounded functions for rectangular finite channels -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedChannel
 

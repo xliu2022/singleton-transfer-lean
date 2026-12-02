@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ParentFaceAssignments
-import SingletonTransfer.Regularity.VertexClassLabeling
+module
+
+public import SingletonTransfer.Regularity.ParentFaceAssignments
+public import SingletonTransfer.Regularity.VertexClassLabeling
 
 /-!
 # One actual hierarchy on child classes with repeated parent types
@@ -11,6 +13,8 @@ Thus the definition gives one coherent hierarchy on all child classes,
 without assuming the parent map is globally injective. Profile relations
 on crossing faces agree exactly with the old relations in the actual box.
 -/
+
+@[expose] public section
 
 noncomputable section
 

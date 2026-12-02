@@ -1,9 +1,13 @@
-import SingletonTransfer.Theorems.HigherFaceProductSelector
-import SingletonTransfer.Palette.GeneralFaceSelectorScalars
-import SingletonTransfer.Palette.CoreAxisUniversalCompiler
-import SingletonTransfer.Palette.FaceUniversalOrdinal
+module
+
+public import SingletonTransfer.Theorems.HigherFaceProductSelector
+public import SingletonTransfer.Palette.GeneralFaceSelectorScalars
+public import SingletonTransfer.Palette.CoreAxisUniversalCompiler
+public import SingletonTransfer.Palette.FaceUniversalOrdinal
 
 /-! # A universal product at the manuscript bound 8 T choose(T,k) -/
+
+@[expose] public section
 
 noncomputable section
 

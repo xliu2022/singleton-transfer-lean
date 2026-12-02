@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.OriginalHostTripleDensity
-import SingletonTransfer.Regularity.ProfileSelection
-import SingletonTransfer.Density.VertexPair
+module
+
+public import SingletonTransfer.Regularity.OriginalHostTripleDensity
+public import SingletonTransfer.Regularity.ProfileSelection
+public import SingletonTransfer.Density.VertexPair
 
 /-!
 # Original-host vertex–pair tests on actual cluster cells
@@ -11,6 +13,8 @@ therefore keeps exactly the original host's absolute error. In particular,
 any union of labels on the opposite pair is a valid test, regardless of how
 many labels it contains.
 -/
+
+@[expose] public section
 
 noncomputable section
 

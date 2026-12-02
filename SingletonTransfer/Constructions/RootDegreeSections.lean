@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.CoordinateDegreeSections
-import SingletonTransfer.Constructions.RootPalette
+module
+
+public import SingletonTransfer.Palette.CoordinateDegreeSections
+public import SingletonTransfer.Constructions.RootPalette
 
 /-!
 # Actual coordinate sections of the root construction
@@ -8,6 +10,8 @@ The identities keep the prescribed coordinate in its original position.
 Data colors may repeat; only repeated roots are excluded. They therefore
 apply to arbitrary palettes, without any rainbow or symmetry hypothesis.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RankThreeSourceEnergyAlternative
-import SingletonTransfer.Regularity.ScheduledRankTwoApproximation
+module
+
+public import SingletonTransfer.Regularity.RankThreeSourceEnergyAlternative
+public import SingletonTransfer.Regularity.ScheduledRankTwoApproximation
 
 /-!
 # Actual successful triple-source repair and its bounded alternative
@@ -9,6 +11,8 @@ nonempty boundary of the same pair hierarchy, at its own density. A bounded
 actual refinement either supplies this source or exhibits strict average
 energy gain. Both numerical cutoffs precede every actual vertex system.
 -/
+
+@[expose] public section
 
 noncomputable section
 

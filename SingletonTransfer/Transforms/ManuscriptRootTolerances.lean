@@ -1,6 +1,10 @@
-import SingletonTransfer.Transforms.RootLinkPerturbation
+module
+
+public import SingletonTransfer.Transforms.RootLinkPerturbation
 
 /-! Elementary consequences of the three displayed manuscript tolerances. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

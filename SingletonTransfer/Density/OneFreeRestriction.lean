@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.OneFreeCoordinate
-import SingletonTransfer.Density.Test
+module
+
+public import SingletonTransfer.Hypergraph.OneFreeCoordinate
+public import SingletonTransfer.Density.Test
 
 /-!
 # Restriction with one free coordinate
@@ -7,6 +9,8 @@ import SingletonTransfer.Density.Test
 The only possible extra completions after extending tests from a vertex set
 are the vertices outside that set.  The estimate below counts them exactly.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

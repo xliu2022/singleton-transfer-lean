@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.ManyDirectedHeavyPins
-import SingletonTransfer.Palette.OrderedHeavyPins
-import SingletonTransfer.Palette.DirectedSectionClosure
+module
+
+public import SingletonTransfer.Palette.ManyDirectedHeavyPins
+public import SingletonTransfer.Palette.OrderedHeavyPins
+public import SingletonTransfer.Palette.DirectedSectionClosure
 
 /-! A genuine co-neighborhood cylinder for every sufficiently large directed independent set. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

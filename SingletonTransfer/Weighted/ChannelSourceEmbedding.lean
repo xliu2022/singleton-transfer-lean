@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.RectangularKernel
-import SingletonTransfer.Weighted.AlignedSampling
+module
+
+public import SingletonTransfer.Weighted.RectangularKernel
+public import SingletonTransfer.Weighted.AlignedSampling
 
 /-!
 # Extending a finite channel along an actual source embedding
@@ -8,6 +10,8 @@ The source probability is pushed forward. At points outside its support
 the kernel is set to one, preserving both stationary identities, while
 all means and centered norm bounds remain exactly unchanged.
 -/
+
+@[expose] public section
 
 noncomputable section
 

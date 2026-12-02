@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.WeightedCellSplit
-import SingletonTransfer.Regularity.RandomCellSplitEdits
-import SingletonTransfer.Regularity.LabelRebalance
+module
+
+public import SingletonTransfer.Regularity.WeightedCellSplit
+public import SingletonTransfer.Regularity.RandomCellSplitEdits
+public import SingletonTransfer.Regularity.LabelRebalance
 
 /-!
 # Exact prescribed sizes with simultaneous test control
@@ -9,6 +11,8 @@ Choose the colour probabilities to be the desired proportions, then rebalance
 the random labelling. Each colour has at most one count-tolerance of excess,
 so exact prescribed sizes cost no additional integer-rounding term.
 -/
+
+@[expose] public section
 
 noncomputable section
 

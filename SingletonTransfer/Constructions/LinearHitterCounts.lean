@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.FiniteSamplingMoments
+module
+
+public import SingletonTransfer.Density.FiniteSamplingMoments
 
 /-! Collision counts and their removal in a sampled transversal relation. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.LinearBoxHitter

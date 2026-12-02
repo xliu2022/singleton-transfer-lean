@@ -1,8 +1,12 @@
-import SingletonTransfer.Transforms.PhiInverse
-import SingletonTransfer.Transforms.TernaryDegreeBalance
-import Mathlib.Analysis.SpecialFunctions.Sqrt
+module
+
+public import SingletonTransfer.Transforms.PhiInverse
+public import SingletonTransfer.Transforms.TernaryDegreeBalance
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 /-! The manuscript's explicit radical inverse in uniformity three, for every q > 2. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer

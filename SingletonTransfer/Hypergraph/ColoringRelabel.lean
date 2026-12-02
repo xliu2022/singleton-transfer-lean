@@ -1,6 +1,10 @@
-import SingletonTransfer.Hypergraph.Relabel
+module
+
+public import SingletonTransfer.Hypergraph.Relabel
 
 /-! Linearity and monochromatic-edge obstructions are invariant under relabelling. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.IndependentCoverMass
-import SingletonTransfer.Palette.AverageCoordinateDegree
+module
+
+public import SingletonTransfer.Palette.IndependentCoverMass
+public import SingletonTransfer.Palette.AverageCoordinateDegree
 
 /-!
 # Finite indexed shadow-cover budgets
@@ -8,6 +10,8 @@ The index set is the actual collection of roots assigned to a coordinate.
 Overlapping independent sets are allowed; the collision estimate uses a
 priority partition of their union.
 -/
+
+@[expose] public section
 
 noncomputable section
 

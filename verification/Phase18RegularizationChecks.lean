@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.CellRegularization
+module
+
+public import SingletonTransfer.Regularity.CellRegularization
 
 /-!
 Kernel checks for actual regular approximation. A two-point profile has
 both colours and fails regularity; a separate monochromatic profile is
 preserved, and a third profile is empty. Exactly one actual point changes.
 -/
+
+@[expose] public section
 
 noncomputable section
 

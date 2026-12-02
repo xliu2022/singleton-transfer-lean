@@ -1,6 +1,8 @@
-import SingletonTransfer.Transforms.RootBalance
-import SingletonTransfer.Hypergraph.Uniform
-import SingletonTransfer.Palette.Weight
+module
+
+public import SingletonTransfer.Transforms.RootBalance
+public import SingletonTransfer.Hypergraph.Uniform
+public import SingletonTransfer.Palette.Weight
 
 /-!
 # Ordered masses of distinct root colors
@@ -8,6 +10,8 @@ import SingletonTransfer.Palette.Weight
 The ordered injection sum is a factorial times the elementary symmetric sum.
 This connects the actual root-tuple count to root-weight balancing.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.ComplexEmbedding
+module
+
+public import SingletonTransfer.Regularity.ComplexEmbedding
 
 /-!
 Kernel examples retain isolated vertices in the actual graph embedding.
 Positive domain counts, empty edge patterns, an empty isolated cluster,
 and a nonidentity injective cluster map are all exercised.
 -/
+
+@[expose] public section
 
 noncomputable section
 

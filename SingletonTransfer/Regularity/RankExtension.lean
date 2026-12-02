@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.RankTruncation
+module
+
+public import SingletonTransfer.Regularity.RankTruncation
 
 /-!
 # Adding one actual layer to a label hierarchy
@@ -7,6 +9,8 @@ New labels are attached only at the new rank. Every lower label remains
 unchanged, and each new cell is the prescribed colour fibre inside the
 old lower-profile boundary.
 -/
+
+@[expose] public section
 
 noncomputable section
 

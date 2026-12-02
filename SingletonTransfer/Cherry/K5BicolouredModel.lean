@@ -1,4 +1,6 @@
-import SingletonTransfer.Cherry.K5ConditionalAveraging
+module
+
+public import SingletonTransfer.Cherry.K5ConditionalAveraging
 
 /-!
 # The ten typed relations in the bicoloured five-clique argument
@@ -6,6 +8,8 @@ import SingletonTransfer.Cherry.K5ConditionalAveraging
 Blue pair classes are 12, 23, 34, 45, 15. Red pair classes are 13, 24,
 35, 14, 25. The probability laws may differ at every class.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Cherry
 

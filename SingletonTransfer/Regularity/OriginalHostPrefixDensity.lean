@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankHostCapturedSets
-import SingletonTransfer.Regularity.PartiteEmbedding
-import SingletonTransfer.Hypergraph.GeneralCodegree
+module
+
+public import SingletonTransfer.Regularity.RankHostCapturedSets
+public import SingletonTransfer.Regularity.PartiteEmbedding
+public import SingletonTransfer.Hypergraph.GeneralCodegree
 
 /-! # Original-host density on a rectangle of all tested prefix coordinates
 
@@ -9,6 +11,8 @@ the actual vertex class at each such position. The resulting domain has
 one genuinely free original-host coordinate. Its edge count is exactly
 the sum of the actual neighborhood sizes of the crossing prefixes.
 -/
+
+@[expose] public section
 
 noncomputable section
 

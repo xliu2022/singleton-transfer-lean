@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.CodegreeJoin
-import SingletonTransfer.Constructions.Direct
+module
+
+public import SingletonTransfer.Constructions.CodegreeJoin
+public import SingletonTransfer.Constructions.Direct
 
 /-! The concrete codegree join avoids the direct obstruction. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CodegreeJoin
 

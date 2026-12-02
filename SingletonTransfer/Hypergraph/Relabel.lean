@@ -1,4 +1,6 @@
-import SingletonTransfer.Hypergraph.Blowup
+module
+
+public import SingletonTransfer.Hypergraph.Blowup
 
 /-!
 # Relabelling and induced uniform hypergraphs
@@ -7,6 +9,8 @@ These operations retain the complete vertex type, including isolated vertices.
 Relabelling preserves the number of edges. Inducing on a finite vertex set
 counts exactly those old edges contained in that set.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

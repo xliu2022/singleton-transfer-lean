@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.VolumeFreeFaceRebalance
-import SingletonTransfer.Regularity.ScheduledFaceRebalance
-import SingletonTransfer.Regularity.ComplexCountingTests
+module
+
+public import SingletonTransfer.Regularity.VolumeFreeFaceRebalance
+public import SingletonTransfer.Regularity.ScheduledFaceRebalance
+public import SingletonTransfer.Regularity.ComplexCountingTests
 
 /-!
 # Scheduled actual-density rebalancing without coarse-volume assumptions
@@ -11,6 +13,8 @@ given.  The resulting recolouring handles small coarse cells internally.
 A finite box maximum gives one class-order threshold for every bounded
 coarse/fine pair, including arbitrary nonmonotone positive test schedules.
 -/
+
+@[expose] public section
 
 noncomputable section
 

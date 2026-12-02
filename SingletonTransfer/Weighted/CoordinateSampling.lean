@@ -1,4 +1,6 @@
-import SingletonTransfer.Reduced.SamplingProducts
+module
+
+public import SingletonTransfer.Reduced.SamplingProducts
 
 /-!
 # Exact coordinate conditioning under replacement and sampling
@@ -7,6 +9,8 @@ The distribution at a prescribed coordinate is irrelevant after it is
 fixed. Product pushforwards and empirical replacement preserve the actual
 conditional mean, including repeated sample occurrences.
 -/
+
+@[expose] public section
 
 noncomputable section
 

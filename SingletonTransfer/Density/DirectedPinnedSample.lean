@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.PinnedNeighbors
+module
+
+public import SingletonTransfer.Density.PinnedNeighbors
 
 /-! One actual sample outside a fixed core preserves every completion pair in the full sampled relation. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

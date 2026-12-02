@@ -1,11 +1,15 @@
-import SingletonTransfer.Palette.GuardedLabelPairs
-import SingletonTransfer.Palette.GuardedRootThresholds
-import SingletonTransfer.Palette.GuardedDataLift
-import SingletonTransfer.Palette.BlowupEmbeddings
-import SingletonTransfer.Weighted.FewRegularLabels
-import SingletonTransfer.Weighted.ThresholdRootLabel
+module
+
+public import SingletonTransfer.Palette.GuardedLabelPairs
+public import SingletonTransfer.Palette.GuardedRootThresholds
+public import SingletonTransfer.Palette.GuardedDataLift
+public import SingletonTransfer.Palette.BlowupEmbeddings
+public import SingletonTransfer.Weighted.FewRegularLabels
+public import SingletonTransfer.Weighted.ThresholdRootLabel
 
 /-! Selecting actual clones and assigning their final root or data labels. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

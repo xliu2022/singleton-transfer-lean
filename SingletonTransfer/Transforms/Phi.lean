@@ -1,12 +1,14 @@
-import Mathlib.Topology.Algebra.Ring.Real
-import Mathlib.Topology.Order.Compact
-import Mathlib.Topology.MetricSpace.Lipschitz
-import Mathlib.Data.Nat.Choose.Basic
-import Mathlib.Data.Nat.Choose.Sum
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Topology.Algebra.Ring.Real
+public import Mathlib.Topology.Order.Compact
+public import Mathlib.Topology.MetricSpace.Lipschitz
+public import Mathlib.Data.Nat.Choose.Basic
+public import Mathlib.Data.Nat.Choose.Sum
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
 
 /-!
 # The ordinary-density transformation
@@ -14,6 +16,8 @@ import Mathlib.Tactic.Ring
 The polynomial `bernstein q k` and its maximization `phi q k` are the
 quantities B_{q,k} and Φ_{q,k} from the manuscript.
 -/
+
+@[expose] public section
 
 noncomputable section
 

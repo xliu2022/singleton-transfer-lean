@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.DirectedGuardCatalogue
-import SingletonTransfer.Palette.RainbowCompleteGuard
+module
+
+public import SingletonTransfer.Palette.DirectedGuardCatalogue
+public import SingletonTransfer.Palette.RainbowCompleteGuard
 
 /-! A computable complete entry makes the directed catalogue nonempty. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette.DirectedGuardCatalogue
 
@@ -23,7 +27,7 @@ def completeEntry (F : FiniteDirectedFamily) (q n : ℕ) (hn : 2*q+1 ≤ n) : In
       rw [show 2/(2*(q : ℝ)+1)*(n : ℝ) = 2*n/(2*(q : ℝ)+1) by ring]
       exact (le_div_iff₀ hden).mpr (by linarith only [hnr])
     intro f x hx
-    have hgood := rainbowComplete_guard
+    have hgood := rainbowComplete_guard (r := directedGuardDeficit q)
       (⟨Sum.inr,Sum.inr_injective⟩ : Fin n ↪ Color F q n)
       (by simpa only [Fintype.card_fin] using hrn) f x hx
     simp only [Fintype.card_fin] at hgood

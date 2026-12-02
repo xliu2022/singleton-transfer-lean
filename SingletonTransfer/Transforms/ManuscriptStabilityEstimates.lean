@@ -1,8 +1,12 @@
-import SingletonTransfer.Transforms.ManuscriptTernaryStability
-import SingletonTransfer.Transforms.RootLinkPerturbation
+module
+
+public import SingletonTransfer.Transforms.ManuscriptTernaryStability
+public import SingletonTransfer.Transforms.RootLinkPerturbation
 
 /-! Explicit estimates at the manuscript allowance `rho^4 / (256*q)`.
 No compactness tolerance is substituted for the displayed allowance. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 open scoped BigOperators

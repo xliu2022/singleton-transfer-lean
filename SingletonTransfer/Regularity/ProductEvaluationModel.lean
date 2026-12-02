@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ProductStepDegree
+module
+
+public import SingletonTransfer.Regularity.ProductStepDegree
 
 /-!
 # Actual bounded-alphabet evaluation models for finite product tensors
@@ -7,6 +9,8 @@ Coordinate partitions are encoded in one alphabet fixed solely by the cut
 error. Their actual cell averages preserve every original completion bound.
 Thresholding gives a genuine finite relation on that common alphabet.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

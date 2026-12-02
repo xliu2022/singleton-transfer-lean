@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.RationalHostColourApproximation
-import SingletonTransfer.Regularity.RankTwoHostSourceConstruction
+module
+
+public import SingletonTransfer.Regularity.RationalHostColourApproximation
+public import SingletonTransfer.Regularity.RankTwoHostSourceConstruction
 
 /-! The executable forward bounds for the host-compatible pair source. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.ComplexPartition
 

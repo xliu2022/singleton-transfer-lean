@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.GeneralFaceCatalogueComputation
-import SingletonTransfer.Theorems.GeneralFaceCatalogueProduct
-import SingletonTransfer.Density.EffectiveFaceCatalogueUpper
-import SingletonTransfer.Density.EffectiveDirectedCatalogueUpper
+module
+
+public import SingletonTransfer.Palette.GeneralFaceCatalogueComputation
+public import SingletonTransfer.Theorems.GeneralFaceCatalogueProduct
+public import SingletonTransfer.Density.EffectiveFaceCatalogueUpper
+public import SingletonTransfer.Density.EffectiveDirectedCatalogueUpper
 
 /-!
 # A terminating search for the actual singleton product
@@ -11,6 +13,8 @@ product. Its acceptance predicate uses rational arithmetic and finite
 embedding tests. The selector proves termination; the effective extraction
 bound proves that every accepted output has all the required densities.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

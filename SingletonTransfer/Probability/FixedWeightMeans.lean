@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.FixedSampling
-import SingletonTransfer.Weighted.BoxMean
+module
+
+public import SingletonTransfer.Weighted.FixedSampling
+public import SingletonTransfer.Weighted.BoxMean
 
 /-!
 # Mixing fixed-coordinate experiments and bounding expected deficits
@@ -8,6 +10,8 @@ The full independent law is the actual mixture of its fixed-coordinate
 laws. A lower-tail bound for a nonnegative count gives an upper bound on
 its expected positive shortfall, using only finite weighted sums.
 -/
+
+@[expose] public section
 
 noncomputable section
 

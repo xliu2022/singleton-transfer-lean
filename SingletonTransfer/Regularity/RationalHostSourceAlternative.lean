@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.RankHostGeometrySourceAlternative
-import SingletonTransfer.Regularity.RationalRankSourceAlternative
+module
+
+public import SingletonTransfer.Regularity.RankHostGeometrySourceAlternative
+public import SingletonTransfer.Regularity.RationalRankSourceAlternative
 
 /-! A computable actual raw-source complexity before every original host. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.RankHostGeometry

@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.RankExtensionExistence
+module
+
+public import SingletonTransfer.Regularity.RankExtensionExistence
 
 /-!
 Kernel applications of fibrewise label gluing and uniform regular splitting.
 The concrete examples retain an unused old colour and use different local
 colour rules on the two nonempty old fibres.
 -/
+
+@[expose] public section
 
 noncomputable section
 

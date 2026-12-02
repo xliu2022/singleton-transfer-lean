@@ -1,11 +1,15 @@
-import SingletonTransfer.Regularity.RationalRebalanceTolerance
-import SingletonTransfer.Regularity.RationalParentBlocks
-import SingletonTransfer.Regularity.ExplicitScheduledRankTwoApproximation
-import SingletonTransfer.Regularity.ExplicitVolumeFreeScheduledRebalance
-import SingletonTransfer.Regularity.PairParentSourceRegularity
+module
+
+public import SingletonTransfer.Regularity.RationalRebalanceTolerance
+public import SingletonTransfer.Regularity.RationalParentBlocks
+public import SingletonTransfer.Regularity.ExplicitScheduledRankTwoApproximation
+public import SingletonTransfer.Regularity.ExplicitVolumeFreeScheduledRebalance
+public import SingletonTransfer.Regularity.PairParentSourceRegularity
 
 /-! Every forward tolerance in the rank-two host construction is a
 computable positive rational function of the preceding finite parameters. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

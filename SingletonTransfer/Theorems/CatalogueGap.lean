@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.GuardGap
-import SingletonTransfer.Theorems.RootClassGap
+module
+
+public import SingletonTransfer.Weighted.GuardGap
+public import SingletonTransfer.Theorems.RootClassGap
 
 /-!
 # Capacity gaps for the finite catalogue
@@ -8,6 +10,8 @@ Both root-class capacities dominate the scalar value at data density zero.
 The explicit guard gap therefore leaves room for the loss from a sample of
 `q²` colors in either the general or the ordinary palette class.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

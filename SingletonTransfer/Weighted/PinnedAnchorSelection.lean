@@ -1,9 +1,13 @@
-import SingletonTransfer.Weighted.PinnedAnchorEvents
-import SingletonTransfer.Weighted.PinnedConditionalProduct
-import SingletonTransfer.Weighted.ChannelLowerThreshold
-import SingletonTransfer.Weighted.FiniteEventSelection
+module
+
+public import SingletonTransfer.Weighted.PinnedAnchorEvents
+public import SingletonTransfer.Weighted.PinnedConditionalProduct
+public import SingletonTransfer.Weighted.ChannelLowerThreshold
+public import SingletonTransfer.Weighted.FiniteEventSelection
 
 /-! # Selecting actual pinned anchors with two large conditional sections -/
+
+@[expose] public section
 
 noncomputable section
 

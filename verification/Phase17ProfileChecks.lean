@@ -1,11 +1,15 @@
-import SingletonTransfer.Regularity.ComplexProfileRestriction
-import SingletonTransfer.Regularity.ComplexBoundaryCells
+module
+
+public import SingletonTransfer.Regularity.ComplexProfileRestriction
+public import SingletonTransfer.Regularity.ComplexBoundaryCells
 
 /-!
 Finite kernel checks for independent multilayer profiles, unequal actual
 fiber masses, coherent profile domains, unrealized labels, restriction,
 empty clusters, and exact decomposition of a prescribed assignment set.
 -/
+
+@[expose] public section
 
 noncomputable section
 

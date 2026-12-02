@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.ExplicitCoarseRebalance
-import Mathlib.Data.Rat.Cast.Order
+module
+
+public import SingletonTransfer.Regularity.ExplicitCoarseRebalance
+public import Mathlib.Data.Rat.Cast.Order
 
 /-! Rational arithmetic evaluates the exact source-rebalancing tolerance. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

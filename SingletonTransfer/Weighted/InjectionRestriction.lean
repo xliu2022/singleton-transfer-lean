@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.PrescribedInjection
+module
+
+public import SingletonTransfer.Weighted.PrescribedInjection
 
 /-! Restricting a uniform injection to any subset gives the exact uniform injection law. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.PrescribedInjection

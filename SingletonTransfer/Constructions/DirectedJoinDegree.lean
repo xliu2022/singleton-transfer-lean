@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.DirectedJoin
-import SingletonTransfer.Transforms.PsiJoinRounding
+module
+
+public import SingletonTransfer.Constructions.DirectedJoin
+public import SingletonTransfer.Transforms.PsiJoinRounding
 
 /-! Minimum completion degrees of actual directed joins, for all three ordered positions. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.DirectedJoin

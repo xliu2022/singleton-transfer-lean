@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.DirectedJoin
-import SingletonTransfer.Palette.ExtendSupportedEmbedding
+module
+
+public import SingletonTransfer.Constructions.DirectedJoin
+public import SingletonTransfer.Palette.ExtendSupportedEmbedding
 
 /-! A supported all-data copy in a large join data part extends over every source isolate. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.DirectedJoin

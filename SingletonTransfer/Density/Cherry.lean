@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.Test
+module
+
+public import SingletonTransfer.Density.Test
 
 /-! Cherry density uses two ordered-pair tests with one common coordinate. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.CherryDensity

@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.ComplexCommonRefinement
+module
+
+public import SingletonTransfer.Regularity.ComplexCommonRefinement
 
 /-!
 Kernel examples for actual hierarchy refinement: unused labels, exact
 aggregation, incompatible common-refinement profiles, restricted cells,
 and empty alphabets with empty clusters.
 -/
+
+@[expose] public section
 
 noncomputable section
 

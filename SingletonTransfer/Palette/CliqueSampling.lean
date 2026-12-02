@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.Cliques
-import SingletonTransfer.Palette.ConditionalSampling
-import Mathlib.Data.Fintype.CardEmbedding
-import Mathlib.Data.Nat.Choose.Basic
+module
+
+public import SingletonTransfer.Palette.Cliques
+public import SingletonTransfer.Palette.ConditionalSampling
+public import Mathlib.Data.Fintype.CardEmbedding
+public import Mathlib.Data.Nat.Choose.Basic
 
 /-!
 # Sampling complete cliques with a prescribed color
@@ -11,6 +13,8 @@ positions, whose number is k! * choose(n,k). Averaging the distinguished
 position counts each conditional degree once; permutation symmetry then
 returns the same bound for each individual distinguished position.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

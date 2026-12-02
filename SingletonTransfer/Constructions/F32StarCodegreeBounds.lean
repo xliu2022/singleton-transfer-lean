@@ -1,9 +1,13 @@
-import SingletonTransfer.Constructions.F32DoubleStarImproved
-import SingletonTransfer.Constructions.F32CliqueDouble
-import SingletonTransfer.Hypergraph.F32WeightedExtension
+module
+
+public import SingletonTransfer.Constructions.F32DoubleStarImproved
+public import SingletonTransfer.Constructions.F32CliqueDouble
+public import SingletonTransfer.Hypergraph.F32WeightedExtension
 
 /-! Sum the finite double-star and double-clique link inequalities over the
 actual host vertices. The resulting bounds hold at every finite host order. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.F32
 

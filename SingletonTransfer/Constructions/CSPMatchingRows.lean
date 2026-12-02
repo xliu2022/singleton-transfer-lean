@@ -1,4 +1,6 @@
-import SingletonTransfer.Constructions.CSPLinearSatisfiability
+module
+
+public import SingletonTransfer.Constructions.CSPLinearSatisfiability
 
 /-!
 # Simultaneous pattern realization by the actual tagged linear rows
@@ -7,6 +9,8 @@ For every coloring of the lifted vertices, a single majority label at each
 base vertex is realized by a row in every prescribed tag block. This keeps
 the actual witnesses needed to compile whole colored patterns.
 -/
+
+@[expose] public section
 
 noncomputable section
 

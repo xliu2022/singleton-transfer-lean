@@ -1,7 +1,11 @@
-import SingletonTransfer.Transforms.RationalPolynomialCertificate
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import SingletonTransfer.Transforms.RationalPolynomialCertificate
+public import Mathlib.Data.Fin.Tuple.Basic
 
 /-! # Arithmetic operations and finite sums for rational certificates -/
+
+@[expose] public section
 
 namespace SingletonTransfer.RationalPolynomial
 

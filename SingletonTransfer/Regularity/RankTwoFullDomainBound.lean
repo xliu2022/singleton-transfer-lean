@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.RankTwoHostConstructionBounds
+module
+
+public import SingletonTransfer.Regularity.RankTwoHostConstructionBounds
 
 /-! The actual original-domain extension retains the same displayed complexity. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.ComplexPartition

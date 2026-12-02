@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FaceRegularityExistence
-import SingletonTransfer.Regularity.PolyadClique
+module
+
+public import SingletonTransfer.Regularity.FaceRegularityExistence
+public import SingletonTransfer.Regularity.PolyadClique
 
 /-!
 # Simultaneous top-face regularity for actual hypergraph hosts
@@ -9,6 +11,8 @@ One shared face partition works for every cluster constituent. Irregular
 polyads are measured by their actual clique counts, and regularity uses the
 host's actual relative density in each lower graph.
 -/
+
+@[expose] public section
 
 noncomputable section
 

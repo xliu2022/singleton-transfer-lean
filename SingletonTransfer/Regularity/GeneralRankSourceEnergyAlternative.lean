@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RankThreeSourceEnergyAlternative
-import SingletonTransfer.Regularity.GeneralEncodedBoundary
+module
+
+public import SingletonTransfer.Regularity.RankThreeSourceEnergyAlternative
+public import SingletonTransfer.Regularity.GeneralEncodedBoundary
 
 /-!
 # Actual arbitrary-rank source success or an average energy increment
@@ -11,6 +13,8 @@ source. The high-gap threshold depends only on the edit budget and the
 source colour count; it is independent of the current alphabet and index
 count. This supplies the source half of a general geometric iteration.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.TensorDerivativeEnergy
-import SingletonTransfer.Weighted.ChannelCenteredNorm
+module
+
+public import SingletonTransfer.Weighted.TensorDerivativeEnergy
+public import SingletonTransfer.Weighted.ChannelCenteredNorm
 
 /-! # Head/tail orthogonality for the finite tensor derivative -/
+
+@[expose] public section
 
 noncomputable section
 

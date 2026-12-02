@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.IndependentMarginals
-import SingletonTransfer.Weighted.CoordinateBudgetBasic
+module
+
+public import SingletonTransfer.Weighted.IndependentMarginals
+public import SingletonTransfer.Weighted.CoordinateBudgetBasic
 
 /-!
 # Actual finite law distances and product replacement
@@ -8,6 +10,8 @@ All distances are finite sums of absolute differences. Their product bound
 is proved from the common subprobability law given by coordinatewise minima,
 so no coupling or convergence hypothesis is imported as an assumption.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedKernel

@@ -1,9 +1,13 @@
-import SingletonTransfer.Palette.RootAnchorSystems
-import SingletonTransfer.Palette.AnchoredRootLabelling
-import Mathlib.Data.Finset.Prod
+module
+
+public import SingletonTransfer.Palette.RootAnchorSystems
+public import SingletonTransfer.Palette.AnchoredRootLabelling
+public import Mathlib.Data.Finset.Prod
 
 /-! Sharp color counts for root anchors. A cooccurrence whose two endpoints
 are already present costs only one extra color. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.BoundedRainbowCoordinateDegree
+module
+
+public import SingletonTransfer.Palette.BoundedRainbowCoordinateDegree
 
 /-!
 # A sample size chosen before all root-pinning palettes
@@ -7,6 +9,8 @@ A quadratic lower bound on the exponential supplies an elementary finite
 sample bound. The root-pinning event budget depends only on the requested
 gap and the number of roots.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

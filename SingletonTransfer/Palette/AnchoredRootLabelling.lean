@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.RootWitnesses
-import SingletonTransfer.Palette.RootPatternTestability
-import SingletonTransfer.Palette.BoundedRootLabellingObstruction
+module
+
+public import SingletonTransfer.Palette.RootWitnesses
+public import SingletonTransfer.Palette.RootPatternTestability
+public import SingletonTransfer.Palette.BoundedRootLabellingObstruction
 
 /-!
 # Gluing bounded label witnesses around common root anchors
@@ -10,6 +12,8 @@ anchors. A bounded invalid induced palette can therefore be united with
 those witnesses. Any valid local labelling on that union reflects to the
 proposed global labels, giving a genuine global root labelling.
 -/
+
+@[expose] public section
 
 noncomputable section
 

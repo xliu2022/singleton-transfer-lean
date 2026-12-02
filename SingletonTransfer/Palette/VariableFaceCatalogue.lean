@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.RealFaceCatalogue
+module
+
+public import SingletonTransfer.Palette.RealFaceCatalogue
 
 /-!
 # The exact finite catalogue with every bounded nonempty alphabet size
@@ -7,6 +9,8 @@ The size of each typed face alphabet is part of the code. Every integer
 from one to the manuscript binomial bound occurs, so the list is literal
 up to alphabet bijections and does not rely on padding unused symbols.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.VariableFaceCatalogue
 

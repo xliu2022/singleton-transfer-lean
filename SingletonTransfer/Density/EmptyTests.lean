@@ -1,4 +1,6 @@
-import SingletonTransfer.Density.Test
+module
+
+public import SingletonTransfer.Density.Test
 
 /-!
 # Empty coordinate tests recover ordinary Turán density
@@ -7,6 +9,8 @@ The finite definitions use different normalizations. The existing collision
 bound bridges `k! |E| / n^k` and `|E| / choose(n,k)`, with an error absorbed
 by the arbitrary positive tolerance in coordinate-test density.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.TestDensity
 

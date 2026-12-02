@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.BlockVariance
-import SingletonTransfer.Weighted.LawDistance
+module
+
+public import SingletonTransfer.Weighted.BlockVariance
+public import SingletonTransfer.Weighted.LawDistance
 
 /-!
 # Empirical observation laws on reservoir blocks
@@ -8,6 +10,8 @@ Two-slot homogeneity bounds the expected distance between the actual
 empirical distributions of two blocks. The alphabet occurs only as its
 cardinality in the final estimate.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedKernel

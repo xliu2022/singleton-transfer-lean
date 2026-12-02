@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.EncodedCatalogue
-import SingletonTransfer.Theorems.ProductObstruction
-import SingletonTransfer.Theorems.EffectiveFaceCompiler
+module
+
+public import SingletonTransfer.Palette.EncodedCatalogue
+public import SingletonTransfer.Theorems.ProductObstruction
+public import SingletonTransfer.Theorems.EffectiveFaceCompiler
 
 /-!
 # The actual finite graph for the uniform palette obstruction
@@ -11,6 +13,8 @@ palette in every vertex order, while every palette above the root-class
 capacity colours it. These are finite structural statements; no uniform
 density characterization is used here.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.UniformPaletteTransfer
 

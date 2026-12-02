@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.CompleteComplexCounts
+module
+
+public import SingletonTransfer.Regularity.CompleteComplexCounts
 
 /-!
 # Relative counts of actual lower domains
@@ -8,6 +10,8 @@ pattern. Its outside fibers are all the same actual lower domain.
 Consequently global complex counting gives the corresponding local count,
 with no loss from the unused outside coordinates.
 -/
+
+@[expose] public section
 
 noncomputable section
 

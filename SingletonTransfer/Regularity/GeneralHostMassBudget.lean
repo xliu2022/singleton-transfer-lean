@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.TripleHostMassBudget
-import SingletonTransfer.Weighted.EmpiricalSampling
+module
+
+public import SingletonTransfer.Regularity.TripleHostMassBudget
+public import SingletonTransfer.Weighted.EmpiricalSampling
 
 /-!
 # Crossing mass and fixed-host energy gains at arbitrary rank
@@ -9,6 +11,8 @@ the number of equal classes is at least twice the pair-collision count.
 The resulting original-host energy gain depends on rank and retained
 volume, but not on the number of current classes or their alphabets.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

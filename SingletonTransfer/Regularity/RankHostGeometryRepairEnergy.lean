@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankHostGeometryRepair
-import SingletonTransfer.Regularity.RankHostSourceProgress
-import SingletonTransfer.Regularity.HostRawFaceRepairEnergy
+module
+
+public import SingletonTransfer.Regularity.RankHostGeometryRepair
+public import SingletonTransfer.Regularity.RankHostSourceProgress
+public import SingletonTransfer.Regularity.HostRawFaceRepairEnergy
 
 /-!
 # Actual full-profile repair of a bundled arbitrary-rank geometry
@@ -10,6 +12,8 @@ hierarchy profile. Its actual weighted edit bound controls the raw
 upper-rank patch on the original host, including genuine parent
 collisions. These wrappers use precisely the repaired geometric state.
 -/
+
+@[expose] public section
 
 noncomputable section
 

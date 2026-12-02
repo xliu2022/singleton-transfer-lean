@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.CardinalUniformSelectedRankCompletion
-import SingletonTransfer.Regularity.SelectedHierarchyCompletion
+module
+
+public import SingletonTransfer.Regularity.CardinalUniformSelectedRankCompletion
+public import SingletonTransfer.Regularity.SelectedHierarchyCompletion
 
 /-!
 # Full selected completion uniform in bounded index sets
@@ -9,6 +11,8 @@ type. A numerical bound on its cardinality controls every intermediate
 profile count and balance budget, so the cutoff can be used as a later
 class-order request in the monochromatic vertex refinement construction.
 -/
+
+@[expose] public section
 
 noncomputable section
 

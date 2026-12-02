@@ -1,5 +1,7 @@
-import SingletonTransfer.Transforms.RationalPolynomialOperations
-import SingletonTransfer.Transforms.TernaryRepairStability
+module
+
+public import SingletonTransfer.Transforms.RationalPolynomialOperations
+public import SingletonTransfer.Transforms.TernaryRepairStability
 
 /-!
 # Rational polynomial encoding of the ternary repair conditions
@@ -8,6 +10,8 @@ The crossing variable replaces the maximum defining `phi`. Every entry
 of the input and output arrays is a rational polynomial, so the scalar
 repair implication can be certified by finite rational grid checks.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.TernaryPolynomial
 

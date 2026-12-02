@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.Relative
+module
+
+public import SingletonTransfer.Regularity.Relative
 
 /-!
 # Discrepancy on finite unions of an intersection-closed test family
@@ -8,6 +10,8 @@ identity. Induction on an actual finite union therefore gives the factor
 `2^q - 1` from single-test estimates. The regularity conversion pays the
 square of the requested final error, including for small single tests.
 -/
+
+@[expose] public section
 
 noncomputable section
 

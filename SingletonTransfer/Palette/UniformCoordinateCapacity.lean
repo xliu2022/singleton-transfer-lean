@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.CoordinateDegreeRationalApproximation
-import SingletonTransfer.Palette.CoordinateClassCapacity
-import SingletonTransfer.Weighted.EmpiricalSampling
+module
+
+public import SingletonTransfer.Palette.CoordinateDegreeRationalApproximation
+public import SingletonTransfer.Palette.CoordinateClassCapacity
+public import SingletonTransfer.Weighted.EmpiricalSampling
 
 /-!
 # Uniform finite palettes realize the deficient degree supremum
@@ -11,6 +13,8 @@ Projection is an actual homomorphism, so avoidance of every forbidden
 palette is preserved. The final cofinality theorem ranges over the full
 deficient class and has no prescribed color-order bound.
 -/
+
+@[expose] public section
 
 noncomputable section
 

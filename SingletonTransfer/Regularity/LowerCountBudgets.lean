@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.LowerDomainCounts
+module
+
+public import SingletonTransfer.Regularity.LowerDomainCounts
 
 /-!
 # One lower tolerance for ordinary and doubled counts
@@ -8,6 +10,8 @@ product is a positive common budget for all local and doubled complexes.
 The tolerance below depends only on that product and the finite number of
 lower faces, before any vertex classes or actual relations are chosen.
 -/
+
+@[expose] public section
 
 noncomputable section
 

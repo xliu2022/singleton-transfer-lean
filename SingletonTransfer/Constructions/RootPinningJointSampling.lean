@@ -1,6 +1,8 @@
-import SingletonTransfer.Constructions.RootPinningMixedProbability
-import SingletonTransfer.Palette.RainbowDegreeConcentration
-import SingletonTransfer.Weighted.FiniteAvoidance
+module
+
+public import SingletonTransfer.Constructions.RootPinningMixedProbability
+public import SingletonTransfer.Palette.RainbowDegreeConcentration
+public import SingletonTransfer.Weighted.FiniteAvoidance
 
 /-!
 # Joint rainbow samples with every required mixed tuple
@@ -9,6 +11,8 @@ The degree events and all cross-sample pair events are bounded in one
 actual finite product probability space. The resulting sample supplies
 strict degree inequalities and literal allowed tuples simultaneously.
 -/
+
+@[expose] public section
 
 noncomputable section
 

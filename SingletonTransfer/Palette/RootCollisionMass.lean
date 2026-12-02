@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.RootLabellingWeights
-import SingletonTransfer.Palette.CoordinateDeletion
+module
+
+public import SingletonTransfer.Palette.RootLabellingWeights
+public import SingletonTransfer.Palette.CoordinateDeletion
 
 /-!
 # Exact collision loss for independent root-label classes
@@ -9,6 +11,8 @@ Their exact ternary mass is three times the root-square sum minus twice
 the root-cube sum. The estimate applies to arbitrary real weights and
 actual no-repeat classes, with no optimality premise.
 -/
+
+@[expose] public section
 
 noncomputable section
 

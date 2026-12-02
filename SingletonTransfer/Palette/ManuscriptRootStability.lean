@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.ManuscriptStableBlocks
-import SingletonTransfer.Transforms.ManuscriptStabilityEstimates
+module
+
+public import SingletonTransfer.Palette.ManuscriptStableBlocks
+public import SingletonTransfer.Transforms.ManuscriptStabilityEstimates
 
 /-! Manuscript Lemma 5.7 at its displayed epsilon, yielding literal
 original root/data sets and a deficient subrelation on the data set. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

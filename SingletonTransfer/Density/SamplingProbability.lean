@@ -1,10 +1,12 @@
-import SingletonTransfer.Density.SamplingCounting
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Probability.UniformOn
-import Mathlib.Probability.Moments.SubGaussian
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Ring
+module
+
+public import SingletonTransfer.Density.SamplingCounting
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Probability.UniformOn
+public import Mathlib.Probability.Moments.SubGaussian
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
 
 /-!
 # Finite independent sampling
@@ -13,6 +15,8 @@ These probability estimates are used to pass from arbitrarily large hosts to
 hosts of every sufficiently large order. Uniform samples are drawn with
 replacement; the final union bound also excludes repeated vertices.
 -/
+
+@[expose] public section
 
 noncomputable section
 

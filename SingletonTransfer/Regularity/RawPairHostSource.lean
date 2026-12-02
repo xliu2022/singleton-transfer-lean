@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.HostSourceExtension
+module
+
+public import SingletonTransfer.Regularity.HostSourceExtension
 
 /-!
 # The actual bounded pair labels as one whole-host source
@@ -9,6 +11,8 @@ label. The source is defined on all unordered host vertex sets, using a
 fixed default outside the original crossing pairs. No new label partition
 or repair is supplied as an assumption.
 -/
+
+@[expose] public section
 
 noncomputable section
 

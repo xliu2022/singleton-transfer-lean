@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.RankExtensionExistence
+module
+
+public import SingletonTransfer.Regularity.RankExtensionExistence
 
 /-!
 # Extending an arbitrary admissible lower-rank hierarchy
@@ -9,6 +11,8 @@ initial hierarchy satisfying the stated regularity and equitability. The
 explicit prefix counting budgets provide the boundary volumes needed at
 each step; no strengthening of the initial regularity is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

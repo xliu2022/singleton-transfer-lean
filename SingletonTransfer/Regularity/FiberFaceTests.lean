@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.AssignmentFibers
-import SingletonTransfer.Regularity.PolyadClique
+module
+
+public import SingletonTransfer.Regularity.AssignmentFibers
+public import SingletonTransfer.Regularity.PolyadClique
 
 /-!
 # Slices of proper-face constraints are genuine clique tests
@@ -9,6 +11,8 @@ that does not contain that face depends on a proper subface. Finite
 intersections of these relations therefore form an actual one-polyad
 face test. No additional witness-representability assumption is used.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Density.UniformPaletteLower
-import SingletonTransfer.Reduced.Capacity
+module
+
+public import SingletonTransfer.Density.UniformPaletteLower
+public import SingletonTransfer.Reduced.Capacity
 
 /-!
 # The final density interface for an actual reduced approximation
@@ -10,6 +12,8 @@ and order cutoff, and the output is an actual dense forbidden-free reduced
 graph. The already proved reduced capacity theorem then closes the density
 upper bound. This file does not assert the geometric approximation itself.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.UniformDensity
 

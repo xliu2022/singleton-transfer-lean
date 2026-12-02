@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FiberLabeling
-import SingletonTransfer.Regularity.EquitableFaceSplit
+module
+
+public import SingletonTransfer.Regularity.FiberLabeling
+public import SingletonTransfer.Regularity.EquitableFaceSplit
 
 /-!
 # One equitable regular label above all actual boundary fibres
@@ -8,6 +10,8 @@ Every nonempty old fibre is split separately using the same uniform size
 cutoff. The fibrewise colourings are glued into one function on the whole
 assignment space. There is no union-bound cost for the number of old fibres.
 -/
+
+@[expose] public section
 
 noncomputable section
 

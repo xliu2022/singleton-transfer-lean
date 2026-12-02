@@ -1,7 +1,9 @@
-import SingletonTransfer.Weighted.GroupedRootCylinders
-import SingletonTransfer.Weighted.RootMassBudgets
-import SingletonTransfer.Weighted.LargeCoordinateSections
-import SingletonTransfer.Weighted.SmallProductConcentration
+module
+
+public import SingletonTransfer.Weighted.GroupedRootCylinders
+public import SingletonTransfer.Weighted.RootMassBudgets
+public import SingletonTransfer.Weighted.LargeCoordinateSections
+public import SingletonTransfer.Weighted.SmallProductConcentration
 
 /-!
 # Concentration of a literal partition into small root fibers
@@ -10,6 +12,8 @@ The supplied cylinders are actual coordinate sets with actual outside
 section bounds. The conclusion counts exceptional root labels and retains
 the literal three-quarter sections, including every zero-mass root label.
 -/
+
+@[expose] public section
 
 noncomputable section
 

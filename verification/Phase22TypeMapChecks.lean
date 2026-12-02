@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.TypeMapRegularity
+module
+
+public import SingletonTransfer.Regularity.TypeMapRegularity
 
 /-! Kernel checks for actual locally injective type maps. -/
+
+@[expose] public section
 
 noncomputable section
 

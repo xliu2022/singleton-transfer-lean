@@ -1,7 +1,11 @@
-import SingletonTransfer.Transforms.PhiInverse
-import SingletonTransfer.Transforms.PolynomialExtensionBound
+module
+
+public import SingletonTransfer.Transforms.PhiInverse
+public import SingletonTransfer.Transforms.PolynomialExtensionBound
 
 /-! The two actual low-degree equations used for the arithmetic transfer. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer

@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.K5PairSystem
-import SingletonTransfer.Cherry.K5ClassConditioning
+module
+
+public import SingletonTransfer.Cherry.K5PairSystem
+public import SingletonTransfer.Cherry.K5ClassConditioning
 
 /-! Every monochromatic pair has its entire neighbourhood in the opposite colour class. -/
+
+@[expose] public section
 
 noncomputable section
 

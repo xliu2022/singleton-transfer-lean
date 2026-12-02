@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.InjectionChannelContraction
+module
+
+public import SingletonTransfer.Weighted.InjectionChannelContraction
 
 /-! # A pointwise bound for actual punctured injection laws -/
+
+@[expose] public section
 
 namespace SingletonTransfer.InjectionChannel
 

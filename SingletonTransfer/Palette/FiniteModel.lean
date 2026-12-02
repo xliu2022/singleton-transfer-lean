@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.Lagrangian
-import Mathlib.Data.Fintype.EquivFin
+module
+
+public import SingletonTransfer.Palette.Lagrangian
+public import Mathlib.Data.Fintype.EquivFin
 
 /-!
 # Finite models and class capacities
@@ -8,6 +10,8 @@ All finite color types can be represented on `Fin n`, with the original number
 of colors retained. This gives a single small type over which class capacities
 can be taken; no bound on the number of colors is imposed.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.PartiteSupport
-import SingletonTransfer.Regularity.FaceRegularityStep
-import SingletonTransfer.Regularity.FaceRefinementCliqueTests
+module
+
+public import SingletonTransfer.Regularity.PartiteSupport
+public import SingletonTransfer.Regularity.FaceRegularityStep
+public import SingletonTransfer.Regularity.FaceRefinementCliqueTests
 
 /-!
 # Actual lower hypergraphs for individual polyads
@@ -11,6 +13,8 @@ polyad cell. Unrestricted face-union witnesses can be trimmed to these cells,
 so the relative regularity used in face refinement agrees with genuine
 hypergraph clique-union regularity.
 -/
+
+@[expose] public section
 
 noncomputable section
 

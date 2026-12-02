@@ -1,6 +1,10 @@
-import SingletonTransfer.Cherry.K5Averaging
+module
+
+public import SingletonTransfer.Cherry.K5Averaging
 
 /-! The sharp three-set mass inequalities behind the two classes of holes. -/
+
+@[expose] public section
 
 noncomputable section
 

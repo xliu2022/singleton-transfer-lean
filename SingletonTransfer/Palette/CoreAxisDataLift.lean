@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.CoreAxisSections
+module
+
+public import SingletonTransfer.Palette.CoreAxisSections
 
 /-! # A true core copy with small root sections lifts to one consistent data pattern -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.CoarseRebalanceParameters
+module
+
+public import SingletonTransfer.Regularity.CoarseRebalanceParameters
 
 /-! The source tolerance and numerical budgets with their actual explicit formula. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

@@ -1,7 +1,9 @@
-import SingletonTransfer.Transforms.Phi
-import Mathlib.Analysis.Calculus.Deriv.MeanValue
-import Mathlib.Analysis.Calculus.Deriv.Pow
-import Mathlib.Topology.Order.IntermediateValue
+module
+
+public import SingletonTransfer.Transforms.Phi
+public import Mathlib.Analysis.Calculus.Deriv.MeanValue
+public import Mathlib.Analysis.Calculus.Deriv.Pow
+public import Mathlib.Topology.Order.IntermediateValue
 
 /-!
 # Balancing the root and data coordinate degrees in uniformity three
@@ -11,6 +13,8 @@ strictly increasing, and minus three times that difference is the
 derivative of the actual cubic root objective. Consequently the crossing
 is its global maximum and the two coordinate degrees both equal Phi.
 -/
+
+@[expose] public section
 
 noncomputable section
 

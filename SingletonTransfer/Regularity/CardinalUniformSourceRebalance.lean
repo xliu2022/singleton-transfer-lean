@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FixedEnergyFaceRebalance
-import SingletonTransfer.Regularity.CardinalUniformFaceSplit
+module
+
+public import SingletonTransfer.Regularity.FixedEnergyFaceRebalance
+public import SingletonTransfer.Regularity.CardinalUniformFaceSplit
 
 /-!
 # Actual source rebalancing with numerical index bounds
@@ -9,6 +11,8 @@ and numerical index bound. The concentration cutoff then works for every
 actual index type of that bounded cardinality. This permits an actual
 source-or-energy-increment step with a uniform size cutoff.
 -/
+
+@[expose] public section
 
 noncomputable section
 

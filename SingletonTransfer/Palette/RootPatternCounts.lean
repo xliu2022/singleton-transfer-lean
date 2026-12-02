@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.RootLabellingPullback
-import SingletonTransfer.Palette.Clone
-import SingletonTransfer.Weighted.IndependentMarginals
+module
+
+public import SingletonTransfer.Palette.RootLabellingPullback
+public import SingletonTransfer.Palette.Clone
+public import SingletonTransfer.Weighted.IndependentMarginals
 
 /-! Actual labelled homomorphism events and bounded injective invalid images. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

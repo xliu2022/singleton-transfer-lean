@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.InitialVertexPartition
+module
+
+public import SingletonTransfer.Regularity.InitialVertexPartition
 
 /-!
 # Uniform parameters for the initial vertex partition
@@ -7,6 +9,8 @@ The block size is the prescribed multiple of `D` below `N / K`. Both the
 vertex threshold and the allowed number of blocks are fixed before the host,
 its pinned core, and its neighbourhood labels are supplied.
 -/
+
+@[expose] public section
 
 noncomputable section
 

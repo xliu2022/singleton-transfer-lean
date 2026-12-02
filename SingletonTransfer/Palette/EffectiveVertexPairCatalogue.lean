@@ -1,9 +1,13 @@
-import SingletonTransfer.Palette.EffectiveVertexPairObstruction
-import SingletonTransfer.Palette.EffectiveVertexPairParameters
-import SingletonTransfer.Palette.VertexPairCatalogueReceiving
+module
+
+public import SingletonTransfer.Palette.EffectiveVertexPairObstruction
+public import SingletonTransfer.Palette.EffectiveVertexPairParameters
+public import SingletonTransfer.Palette.VertexPairCatalogueReceiving
 
 /-! A displayed executable catalogue bound receives every palette above
 the genuine transformed vertex-pair capacity. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 open WeightedKernel

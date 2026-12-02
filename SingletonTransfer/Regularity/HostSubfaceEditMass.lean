@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HostEdgeWeight
-import SingletonTransfer.Density.FaceInfluence
+module
+
+public import SingletonTransfer.Regularity.HostEdgeWeight
+public import SingletonTransfer.Density.FaceInfluence
 
 /-!
 # Actual host mass affected by lower-face edits
@@ -9,6 +11,8 @@ sets first and then applying the exact factorial weights gives a factor k.
 In particular, pair edits contaminate at most three times their normalized
 mass in triples, independently of all partition alphabets and cell volumes.
 -/
+
+@[expose] public section
 
 noncomputable section
 

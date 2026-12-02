@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ApproximateRefinementEnergy
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Regularity.ApproximateRefinementEnergy
+public import SingletonTransfer.Weighted.SetSections
 
 /-!
 # A colour potential on one fixed weighted finite domain
@@ -8,6 +10,8 @@ The weights need not be a probability distribution. In particular they may
 be supported on actual rank-k vertex sets, with weight k! / N^k. Both
 decoding and source losses are measured in this same fixed measure.
 -/
+
+@[expose] public section
 
 noncomputable section
 

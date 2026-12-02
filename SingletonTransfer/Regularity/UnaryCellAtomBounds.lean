@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.UnaryRepresentativeWeights
+module
+
+public import SingletonTransfer.Regularity.UnaryRepresentativeWeights
 
 /-! An actual cell of definite mass gives a uniform bound on every atom. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.UnaryPartition

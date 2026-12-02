@@ -1,8 +1,12 @@
-import SingletonTransfer.Hypergraph.Uniform
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Data.Fintype.Prod
+module
+
+public import SingletonTransfer.Hypergraph.Uniform
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Data.Fintype.Prod
 
 /-! # Finite disjoint choices with independently varying source types -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FiniteGreedy
 

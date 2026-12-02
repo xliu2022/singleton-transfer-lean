@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ComplexRefinement
-import SingletonTransfer.Regularity.FaceRefinement
+module
+
+public import SingletonTransfer.Regularity.ComplexRefinement
+public import SingletonTransfer.Regularity.FaceRefinement
 
 /-!
 # Encoding complete lower profiles as face labels
@@ -9,6 +11,8 @@ by its actual vertices. Compressing the attained profiles gives a genuine
 face partition whose label bound depends only on the prescribed alphabets.
 Any refinement of this partition continues to remember every lower label.
 -/
+
+@[expose] public section
 
 noncomputable section
 
@@ -53,14 +57,14 @@ theorem ofAssignment_restrict_eq_iff (P : Labeling V s a) (X : Finset I)
     rw [liftLocal_globalRestrict, liftLocal_globalRestrict,
       h (liftFace X Y) (liftFace_subset X Y)]
 
-private def realizedProfileCount [∀ i, Fintype (V i)] (P : Labeling V s a) : ℕ :=
+def realizedProfileCount [∀ i, Fintype (V i)] (P : Labeling V s a) : ℕ :=
   Fintype.card (Set.range (ofAssignment P))
 
-private def compressedProfile [∀ i, Fintype (V i)] (P : Labeling V s a) :
+def compressedProfile [∀ i, Fintype (V i)] (P : Labeling V s a) :
     (∀ i, V i) → Fin (realizedProfileCount P) :=
   Fintype.equivFin (Set.range (ofAssignment P)) ∘ Set.rangeFactorization (ofAssignment P)
 
-private theorem compressedProfile_surjective [∀ i, Fintype (V i)]
+theorem compressedProfile_surjective [∀ i, Fintype (V i)]
     (P : Labeling V s a) : Function.Surjective (compressedProfile P) :=
   (Fintype.equivFin _).surjective.comp Set.rangeFactorization_surjective
 
@@ -72,7 +76,7 @@ private theorem compressedProfile_eq_iff [∀ i, Fintype (V i)]
   rw [(Fintype.equivFin _).injective.eq_iff, Subtype.ext_iff]
   rfl
 
-private theorem realizedProfileCount_pos [∀ i, Fintype (V i)] [∀ i, Nonempty (V i)]
+theorem realizedProfileCount_pos [∀ i, Fintype (V i)] [∀ i, Nonempty (V i)]
     (P : Labeling V s a) : 0 < realizedProfileCount P :=
   Fintype.card_pos_iff.mpr ⟨⟨ofAssignment P (Classical.choice inferInstance),
     ⟨Classical.choice inferInstance, rfl⟩⟩⟩

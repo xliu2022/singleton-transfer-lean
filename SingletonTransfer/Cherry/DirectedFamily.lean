@@ -1,8 +1,12 @@
-import SingletonTransfer.Cherry.DirectedSeeds
-import SingletonTransfer.Palette.FaceFamily
-import SingletonTransfer.Reduced.SourceComposition
+module
+
+public import SingletonTransfer.Cherry.DirectedSeeds
+public import SingletonTransfer.Palette.FaceFamily
+public import SingletonTransfer.Reduced.SourceComposition
 
 /-! The cherry reduced criterion for arbitrary finite forbidden types and all their vertex orders. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry

@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.BoundedTransversal
-import SingletonTransfer.Constructions.RootClass
-import Mathlib.Data.Finset.Powerset
+module
+
+public import SingletonTransfer.Palette.BoundedTransversal
+public import SingletonTransfer.Constructions.RootClass
+public import Mathlib.Data.Finset.Powerset
 
 /-!
 # A bounded induced obstruction to the root-deletion class
@@ -10,6 +12,8 @@ small vertex deletion leaves a forbidden homomorphism. Its entire color image
 is a small support, including any isolated source colors. The finite branching
 lemma then retains enough supports on at most `h * ∑ j ≤ q, h^j` colors.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.ComplexProfileRestriction
-import SingletonTransfer.Regularity.ProfileSampling
-import SingletonTransfer.Regularity.CleaningTransversals
+module
+
+public import SingletonTransfer.Regularity.ComplexProfileRestriction
+public import SingletonTransfer.Regularity.ProfileSampling
+public import SingletonTransfer.Regularity.CleaningTransversals
 
 /-!
 # Sampling and cleaning complete label profiles
@@ -11,6 +13,8 @@ fractions are exact global expectations. A finite average then selects one
 common global label profile and one index set with simultaneous local control.
 Local vertex realizations are supplied separately by lower-complex counts.
 -/
+
+@[expose] public section
 
 noncomputable section
 

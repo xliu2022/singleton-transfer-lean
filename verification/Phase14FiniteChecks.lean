@@ -1,5 +1,9 @@
-import SingletonTransfer.Density.Clique
-import SingletonTransfer.Regularity.Relative
+module
+
+public import SingletonTransfer.Density.Clique
+public import SingletonTransfer.Regularity.Relative
+public meta import SingletonTransfer.Density.Clique
+public meta import SingletonTransfer.Regularity.Relative
 
 /-!
 Boundary checks for actual ordered versus unordered counts. In the 3-uniform
@@ -7,6 +11,8 @@ singleton test, the domain contains 27 tuples but only six ordered edges.
 Nullary relations and empty vertex types retain their correct one-tuple case.
 The evaluations and the kernel-checked assertions are kept separate.
 -/
+
+@[expose] public section
 
 open SingletonTransfer
 

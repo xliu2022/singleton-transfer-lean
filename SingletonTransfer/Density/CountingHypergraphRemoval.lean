@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.RemovalThresholds
-import SingletonTransfer.Regularity.SourceStabilizationBound
+module
+
+public import SingletonTransfer.Density.RemovalThresholds
+public import SingletonTransfer.Regularity.SourceStabilizationBound
 
 /-! A displayed forward source bound gives a displayed actual removal
 threshold, using the supplied proved counted-lift parameters. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.KGraph

@@ -1,5 +1,7 @@
-import SingletonTransfer.Theorems.OrdinaryObstruction
-import SingletonTransfer.Hypergraph.EdgeDensity
+module
+
+public import SingletonTransfer.Theorems.OrdinaryObstruction
+public import SingletonTransfer.Hypergraph.EdgeDensity
 
 /-!
 # Capacity of the actual ordinary obstruction
@@ -9,6 +11,8 @@ palettes, its homomorphism-free class has exactly the capacity of the original
 root-deletion class. Both inequalities follow from the actual graph mapping
 properties of the constructed obstruction.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette.GuardedCatalogue
 

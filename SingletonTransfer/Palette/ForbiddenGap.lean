@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.ClassCapacity
-import SingletonTransfer.Palette.RandomHom
+module
+
+public import SingletonTransfer.Palette.ClassCapacity
+public import SingletonTransfer.Palette.RandomHom
 
 /-!
 # A strict gap for deficient capacities
@@ -8,6 +10,8 @@ A single finite rainbow member of the forbidden family supplies a quantitative
 gap that holds uniformly over every finite deficient palette. The same bound
 therefore applies to the symmetric rainbow subclass.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

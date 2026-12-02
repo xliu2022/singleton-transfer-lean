@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.OneFreeRestriction
-import SingletonTransfer.Density.TestTransport
+module
+
+public import SingletonTransfer.Density.OneFreeRestriction
+public import SingletonTransfer.Density.TestTransport
 
 /-! # Uniform forbidden-copy forcing in every sufficiently large vertex subset -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

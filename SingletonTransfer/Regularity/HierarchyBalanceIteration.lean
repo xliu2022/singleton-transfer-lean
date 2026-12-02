@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.RankProfileBalance
+module
+
+public import SingletonTransfer.Regularity.RankProfileBalance
 
 /-!
 # Balance along an actual finite hierarchy
@@ -9,6 +11,8 @@ truncation. Starting from any already balanced prefix, successive new
 ranks add only their own profile-volume errors. One final error budget
 controls every intermediate prefix, without revisiting older errors.
 -/
+
+@[expose] public section
 
 noncomputable section
 

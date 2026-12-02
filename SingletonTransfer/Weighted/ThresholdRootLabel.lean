@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.RootPartitionFibers
+module
+
+public import SingletonTransfer.Weighted.RootPartitionFibers
 
 /-! Choosing a genuine root above a specified section threshold. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer

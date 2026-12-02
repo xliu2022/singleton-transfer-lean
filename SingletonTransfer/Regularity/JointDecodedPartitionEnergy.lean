@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.InjectedPartitionEnergy
+module
+
+public import SingletonTransfer.Regularity.InjectedPartitionEnergy
 
 /-!
 # One joint decoder controls both the partition and the source
@@ -8,6 +10,8 @@ Its decoded projections supply the old-label decoder and the new source.
 Every error in either projection is a genuine error of that same joint
 source. The energy capacity still depends only on the original colours.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Reduced.Basic
-import SingletonTransfer.Hypergraph.Relabel
+module
+
+public import SingletonTransfer.Reduced.Basic
+public import SingletonTransfer.Hypergraph.Relabel
 
 /-! Actual reduced embeddings compose with arbitrary source graph embeddings. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ReducedGraph
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Cherry.ObservationLaws
-import SingletonTransfer.Cherry.ReservoirGaps
+module
+
+public import SingletonTransfer.Cherry.ObservationLaws
+public import SingletonTransfer.Cherry.ReservoirGaps
 
 /-!
 # Quantitative laws supplied by actual ordered reservoirs
@@ -9,6 +11,8 @@ mixture. Every reference profile mixture is close to any fixed three-gap
 reference law. Two blocks in the same pair gap have the asserted expected
 empirical-law distance.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry

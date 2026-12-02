@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.TwoPositionRemainder
+module
+
+public import SingletonTransfer.Weighted.TwoPositionRemainder
 
 /-! # Exact images of the actual prescribed and retained partial injections -/
+
+@[expose] public section
 
 noncomputable section
 

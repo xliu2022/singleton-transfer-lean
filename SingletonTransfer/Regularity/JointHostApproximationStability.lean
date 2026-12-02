@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.JointHostColourApproximation
-import SingletonTransfer.Regularity.ChangedSourceFamilyEnergy
-import SingletonTransfer.Regularity.WeakRegularityEdits
+module
+
+public import SingletonTransfer.Regularity.JointHostColourApproximation
+public import SingletonTransfer.Regularity.ChangedSourceFamilyEnergy
+public import SingletonTransfer.Regularity.WeakRegularityEdits
 
 /-!
 # Source stability of the actual joint host approximation
@@ -15,6 +17,8 @@ fractions. Its weak fine regularity holds at every error whose cubic edit
 budget dominates the construction's edit fraction and whose half-error
 dominates the original weak source tolerance.
 -/
+
+@[expose] public section
 
 noncomputable section
 

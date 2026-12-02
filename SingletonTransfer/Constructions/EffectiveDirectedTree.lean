@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.DirectedTreeObstruction
-import SingletonTransfer.Constructions.EffectiveMixedTree
+module
+
+public import SingletonTransfer.Constructions.DirectedTreeObstruction
+public import SingletonTransfer.Constructions.EffectiveMixedTree
 
 /-! A terminating, fully finite directed-tree construction with every choice of input blocks. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

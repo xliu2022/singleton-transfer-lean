@@ -1,10 +1,14 @@
-import SingletonTransfer.Cherry.K5Holes
-import SingletonTransfer.Cherry.K5PairFractions
-import SingletonTransfer.Cherry.K5ThreeSetMass
-import SingletonTransfer.Ramsey.FiniteSubset
+module
+
+public import SingletonTransfer.Cherry.K5Holes
+public import SingletonTransfer.Cherry.K5PairFractions
+public import SingletonTransfer.Cherry.K5ThreeSetMass
+public import SingletonTransfer.Ramsey.FiniteSubset
 
 /-! Simultaneous Ramsey homogeneity for intersections of finitely many
 holes. The index bound is independent of the probability space and its law. -/
+
+@[expose] public section
 
 noncomputable section
 

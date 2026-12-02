@@ -1,7 +1,11 @@
-import SingletonTransfer.Transforms.RationalThresholdParameters
-import Mathlib.Data.Rat.Cast.Order
+module
+
+public import SingletonTransfer.Transforms.RationalThresholdParameters
+public import Mathlib.Data.Rat.Cast.Order
 
 /-! Effective preservation of any prescribed rational ternary threshold. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

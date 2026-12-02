@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.PairHostGeometry
-import Mathlib.Data.Nat.Choose.Cast
+module
+
+public import SingletonTransfer.Regularity.PairHostGeometry
+public import Mathlib.Data.Nat.Choose.Cast
 
 /-!
 # Actual crossing-domain coverage in the original host
@@ -10,6 +12,8 @@ rank. For triples, the genuine complement has mass at most three times
 the discarded-vertex budget plus three divided by the retained class
 count. No exceptional-event containment is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

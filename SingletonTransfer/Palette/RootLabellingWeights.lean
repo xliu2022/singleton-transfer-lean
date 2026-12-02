@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.RootLabellingPullback
-import SingletonTransfer.Palette.CoordinateClassCapacity
-import SingletonTransfer.Constructions.RootMassBounds
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Palette.RootLabellingPullback
+public import SingletonTransfer.Palette.CoordinateClassCapacity
+public import SingletonTransfer.Constructions.RootMassBounds
+public import SingletonTransfer.Weighted.SetSections
 
 /-!
 # Actual color-block weights of a root labelling
@@ -11,6 +13,8 @@ keeps each data atom and aggregates exactly each labelled root block.
 The scalar root-mass inequalities therefore apply to the original labelled
 palette, with its actual block masses.
 -/
+
+@[expose] public section
 
 noncomputable section
 

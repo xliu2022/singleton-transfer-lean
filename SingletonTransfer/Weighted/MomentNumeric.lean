@@ -1,10 +1,12 @@
-import Mathlib.Algebra.Order.Ring.GeomSum
-import Mathlib.Data.Nat.Choose.Basic
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Algebra.Order.Ring.GeomSum
+public import Mathlib.Data.Nat.Choose.Basic
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
 
 /-!
 # Scalar estimates for optimal palette weights
@@ -13,6 +15,8 @@ The correction and threshold are the manuscript's A and gamma. The first
 estimate uses a finite geometric sum. The second combines the two collision
 moments with their exact coefficients.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.MomentBounds
 

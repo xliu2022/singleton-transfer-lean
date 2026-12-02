@@ -1,0 +1,130 @@
+{
+  "status": "passed",
+  "platform": "macOS arm64; separately built canonical Challenge and Solution exports; local comparison without Linux sandbox",
+  "verifier_revision": "351a8fde2398f75215fc3e4ada37061d0ef4f151",
+  "lean": "Lean (version 4.35.0-rc2, arm64-apple-darwin24.6.0, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)",
+  "principal_theorems": [
+    "SingletonTransfer.Registry.ordinary_transfer",
+    "SingletonTransfer.Registry.uniform_transfer",
+    "SingletonTransfer.Registry.vertex_pair_transfer",
+    "SingletonTransfer.Registry.rational_transfer",
+    "SingletonTransfer.Registry.cherry_transfer"
+  ],
+  "executable_definitions": [
+    "SingletonTransfer.Registry.bound",
+    "SingletonTransfer.Registry.ordinaryGraph",
+    "SingletonTransfer.Registry.uniformGraph",
+    "SingletonTransfer.Registry.vertexPairGraph",
+    "SingletonTransfer.Registry.rationalGraph",
+    "SingletonTransfer.Registry.cherryGraph"
+  ],
+  "transitive_axioms": {
+    "SingletonTransfer.Registry.ordinary_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.Registry.uniform_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.Registry.vertex_pair_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.Registry.rational_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.Registry.cherry_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.Registry.bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.Registry.ordinaryGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.Registry.uniformGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.Registry.vertexPairGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.Registry.rationalGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.Registry.cherryGraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sources": {
+    "Challenge.lean": "c628a7eaa9235591a4d37c34fbd119c059349744dfe8d299cfd270e9f2c0889c",
+    "Solution.lean": "c02ee5d58db62e42c0f391f4caade8d2bf465e6a426558390a61bf7246b06a8e",
+    "comparator.json": "659b0d16389c0b7ca5ca56fbc2878ec1d0daf4594aedb5865cd4ebff529c91c7",
+    "formalization.yaml": "402b7e7504623bed082bad8dc0084be80ee392b7de4cd5a71ebbd03386778da6",
+    "lean-toolchain": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a",
+    "lake-manifest.json": "4d681960d8ec718a7dc70b5e8e4bb1b0ff6b9f37b6f3c65875026788a6795819"
+  },
+  "exports": {
+    "canonical.export": {
+      "bytes": 36192051,
+      "sha256": "1e9d5269a840650c2206f9a359c21ebd764daad504d5f64429ae767c4a5a3126"
+    },
+    "solution.export": {
+      "bytes": 574012483,
+      "sha256": "0b24458aed3a5b05a77cd4e7f43e56f08ee46a33feabc2780be3d48a2b7f8c3e"
+    }
+  },
+  "comparator_seconds": 89.7,
+  "comparator_log_sha256": "13f825408bda946502c05bcf70372dfc06978feaf8869d3eb1bb9eb7ccdd4cab",
+  "static_checks": {
+    "source_files": 1706,
+    "lean_parsed_headers": 1706,
+    "source_issues": [],
+    "maximum_source_lines": 8423,
+    "challenge_lines": 158,
+    "challenge_bytes": 7814,
+    "challenge_direct_imports": [
+      "Mathlib.Data.Fintype.Pi",
+      "Mathlib.Data.Fintype.Powerset",
+      "Mathlib.Data.Nat.Choose.Sum",
+      "Mathlib.Analysis.Real.Sqrt"
+    ],
+    "metadata_origin": "source-based",
+    "pinned_packages": 9
+  },
+  "library_checks": {
+    "modules_rebuilt": 1630,
+    "modules_reused": 0,
+    "axiom_queries": 8326,
+    "kernel_replay_targets": 8326,
+    "statement_queries": 8338,
+    "computability_queries": 28,
+    "auxiliary_check_files_with_no_diagnostics": 70,
+    "report_sha256": {
+      "verification/build-results.json": "f00b12bd4a80da0154afcf743fcbeb59e8fea81d77abb2446a31e19a93aec7f0",
+      "verification/kernel-replay.json": "ae66e6d674e510d4003e5a3770e20259bd48f27ce080fb1498d27cc5727349f8",
+      "verification/phase46-statement-audit.json": "b05ebfb307abc4f3552ce788ea04455f6b89ba31d276c2a78f09bdaddc2f1242",
+      "verification/phase46-computability-audit.json": "b201837e71003ed844373cafb4b8178547e3996e3c34643c7cc5fe7d70ea3978"
+    }
+  },
+  "registered_axiom_log_sha256": "e6c33ac1581a9b8031af20f20690ab0c5381c08810980b7f11e5e152c5131696"
+}

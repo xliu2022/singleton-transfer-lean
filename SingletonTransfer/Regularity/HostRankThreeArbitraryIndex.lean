@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.HostRankThreeArbitraryClasses
+module
+
+public import SingletonTransfer.Regularity.HostRankThreeArbitraryClasses
 
 /-!
 # Arbitrary finite old indices for the complete rank-three constructor
@@ -7,6 +9,8 @@ Only the input index coordinates are changed. The same final hierarchy is
 embedded back into the original host, with genuine coordinate embeddings
 into the actual original classes and the original-host source edit budget.
 -/
+
+@[expose] public section
 
 noncomputable section
 

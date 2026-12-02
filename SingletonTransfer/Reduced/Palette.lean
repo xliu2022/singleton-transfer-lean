@@ -1,5 +1,7 @@
-import SingletonTransfer.Reduced.Basic
-import SingletonTransfer.Palette.FaceFamily
+module
+
+public import SingletonTransfer.Reduced.Basic
+public import SingletonTransfer.Palette.FaceFamily
 
 /-!
 # Palette colorings and reduced embeddings
@@ -9,6 +11,8 @@ class. Conversely, a reduced embedding into a constant palette pulls the index
 order back to the original vertices and supplies a face coloring in that order.
 Both constructions retain every vertex and every face of the source graph.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ReducedGraph
 

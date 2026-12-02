@@ -1,5 +1,7 @@
-import SingletonTransfer.Density.UniformPaletteLower
-import SingletonTransfer.Theorems.UniformPaletteTransfer
+module
+
+public import SingletonTransfer.Density.UniformPaletteLower
+public import SingletonTransfer.Theorems.UniformPaletteTransfer
 
 /-!
 # Uniform-density lower bounds for the computed single forbidden graph
@@ -8,6 +10,8 @@ The completed capacity identity and the actual random-colouring lower bound
 give a standard uniform-density lower bound for the computable output graph.
 The density-to-capacity upper bound is a separate regularity theorem.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.UniformPaletteTransfer
 

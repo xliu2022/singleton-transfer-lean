@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ComplexEditRegularity
+module
+
+public import SingletonTransfer.Regularity.ComplexEditRegularity
 
 /-!
 # Top regularity after relative boundary edits
@@ -8,6 +10,8 @@ the regularity parameters. The old top error is never divided by the lower
 profile volume. That volume only specifies how small the lower-label edits
 must be to meet the relative boundary budget.
 -/
+
+@[expose] public section
 
 noncomputable section
 

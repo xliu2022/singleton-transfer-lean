@@ -1,7 +1,9 @@
-import SingletonTransfer.Hypergraph.PartiteCopies
-import SingletonTransfer.Regularity.EmbeddedPartiteGraph
-import SingletonTransfer.Regularity.PartiteEmbedding
-import SingletonTransfer.Regularity.UnaryProfileMass
+module
+
+public import SingletonTransfer.Hypergraph.PartiteCopies
+public import SingletonTransfer.Regularity.EmbeddedPartiteGraph
+public import SingletonTransfer.Regularity.PartiteEmbedding
+public import SingletonTransfer.Regularity.UnaryProfileMass
 
 /-!
 # Actual partite relation networks and their weighted copies
@@ -10,6 +12,8 @@ Each face relation is an actual finite set of assignments. Its unordered
 partite graph has exactly those edges. Full assignments, including isolated
 source vertices, correspond to actual prescribed-part embeddings.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedPartite

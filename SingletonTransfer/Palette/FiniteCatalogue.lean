@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.FiniteSearch
-import SingletonTransfer.Palette.RationalWeights
+module
+
+public import SingletonTransfer.Palette.FiniteSearch
+public import SingletonTransfer.Palette.RationalWeights
 
 /-!
 # A finite catalogue with rational density certificates
@@ -7,6 +9,8 @@ import SingletonTransfer.Palette.RationalWeights
 Every color type in the catalogue is a canonical `Fin n` below an explicit
 bound. The defining tests use finite maps and rational arithmetic.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

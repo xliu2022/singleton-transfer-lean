@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.HomDensityWeights
-import SingletonTransfer.Palette.Induced
-import SingletonTransfer.Weighted.NormalizedRestriction
+module
+
+public import SingletonTransfer.Palette.HomDensityWeights
+public import SingletonTransfer.Palette.Induced
+public import SingletonTransfer.Weighted.NormalizedRestriction
 
 /-! A normalized retained color set contributes its exact probability factor. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.Sections
+module
+
+public import SingletonTransfer.Weighted.Sections
 
 /-!
 # Contraction above the first level
@@ -7,6 +9,8 @@ Functions with zero mean and zero coordinate averages gain two factors of
 the coordinate contraction. The proof splits off one coordinate and uses
 orthogonal finite-sum decompositions, without assuming a product spectrum.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

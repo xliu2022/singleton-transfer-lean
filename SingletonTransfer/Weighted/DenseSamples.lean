@@ -1,6 +1,8 @@
-import SingletonTransfer.Weighted.BoxMean
-import SingletonTransfer.Weighted.SetSections
-import SingletonTransfer.Weighted.EmpiricalSampling
+module
+
+public import SingletonTransfer.Weighted.BoxMean
+public import SingletonTransfer.Weighted.SetSections
+public import SingletonTransfer.Weighted.EmpiricalSampling
 
 /-!
 # Dense finite samples and a frequent finite type
@@ -9,6 +11,8 @@ A mean surplus gives positive mass above a threshold. Removing a controlled
 bad event preserves a strict surplus, and finite fibers supply a frequent
 type. Uniform sample masses are converted exactly to cardinalities.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

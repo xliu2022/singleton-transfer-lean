@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.HigherFaceSelectorScalars
-import SingletonTransfer.Palette.DirectedGuardMargin
+module
+
+public import SingletonTransfer.Palette.HigherFaceSelectorScalars
+public import SingletonTransfer.Palette.DirectedGuardMargin
 
 /-! # Rational catalogue level and a sample order satisfying all clique budgets -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

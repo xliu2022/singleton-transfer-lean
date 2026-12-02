@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.Forbidden
-import SingletonTransfer.Constructions.RootPalette
-import Mathlib.Data.Fintype.EquivFin
+module
+
+public import SingletonTransfer.Palette.Forbidden
+public import SingletonTransfer.Constructions.RootPalette
+public import Mathlib.Data.Fintype.EquivFin
 
 /-!
 # The literal class obtained by deleting at most q roots
@@ -9,6 +11,8 @@ A distinguished root is an actual color, not a whole fiber of a coloring.
 Deleting those colors leaves a palette avoiding the forbidden family.  The
 additional condition forbids repeated occurrences of a distinguished root.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

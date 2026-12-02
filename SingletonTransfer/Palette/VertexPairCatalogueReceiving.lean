@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.VertexPairCatalogue
-import SingletonTransfer.Palette.UniformDegreeGuard
-import SingletonTransfer.Palette.VertexPairBoundedObstruction
-import SingletonTransfer.Palette.ForbiddenGap
+module
+
+public import SingletonTransfer.Palette.VertexPairCatalogue
+public import SingletonTransfer.Palette.UniformDegreeGuard
+public import SingletonTransfer.Palette.VertexPairBoundedObstruction
+public import SingletonTransfer.Palette.ForbiddenGap
 
 /-!
 # Every palette above the transformed degree capacity receives the catalogue
@@ -12,6 +14,8 @@ retained by an explicit uniform guard, and that guard is an actual entry
 of the finite catalogue. Only the preceding local-obstruction cutoff is
 existential; once a cutoff is supplied, catalogue enumeration is executable.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

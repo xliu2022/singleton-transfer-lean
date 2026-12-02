@@ -1,6 +1,11 @@
-import SingletonTransfer.Density.FaceSampling
-import SingletonTransfer.Density.FaceInfluence
-import SingletonTransfer.Theorems.UniformPaletteTransfer
+module
+
+public import SingletonTransfer.Density.FaceSampling
+public import SingletonTransfer.Density.FaceInfluence
+public import SingletonTransfer.Theorems.UniformPaletteTransfer
+public meta import SingletonTransfer.Density.FaceSampling
+public meta import SingletonTransfer.Density.FaceInfluence
+public meta import SingletonTransfer.Theorems.UniformPaletteTransfer
 
 /-!
 Finite checks of the actual coordinate-test spaces and generated hypergraphs.
@@ -8,6 +13,8 @@ The evaluations exercise empty face types, repeated vertex tuples, ordered
 deletion colours, ambient isolated vertices and the executable palette encoding.
 They do not run the large-parameter uniform graph search.
 -/
+
+@[expose] public section
 
 open SingletonTransfer
 

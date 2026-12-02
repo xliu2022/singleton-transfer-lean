@@ -1,6 +1,8 @@
-import SingletonTransfer.Ramsey.PartiteStructures
-import Mathlib.Logic.Function.Basic
-import Mathlib.Data.Fintype.Order
+module
+
+public import SingletonTransfer.Ramsey.PartiteStructures
+public import Mathlib.Logic.Function.Basic
+public import Mathlib.Data.Fintype.Order
 
 /-!
 # Disjoint copies above every increasing choice of parts
@@ -9,6 +11,8 @@ The seed places a separate copy of an ordered partial face colouring above
 each increasing selection of parts. A positive-size face records its copy
 index, so the prescribed colours of different copies never conflict.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Partite
 

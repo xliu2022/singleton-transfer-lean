@@ -1,6 +1,10 @@
-import SingletonTransfer.Algorithms.FiniteDistributionSolver
+module
+
+public import SingletonTransfer.Algorithms.FiniteDistributionSolver
 
 /-! # An executable exact-marginal test for finite sets of ordered tuples -/
+
+@[expose] public section
 
 namespace SingletonTransfer.UniformTupleLaw
 

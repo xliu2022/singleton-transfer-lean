@@ -1,11 +1,13 @@
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import Mathlib.Data.Nat.Choose.Basic
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import Mathlib.Data.Nat.Choose.Basic
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
 
 /-!
 # Parameter bounds for independent face colouring
@@ -15,6 +17,8 @@ the bounded-difference tail decays as `exp(-b*n^(k-1))`. An explicit linear
 condition on `n` makes their product smaller than one. The same cutoff
 absorbs the collision loss from noninjective tuples.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FaceSamplingBounds
 

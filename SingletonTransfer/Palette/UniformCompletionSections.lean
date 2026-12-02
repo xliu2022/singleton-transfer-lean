@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.CompletionDegree
-import SingletonTransfer.Palette.UniformCoordinateSections
+module
+
+public import SingletonTransfer.Palette.CompletionDegree
+public import SingletonTransfer.Palette.UniformCoordinateSections
 
 /-!
 # Uniform completion lines
@@ -8,6 +10,8 @@ Fixing the two other coordinates leaves one literal completion line.
 The line sizes, their disjoint unions, and the degree/cardinality formula
 retain all input pairs, including pairs of equal colours.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

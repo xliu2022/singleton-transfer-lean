@@ -1,10 +1,12 @@
-import Mathlib.Data.Finset.Prod
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.Data.Finset.Prod
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
 
 /-!
 # The first two Bonferroni terms for finite weights
@@ -12,6 +14,8 @@ import Mathlib.Tactic.NormNum
 The intersection sum uses ordered distinct event pairs, hence its coefficient
 is one half. All events and their masses are actual finite sums.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

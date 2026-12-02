@@ -1,8 +1,10 @@
-import SingletonTransfer.Regularity.LowerCountBudgets
-import SingletonTransfer.Regularity.OverlapFromCounts
-import SingletonTransfer.Regularity.DoubledDomains
-import SingletonTransfer.Regularity.DoubledProducts
-import SingletonTransfer.Regularity.TypeMapRegularity
+module
+
+public import SingletonTransfer.Regularity.LowerCountBudgets
+public import SingletonTransfer.Regularity.OverlapFromCounts
+public import SingletonTransfer.Regularity.DoubledDomains
+public import SingletonTransfer.Regularity.DoubledProducts
+public import SingletonTransfer.Regularity.TypeMapRegularity
 
 /-!
 # The overlap hypothesis follows from actual lower regularity
@@ -12,6 +14,8 @@ injectivity of its type map preserves every lower regularity condition.
 The exact doubled count and the local lower-domain count then give the
 second-moment estimate required by top-layer union amplification.
 -/
+
+@[expose] public section
 
 noncomputable section
 

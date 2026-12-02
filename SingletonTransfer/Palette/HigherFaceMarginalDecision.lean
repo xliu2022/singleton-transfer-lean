@@ -1,7 +1,11 @@
-import SingletonTransfer.Algorithms.UniformTupleLawSolver
-import SingletonTransfer.Palette.HigherFaceCliqueMarginals
+module
+
+public import SingletonTransfer.Algorithms.UniformTupleLawSolver
+public import SingletonTransfer.Palette.HigherFaceCliqueMarginals
 
 /-! # Deciding exact colored-clique marginals by actual rational linear feasibility -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FacePalette
 

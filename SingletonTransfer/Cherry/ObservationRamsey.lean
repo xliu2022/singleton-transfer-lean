@@ -1,5 +1,7 @@
-import SingletonTransfer.Cherry.EvaluationModel
-import SingletonTransfer.Ramsey.FiniteLaws
+module
+
+public import SingletonTransfer.Cherry.EvaluationModel
+public import SingletonTransfer.Ramsey.FiniteLaws
 
 /-!
 # Ramsey homogenization of all bounded ordered observation shapes
@@ -7,6 +9,8 @@ import SingletonTransfer.Ramsey.FiniteLaws
 The finite index bound is chosen before the common sample space, its pair
 weights, every evaluation map, and all constituent relations.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry

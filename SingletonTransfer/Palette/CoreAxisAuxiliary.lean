@@ -1,9 +1,13 @@
-import SingletonTransfer.Palette.CoreAxisTypes
-import SingletonTransfer.Palette.HigherFaceCompleteTuple
-import SingletonTransfer.Hypergraph.CompleteTupleEmbedding
-import SingletonTransfer.Weighted.AlignedSampling
+module
+
+public import SingletonTransfer.Palette.CoreAxisTypes
+public import SingletonTransfer.Palette.HigherFaceCompleteTuple
+public import SingletonTransfer.Hypergraph.CompleteTupleEmbedding
+public import SingletonTransfer.Weighted.AlignedSampling
 
 /-! # Actual root independence and data mass on the auxiliary type product -/
+
+@[expose] public section
 
 noncomputable section
 

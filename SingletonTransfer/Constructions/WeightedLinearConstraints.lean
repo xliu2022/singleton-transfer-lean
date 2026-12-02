@@ -1,7 +1,9 @@
-import SingletonTransfer.Constructions.LinearConstraints
-import SingletonTransfer.Weighted.AlignedSampling
-import SingletonTransfer.Weighted.SetSections
-import SingletonTransfer.Weighted.BoxMean
+module
+
+public import SingletonTransfer.Constructions.LinearConstraints
+public import SingletonTransfer.Weighted.AlignedSampling
+public import SingletonTransfer.Weighted.SetSections
+public import SingletonTransfer.Weighted.BoxMean
 
 /-!
 # Typed probability counts for linear constraints
@@ -12,6 +14,8 @@ linear constraint a rectangle. Consequently the lower count has one
 absolute probability error per constraint, independent of the sizes of
 the supporting vertex cells.
 -/
+
+@[expose] public section
 
 noncomputable section
 

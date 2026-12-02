@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.RootLabellingFiniteSearch
-import SingletonTransfer.Palette.RationalCoordinateDegree
-import SingletonTransfer.Palette.EncodedCatalogue
-import SingletonTransfer.Theorems.VertexPairProductSelector
+module
+
+public import SingletonTransfer.Palette.RootLabellingFiniteSearch
+public import SingletonTransfer.Palette.RationalCoordinateDegree
+public import SingletonTransfer.Palette.EncodedCatalogue
+public import SingletonTransfer.Theorems.VertexPairProductSelector
 
 /-!
 # The finite vertex-pair catalogue
@@ -11,6 +13,8 @@ average coordinate degrees, and no valid root labelling. All tests use
 finite maps and rational arithmetic. Given the integer order cutoff,
 the catalogue and its complete product are executable finite data.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

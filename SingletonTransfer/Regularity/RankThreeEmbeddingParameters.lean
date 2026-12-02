@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RankThreeReducedFamily
-import SingletonTransfer.Regularity.ScheduledRankTwoApproximation
+module
+
+public import SingletonTransfer.Regularity.RankThreeReducedFamily
+public import SingletonTransfer.Regularity.ScheduledRankTwoApproximation
 
 /-!
 # Constructed simultaneous rank-three embedding parameters
@@ -9,6 +11,8 @@ The top error precedes the pair alphabet, while the lower error, test count
 and cluster cutoff are functions of that final alphabet. Its exclusion
 field is proved from actual embeddings into the original host.
 -/
+
+@[expose] public section
 
 noncomputable section
 

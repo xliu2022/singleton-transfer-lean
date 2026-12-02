@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.EffectiveRootLocalToGlobal
-import SingletonTransfer.Palette.VertexPairBoundedObstruction
+module
+
+public import SingletonTransfer.Palette.EffectiveRootLocalToGlobal
+public import SingletonTransfer.Palette.VertexPairBoundedObstruction
 
 /-! Bounded actual obstructions at the displayed computable local cutoff. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

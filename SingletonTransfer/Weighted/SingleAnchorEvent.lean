@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.InjectionAnchorEvents
+module
+
+public import SingletonTransfer.Weighted.InjectionAnchorEvents
 
 /-! A single actual injection anchor has precisely the original product law. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.InjectionChannel

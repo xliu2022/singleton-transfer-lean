@@ -1,13 +1,17 @@
-import SingletonTransfer.Constructions.LinearConstraintSections
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Finset.Sigma
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import SingletonTransfer.Constructions.LinearConstraintSections
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Finset.Sigma
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
 
 /-! # Summing the genuine rectangular sections of a linear constraint -/
+
+@[expose] public section
 
 noncomputable section
 

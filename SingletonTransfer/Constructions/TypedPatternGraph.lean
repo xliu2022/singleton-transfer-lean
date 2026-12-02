@@ -1,6 +1,8 @@
-import SingletonTransfer.Constructions.TypedPatternLinearity
-import SingletonTransfer.Constructions.TypedPatternColorForcing
-import SingletonTransfer.Hypergraph.Uniform
+module
+
+public import SingletonTransfer.Constructions.TypedPatternLinearity
+public import SingletonTransfer.Constructions.TypedPatternColorForcing
+public import SingletonTransfer.Hypergraph.Uniform
 
 /-!
 # A finite graph simultaneously realizing all typed pattern colors
@@ -9,6 +11,8 @@ The graph is the literal union of the tagged linear pattern copies. Every
 vertex coloring induces a type coloring for which every prescribed graph
 has an actual injective embedding with exactly the induced colors.
 -/
+
+@[expose] public section
 
 noncomputable section
 

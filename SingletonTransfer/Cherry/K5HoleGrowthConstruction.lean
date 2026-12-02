@@ -1,8 +1,12 @@
-import SingletonTransfer.Cherry.K5HoleGrowthSampling
-import SingletonTransfer.Cherry.K5HoleUnionAlternative
-import SingletonTransfer.Cherry.K5AnchoredMixedHoles
+module
+
+public import SingletonTransfer.Cherry.K5HoleGrowthSampling
+public import SingletonTransfer.Cherry.K5HoleUnionAlternative
+public import SingletonTransfer.Cherry.K5AnchoredMixedHoles
 
 /-! The geometric construction and union increment for Lemma 4.17. -/
+
+@[expose] public section
 
 noncomputable section
 

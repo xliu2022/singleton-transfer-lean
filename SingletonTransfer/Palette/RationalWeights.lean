@@ -1,8 +1,10 @@
-import SingletonTransfer.Palette.Lagrangian
-import SingletonTransfer.Weighted.MomentNumeric
-import Mathlib.Data.Rat.Cast.Order
-import Mathlib.Data.Rat.BigOperators
-import Mathlib.Algebra.BigOperators.Field
+module
+
+public import SingletonTransfer.Palette.Lagrangian
+public import SingletonTransfer.Weighted.MomentNumeric
+public import Mathlib.Data.Rat.Cast.Order
+public import Mathlib.Data.Rat.BigOperators
+public import Mathlib.Algebra.BigOperators.Field
 
 /-!
 # Finite rational certificates for palette density
@@ -10,6 +12,8 @@ import Mathlib.Algebra.BigOperators.Field
 A fixed denominator is represented by bounded natural color counts. The
 certificate is decidable by finite search and is preserved by homomorphisms.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

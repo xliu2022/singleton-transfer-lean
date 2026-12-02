@@ -1,7 +1,9 @@
-import SingletonTransfer.Constructions.CSPTemplateViolations
-import SingletonTransfer.Constructions.CSPFiniteBounds
-import SingletonTransfer.Constructions.CSPTestabilityCutoff
-import SingletonTransfer.Regularity.UnaryProductRegularity
+module
+
+public import SingletonTransfer.Constructions.CSPTemplateViolations
+public import SingletonTransfer.Constructions.CSPFiniteBounds
+public import SingletonTransfer.Constructions.CSPTestabilityCutoff
+public import SingletonTransfer.Regularity.UnaryProductRegularity
 
 /-!
 # One-sided finite-domain satisfiability testability
@@ -13,6 +15,8 @@ common unary partitions, selects actual large regular fine cells, embeds
 a finite linear satisfiability lift, and counts the original host errors.
 No satisfiability-testing or removal oracle is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP

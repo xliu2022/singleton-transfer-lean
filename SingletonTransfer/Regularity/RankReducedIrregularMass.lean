@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankOriginalLowerProfileCleaning
-import SingletonTransfer.Regularity.LocalTopSectionCoordinates
-import SingletonTransfer.Regularity.PolyadRegularity
+module
+
+public import SingletonTransfer.Regularity.RankOriginalLowerProfileCleaning
+public import SingletonTransfer.Regularity.LocalTopSectionCoordinates
+public import SingletonTransfer.Regularity.PolyadRegularity
 
 /-!
 # Actual irregular mass above one fixed lower profile
@@ -11,6 +13,8 @@ original source colour on its actual cell. Summing the true cell sizes
 then converts a bad-section fraction into the corresponding irregular
 assignment mass, with only the actual largest-cell factor.
 -/
+
+@[expose] public section
 
 noncomputable section
 

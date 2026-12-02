@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.HigherFaceSampling
+module
+
+public import SingletonTransfer.Palette.HigherFaceSampling
 
 /-! # The literal local-probability formula for face-palette codegree -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FaceRegularityBound
-import SingletonTransfer.Regularity.FaceRegularityStep
+module
+
+public import SingletonTransfer.Regularity.FaceRegularityBound
+public import SingletonTransfer.Regularity.FaceRegularityStep
 
 /-!
 # Simultaneous face regularity on fixed clusters
@@ -8,6 +10,8 @@ Shared-face refinement increases the total profile energy, summed over all
 constituents. Each constituent contributes at most one. Refining a constituent
 with large irregular mass therefore cannot continue indefinitely.
 -/
+
+@[expose] public section
 
 noncomputable section
 

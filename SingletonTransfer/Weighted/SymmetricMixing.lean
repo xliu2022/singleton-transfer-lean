@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.MixingOfTransport
+module
+
+public import SingletonTransfer.Weighted.MixingOfTransport
 
 /-!
 # Symmetric mixing kernels from an explicit deficit transport
@@ -7,6 +9,8 @@ For a symmetric relation, average a transport with its transpose before
 normalizing. The resulting kernel is symmetric and satisfies the same Schur
 bound. As in `MixingOfTransport`, transport existence is an explicit premise.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

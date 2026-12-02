@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RegularityEdits
-import SingletonTransfer.Regularity.UniformCells
+module
+
+public import SingletonTransfer.Regularity.RegularityEdits
+public import SingletonTransfer.Regularity.UniformCells
 
 /-!
 # Quantitative bounds for actual label changes
@@ -9,6 +11,8 @@ Each individual fiber therefore pays the same edit budget, independently
 of the number of colours. Summed over colours, the symmetric-difference
 cost is exactly twice the number of changed points.
 -/
+
+@[expose] public section
 
 noncomputable section
 

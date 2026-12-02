@@ -1,5 +1,7 @@
-import SingletonTransfer.Density.VertexPairConcentration
-import SingletonTransfer.Palette.CoordinateClassCapacity
+module
+
+public import SingletonTransfer.Density.VertexPairConcentration
+public import SingletonTransfer.Palette.CoordinateClassCapacity
 
 /-!
 # The genuine vertex–pair palette lower bound
@@ -9,6 +11,8 @@ three-graphs satisfying all vertex–pair tests. The attained supported
 coordinate-degree objective and then the unrestricted finite-palette
 supremum therefore give lower bounds on the actual Turan parameter.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.VertexPairDensity
 

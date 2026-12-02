@@ -5,10 +5,10 @@
   "returncode": 0,
   "warnings": 0,
   "queries": 28,
-  "seconds": 6.835,
+  "seconds": 1.609,
   "source": "verification/Phase46Computability.lean",
-  "source_sha256": "9cd3ad83e020c5e40504ca8696b25a26688804df6b34d99235959252fd3bc56a",
-  "verified_build_report_sha256": "b378382fc6e9015b5b3e05dfbefa84c268f763a728ade250dd5ee31aeb9c13d5",
+  "source_sha256": "1971dbc5cec8cf2469fc2eecfeb553264ceb77f343602db94ae9043e784ceb29",
+  "verified_build_report_sha256": "f00b12bd4a80da0154afcf743fcbeb59e8fea81d77abb2446a31e19a93aec7f0",
   "log": "verification/phase46-computability.log",
   "successful_computability_checks": 28
 }

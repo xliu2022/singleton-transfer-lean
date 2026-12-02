@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.Relative
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+module
+
+public import SingletonTransfer.Regularity.Relative
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 /-!
 # Balanced actual profile fibers and density loss
@@ -9,6 +11,8 @@ Lower fiber sizes convert exceptional vertex mass into an unweighted
 profile fraction. Upper fiber sizes bound the loss when only regular
 profiles of sufficient edge density are retained.
 -/
+
+@[expose] public section
 
 noncomputable section
 

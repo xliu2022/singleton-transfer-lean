@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.MaxOptimalWeight
-import SingletonTransfer.Palette.CollisionMoments
+module
+
+public import SingletonTransfer.Palette.MaxOptimalWeight
+public import SingletonTransfer.Palette.CollisionMoments
 
 /-!
 # Optimal-weight moment bounds
@@ -8,6 +10,8 @@ This is the manuscript's moment lemma. Of its global parameter conditions,
 only q >= 2c and q >= 2A are needed here. The proof uses the actual rainbow
 palette, its optimal weighting, and the proved finite collision estimate.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

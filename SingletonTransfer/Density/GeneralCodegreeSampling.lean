@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.GeneralCodegreeExtremal
-import SingletonTransfer.Density.GeneralCodegreeSample
+module
+
+public import SingletonTransfer.Density.GeneralCodegreeExtremal
+public import SingletonTransfer.Density.GeneralCodegreeSample
 
 /-! Unconditional sampling and convergence of arbitrary-uniformity family codegrees. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.GeneralCodegreeDensity
 

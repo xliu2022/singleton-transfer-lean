@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.Lagrangian
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Logic.Equiv.Prod
+module
+
+public import SingletonTransfer.Palette.Lagrangian
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Logic.Equiv.Prod
 
 /-!
 # Weighted collision bounds
@@ -8,6 +10,8 @@ import Mathlib.Logic.Equiv.Prod
 Only collisions in a specified set of colors are charged. This permits root
 colors to retain their weights while data colors are split into many copies.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

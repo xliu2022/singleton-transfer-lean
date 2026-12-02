@@ -1,7 +1,9 @@
-import SingletonTransfer.Weighted.AlignedSampling
-import SingletonTransfer.Palette.RandomHom
-import SingletonTransfer.Palette.SharpCollision
-import Mathlib.Data.Fintype.CardEmbedding
+module
+
+public import SingletonTransfer.Weighted.AlignedSampling
+public import SingletonTransfer.Palette.RandomHom
+public import SingletonTransfer.Palette.SharpCollision
+public import Mathlib.Data.Fintype.CardEmbedding
 
 /-!
 # Finite sample positions and the sharp birthday bound
@@ -10,6 +12,8 @@ The uniform distribution on sample positions has an exact injectivity
 probability. The collision estimate uses the manuscript's coefficient
 `k.choose 2`, including when fewer than `k` positions are available.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

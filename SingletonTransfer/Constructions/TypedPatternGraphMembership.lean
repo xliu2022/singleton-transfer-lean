@@ -1,6 +1,10 @@
-import SingletonTransfer.Constructions.TypedPatternGraph
+module
+
+public import SingletonTransfer.Constructions.TypedPatternGraph
 
 /-! A literal edge witness in the finite typed-pattern graph. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.TypedPattern
 

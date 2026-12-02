@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.RootForcing
-import SingletonTransfer.Palette.AverageCoordinateDegree
-import SingletonTransfer.Theorems.SelectorFibers
+module
+
+public import SingletonTransfer.Palette.RootForcing
+public import SingletonTransfer.Palette.AverageCoordinateDegree
+public import SingletonTransfer.Theorems.SelectorFibers
 
 /-!
 # Actual root fibers over dense, possibly incomplete pair shadows
@@ -10,6 +12,8 @@ colors actually cooccur in the corresponding factor. High sections thus
 form independent shadow sets, and a heavy anchor controls the fiber mass
 outside that whole set. Pair coverage is not assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

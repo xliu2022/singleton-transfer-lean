@@ -1,8 +1,12 @@
-import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
-import Mathlib.FieldTheory.Minpoly.Finite
-import Mathlib.Basic.Real.Basic
+module
+
+public import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
+public import Mathlib.FieldTheory.Minpoly.Finite
+public import Mathlib.Basic.Real.Basic
 
 /-! A finite polynomial equation controls every element of the resulting field. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer

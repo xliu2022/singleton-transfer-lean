@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.GuardedCatalogue
-import SingletonTransfer.Palette.FiniteModel
-import Mathlib.Logic.Encodable.Pi
+module
+
+public import SingletonTransfer.Palette.GuardedCatalogue
+public import SingletonTransfer.Palette.FiniteModel
+public import Mathlib.Logic.Encodable.Pi
 
 /-!
 # Executable finite models of the guarded product
@@ -10,6 +12,8 @@ explicit encodings. These give a computable bijection with a finite ordinal,
 so the face compiler can consume the actual guarded product as finite data.
 No colour, including an isolated colour, is removed by this relabelling.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.ShadowSelectorLeak
-import SingletonTransfer.Palette.RootSectionProbability
-import SingletonTransfer.Weighted.ShadowSectionBudget
+module
+
+public import SingletonTransfer.Palette.ShadowSelectorLeak
+public import SingletonTransfer.Palette.RootSectionProbability
+public import SingletonTransfer.Weighted.ShadowSectionBudget
 
 /-!
 # Uniform root probability of actual star colors
@@ -9,6 +11,8 @@ Every primary fiber has positive mass above a second threshold. The
 exceptional-section budget converts this into a uniform estimate on each
 unlabelled factor color in the actual product homomorphism.
 -/
+
+@[expose] public section
 
 noncomputable section
 

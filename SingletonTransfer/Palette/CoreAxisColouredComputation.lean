@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.CoreAxisColouredCompiler
-import SingletonTransfer.Palette.GeneralFiniteRealization
+module
+
+public import SingletonTransfer.Palette.CoreAxisColouredCompiler
+public import SingletonTransfer.Palette.GeneralFiniteRealization
 
 /-!
 # Executable universality order for the full coloured-pattern compiler
@@ -8,6 +10,8 @@ The finite predicate is evaluated in executable realizations. Its accepted
 catalogue is equivalent to the mathematical catalogue, so the ordinary
 natural-number definition below is exactly the order used by the proof.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CoreAxis
 

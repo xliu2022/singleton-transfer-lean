@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.TestHomomorphism
-import SingletonTransfer.Density.TestFamilyTransport
-import SingletonTransfer.Hypergraph.CategoricalProduct
+module
+
+public import SingletonTransfer.Density.TestHomomorphism
+public import SingletonTransfer.Density.TestFamilyTransport
+public import SingletonTransfer.Hypergraph.CategoricalProduct
 
 /-! # Actual categorical products inherit the forbidden family's test-density bound -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

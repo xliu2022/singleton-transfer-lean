@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.HomDensityWeights
-import SingletonTransfer.Palette.BlowupHomDensity
+module
+
+public import SingletonTransfer.Palette.HomDensityWeights
+public import SingletonTransfer.Palette.BlowupHomDensity
 
 /-! Source embeddings and arbitrary finite directed blowups in actual weighted homomorphism counts. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.RootPatternTestability
-import SingletonTransfer.Palette.RootPatternQuotientCounts
-import SingletonTransfer.Palette.WeightedLabelledFamilyRemoval
-import SingletonTransfer.Palette.BoundedRootLabellingObstruction
+module
+
+public import SingletonTransfer.Palette.RootPatternTestability
+public import SingletonTransfer.Palette.RootPatternQuotientCounts
+public import SingletonTransfer.Palette.WeightedLabelledFamilyRemoval
+public import SingletonTransfer.Palette.BoundedRootLabellingObstruction
 
 /-!
 # Genuine weighted repair into the root-deletion class
@@ -12,6 +14,8 @@ and genuine weighted partite removal deletes a small mass of actual ordered
 tuples. The finite bounded obstruction catalogue then certifies the repaired
 root labelling, including the full forbidden family with its isolated colours.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

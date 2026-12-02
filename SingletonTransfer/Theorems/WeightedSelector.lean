@@ -1,9 +1,11 @@
-import SingletonTransfer.Theorems.SelectorFibers
-import SingletonTransfer.Theorems.SelectorSampling
-import SingletonTransfer.Theorems.SelectorProfiles
-import SingletonTransfer.Theorems.OptimalCoordinateBudget
-import SingletonTransfer.Weighted.HeavyAssignments
-import SingletonTransfer.Weighted.SliceAssignments
+module
+
+public import SingletonTransfer.Theorems.SelectorFibers
+public import SingletonTransfer.Theorems.SelectorSampling
+public import SingletonTransfer.Theorems.SelectorProfiles
+public import SingletonTransfer.Theorems.OptimalCoordinateBudget
+public import SingletonTransfer.Weighted.HeavyAssignments
+public import SingletonTransfer.Weighted.SliceAssignments
 
 /-!
 # The weighted product selector
@@ -13,6 +15,8 @@ forces one coordinate to receive almost all assigned roots. Its bad lines
 then have small mass, so complete cofactor profiles avoid them and give the
 root-class conclusion on every color of the selected source palette.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.PrescribedInjectionRestriction
-import SingletonTransfer.Weighted.ChannelCorrelation
+module
+
+public import SingletonTransfer.Weighted.PrescribedInjectionRestriction
+public import SingletonTransfer.Weighted.ChannelCorrelation
 
 /-! # Actual head–tail disintegration for an arbitrary retained free list -/
+
+@[expose] public section
 
 noncomputable section
 

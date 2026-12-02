@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.Relative
+module
+
+public import SingletonTransfer.Regularity.Relative
 
 /-!
 # Actual retained-vertex budgets for graph colour approximation
@@ -8,6 +10,8 @@ into a bound on the old-to-retained vertex ratio. Choosing the old host
 edit tolerance with the square of this retained fraction pays for the
 change of normalization. The remaining collision term is left explicit.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

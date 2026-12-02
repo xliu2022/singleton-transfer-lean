@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.FaceRefinementEnergy
+module
+
+public import SingletonTransfer.Regularity.FaceRefinementEnergy
 
 /-!
 # Simultaneous face refinement for finitely many witness families
@@ -7,6 +9,8 @@ Witnesses indexed by any finite type are concatenated into one family of
 face-membership bits. The same refinement measures each constituent witness
 and remembers the old profile, including its restriction to any old cell.
 -/
+
+@[expose] public section
 
 noncomputable section
 

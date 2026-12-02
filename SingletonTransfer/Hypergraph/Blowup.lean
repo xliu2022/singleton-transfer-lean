@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.Uniform
-import SingletonTransfer.Palette.Blowup
+module
+
+public import SingletonTransfer.Hypergraph.Uniform
+public import SingletonTransfer.Palette.Blowup
 
 /-!
 # Cloning vertices and lifting homomorphisms
@@ -8,6 +10,8 @@ A clone is the actual finite hypergraph whose edges project bijectively onto
 old edges. Equal blowups retain every old vertex, including isolated vertices.
 An injective choice of copy labels lifts any homomorphism to an embedding.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.PinnedProductChannel
-import SingletonTransfer.Weighted.PrescribedConditionalLaw
+module
+
+public import SingletonTransfer.Weighted.PinnedProductChannel
+public import SingletonTransfer.Weighted.PrescribedConditionalLaw
 
 /-! # The actual independent conditional head law after all anchors are revealed -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.FixedSampling
+module
+
+public import SingletonTransfer.Weighted.FixedSampling
 
 /-!
 # Restricting and permuting a fixed-coordinate experiment
@@ -7,6 +9,8 @@ Restriction to an injective list of coordinates either keeps the prescribed
 coordinate or gives an unconditioned independent sample. Permuting coordinates
 preserves the fixed experiment after moving its distinguished position.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

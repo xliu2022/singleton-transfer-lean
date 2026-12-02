@@ -1,10 +1,14 @@
-import SingletonTransfer.Hypergraph.F32IndependentNeighborhoods
-import SingletonTransfer.Hypergraph.Relation
-import Mathlib.Data.Finset.SDiff
-import Mathlib.Tactic.Linarith
+module
+
+public import SingletonTransfer.Hypergraph.F32IndependentNeighborhoods
+public import SingletonTransfer.Hypergraph.Relation
+public import Mathlib.Data.Finset.SDiff
+public import Mathlib.Tactic.Linarith
 
 /-! The actual cyclic tripartite construction, including its finite codegree
 error and the resulting unconditional lower bound for F₃,₂. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.F32
 

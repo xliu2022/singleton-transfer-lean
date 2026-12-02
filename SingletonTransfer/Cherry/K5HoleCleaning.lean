@@ -1,6 +1,8 @@
-import SingletonTransfer.Cherry.K5Holes
-import SingletonTransfer.Cherry.K5ClassConditioning
-import SingletonTransfer.Cherry.K5ThreeSetMass
+module
+
+public import SingletonTransfer.Cherry.K5Holes
+public import SingletonTransfer.Cherry.K5ClassConditioning
+public import SingletonTransfer.Cherry.K5ThreeSetMass
 
 /-!
 # Bad cherries and cleaning two holes
@@ -11,6 +13,8 @@ one hole and at least `γ` of its completion mass lies outside the other
 hole.  It differs from `Exceptional`, which counts completions inside
 one hole.
 -/
+
+@[expose] public section
 
 noncomputable section
 

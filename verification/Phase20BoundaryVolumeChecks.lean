@@ -1,9 +1,13 @@
-import SingletonTransfer.Regularity.BoundaryVolumes
+module
+
+public import SingletonTransfer.Regularity.BoundaryVolumes
 
 /-!
 Kernel checks for cancellation of outside assignments, extension of an
 actual local profile, and uniform volume bounds at a new hierarchy rank.
 -/
+
+@[expose] public section
 
 noncomputable section
 

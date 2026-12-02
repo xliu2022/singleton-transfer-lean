@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.Basic
+module
+
+public import SingletonTransfer.Palette.Basic
 
 /-!
 # Ordered pair compatibility
@@ -7,6 +9,8 @@ Compatibility means that two colors can be completed in every ordered pair
 of distinct positions. Pair coverage only asks for one such placement and
 may use colors of an ambient palette outside the given source palette.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

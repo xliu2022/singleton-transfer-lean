@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.SamplingPrefixConditional
-import SingletonTransfer.Density.SamplingBoundedProbability
+module
+
+public import SingletonTransfer.Density.SamplingPrefixConditional
+public import SingletonTransfer.Density.SamplingBoundedProbability
 
 /-! # Conditional sampling bounds for bounded weighted prefix systems -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.HostHierarchyConstruction
-import SingletonTransfer.Regularity.RankHostSourceStabilization
-import SingletonTransfer.Regularity.RankHostGeometryRepairEnergy
+module
+
+public import SingletonTransfer.Regularity.HostHierarchyConstruction
+public import SingletonTransfer.Regularity.RankHostSourceStabilization
+public import SingletonTransfer.Regularity.RankHostGeometryRepairEnergy
 
 /-!
 # The actual source step supplied by the lower-rank constructor
@@ -11,6 +13,8 @@ embeddings and true original-host edit mass produce the real next
 geometry. Thus the finite stopping premise is discharged by the rank
 induction, with no extra source-repair or geometry oracle.
 -/
+
+@[expose] public section
 
 noncomputable section
 

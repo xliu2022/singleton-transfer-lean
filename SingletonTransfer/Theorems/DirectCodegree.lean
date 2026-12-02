@@ -1,5 +1,7 @@
-import SingletonTransfer.Theorems.DirectLower
-import SingletonTransfer.Theorems.DirectUpper
+module
+
+public import SingletonTransfer.Theorems.DirectLower
+public import SingletonTransfer.Theorems.DirectUpper
 
 /-!
 # The rational transformation for the direct construction
@@ -9,6 +11,8 @@ threshold defined in `Density.Codegree`. The construction is the literal
 `D_q(F)` of Theorem 4.25, and the partition obstruction is unconditional.
 The separate sampling module is responsible for the bridge to extremal limits.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Direct
 

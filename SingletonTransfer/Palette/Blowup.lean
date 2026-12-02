@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.Clone
-import SingletonTransfer.Constructions.RootPalette
+module
+
+public import SingletonTransfer.Palette.Clone
+public import SingletonTransfer.Constructions.RootPalette
 
 /-!
 # Equal-weight data blowups
@@ -8,6 +10,8 @@ All old data colors have `L` copies. In a rooted construction the roots are kept
 fixed; they are not copied. These exact identities precede the collision estimate
 needed when mixed tuples are required to be injective.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

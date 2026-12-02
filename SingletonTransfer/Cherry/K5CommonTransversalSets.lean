@@ -1,6 +1,10 @@
-import SingletonTransfer.Cherry.K5CommonTransversals
+module
+
+public import SingletonTransfer.Cherry.K5CommonTransversals
 
 /-! Common inhabited transversals on actual subsets of the original indices. -/
+
+@[expose] public section
 
 noncomputable section
 

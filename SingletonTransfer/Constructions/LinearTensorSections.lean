@@ -1,5 +1,7 @@
-import SingletonTransfer.Constructions.WeightedLinearConstraints
-import SingletonTransfer.Regularity.ProductCutFractional
+module
+
+public import SingletonTransfer.Constructions.WeightedLinearConstraints
+public import SingletonTransfer.Regularity.ProductCutFractional
 
 /-!
 # Product sections of linearly intersecting bounded tensors
@@ -8,6 +10,8 @@ Fixing all variables outside one support leaves each other tensor dependent
 on at most one remaining variable. Grouping these actual one-variable
 factors gives one bounded coordinate product, including disjoint supports.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteConstraints

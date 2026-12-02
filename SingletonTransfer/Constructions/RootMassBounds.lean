@@ -1,4 +1,6 @@
-import SingletonTransfer.Constructions.RootCoordinateCapacity
+module
+
+public import SingletonTransfer.Constructions.RootCoordinateCapacity
 
 /-!
 # Scalar mass constraints for actual near-extremal root palettes
@@ -7,6 +9,8 @@ The second inequality retains the full sum of squared root masses.
 It supplies the variance information needed for stability, including the
 cases of empty root blocks and an empty data block.
 -/
+
+@[expose] public section
 
 noncomputable section
 

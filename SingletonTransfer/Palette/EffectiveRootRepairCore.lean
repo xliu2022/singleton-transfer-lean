@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.UniformRootRepairCore
-import SingletonTransfer.Transforms.EffectiveTernaryRepairStability
+module
+
+public import SingletonTransfer.Palette.UniformRootRepairCore
+public import SingletonTransfer.Transforms.EffectiveTernaryRepairStability
 
 /-!
 # An executable tolerance for actual stable root cores
@@ -8,6 +10,8 @@ This positive rational tolerance is calculated before the host palette,
 its real weights and the original deficient capacity. The resulting core
 retains all original geometric and root-label conclusions.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

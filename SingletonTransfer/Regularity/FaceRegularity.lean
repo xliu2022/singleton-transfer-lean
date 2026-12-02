@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FaceRegularityBound
-import SingletonTransfer.Regularity.FaceRegularityStep
+module
+
+public import SingletonTransfer.Regularity.FaceRegularityBound
+public import SingletonTransfer.Regularity.FaceRegularityStep
 
 /-!
 # Bounded relative regularity on one actual constituent
@@ -10,6 +12,8 @@ a genuine face partition with explicitly bounded nonempty classes and small
 actual irregular mass. This theorem concerns one constituent; it imposes no
 multilevel equitable-complex or embedding conclusion.
 -/
+
+@[expose] public section
 
 noncomputable section
 

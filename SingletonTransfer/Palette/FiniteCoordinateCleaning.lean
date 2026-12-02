@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.CoordinateRestriction
+module
+
+public import SingletonTransfer.Palette.CoordinateRestriction
 
 /-!
 # One common color restriction cleans a finite family of constituents
@@ -7,6 +9,8 @@ Delete the union of all low-degree colors, over every constituent and every
 coordinate. This is an actual common injected subalphabet; its size and all
 surviving coordinate degrees satisfy the displayed bounds.
 -/
+
+@[expose] public section
 
 noncomputable section
 

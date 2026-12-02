@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.VertexClassRestriction
-import SingletonTransfer.Regularity.ComplexRegularity
+module
+
+public import SingletonTransfer.Regularity.VertexClassRestriction
+public import SingletonTransfer.Regularity.ComplexRegularity
 
 /-!
 # Actual face tests on vertex subclasses
@@ -8,6 +10,8 @@ Coordinate injections preserve clique tests once their tested faces cover
 every coordinate. In particular, a union of `q` codimension-one tests on a
 face of rank at least two maps to a union of exactly `q` old face tests.
 -/
+
+@[expose] public section
 
 noncomputable section
 

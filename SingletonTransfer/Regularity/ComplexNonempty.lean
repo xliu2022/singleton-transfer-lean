@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ComplexCounting
-import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
+module
+
+public import SingletonTransfer.Regularity.ComplexCounting
+public import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 
 /-!
 # Nonempty lower boundaries from conditional local regularity
@@ -9,6 +11,8 @@ regularity hypothesis. A strict total error budget proves by rank induction
 that every lower boundary is realized, so the unconditional counting
 theorems apply. No boundary-realizability assumption is added.
 -/
+
+@[expose] public section
 
 noncomputable section
 

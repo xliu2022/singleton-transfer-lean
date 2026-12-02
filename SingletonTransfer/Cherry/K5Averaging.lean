@@ -1,9 +1,13 @@
-import SingletonTransfer.Weighted.NonStrictMeanSelection
-import SingletonTransfer.Weighted.NormalizedRestriction
-import SingletonTransfer.Weighted.BoxMean
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Weighted.NonStrictMeanSelection
+public import SingletonTransfer.Weighted.NormalizedRestriction
+public import SingletonTransfer.Weighted.BoxMean
+public import SingletonTransfer.Weighted.SetSections
 
 /-! Finite probability identities used in the bicoloured five-clique argument. -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.StrongTypedEmbedding
-import SingletonTransfer.Hypergraph.EdgeDensity
+module
+
+public import SingletonTransfer.Regularity.StrongTypedEmbedding
+public import SingletonTransfer.Hypergraph.EdgeDensity
 
 /-! Actual typed edge images and embeddings retaining isolated source vertices. -/
+
+@[expose] public section
 
 noncomputable section
 

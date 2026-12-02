@@ -1,10 +1,14 @@
-import SingletonTransfer.Constructions.DirectedJoinPartition
-import SingletonTransfer.Palette.CompletionSampling
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Data.Finset.Sum
+module
+
+public import SingletonTransfer.Constructions.DirectedJoinPartition
+public import SingletonTransfer.Palette.CompletionSampling
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Data.Finset.Sum
 
 /-! Actual directed joins: preserve the ordered data relation and allow every
 injective tuple meeting more than one part. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.DirectedJoin

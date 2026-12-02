@@ -1,5 +1,7 @@
-import SingletonTransfer.Theorems.RootClassCapacity
-import SingletonTransfer.Palette.ForbiddenGap
+module
+
+public import SingletonTransfer.Theorems.RootClassCapacity
+public import SingletonTransfer.Palette.ForbiddenGap
 
 /-!
 # Strict capacity bounds for the root-deletion classes
@@ -8,6 +10,8 @@ One finite rainbow forbidden member gives a uniform gap for the data class.
 The proved root-capacity identity and the strict scalar bound for Φ then give
 the strict bound for the whole root class.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

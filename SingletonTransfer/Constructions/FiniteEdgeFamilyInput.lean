@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.EffectiveMixedTree
-import SingletonTransfer.Hypergraph.Padding
+module
+
+public import SingletonTransfer.Constructions.EffectiveMixedTree
+public import SingletonTransfer.Hypergraph.Padding
 
 /-! # Finite family input normalization by actual isolated-vertex padding -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FiniteEdgeFamily
 

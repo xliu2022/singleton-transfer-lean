@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.EquitableProfileCounts
-import SingletonTransfer.Regularity.FiberFaceTests
+module
+
+public import SingletonTransfer.Regularity.EquitableProfileCounts
+public import SingletonTransfer.Regularity.FiberFaceTests
 
 /-!
 End-to-end kernel checks for conditional-boundary counting and actual
@@ -7,6 +9,8 @@ balanced profile volumes. The first model has a genuine pair layer with
 positive error. The second has unary density one half, pair density one,
 and exact discrepancies supplied only on realized lower boundaries.
 -/
+
+@[expose] public section
 
 noncomputable section
 

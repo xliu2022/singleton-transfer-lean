@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.FaceRealizationRegularity
-import SingletonTransfer.Regularity.StrongTypedCounting
-import SingletonTransfer.Regularity.ShadowFaces
+module
+
+public import SingletonTransfer.Regularity.FaceRealizationRegularity
+public import SingletonTransfer.Regularity.StrongTypedCounting
+public import SingletonTransfer.Regularity.ShadowFaces
 
 /-!
 # Proportional actual counts of prescribed face realizations
@@ -10,6 +12,8 @@ use a repeated type map and independent labels on distinct actual faces.
 The allowed palette cells supply all original top edges; strong counting
 then gives a positive proportion of distinct injective original embeddings.
 -/
+
+@[expose] public section
 
 noncomputable section
 

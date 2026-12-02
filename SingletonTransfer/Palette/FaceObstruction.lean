@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.FaceFamily
-import SingletonTransfer.Palette.RootLabelling
+module
+
+public import SingletonTransfer.Palette.FaceFamily
+public import SingletonTransfer.Palette.RootLabelling
 
 /-!
 # A face-root obstruction has a tuple and a colour
@@ -9,6 +11,8 @@ when every input graph has an edge. Thus an obstruction to all root-class
 targets has an actual tuple. Positive arity then supplies a colour with which
 to complete a partial face colouring.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.Compatibility
-import SingletonTransfer.Palette.ConditionalSampling
+module
+
+public import SingletonTransfer.Palette.Compatibility
+public import SingletonTransfer.Palette.ConditionalSampling
 
 /-!
 # Missing mass of the coordinate compatibility relation
@@ -8,6 +10,8 @@ Failure to complete two prescribed colors in two positions is contained in
 the failure event after fixing the first color. A union bound over ordered
 distinct positions gives the exact `(k-1)` conditional-degree coefficient.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

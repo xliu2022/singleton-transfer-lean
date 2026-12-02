@@ -1,4 +1,6 @@
-import SingletonTransfer.Density.Test
+module
+
+public import SingletonTransfer.Density.Test
 
 /-!
 # The complete-layer uniform Turán density
@@ -6,6 +8,8 @@ import SingletonTransfer.Density.Test
 This is the manuscript's actual coordinate-test parameter for all
 `(k-2)`-subsets of the `k` coordinate positions.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.UniformDensity
 

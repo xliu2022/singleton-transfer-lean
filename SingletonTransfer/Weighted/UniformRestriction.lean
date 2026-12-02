@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.CoordinateCardinality
+module
+
+public import SingletonTransfer.Weighted.CoordinateCardinality
 
 /-!
 # Uniform expectations after deleting a small part of each class
@@ -7,6 +9,8 @@ Every class is replaced by an actual injected nonempty subset. An expectation
 in `[0,1]` decreases by at most the sum of the removed proportions. The proof
 replaces the independent coordinate laws one at a time.
 -/
+
+@[expose] public section
 
 noncomputable section
 

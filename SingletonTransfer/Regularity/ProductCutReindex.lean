@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.ProductCutFractional
-import SingletonTransfer.Weighted.IndependentMarginals
+module
+
+public import SingletonTransfer.Regularity.ProductCutFractional
+public import SingletonTransfer.Weighted.IndependentMarginals
 
 /-! Product-cut bounds are invariant under a bijection of coordinate positions. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

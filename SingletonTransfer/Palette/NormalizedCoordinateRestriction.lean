@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.CoordinateDegreeCloning
-import SingletonTransfer.Palette.CoordinateDeletion
-import SingletonTransfer.Palette.Induced
-import SingletonTransfer.Weighted.NormalizedRestriction
+module
+
+public import SingletonTransfer.Palette.CoordinateDegreeCloning
+public import SingletonTransfer.Palette.CoordinateDeletion
+public import SingletonTransfer.Palette.Induced
+public import SingletonTransfer.Weighted.NormalizedRestriction
 
 /-!
 # Coordinate degrees on an actual normalized surviving color set
@@ -10,6 +12,8 @@ Changing the remaining independent coordinate laws costs at most their
 finite law distances. Conditioning on a surviving color set therefore
 loses at most twice its deleted mass per free coordinate.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.Faces
-import SingletonTransfer.Hypergraph.Relabel
+module
+
+public import SingletonTransfer.Hypergraph.Faces
+public import SingletonTransfer.Hypergraph.Relabel
 
 /-!
 # Ordered face colourings and their generated hypergraphs
@@ -8,6 +10,8 @@ Every `(k-1)`-face of the ambient vertex type receives a colour. The palette
 of an ordered graph records the vertex-deletion tuple of each edge. A face
 colouring is exactly a homomorphism from that palette.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

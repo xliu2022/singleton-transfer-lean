@@ -1,6 +1,8 @@
-import SingletonTransfer.Theorems.BoundedObstruction
-import SingletonTransfer.Theorems.SmallDenseSubpalette
-import SingletonTransfer.Palette.FiniteCatalogue
+module
+
+public import SingletonTransfer.Theorems.BoundedObstruction
+public import SingletonTransfer.Theorems.SmallDenseSubpalette
+public import SingletonTransfer.Palette.FiniteCatalogue
 
 /-!
 # Combining a bounded obstruction with a dense sample
@@ -10,6 +12,8 @@ properties. Integer counts push into this union unchanged in denominator.
 Canonical relabeling then supplies an actual entry of the finite catalogue
 and an injective homomorphism into the original palette.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

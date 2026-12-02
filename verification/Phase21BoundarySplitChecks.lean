@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.RefinedBoundarySplit
+module
+
+public import SingletonTransfer.Regularity.RefinedBoundarySplit
 
 /-!
 Kernel checks for old-colour restriction and the uniform refinement theorem.
 The concrete example has unequal old colour masses. Its new cells are exact
 shares of those old colours, and need not be globally equitable on the boundary.
 -/
+
+@[expose] public section
 
 noncomputable section
 

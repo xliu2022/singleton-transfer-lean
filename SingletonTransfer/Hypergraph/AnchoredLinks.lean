@@ -1,6 +1,8 @@
-import SingletonTransfer.Hypergraph.GeneralCodegree
-import SingletonTransfer.Weighted.UniformInjectionExtension
-import SingletonTransfer.Weighted.TothDenseProduct
+module
+
+public import SingletonTransfer.Hypergraph.GeneralCodegree
+public import SingletonTransfer.Weighted.UniformInjectionExtension
+public import SingletonTransfer.Weighted.TothDenseProduct
 
 /-!
 # Actual ordinary links at a prescribed injection of anchors
@@ -9,6 +11,8 @@ The link lives on the complement of the anchor image. Its neighborhoods are
 identified exactly with the original hypergraph's coface neighborhoods, so
 the degree bound is inherited from the original host.
 -/
+
+@[expose] public section
 
 noncomputable section
 

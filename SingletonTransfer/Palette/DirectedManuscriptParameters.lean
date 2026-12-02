@@ -1,12 +1,16 @@
-import SingletonTransfer.Palette.ShadowSelectorScalars
-import SingletonTransfer.Palette.DirectedProductClosure
-import Mathlib.Algebra.Order.Floor.Semiring
+module
+
+public import SingletonTransfer.Palette.ShadowSelectorScalars
+public import SingletonTransfer.Palette.DirectedProductClosure
+public import Mathlib.Algebra.Order.Floor.Semiring
 
 /-! # The literal finite parameters in the directed product lemma
 
 The order conditions below are exactly the nine displayed inequalities of
 the manuscript, with `ε = 1/(n-1)` and `ξ = 8 ε²/τ`.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

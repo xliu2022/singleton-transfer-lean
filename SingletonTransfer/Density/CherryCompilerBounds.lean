@@ -1,10 +1,14 @@
-import SingletonTransfer.Density.CherryUpper
-import SingletonTransfer.Density.DirectedHomomorphism
-import SingletonTransfer.Density.DirectedJoinLower
-import SingletonTransfer.Hypergraph.PairRootTransport
-import SingletonTransfer.Hypergraph.PairRootObstruction
+module
+
+public import SingletonTransfer.Density.CherryUpper
+public import SingletonTransfer.Density.DirectedHomomorphism
+public import SingletonTransfer.Density.DirectedJoinLower
+public import SingletonTransfer.Hypergraph.PairRootTransport
+public import SingletonTransfer.Hypergraph.PairRootObstruction
 
 /-! The full pair-label compiler has matching original-host cherry density bounds. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.CherryDensity

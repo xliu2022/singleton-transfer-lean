@@ -1,8 +1,12 @@
-import SingletonTransfer.Hypergraph.ProductLinkSections
-import SingletonTransfer.Weighted.UniformDenseKernel
-import SingletonTransfer.Weighted.ProductIndependentSets
+module
+
+public import SingletonTransfer.Hypergraph.ProductLinkSections
+public import SingletonTransfer.Weighted.UniformDenseKernel
+public import SingletonTransfer.Weighted.ProductIndependentSets
 
 /-! # Independent and cross-independent bounds for actual anchored product links -/
+
+@[expose] public section
 
 noncomputable section
 

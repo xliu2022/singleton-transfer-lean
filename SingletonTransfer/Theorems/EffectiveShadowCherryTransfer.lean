@@ -1,11 +1,15 @@
-import SingletonTransfer.Theorems.EffectiveCherryTransfer
-import SingletonTransfer.Palette.ShadowFaceFamily
-import SingletonTransfer.Constructions.SupportedJoinBlowup
-import SingletonTransfer.Density.DirectedBlowup
+module
+
+public import SingletonTransfer.Theorems.EffectiveCherryTransfer
+public import SingletonTransfer.Palette.ShadowFaceFamily
+public import SingletonTransfer.Constructions.SupportedJoinBlowup
+public import SingletonTransfer.Density.DirectedBlowup
 
 /-! Effective cherry transfer at the actual shadow-pair threshold.
 Redundant palette colours are restored by a finite blowup before the
 original full-vertex compiler is run. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

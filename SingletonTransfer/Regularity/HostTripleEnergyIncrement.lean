@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.HostEnergyIncrement
-import SingletonTransfer.Regularity.HierarchyFaceEncodingExact
-import SingletonTransfer.Regularity.TripleHostMassBudget
+module
+
+public import SingletonTransfer.Regularity.HostEnergyIncrement
+public import SingletonTransfer.Regularity.HierarchyFaceEncodingExact
+public import SingletonTransfer.Regularity.TripleHostMassBudget
 
 /-!
 # An actual triple-family increment in the fixed original host
@@ -12,6 +14,8 @@ increment independent of the number of child classes. The old patch is
 the actual hierarchy-profile partition, not an independently supplied
 comparison energy.
 -/
+
+@[expose] public section
 
 noncomputable section
 

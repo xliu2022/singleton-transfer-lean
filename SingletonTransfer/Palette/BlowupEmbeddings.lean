@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.Blowup
-import SingletonTransfer.Palette.CopyCounts
+module
+
+public import SingletonTransfer.Palette.Blowup
+public import SingletonTransfer.Palette.CopyCounts
 
 /-! Actual embeddings and full transversals of directed blowups. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

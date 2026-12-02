@@ -1,8 +1,12 @@
-import SingletonTransfer.Cherry.K5Holes
-import SingletonTransfer.Weighted.SetSections
-import SingletonTransfer.Weighted.BoxMean
+module
+
+public import SingletonTransfer.Cherry.K5Holes
+public import SingletonTransfer.Weighted.SetSections
+public import SingletonTransfer.Weighted.BoxMean
 
 /-! Actual finite triple masses and exceptional-cherry bounds for holes. -/
+
+@[expose] public section
 
 noncomputable section
 

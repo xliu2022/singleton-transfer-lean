@@ -1,9 +1,11 @@
-import SingletonTransfer.Density.VertexPairReducedUpper
-import SingletonTransfer.Regularity.HostRankThreeScheduledSourceStabilization
-import SingletonTransfer.Regularity.RankThreeOriginalHostExtraction
-import SingletonTransfer.Regularity.RankThreeReducedDensity
-import SingletonTransfer.Regularity.RankThreeFinalParameters
-import SingletonTransfer.Regularity.RankThreeVertexPairGeometry
+module
+
+public import SingletonTransfer.Density.VertexPairReducedUpper
+public import SingletonTransfer.Regularity.HostRankThreeScheduledSourceStabilization
+public import SingletonTransfer.Regularity.RankThreeOriginalHostExtraction
+public import SingletonTransfer.Regularity.RankThreeReducedDensity
+public import SingletonTransfer.Regularity.RankThreeFinalParameters
+public import SingletonTransfer.Regularity.RankThreeVertexPairGeometry
 
 /-!
 # The actual vertex–pair Turán palette characterization
@@ -15,6 +17,8 @@ set of labels yields a minimum-coordinate-degree reduced graph, whose
 actual contraction and Ramsey theorem give the coordinate-capacity upper
 bound. The palette lower construction supplies the reverse inequality.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Hypergraph.GeneralCodegree
+module
+
+public import SingletonTransfer.Hypergraph.GeneralCodegree
 
 /-! # Genuine large-neighborhood tuples inherit lower rectangle density -/
+
+@[expose] public section
 
 noncomputable section
 

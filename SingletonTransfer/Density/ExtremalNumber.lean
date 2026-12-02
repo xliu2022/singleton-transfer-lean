@@ -1,6 +1,8 @@
-import SingletonTransfer.Density.Extremal
-import Mathlib.Data.Finset.Lattice.Fold
-import Mathlib.Algebra.Order.Floor.Semiring
+module
+
+public import SingletonTransfer.Density.Extremal
+public import Mathlib.Data.Finset.Lattice.Fold
+public import Mathlib.Algebra.Order.Floor.Semiring
 
 /-!
 # The integer extremal codegree number
@@ -10,6 +12,8 @@ all pair codegrees in an F-free n-vertex graph.  Its normalized value agrees
 with the finite supremum used in the convergence proof. Values at n=0,1
 are capped at n and have no effect on the limit.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.CodegreeDensity

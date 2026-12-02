@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.HostRankSourceStabilization
+module
+
+public import SingletonTransfer.Regularity.HostRankSourceStabilization
 
 /-! A named, exact forward-complexity contract for original-host source
 stabilization. Terminal class-order cutoffs remain after the forward bound. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.RankHostGeometry

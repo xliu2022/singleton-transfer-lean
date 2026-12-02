@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.DirectedManuscriptConcentration
-import SingletonTransfer.Palette.DirectedCliqueMarginals
-import SingletonTransfer.Palette.GuardedCoreSelection
+module
+
+public import SingletonTransfer.Palette.DirectedManuscriptConcentration
+public import SingletonTransfer.Palette.DirectedCliqueMarginals
+public import SingletonTransfer.Palette.GuardedCoreSelection
 
 /-! # The directed product lemma with the manuscript's complete finite scope
 
@@ -8,6 +10,8 @@ The deficit `r` is arbitrary in its stated interval, and the theorem applies
 to every `n` satisfying the nine displayed order inequalities. No additional
 asymptotic order cutoff or capacity condition is imposed.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

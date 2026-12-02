@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ComplexDomains
-import Mathlib.Data.Sum.Order
+module
+
+public import SingletonTransfer.Regularity.ComplexDomains
+public import Mathlib.Data.Sum.Order
 
 /-!
 # Two copies of a complex with a shared face
@@ -7,6 +9,8 @@ import Mathlib.Data.Sum.Order
 Indices on the selected face are shared, and every other index has two
 copies. Each copied face is injective under the map to its original types.
 -/
+
+@[expose] public section
 
 noncomputable section
 

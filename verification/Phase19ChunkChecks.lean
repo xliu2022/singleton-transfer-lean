@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.EquitableLabels
-import SingletonTransfer.Regularity.LabelChunks
+module
+
+public import SingletonTransfer.Regularity.EquitableLabels
+public import SingletonTransfer.Regularity.LabelChunks
 
 /-!
 Kernel examples for exact equitable targets, genuine label changes, empty
 spaces, full chunks, and the actual remainder left in each old label.
 -/
+
+@[expose] public section
 
 noncomputable section
 

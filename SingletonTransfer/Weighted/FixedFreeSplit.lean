@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.FixedProductWeight
-import SingletonTransfer.Hypergraph.OneFreeCoordinate
+module
+
+public import SingletonTransfer.Weighted.FixedProductWeight
+public import SingletonTransfer.Hypergraph.OneFreeCoordinate
 
 /-! # Exposing a free coordinate while retaining a different prescribed one -/
+
+@[expose] public section
 
 noncomputable section
 

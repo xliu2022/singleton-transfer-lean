@@ -1,6 +1,10 @@
-import SingletonTransfer.Transforms.PhiAlgebraicPolynomials
+module
+
+public import SingletonTransfer.Transforms.PhiAlgebraicPolynomials
 
 /-! Algebraicity and the sharp multiplicative degree bounds for Phi. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer

@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.GuardEmpiricalDegree
+module
+
+public import SingletonTransfer.Palette.GuardEmpiricalDegree
 
 /-!
 # An executable sample-size bound for degree guards
@@ -7,6 +9,8 @@ A polynomial bound is sufficient here. It avoids a logarithm or a
 noncomputable choice of sample size, while controlling all prescribed
 colors and all sample positions simultaneously.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

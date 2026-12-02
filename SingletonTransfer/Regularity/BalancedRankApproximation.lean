@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.RankDecodedApproximation
-import SingletonTransfer.Regularity.BalancedProfileEdits
-import SingletonTransfer.Regularity.ApproxEquitableCells
-import SingletonTransfer.Regularity.RankProfileBalance
+module
+
+public import SingletonTransfer.Regularity.RankDecodedApproximation
+public import SingletonTransfer.Regularity.BalancedProfileEdits
+public import SingletonTransfer.Regularity.ApproxEquitableCells
+public import SingletonTransfer.Regularity.RankProfileBalance
 
 /-!
 # Adding an approximate layer after lower-label edits
@@ -13,6 +15,8 @@ the existing lower-rank errors is required. The new rank itself has exact quotie
 remainder sizes. The entire output hierarchy is approximately equitable and
 retains balance after paying only the new rank's counting error.
 -/
+
+@[expose] public section
 
 noncomputable section
 

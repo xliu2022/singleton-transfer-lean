@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.RootLabellingWeights
-import SingletonTransfer.Palette.CoordinateDegreeCloning
-import SingletonTransfer.Weighted.NormalizedRestriction
-import SingletonTransfer.Transforms.TernaryRepairConditions
+module
+
+public import SingletonTransfer.Palette.RootLabellingWeights
+public import SingletonTransfer.Palette.CoordinateDegreeCloning
+public import SingletonTransfer.Weighted.NormalizedRestriction
+public import SingletonTransfer.Transforms.TernaryRepairConditions
 
 /-!
 # The literal completion of a root-labelled palette
@@ -10,6 +12,8 @@ The completion retains the actual data relation and fills every mixed
 tuple whose root labels are distinct. Its fixed-coordinate probabilities
 are the exact root and data mass expressions.
 -/
+
+@[expose] public section
 
 noncomputable section
 

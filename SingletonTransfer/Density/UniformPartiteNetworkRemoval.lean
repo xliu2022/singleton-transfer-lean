@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.PartiteNetwork
-import SingletonTransfer.Density.HypergraphRemoval
+module
+
+public import SingletonTransfer.Density.PartiteNetwork
+public import SingletonTransfer.Density.HypergraphRemoval
 
 /-! Genuine uniform network removal, with exact actual graph/copy conversions. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedPartite

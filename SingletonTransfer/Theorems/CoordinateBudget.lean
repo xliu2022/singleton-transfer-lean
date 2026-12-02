@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.CoordinateBudgetBasic
-import SingletonTransfer.Weighted.CoordinateBudgetLog
+module
+
+public import SingletonTransfer.Weighted.CoordinateBudgetBasic
+public import SingletonTransfer.Weighted.CoordinateBudgetLog
 
 /-!
 # Concentration of a coordinate budget
@@ -8,6 +10,8 @@ The manuscript's `fu-lem:budget`, for an arbitrary finite index type and real
 `b ≥ 1`. The threshold uses real exponentiation. The original weak bounds on
 the section masses include zero masses and masses equal to one.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CoordinateBudget
 

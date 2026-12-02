@@ -1,8 +1,12 @@
-import SingletonTransfer.Theorems.DirectedSingleton
-import SingletonTransfer.Theorems.PairFaceCompiler
-import SingletonTransfer.Density.CherryCompilerBounds
+module
+
+public import SingletonTransfer.Theorems.DirectedSingleton
+public import SingletonTransfer.Theorems.PairFaceCompiler
+public import SingletonTransfer.Density.CherryCompilerBounds
 
 /-! The complete original-host cherry transfer by an actual finite three-graph. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CherryTransfer
 

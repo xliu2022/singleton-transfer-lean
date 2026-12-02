@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.HierarchyColourEnergy
-import SingletonTransfer.Regularity.LossyEnergyStabilization
-import SingletonTransfer.Regularity.TwoScaleFaceRegularity
+module
+
+public import SingletonTransfer.Regularity.HierarchyColourEnergy
+public import SingletonTransfer.Regularity.LossyEnergyStabilization
+public import SingletonTransfer.Regularity.TwoScaleFaceRegularity
 
 /-!
 # Constructed finite stabilization of actual decoded host states
@@ -16,6 +18,8 @@ The constructor and its preserved invariant are explicit premises. These
 theorems do not independently construct the regular, equitable, balanced
 multirank step required to instantiate that premise.
 -/
+
+@[expose] public section
 
 noncomputable section
 

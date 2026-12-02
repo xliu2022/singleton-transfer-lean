@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.LowerCountBudgets
-import SingletonTransfer.Regularity.OverlapFromCounts
-import SingletonTransfer.Regularity.ShadowFaces
+module
+
+public import SingletonTransfer.Regularity.LowerCountBudgets
+public import SingletonTransfer.Regularity.OverlapFromCounts
+public import SingletonTransfer.Regularity.ShadowFaces
+
+@[expose] public section
 
 noncomputable section
 

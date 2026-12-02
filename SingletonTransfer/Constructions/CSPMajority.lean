@@ -1,8 +1,12 @@
-import SingletonTransfer.Constructions.FiniteCSP
-import Mathlib.Data.Finset.Max
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import SingletonTransfer.Constructions.FiniteCSP
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 /-! Exact finite majority fibers, without any asymptotic rounding loss. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FiniteCSP
 

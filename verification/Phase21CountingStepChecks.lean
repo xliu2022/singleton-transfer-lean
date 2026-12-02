@@ -1,9 +1,13 @@
-import SingletonTransfer.Regularity.AmplifiedCountingStep
+module
+
+public import SingletonTransfer.Regularity.AmplifiedCountingStep
 
 /-!
 Kernel checks for the order of the density-independent tolerance choice
 and for signed discrepancy averages. The overlap hypothesis remains explicit.
 -/
+
+@[expose] public section
 
 noncomputable section
 

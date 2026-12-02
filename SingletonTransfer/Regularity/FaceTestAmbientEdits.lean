@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.RegularityAmbientEdits
-import SingletonTransfer.Regularity.RefinedBoundaryRegularity
-import SingletonTransfer.Regularity.CliqueRegularityConversion
-import SingletonTransfer.Regularity.LabelEditBounds
+module
+
+public import SingletonTransfer.Regularity.RegularityAmbientEdits
+public import SingletonTransfer.Regularity.RefinedBoundaryRegularity
+public import SingletonTransfer.Regularity.CliqueRegularityConversion
+public import SingletonTransfer.Regularity.LabelEditBounds
 
 /-!
 # Actual face tests under changed lower boundaries
@@ -10,6 +12,8 @@ Intersecting a union of q face tests with a coherent lower boundary keeps
 the same q. Thus simultaneous label and boundary edits preserve actual
 cell regularity with explicit volume and edit budgets.
 -/
+
+@[expose] public section
 
 noncomputable section
 

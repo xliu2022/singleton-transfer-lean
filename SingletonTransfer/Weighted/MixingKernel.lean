@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.FiniteTransport
-import SingletonTransfer.Weighted.SymmetricMixing
+module
+
+public import SingletonTransfer.Weighted.FiniteTransport
+public import SingletonTransfer.Weighted.SymmetricMixing
 
 /-!
 # Mixing kernels on dense finite relations
@@ -9,6 +11,8 @@ The deficit Hall inequalities produce an actual nonnegative transport, which
 is normalized and added to the scaled relation indicator. No transport or
 spectral premise remains in either final existence theorem.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

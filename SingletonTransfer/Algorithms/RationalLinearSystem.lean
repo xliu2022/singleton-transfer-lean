@@ -1,11 +1,13 @@
-import Mathlib.Algebra.Order.Field.Basic
-import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Data.Fin.Tuple.Basic
-import Mathlib.Data.Finset.Max
-import Mathlib.Data.Rat.Encodable
-import Mathlib.Logic.Encodable.Pi
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Algebra.Order.Field.Basic
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Data.Fin.Tuple.Basic
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Rat.Encodable
+public import Mathlib.Logic.Encodable.Pi
+public import Mathlib.Tactic.Linarith
 
 /-!
 # Exact Fourier--Motzkin elimination for rational linear systems
@@ -14,6 +16,8 @@ Rows retain their rational coefficients. The same eliminated system is
 correct over every ordered field containing the rationals, including
 both the rationals and the reals.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.RationalLinearProgram
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.CoreFaceRealization
+module
+
+public import SingletonTransfer.Palette.CoreFaceRealization
 
 /-!
 # Extending counted auxiliary realizations while fixing an exact core
@@ -8,6 +10,8 @@ Disjointness from the core and containment in the literal mixed neighborhoods
 give an embedding of the full realization. The extension map is injective, so
 the number of auxiliary embeddings is preserved exactly.
 -/
+
+@[expose] public section
 
 noncomputable section
 

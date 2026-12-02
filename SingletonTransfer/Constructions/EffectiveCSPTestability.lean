@@ -1,6 +1,8 @@
-import SingletonTransfer.Constructions.CSPTestability
-import SingletonTransfer.Constructions.RationalCSPCutoff
-import SingletonTransfer.Regularity.RationalUnaryRegularityBound
+module
+
+public import SingletonTransfer.Constructions.CSPTestability
+public import SingletonTransfer.Constructions.RationalCSPCutoff
+public import SingletonTransfer.Regularity.RationalUnaryRegularityBound
 
 /-!
 # An executable one-sided finite-domain satisfiability bound
@@ -9,6 +11,8 @@ The cutoff uses rational arithmetic, finite maxima and explicit integer
 energy recurrences. Its correctness is proved against the actual clause
 system on every finite host; no testing or regularity premise remains.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FiniteCSP
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.TensorHeadDecomposition
+module
+
+public import SingletonTransfer.Weighted.TensorHeadDecomposition
 
 /-! # Actual coordinate means under head/tail decomposition -/
+
+@[expose] public section
 
 noncomputable section
 

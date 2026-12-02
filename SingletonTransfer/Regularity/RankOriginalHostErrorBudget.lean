@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.TopFacePartitionVolumes
-import SingletonTransfer.Regularity.RankHostGeometry
+module
+
+public import SingletonTransfer.Regularity.TopFacePartitionVolumes
+public import SingletonTransfer.Regularity.RankHostGeometry
 
 /-!
 # A numerical original-host error after the hierarchy complexity bound
@@ -9,6 +11,8 @@ finite numerical upper bound on the local profile denominator. After that
 bound is known, a single positive host test error is small relative to all
 actual fixed-boundary cells, uniformly over the returned alphabet vector.
 -/
+
+@[expose] public section
 
 noncomputable section
 

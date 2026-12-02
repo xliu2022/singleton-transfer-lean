@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.PolyadRegularity
-import Mathlib.Tactic.FinCases
+module
+
+public import SingletonTransfer.Regularity.PolyadRegularity
+public import Mathlib.Tactic.FinCases
 
 /-!
 Boundary checks for actual labelled polyads. Each cluster has two vertices.
@@ -7,6 +9,8 @@ Each pair cell is labelled by AND: label one exactly when both vertices are
 one. Both labels occur on every pair, but the eight triple-label profiles have
 unequal fiber sizes and three profiles are empty.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.Phase14PolyadChecks
 

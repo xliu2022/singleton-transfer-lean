@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Weighted.SetSections
 
 /-!
 # Coordinate filters and actual weighted sections
@@ -7,6 +9,8 @@ Filtering a product set by a condition in one coordinate preserves exactly
 the corresponding sections. The identities below retain every fiber and
 do not impose positivity on individual atoms.
 -/
+
+@[expose] public section
 
 noncomputable section
 

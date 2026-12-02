@@ -1,5 +1,7 @@
-import SingletonTransfer.Constructions.CSPTestabilityParameters
-import Mathlib.Data.Rat.Floor
+module
+
+public import SingletonTransfer.Constructions.CSPTestabilityParameters
+public import Mathlib.Data.Rat.Floor
 
 /-!
 # Rational, executable parameters for finite CSP testability
@@ -8,6 +10,8 @@ All numeric data are rational arithmetic and integer powers. The only
 rounding operation is the computable natural floor of a rational number.
 The accompanying real-valued record is used only by mathematical proofs.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FiniteCSP
 

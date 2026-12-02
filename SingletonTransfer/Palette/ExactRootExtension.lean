@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.ExactRootLabelWitnesses
-import SingletonTransfer.Palette.RootRepairOutsideTests
+module
+
+public import SingletonTransfer.Palette.ExactRootLabelWitnesses
+public import SingletonTransfer.Palette.RootRepairOutsideTests
 
 /-! Extending root labels with the literal manuscript witness counts.
 The geometric assumptions concern actual blocks and actual missing pairs. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

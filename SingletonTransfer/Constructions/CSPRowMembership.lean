@@ -1,6 +1,10 @@
-import SingletonTransfer.Constructions.CSPLinearLift
+module
+
+public import SingletonTransfer.Constructions.CSPLinearLift
 
 /-! # Explicit membership in the actual tagged row family -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FiniteCSP
 

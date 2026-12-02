@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.PairRootLowerModels
-import SingletonTransfer.Density.DirectedPsiLowerModels
-import SingletonTransfer.Density.CherryUpper
+module
+
+public import SingletonTransfer.Density.PairRootLowerModels
+public import SingletonTransfer.Density.DirectedPsiLowerModels
+public import SingletonTransfer.Density.CherryUpper
 
 /-! The original physical pair-label lower bound, including every non-edge face and source isolate. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CherryDensity
 

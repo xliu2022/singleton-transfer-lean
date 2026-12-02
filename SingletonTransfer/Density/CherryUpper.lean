@@ -1,6 +1,8 @@
-import SingletonTransfer.Density.CherryReducedApproximation
-import SingletonTransfer.Density.CherryDirectedLower
-import SingletonTransfer.Cherry.RobustReducedCriterion
+module
+
+public import SingletonTransfer.Density.CherryReducedApproximation
+public import SingletonTransfer.Density.CherryDirectedLower
+public import SingletonTransfer.Cherry.RobustReducedCriterion
 
 /-!
 # The actual cherry density equals the directed face-palette density
@@ -11,6 +13,8 @@ uniform positive directed-seed margin recovers a copy in the unfilled
 reduced graph. The original-host embedding theorem gives the contradiction.
 Together with the reverse construction this closes the representation.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.CherryDensity

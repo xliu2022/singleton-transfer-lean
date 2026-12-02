@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.OriginalHostCherryUnion
-import SingletonTransfer.Reduced.Restriction
+module
+
+public import SingletonTransfer.Regularity.OriginalHostCherryUnion
+public import SingletonTransfer.Reduced.Restriction
 
 /-!
 # Original-host cherry tests control exceptional completion pairs
@@ -9,6 +11,8 @@ irregular mass. Original cherry tests on fixed input labels then bound
 the fraction of low-degree completion pairs in every selected constituent.
 The original forbidden-family exclusion is retained unchanged.
 -/
+
+@[expose] public section
 
 noncomputable section
 

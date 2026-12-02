@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.CoreFacePalette
-import SingletonTransfer.Hypergraph.Blowup
-import SingletonTransfer.Hypergraph.ProductCoordinates
-import SingletonTransfer.Weighted.RootPartitionFibers
+module
+
+public import SingletonTransfer.Palette.CoreFacePalette
+public import SingletonTransfer.Hypergraph.Blowup
+public import SingletonTransfer.Hypergraph.ProductCoordinates
+public import SingletonTransfer.Weighted.RootPartitionFibers
 
 /-! # Product types retaining at least one auxiliary coordinate
 
@@ -9,6 +11,8 @@ The type set contains the auxiliary product and every single-core axis.
 Every type retains an auxiliary coordinate, which later makes the finite
 compiler inject into the categorical product even when core projections repeat.
 -/
+
+@[expose] public section
 
 noncomputable section
 

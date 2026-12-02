@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.CoordinateBudgetBasic
-import Mathlib.Analysis.Convex.SpecificFunctions.Basic
+module
+
+public import SingletonTransfer.Weighted.CoordinateBudgetBasic
+public import Mathlib.Analysis.Convex.SpecificFunctions.Basic
 
 /-! # A small complementary product concentrates a finite coordinate budget -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CoordinateBudget
 

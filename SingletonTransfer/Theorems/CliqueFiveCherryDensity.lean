@@ -1,7 +1,9 @@
-import SingletonTransfer.Cherry.K5GeneralReduced
-import SingletonTransfer.Density.CherryCompletionCriterion
-import SingletonTransfer.Cherry.TernarySeedDensity
-import SingletonTransfer.Constructions.CherrySeedTree
+module
+
+public import SingletonTransfer.Cherry.K5GeneralReduced
+public import SingletonTransfer.Density.CherryCompletionCriterion
+public import SingletonTransfer.Cherry.TernarySeedDensity
+public import SingletonTransfer.Constructions.CherrySeedTree
 
 /-!
 # The exact cherry density of the five-clique
@@ -10,6 +12,8 @@ The upper bound uses the proved uncoloured reduced forcing theorem and
 the actual-host completion approximation.  The matching lower bound is
 the explicit three-colour sum-one construction.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CherrySeed
 

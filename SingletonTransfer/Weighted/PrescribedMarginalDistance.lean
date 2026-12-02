@@ -1,8 +1,12 @@
-import SingletonTransfer.Weighted.PrescribedInjectionVariation
-import SingletonTransfer.Weighted.VariationDistance
-import SingletonTransfer.Weighted.FixedProductWeight
+module
+
+public import SingletonTransfer.Weighted.PrescribedInjectionVariation
+public import SingletonTransfer.Weighted.VariationDistance
+public import SingletonTransfer.Weighted.FixedProductWeight
 
 /-! # Actual law distances for each prescribed-injection position -/
+
+@[expose] public section
 
 noncomputable section
 

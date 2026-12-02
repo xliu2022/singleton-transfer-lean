@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HostHierarchyConstructionBase
-import SingletonTransfer.Regularity.HostHierarchyConstructionStep
+module
+
+public import SingletonTransfer.Regularity.HostHierarchyConstructionBase
+public import SingletonTransfer.Regularity.HostHierarchyConstructionStep
 
 /-!
 # The unconditional actual host hierarchy construction in every rank
@@ -10,6 +12,8 @@ class refinement and parameter-order requirements are those of the
 displayed construction proposition; no repair or stopping hypothesis
 remains in this theorem.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

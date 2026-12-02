@@ -1,5 +1,7 @@
-import SingletonTransfer.Cherry.TensorModel
-import SingletonTransfer.Reduced.CompletionDegree
+module
+
+public import SingletonTransfer.Cherry.TensorModel
+public import SingletonTransfer.Reduced.CompletionDegree
 
 /-!
 # An actual reduced graph as a common-space pair tensor model
@@ -8,6 +10,8 @@ A latent sample is a full independent assignment of all reduced classes.
 The tensor reads only the class belonging to its pair coordinate. Every
 positive actual graph count gives the required reduced embedding.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.ReducedGraph

@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankThreeSourceEnergyAlternative
-import SingletonTransfer.Regularity.RankThreeColourApproximation
-import SingletonTransfer.Regularity.RankExtensionRecovery
+module
+
+public import SingletonTransfer.Regularity.RankThreeSourceEnergyAlternative
+public import SingletonTransfer.Regularity.RankThreeColourApproximation
+public import SingletonTransfer.Regularity.RankExtensionRecovery
 
 /-!
 # A genuine rank-three extension or a quantified raw energy increment
@@ -12,6 +14,8 @@ refinement and an average energy increment on the unchanged original source.
 No regular source, small raw gap, or completed rank-three hierarchy is an
 input hypothesis.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,9 @@
-import SingletonTransfer.Hypergraph.EdgeDensity
-import Mathlib.Data.Fintype.Powerset
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+module
+
+public import SingletonTransfer.Hypergraph.EdgeDensity
+public import Mathlib.Data.Fintype.Powerset
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 /-!
 # Coordinate test systems and their actual finite domains
@@ -11,6 +13,8 @@ domain contains every ordered tuple satisfying those relations, including
 tuples with repeated entries. The edge count uses the graph's actual ordered
 edge relation, which contains only injective tuples.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

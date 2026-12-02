@@ -1,11 +1,15 @@
-import SingletonTransfer.Cherry.ExplicitSeedPalette
-import SingletonTransfer.Theorems.CherrySeedSequence
-import SingletonTransfer.Hypergraph.PairRootObstruction
-import SingletonTransfer.Hypergraph.PairRootTransport
+module
+
+public import SingletonTransfer.Cherry.ExplicitSeedPalette
+public import SingletonTransfer.Theorems.CherrySeedSequence
+public import SingletonTransfer.Hypergraph.PairRootObstruction
+public import SingletonTransfer.Hypergraph.PairRootTransport
 
 /-! The explicit rationally weighted palette excludes the actual executable
 sequence in every vertex order. This lower construction does not assume the
 still separate upper bound for the K₅³ seed. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CherrySeed
 

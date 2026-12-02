@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.RankCountingParameters
-import SingletonTransfer.Regularity.RankCleanedEmbedding
-import SingletonTransfer.Regularity.RankHostCleaningBudget
-import SingletonTransfer.Regularity.RetainedPartiteCopies
+module
+
+public import SingletonTransfer.Regularity.RankCountingParameters
+public import SingletonTransfer.Regularity.RankCleanedEmbedding
+public import SingletonTransfer.Regularity.RankHostCleaningBudget
+public import SingletonTransfer.Regularity.RetainedPartiteCopies
 
 /-!
 # Few original partite copies force the cleaned graph to be partite-free
@@ -11,6 +13,8 @@ one coherent reduced embedding, and hence forces a positive counted
 family of original partite copies. Every map in this counted family is
 distinct, and isolated target vertices are retained throughout.
 -/
+
+@[expose] public section
 
 noncomputable section
 

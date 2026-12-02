@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.PartiteEmbedding
-import SingletonTransfer.Regularity.ComplexCounting
+module
+
+public import SingletonTransfer.Regularity.PartiteEmbedding
+public import SingletonTransfer.Regularity.ComplexCounting
 
 /-!
 # Actual host embeddings from regular partite complexes
@@ -12,6 +14,8 @@ vertex is retained, including vertices outside all source edges.
 The explicit error condition depends on the product of the local densities;
 no stronger separation of the top and lower parameter choices is asserted.
 -/
+
+@[expose] public section
 
 noncomputable section
 

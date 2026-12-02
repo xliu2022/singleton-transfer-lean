@@ -19905,7 +19905,9 @@ SingletonTransfer.Regularity.ComplexPartition.exists_rankThree_colour_approximat
                                                                   P p ↑e))
                                                               δsrc) →
                                                       ∃ Q decode,
-                                                        Q.truncate ⋯ = P ∧
+                                                        Q.truncate
+                                                              SingletonTransfer.Regularity.ComplexPartition.exists_rankThree_colour_approximation_before_index_tests._proof_1 =
+                                                            P ∧
                                                           SingletonTransfer.Regularity.ComplexPartition.RegularCells Q
                                                               (fun x => q) δ ∧
                                                             SingletonTransfer.Regularity.ComplexPartition.ApproxEquitableCells
@@ -20045,7 +20047,9 @@ SingletonTransfer.Regularity.ComplexPartition.exists_rankThree_extension_or_aver
                                                                                       (SingletonTransfer.Regularity.ComplexPartition.relation
                                                                                         P p ↑e))
                                                                                     δsrc) ∧
-                                                                            R.truncate ⋯ = P ∧
+                                                                            R.truncate
+                                                                                  SingletonTransfer.Regularity.ComplexPartition.exists_rankThree_extension_or_average_energy_increment._proof_1 =
+                                                                                P ∧
                                                                               SingletonTransfer.Regularity.ComplexPartition.RegularCells
                                                                                   R (fun x => q) δ ∧
                                                                                 SingletonTransfer.Regularity.ComplexPartition.ApproxEquitableCells
@@ -20269,8 +20273,14 @@ SingletonTransfer.Regularity.ComplexPartition.Labeling.prepareRankThree_unary_re
   {P :
     SingletonTransfer.Regularity.ComplexPartition.Labeling V 2
       (SingletonTransfer.Regularity.ComplexPartition.rankTwoAlphabet M₂)}
-  {a : ℕ → ℕ} {R : SingletonTransfer.Regularity.ComplexPartition.Labeling V 1 a} (hP : (P.truncate ⋯).Refines R)
-  (M₃ : ℕ) : ((P.prepareRankThree M₃).truncate ⋯).Refines R
+  {a : ℕ → ℕ} {R : SingletonTransfer.Regularity.ComplexPartition.Labeling V 1 a}
+  (hP :
+    (P.truncate SingletonTransfer.Regularity.ComplexPartition.Labeling.prepareRankThree_unary_refines._proof_1).Refines
+      R)
+  (M₃ : ℕ) :
+  ((P.prepareRankThree M₃).truncate
+        SingletonTransfer.Regularity.ComplexPartition.Labeling.prepareRankThree_unary_refines._proof_1).Refines
+    R
 SingletonTransfer.Regularity.ComplexPartition.BalancedProfiles.prepareRankThree.{u, v} {I : Type u} [Fintype I]
   {V : I → Type v} {M₂ : ℕ} [(i : I) → Fintype (V i)]
   {P :
@@ -20540,7 +20550,8 @@ SingletonTransfer.Regularity.VertexRefinement.partitionColourEnergy_host_triple_
   (herrors :
     SingletonTransfer.Regularity.changedLabels p (decode ∘ q) ⊆
       (SingletonTransfer.Regularity.VertexRefinement.cofaceClosure
-            (SingletonTransfer.Regularity.VertexRefinement.sourceEditGraph 2 L L') ⋯).edges ∪
+            (SingletonTransfer.Regularity.VertexRefinement.sourceEditGraph 2 L L')
+            SingletonTransfer.Regularity.VertexRefinement.partitionColourEnergy_host_triple_le_of_pair_errors._proof_1).edges ∪
         collision) :
   SingletonTransfer.Regularity.partitionColourEnergy (SingletonTransfer.Regularity.VertexRefinement.hostEdgeWeight 3) p
       H ≤
@@ -20597,7 +20608,8 @@ SingletonTransfer.Regularity.VertexRefinement.mass_host_triple_decoder_errors_le
   (herrors :
     SingletonTransfer.Regularity.changedLabels p (decode ∘ q) ⊆
       (SingletonTransfer.Regularity.VertexRefinement.cofaceClosure
-            (SingletonTransfer.Regularity.VertexRefinement.sourceEditGraph 2 L L') ⋯).edges ∪
+            (SingletonTransfer.Regularity.VertexRefinement.sourceEditGraph 2 L L')
+            SingletonTransfer.Regularity.VertexRefinement.mass_host_triple_decoder_errors_le._proof_1).edges ∪
         collision)
   (hpair : 2 * ↑(SingletonTransfer.Regularity.changedLabels L L').card / ↑(Fintype.card V) ^ 2 ≤ ν + 1 / ↑m)
   (hcollision :
@@ -21265,7 +21277,8 @@ SingletonTransfer.Regularity.FacePartition.changedLabels_parentRawProfileDecoder
   SingletonTransfer.Regularity.changedLabels raw
       (Sum.elim id decode ∘ SingletonTransfer.Regularity.ComplexPartition.patchHostHierarchyPartition newι raw Q) ⊆
     (SingletonTransfer.Regularity.VertexRefinement.cofaceClosure
-          (SingletonTransfer.Regularity.VertexRefinement.sourceEditGraph 2 L L') ⋯).edges ∪
+          (SingletonTransfer.Regularity.VertexRefinement.sourceEditGraph 2 L L')
+          SingletonTransfer.Regularity.FacePartition.changedLabels_parentRawProfileDecoder_subset._proof_1).edges ∪
       Finset.image (Finset.image ⇑newι) (SingletonTransfer.Regularity.VertexRefinement.parentCollisionGraph τ 3).edges
 SingletonTransfer.Regularity.ComplexPartition.exists_raw_pair_hierarchy_repair_before_errors.{v} (m T M₀ D₀ : ℕ)
   (a : ℕ → ℕ) (hm : 0 < m) (hT : 0 < T) (hD₀ : 0 < D₀) {ρ ν : ℝ} (hρ : 0 < ρ ∧ ρ < 1) (hν : 0 < ν) :
@@ -23183,7 +23196,9 @@ SingletonTransfer.Regularity.PairHostGeometry.RankThreeApproximation.exists_sour
   {H : Finset Host → Fin c} {η γ σ ν ρ : ℝ} (h : S.RankThreeApproximation H M₃ q η γ σ ν)
   (hdiscard : S.DiscardBudget ρ) :
   ∃ R decode H',
-    R.truncate ⋯ = S.hierarchy.prepareRankThree M₃ ∧
+    R.truncate
+          SingletonTransfer.Regularity.PairHostGeometry.RankThreeApproximation.exists_source_with_coverage._proof_1 =
+        S.hierarchy.prepareRankThree M₃ ∧
       SingletonTransfer.Regularity.ComplexPartition.RegularCells R (fun x => q)
           (SingletonTransfer.Regularity.ComplexPartition.rankThreeError η γ) ∧
         SingletonTransfer.Regularity.ComplexPartition.EquitableCells R ∧
@@ -25724,13 +25739,16 @@ SingletonTransfer.UniformPaletteTransfer.uniformDensity_effectiveGraph_eq_phi_ra
   (F : (i : ι) → SingletonTransfer.KGraph 3 (V i)) (hF : ∀ (i : ι), (F i).edges.Nonempty) (q : ℕ)
   (hq : SingletonTransfer.UniformPaletteTransfer.computedThreshold 3 V ≤ q) :
   (SingletonTransfer.UniformDensity.density fun x =>
-      SingletonTransfer.UniformPaletteTransfer.effectiveGraph F hF ⋯ q hq) =
+      SingletonTransfer.UniformPaletteTransfer.effectiveGraph F hF
+        SingletonTransfer.UniformPaletteTransfer.uniformDensity_effectiveGraph_eq_phi_rankThree._proof_1 q hq) =
     SingletonTransfer.phi q 3 (SingletonTransfer.UniformDensity.density F)
 SingletonTransfer.UniformPaletteTransfer.effective_uniform_rankThree_transfer.{u, v} {ι : Type u} [Fintype ι]
   [Nonempty ι] {V : ι → Type v} [(i : ι) → Fintype (V i)] [(i : ι) → DecidableEq (V i)]
   (F : (i : ι) → SingletonTransfer.KGraph 3 (V i)) (hF : ∀ (i : ι), (F i).edges.Nonempty) (q : ℕ)
   (hq : SingletonTransfer.UniformPaletteTransfer.computedThreshold 3 V ≤ q) :
-  have H := SingletonTransfer.UniformPaletteTransfer.effectiveGraph F hF ⋯ q hq;
+  have H :=
+    SingletonTransfer.UniformPaletteTransfer.effectiveGraph F hF
+      SingletonTransfer.UniformPaletteTransfer.uniformDensity_effectiveGraph_eq_phi_rankThree._proof_1 q hq;
   H.edges.Nonempty ∧
     (SingletonTransfer.UniformDensity.density fun x => H) =
         SingletonTransfer.phi q 3 (SingletonTransfer.UniformDensity.density F) ∧

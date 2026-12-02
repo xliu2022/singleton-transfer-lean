@@ -1,7 +1,9 @@
-import SingletonTransfer.Density.VertexPair
-import SingletonTransfer.Density.CofaceLinkSampling
-import Mathlib.Data.Fintype.CardEmbedding
-import Mathlib.Data.Nat.Factorial.Cast
+module
+
+public import SingletonTransfer.Density.VertexPair
+public import SingletonTransfer.Density.CofaceLinkSampling
+public import Mathlib.Data.Fintype.CardEmbedding
+public import Mathlib.Data.Nat.Factorial.Cast
 
 /-!
 # Ordered pair tests and actual unordered base faces
@@ -11,6 +13,8 @@ defines its actual two-vertex face. Completing the ordered tuple is
 exactly adjoining one vertex to that face. Repeated pair inputs never
 complete to an edge, and there are exactly `n` such repeated assignments.
 -/
+
+@[expose] public section
 
 noncomputable section
 

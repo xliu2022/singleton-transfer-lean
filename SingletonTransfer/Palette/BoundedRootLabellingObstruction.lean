@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.RootLabellingPullback
-import SingletonTransfer.Palette.TupleSupport
-import SingletonTransfer.Palette.Embeddings
+module
+
+public import SingletonTransfer.Palette.RootLabellingPullback
+public import SingletonTransfer.Palette.TupleSupport
+public import SingletonTransfer.Palette.Embeddings
 
 /-!
 # Bounded full-support witnesses for an invalid root labelling
@@ -11,6 +13,8 @@ colors are retained by mapping them to one existing supported data color.
 Every witness is an actual induced subpalette and has a canonical member in
 the finite root-pattern catalogue.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.GraphExpansion
+module
+
+public import SingletonTransfer.Weighted.GraphExpansion
 
 /-!
 # The actual neighborhood decomposition in Tóth's product argument
@@ -8,6 +10,8 @@ categorical independence ratio*, Section 3.2 (2014):
 https://real.mtak.hu/15684/1/ucir.pdf .
 No product-expansion statement is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

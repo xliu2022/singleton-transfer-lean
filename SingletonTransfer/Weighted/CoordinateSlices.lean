@@ -1,6 +1,8 @@
-import SingletonTransfer.Weighted.PiKernel
-import SingletonTransfer.Weighted.IndependentSets
-import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+module
+
+public import SingletonTransfer.Weighted.PiKernel
+public import SingletonTransfer.Weighted.IndependentSets
+public import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 
 /-!
 # Coverage by coordinate slices
@@ -9,6 +11,8 @@ The union consists of actual tuples whose value belongs to a selected set
 in at least one coordinate. Its complement is a product of coordinate
 complements, and its mass is computed by finite product sums.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

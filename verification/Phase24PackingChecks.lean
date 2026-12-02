@@ -1,5 +1,9 @@
-import SingletonTransfer.Regularity.ColourPackingBounds
-import SingletonTransfer.Regularity.PackedCellSplit
+module
+
+public import SingletonTransfer.Regularity.ColourPackingBounds
+public import SingletonTransfer.Regularity.PackedCellSplit
+
+@[expose] public section
 
 noncomputable section
 

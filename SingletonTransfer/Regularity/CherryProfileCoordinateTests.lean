@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.HierarchyProfileCoordinateTests
-import SingletonTransfer.Regularity.ProfileSelection
-import SingletonTransfer.Density.CherryLinks
+module
+
+public import SingletonTransfer.Regularity.HierarchyProfileCoordinateTests
+public import SingletonTransfer.Regularity.ProfileSelection
+public import SingletonTransfer.Density.CherryLinks
 
 /-!
 # Two prescribed pair labels form an actual cherry test
@@ -10,6 +12,8 @@ the two edges incident with the corresponding cluster vertex. Ordering
 that vertex first identifies their actual domain with the two original
 cherry coordinate tests, including empty domains.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.FacePartition

@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.InjectionRestriction
+module
+
+public import SingletonTransfer.Weighted.InjectionRestriction
 
 /-! Exact restriction marginals for any injectively named finite list of positions. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.PrescribedInjection

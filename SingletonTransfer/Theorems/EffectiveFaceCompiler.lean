@@ -1,6 +1,8 @@
-import SingletonTransfer.Hypergraph.FaceLabelDecision
-import SingletonTransfer.Theorems.FaceCompiler
-import Mathlib.Logic.Encodable.Pi
+module
+
+public import SingletonTransfer.Hypergraph.FaceLabelDecision
+public import SingletonTransfer.Theorems.FaceCompiler
+public import Mathlib.Logic.Encodable.Pi
 
 /-!
 # An executable finite face compiler
@@ -14,6 +16,8 @@ colours are `Fin P.order`. Its output, including its actual colouring, is an
 ordinary computable definition. The graph includes all host vertices and the
 obstruction applies to every order of that full vertex set.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

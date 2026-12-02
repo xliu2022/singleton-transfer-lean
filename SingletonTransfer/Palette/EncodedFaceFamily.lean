@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.FaceFamily
-import SingletonTransfer.Palette.EncodedCatalogue
+module
+
+public import SingletonTransfer.Palette.FaceFamily
+public import SingletonTransfer.Palette.EncodedCatalogue
 
 /-! Explicit finite encodings retain every ordering and every face of the source family. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette.FaceFamily
 

@@ -1,12 +1,16 @@
-import SingletonTransfer.Palette.ShadowFaceFamily
-import SingletonTransfer.Palette.PositionPermutation
-import Mathlib.Data.Fin.Rev
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Tactic.FinCases
+module
+
+public import SingletonTransfer.Palette.ShadowFaceFamily
+public import SingletonTransfer.Palette.PositionPermutation
+public import Mathlib.Data.Fin.Rev
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Tactic.FinCases
 
 /-! Reversing the vertex order interchanges vertex-deletion coordinates
 with the manuscript's (ij,ik,jk) coordinates. The maps are actual bijections
 on faces and restrict to the actual edge shadows. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

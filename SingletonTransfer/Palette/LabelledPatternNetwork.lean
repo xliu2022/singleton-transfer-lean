@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.RootPatternCounts
-import SingletonTransfer.Density.PartiteNetwork
-import SingletonTransfer.Weighted.EquivMass
+module
+
+public import SingletonTransfer.Palette.RootPatternCounts
+public import SingletonTransfer.Density.PartiteNetwork
+public import SingletonTransfer.Weighted.EquivMass
 
 /-!
 # Actual labelled palette patterns as partite hypergraph networks
@@ -9,6 +11,8 @@ Every unordered source edge imposes all of its ordered tuple relations and
 the labels of its incident colours. Full tuple support makes the resulting
 network copies exactly the genuine label-preserving palette homomorphisms.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

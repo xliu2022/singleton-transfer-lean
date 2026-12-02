@@ -1,6 +1,8 @@
-import SingletonTransfer.Cherry.ShadowReservoirCounting
-import SingletonTransfer.Cherry.ManuscriptReservoirParameters
-import SingletonTransfer.Cherry.ReferenceShape
+module
+
+public import SingletonTransfer.Cherry.ShadowReservoirCounting
+public import SingletonTransfer.Cherry.ManuscriptReservoirParameters
+public import SingletonTransfer.Cherry.ReferenceShape
 
 /-!
 # The exact colour-independent observation bound
@@ -10,6 +12,8 @@ The output constant is precisely
 Every original vertex remains in the increasing target embedding.
 Only the index bound depends on the evaluation alphabet.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry

@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.TwoPositionRemainder
+module
+
+public import SingletonTransfer.Weighted.TwoPositionRemainder
 
 /-! # Filling two reserved positions in an actual retained tuple -/
+
+@[expose] public section
 
 namespace SingletonTransfer.PrescribedInjection
 

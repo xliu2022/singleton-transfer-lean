@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.RootForcing
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import SingletonTransfer.Palette.RootForcing
+public import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # Bounded forcing witnesses from finitely many actual admissions
@@ -10,6 +12,8 @@ palette is supplied. Cross tuples are retained literally in the induced
 palette, so the pigeonhole forcing argument applies to every valid local
 root labelling.
 -/
+
+@[expose] public section
 
 noncomputable section
 

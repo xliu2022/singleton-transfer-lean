@@ -1,4 +1,6 @@
-import SingletonTransfer.Cherry.K5DenseFibreBox
+module
+
+public import SingletonTransfer.Cherry.K5DenseFibreBox
 
 /-!
 # Common inhabited transversals in several dense relations
@@ -8,6 +10,8 @@ transversals successively. The selected parameter box works simultaneously
 for every constituent and every tuple of parameters. This is the finite
 weighted content of Berger--Piga--Reiher--Rödl--Schacht Lemma 3.6.
 -/
+
+@[expose] public section
 
 noncomputable section
 

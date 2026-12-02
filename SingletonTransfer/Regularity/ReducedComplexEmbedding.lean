@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.StrongTypedEmbedding
-import SingletonTransfer.Regularity.TypeMapRegularity
-import SingletonTransfer.Regularity.CompleteComplexFaces
-import SingletonTransfer.Reduced.Basic
+module
+
+public import SingletonTransfer.Regularity.StrongTypedEmbedding
+public import SingletonTransfer.Regularity.TypeMapRegularity
+public import SingletonTransfer.Regularity.CompleteComplexFaces
+public import SingletonTransfer.Reduced.Basic
 
 /-!
 # Lifting actual reduced embeddings through coherent regular complexes
@@ -16,6 +18,8 @@ The top tolerance is chosen before the lower densities. No embedding-lift
 oracle is an input: the lift is constructed by the strong counting theorem.
 Construction of the coherent regular relation systems is separate.
 -/
+
+@[expose] public section
 
 noncomputable section
 

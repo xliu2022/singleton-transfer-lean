@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.RainbowDegreeConcentration
+module
+
+public import SingletonTransfer.Palette.RainbowDegreeConcentration
 
 /-!
 # Bounded rainbow palettes preserving minimum coordinate degree
@@ -7,6 +9,8 @@ The sample size is chosen before the palette and its weight. Every
 supported degree lower bound then has a rainbow witness of that same
 size, with a genuine homomorphism into the original palette.
 -/
+
+@[expose] public section
 
 noncomputable section
 

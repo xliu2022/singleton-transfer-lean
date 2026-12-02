@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.CellFamilyRegularity
+module
+
+public import SingletonTransfer.Regularity.CellFamilyRegularity
 
 /-!
 Actual upper-label fibers may be unused and may have different alphabet
 sizes on different constituents. Padding must not add any actual points.
 The last check instantiates the bound before all clusters and upper labels.
 -/
+
+@[expose] public section
 
 noncomputable section
 

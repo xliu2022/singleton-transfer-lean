@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.PrescribedRetainedImages
+module
+
+public import SingletonTransfer.Weighted.PrescribedRetainedImages
 
 /-! Actual fixed values avoid every distinct retained position. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.PrescribedInjection

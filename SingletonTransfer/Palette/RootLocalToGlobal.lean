@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.RootRepairExtension
-import SingletonTransfer.Palette.UniformRootRepairCore
-import SingletonTransfer.Palette.WeightedRootRepair
-import SingletonTransfer.Constructions.BoundedRootPinning
+module
+
+public import SingletonTransfer.Palette.RootRepairExtension
+public import SingletonTransfer.Palette.UniformRootRepairCore
+public import SingletonTransfer.Palette.WeightedRootRepair
+public import SingletonTransfer.Constructions.BoundedRootPinning
 
 /-!
 # Unconditional local-to-global root labels above the vertex-pair threshold
@@ -12,6 +14,8 @@ actual finite pinning witnesses and anchor gluing then label the full
 original palette. No repair, tester, regularity, or pinning hypothesis
 remains in the conclusion.
 -/
+
+@[expose] public section
 
 noncomputable section
 

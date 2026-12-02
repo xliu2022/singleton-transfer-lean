@@ -1,7 +1,11 @@
-import SingletonTransfer.Transforms.Psi
-import Mathlib.Algebra.Order.Floor.Semiring
+module
+
+public import SingletonTransfer.Transforms.Psi
+public import Mathlib.Algebra.Order.Floor.Semiring
 
 /-! # The exact rounding budget for the rational join -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

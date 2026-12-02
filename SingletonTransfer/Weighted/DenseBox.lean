@@ -1,7 +1,9 @@
-import SingletonTransfer.Weighted.BoxMean
-import SingletonTransfer.Weighted.EmpiricalSampling
-import SingletonTransfer.Palette.RandomHom
-import Mathlib.Logic.Equiv.Prod
+module
+
+public import SingletonTransfer.Weighted.BoxMean
+public import SingletonTransfer.Weighted.EmpiricalSampling
+public import SingletonTransfer.Palette.RandomHom
+public import Mathlib.Logic.Equiv.Prod
 
 /-!
 # An injective box in a dense finite relation
@@ -10,6 +12,8 @@ The finite Jensen box estimate counts all box maps. A sharp collision bound
 on the full set of `d * L` positions then leaves a globally injective box.
 The resulting threshold depends only on `d`, `L`, and the density.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

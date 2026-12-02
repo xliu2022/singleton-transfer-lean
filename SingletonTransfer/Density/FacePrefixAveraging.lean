@@ -1,8 +1,12 @@
-import SingletonTransfer.Hypergraph.GeneralCodegree
-import SingletonTransfer.Hypergraph.Faces
-import SingletonTransfer.Density.FiniteSamplingMoments
+module
+
+public import SingletonTransfer.Hypergraph.GeneralCodegree
+public import SingletonTransfer.Hypergraph.Faces
+public import SingletonTransfer.Density.FiniteSamplingMoments
 
 /-! # Exact averaging of weighted faces and their ordered prefixes -/
+
+@[expose] public section
 
 noncomputable section
 

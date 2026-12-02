@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.Embeddings
+module
+
+public import SingletonTransfer.Palette.Embeddings
 
 /-! The actual directed join class, with independent root classes and injectively free data. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

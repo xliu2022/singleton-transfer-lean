@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.ExplicitCardinalEnergyCost
-import SingletonTransfer.Regularity.GeneralRankSourceEnergyAlternative
+module
+
+public import SingletonTransfer.Regularity.ExplicitCardinalEnergyCost
+public import SingletonTransfer.Regularity.GeneralRankSourceEnergyAlternative
 
 /-! Fixed numerical contracts separate the actual source geometry from computation of its bounds. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

@@ -1,11 +1,15 @@
-import SingletonTransfer.Regularity.BalancedHierarchyEdits
-import SingletonTransfer.Regularity.InitialCompleteHierarchy
+module
+
+public import SingletonTransfer.Regularity.BalancedHierarchyEdits
+public import SingletonTransfer.Regularity.InitialCompleteHierarchy
 
 /-!
 Kernel checks for empty boundaries, approximate sizes that need not obey
 integer equitability, uniform hierarchy edits, and actual retained-profile
 density after balance has been transported independently of regularity.
 -/
+
+@[expose] public section
 
 noncomputable section
 

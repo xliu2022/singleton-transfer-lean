@@ -1,11 +1,15 @@
-import SingletonTransfer.Theorems.GeneralFaceUniversalProduct
-import SingletonTransfer.Palette.HigherFaceCloneCatalogue
-import SingletonTransfer.Palette.HigherFaceCatalogueScalars
-import SingletonTransfer.Density.FaceCatalogueUpper
-import SingletonTransfer.Density.TestProductUpper
-import SingletonTransfer.Density.JoinCapacityLower
+module
+
+public import SingletonTransfer.Theorems.GeneralFaceUniversalProduct
+public import SingletonTransfer.Palette.HigherFaceCloneCatalogue
+public import SingletonTransfer.Palette.HigherFaceCatalogueScalars
+public import SingletonTransfer.Density.FaceCatalogueUpper
+public import SingletonTransfer.Density.TestProductUpper
+public import SingletonTransfer.Density.JoinCapacityLower
 
 /-! # The manuscript threshold for one fixed product and all one-free-coordinate densities -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,9 +1,13 @@
-import SingletonTransfer.Hypergraph.ProductLinkBounds
-import SingletonTransfer.Weighted.FirstEnergySampling
-import SingletonTransfer.Weighted.ConditionalFirstEnergy
-import SingletonTransfer.Weighted.SpectralLowerBound
+module
+
+public import SingletonTransfer.Hypergraph.ProductLinkBounds
+public import SingletonTransfer.Weighted.FirstEnergySampling
+public import SingletonTransfer.Weighted.ConditionalFirstEnergy
+public import SingletonTransfer.Weighted.SpectralLowerBound
 
 /-! # Actual first-level energy in punctured ordinary links -/
+
+@[expose] public section
 
 noncomputable section
 

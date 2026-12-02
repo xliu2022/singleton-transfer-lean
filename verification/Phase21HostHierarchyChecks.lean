@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.HierarchyHostRegularity
+module
+
+public import SingletonTransfer.Regularity.HierarchyHostRegularity
 
 /-!
 Kernel applications of the uniform actual-hierarchy endpoints. The host
 edge and nonedge relations use the same output, and coarse/fine schedules
 may depend on the full size vectors without a monotonicity hypothesis.
 -/
+
+@[expose] public section
 
 noncomputable section
 

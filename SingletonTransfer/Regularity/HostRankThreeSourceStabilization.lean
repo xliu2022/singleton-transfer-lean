@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.PairHostSourceStabilization
-import SingletonTransfer.Regularity.PairHostInitialGeometry
-import SingletonTransfer.Regularity.HostRankThreeSourceSuccess
+module
+
+public import SingletonTransfer.Regularity.PairHostSourceStabilization
+public import SingletonTransfer.Regularity.PairHostInitialGeometry
+public import SingletonTransfer.Regularity.HostRankThreeSourceSuccess
 
 /-!
 # Actual fixed-parameter triple-source stabilization from arbitrary inputs
@@ -17,6 +19,8 @@ The output error and test parameters are fixed at the start. This module
 does not assert the complete final-alphabet-vector schedule or construct
 a balanced rank-three hierarchy.
 -/
+
+@[expose] public section
 
 noncomputable section
 

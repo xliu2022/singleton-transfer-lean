@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.FaceRefinementFamily
-import SingletonTransfer.Regularity.CellEnergy
-import SingletonTransfer.Regularity.UniformCells
-import SingletonTransfer.Regularity.PolyadDensity
+module
+
+public import SingletonTransfer.Regularity.FaceRefinementFamily
+public import SingletonTransfer.Regularity.CellEnergy
+public import SingletonTransfer.Regularity.UniformCells
+public import SingletonTransfer.Regularity.PolyadDensity
 
 /-!
 # A genuine face-refinement step for relative regularity
@@ -11,6 +13,8 @@ on which its density deviates from the cell density. The common face
 refinement records all of those witnesses. If the irregular cells carry mass
 at least `δ`, this shared-face refinement increases energy by at least `δ⁴`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

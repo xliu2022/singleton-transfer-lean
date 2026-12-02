@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.OriginalHostCherryDensity
-import SingletonTransfer.Regularity.ProfileSelectionFibres
-import SingletonTransfer.Regularity.RankThreeLowCompletionPairs
+module
+
+public import SingletonTransfer.Regularity.OriginalHostCherryDensity
+public import SingletonTransfer.Regularity.ProfileSelectionFibres
+public import SingletonTransfer.Regularity.RankThreeLowCompletionPairs
 
 /-!
 # Summing actual cherry label tests
@@ -10,6 +12,8 @@ A single fixed pair of input labels is a cherry test. Summing at most
 The sole alphabet factor multiplies the original-host error, which is
 chosen after the hierarchy complexity bound.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.ComplexPartition

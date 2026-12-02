@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.FiniteSearch
+module
+
+public import SingletonTransfer.Palette.FiniteSearch
 
 /-!
 # Enumerating actual palette homomorphisms
@@ -7,6 +9,8 @@ Finite functions are filtered by the tuple-preservation condition. The
 resulting finite type contains the actual homomorphism records, so finite
 pattern catalogues can retain their specified maps.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

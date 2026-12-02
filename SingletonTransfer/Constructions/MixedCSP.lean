@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.CSPLocalSatisfiability
-import SingletonTransfer.Weighted.BoxMean
+module
+
+public import SingletonTransfer.Constructions.CSPLocalSatisfiability
+public import SingletonTransfer.Weighted.BoxMean
 
 /-! One common assignment for finite constraints of every bounded arity. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP

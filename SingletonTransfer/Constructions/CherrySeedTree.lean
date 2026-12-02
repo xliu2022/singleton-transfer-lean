@@ -1,10 +1,14 @@
-import SingletonTransfer.Hypergraph.CliqueFive
-import SingletonTransfer.Palette.EncodedFaceFamily
-import SingletonTransfer.Density.IteratedDirectedTree
-import SingletonTransfer.Density.CherryUpper
+module
+
+public import SingletonTransfer.Hypergraph.CliqueFive
+public import SingletonTransfer.Palette.EncodedFaceFamily
+public import SingletonTransfer.Density.IteratedDirectedTree
+public import SingletonTransfer.Density.CherryUpper
 
 /-! The directed tree iteration starts from the single ordered K₅³
 incidence relation. Its finite family stays a singleton at every step. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CherrySeed
 

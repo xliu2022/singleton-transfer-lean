@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.RankThreeVertexPairExtraction
-import SingletonTransfer.Regularity.RankThreeFinalParameters
-import SingletonTransfer.Regularity.RankThreeEmbeddingParameters
-import SingletonTransfer.Regularity.PairHostSourceProgress
+module
+
+public import SingletonTransfer.Regularity.RankThreeVertexPairExtraction
+public import SingletonTransfer.Regularity.RankThreeFinalParameters
+public import SingletonTransfer.Regularity.RankThreeEmbeddingParameters
+public import SingletonTransfer.Regularity.PairHostSourceProgress
 
 /-!
 # A constructed pair geometry gives the vertex–pair reduction
@@ -10,6 +12,8 @@ The hierarchy's actual original-source cells supply the common forbidden-free
 reduced graph. The quantitative low-degree cleaning then produces a genuine
 minimum-coordinate-degree reduction of that same original host.
 -/
+
+@[expose] public section
 
 noncomputable section
 

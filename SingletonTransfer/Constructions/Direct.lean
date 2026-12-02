@@ -1,8 +1,10 @@
-import SingletonTransfer.Hypergraph.Basic
-import Mathlib.Data.Fintype.Pigeonhole
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Tactic.FinCases
+module
+
+public import SingletonTransfer.Hypergraph.Basic
+public import Mathlib.Data.Fintype.Pigeonhole
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Tactic.FinCases
 
 /-!
 # The direct root-and-attachment construction
@@ -11,6 +13,8 @@ This is the finite construction `D_q(F)` from Theorem 4.25 of the paper.
 Root pairs are represented once, in increasing order of their root indices.
 The ambient sum type records all vertices, including isolated vertices.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 namespace Direct

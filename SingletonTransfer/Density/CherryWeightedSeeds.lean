@@ -1,8 +1,12 @@
-import SingletonTransfer.Cherry.FaceColourProbability
-import SingletonTransfer.Hypergraph.OrderedEmbeddingFactorization
-import SingletonTransfer.Palette.FaceColourCounts
+module
+
+public import SingletonTransfer.Cherry.FaceColourProbability
+public import SingletonTransfer.Hypergraph.OrderedEmbeddingFactorization
+public import SingletonTransfer.Palette.FaceColourCounts
 
 /-! A genuine uniform positive face-palette count above the actual cherry threshold. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.CherryDensity

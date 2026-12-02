@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.TestSystem
-import Mathlib.Logic.Equiv.Prod
+module
+
+public import SingletonTransfer.Hypergraph.TestSystem
+public import Mathlib.Logic.Equiv.Prod
 
 /-!
 # Exact domains with one free coordinate
@@ -7,6 +9,8 @@ import Mathlib.Logic.Equiv.Prod
 The free coordinate is arbitrary.  The other coordinates retain their original
 names, so no permutation convention is built into the counting identities.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.TestSystem
 

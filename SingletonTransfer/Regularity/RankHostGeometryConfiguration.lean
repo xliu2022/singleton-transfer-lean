@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.RankHostGeometry
+module
+
+public import SingletonTransfer.Regularity.RankHostGeometry
 
 /-!
 # Finite numerical configurations of arbitrary-rank host geometries
@@ -9,6 +11,8 @@ Unused alphabet entries are canonically one, so the finite configuration
 recovers the entire alphabet function, including every future entry.
 Class orders are scheduled separately backwards.
 -/
+
+@[expose] public section
 
 noncomputable section
 

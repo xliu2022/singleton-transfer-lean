@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.CloneLinearConstraints
-import SingletonTransfer.Hypergraph.Faces
+module
+
+public import SingletonTransfer.Constructions.CloneLinearConstraints
+public import SingletonTransfer.Hypergraph.Faces
 
 /-! # The literal finite family of clone constraints as uniform faces -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

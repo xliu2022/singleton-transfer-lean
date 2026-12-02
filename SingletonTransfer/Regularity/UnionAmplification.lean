@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.UnionDiscrepancy
-import SingletonTransfer.Reduced.SamplingProducts
-import SingletonTransfer.Density.SamplingPair
-import SingletonTransfer.Weighted.Bonferroni
+module
+
+public import SingletonTransfer.Regularity.UnionDiscrepancy
+public import SingletonTransfer.Reduced.SamplingProducts
+public import SingletonTransfer.Density.SamplingPair
+public import SingletonTransfer.Weighted.Bonferroni
 
 /-!
 # Amplifying sparse tests by finite unions
@@ -11,6 +13,8 @@ discrepancy on unions of `q` tests and the actual pair-intersection average.
 Independent samples may repeat a test. All expectations are finite sums;
 the diagonal pairs of test labels remain in the second moment.
 -/
+
+@[expose] public section
 
 noncomputable section
 

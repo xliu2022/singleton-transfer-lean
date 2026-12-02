@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.FaceFamily
-import SingletonTransfer.Palette.HomEnumeration
-import SingletonTransfer.Ramsey.DisjointBlocks
+module
+
+public import SingletonTransfer.Palette.FaceFamily
+public import SingletonTransfer.Palette.HomEnumeration
+public import SingletonTransfer.Ramsey.DisjointBlocks
 
 /-!
 # The finite template for face-colouring realization
@@ -9,6 +11,8 @@ The template has one block for each palette colour, one for each allowed
 tuple, and one for each specified colouring of each ordered forbidden graph.
 All blocks have their full vertex sets and full face assignments.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette.FaceTemplate
 

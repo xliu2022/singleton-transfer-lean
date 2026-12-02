@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.ConditionalSampling
+module
+
+public import SingletonTransfer.Palette.ConditionalSampling
 
 /-!
 # The support-sensitive minimum coordinate-degree capacity
@@ -11,6 +13,8 @@ from the support. Compactness therefore proves that the maximum degree
 bound is attained; no continuity of the support-sensitive minimum is
 assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

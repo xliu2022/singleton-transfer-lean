@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.SelectedHierarchyRelations
+module
+
+public import SingletonTransfer.Regularity.SelectedHierarchyRelations
 
 /-!
 # Whole boundaries above a unique unary label
@@ -8,6 +10,8 @@ entire local assignment space. This applies on arbitrary faces, not only
 singletons, and lets an actual pair construction start without a supplied
 balanced lower hierarchy.
 -/
+
+@[expose] public section
 
 noncomputable section
 

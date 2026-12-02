@@ -1,6 +1,10 @@
-import SingletonTransfer.Hypergraph.CategoricalProduct
+module
+
+public import SingletonTransfer.Hypergraph.CategoricalProduct
 
 /-! # Actual embeddings into a categorical product from separating projections -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

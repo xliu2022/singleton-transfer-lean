@@ -1,8 +1,12 @@
-import SingletonTransfer.Hypergraph.OrderedConfigurations
-import Mathlib.Order.Fin.Tuple
-import Mathlib.Tactic.FinCases
+module
+
+public import SingletonTransfer.Hypergraph.OrderedConfigurations
+public import Mathlib.Order.Fin.Tuple
+public import Mathlib.Tactic.FinCases
 
 /-! The three ordered gaps of an actual pair, with exact single-slot configurations. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer

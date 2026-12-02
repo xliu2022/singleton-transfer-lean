@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.HostHierarchyConstruction
+module
+
+public import SingletonTransfer.Regularity.HostHierarchyConstruction
 
 /-! The actual host hierarchy contract at a displayed forward complexity. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

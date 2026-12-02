@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.FiniteEnergy
+module
+
+public import SingletonTransfer.Regularity.FiniteEnergy
 
 /-!
 # Exact resampling within finite weighted partition cells
@@ -7,6 +9,8 @@ Positive-mass cells use their actual conditional law. Unused cells use the
 original probability law, so every label has a genuine law. Averaging a
 resampled point over its original label preserves the original distribution.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

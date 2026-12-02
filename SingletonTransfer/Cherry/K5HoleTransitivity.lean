@@ -1,11 +1,13 @@
-import SingletonTransfer.Cherry.K5ThreeSetMass
-import SingletonTransfer.Cherry.K5TripleSections
-import SingletonTransfer.Cherry.K5IntersectingLinks
-import SingletonTransfer.Cherry.K5PairReindex
-import SingletonTransfer.Cherry.K5OrderedCoordinates
-import SingletonTransfer.Ramsey.FiniteSubset
-import SingletonTransfer.Cherry.K5PairTransversals
-import SingletonTransfer.Cherry.K5HoleHomogeneity
+module
+
+public import SingletonTransfer.Cherry.K5ThreeSetMass
+public import SingletonTransfer.Cherry.K5TripleSections
+public import SingletonTransfer.Cherry.K5IntersectingLinks
+public import SingletonTransfer.Cherry.K5PairReindex
+public import SingletonTransfer.Cherry.K5OrderedCoordinates
+public import SingletonTransfer.Ramsey.FiniteSubset
+public import SingletonTransfer.Cherry.K5PairTransversals
+public import SingletonTransfer.Cherry.K5HoleHomogeneity
 
 /-!
 # Transitivity of wide holes
@@ -20,6 +22,8 @@ blocks then give two pairs of intersecting links and a five-clique.
 The final theorem chooses the hole accuracy before the requested number
 of indices, uniformly over finite alphabets and probability weights.
 -/
+
+@[expose] public section
 
 noncomputable section
 

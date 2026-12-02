@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.RectangularPiKernel
-import SingletonTransfer.Weighted.ChannelCenteredNorm
+module
+
+public import SingletonTransfer.Weighted.RectangularPiKernel
+public import SingletonTransfer.Weighted.ChannelCenteredNorm
 
 /-! # Actual conditional coordinate laws from a stationary finite channel -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedChannel
 

@@ -1,8 +1,12 @@
-import SingletonTransfer.Transforms.QuantitativeTernaryMassStability
-import SingletonTransfer.Transforms.TernaryRepairConditions
+module
+
+public import SingletonTransfer.Transforms.QuantitativeTernaryMassStability
+public import SingletonTransfer.Transforms.TernaryRepairConditions
 
 /-! The explicit crossing range and stability parameters from the
 vertex--pair section of the manuscript. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 open scoped BigOperators

@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.HigherFaceRestriction
-import SingletonTransfer.Constructions.WitnessAlphabetPruning
+module
+
+public import SingletonTransfer.Palette.HigherFaceRestriction
+public import SingletonTransfer.Constructions.WitnessAlphabetPruning
 
 /-! # Actual support and clique witnesses for bounded face alphabets -/
+
+@[expose] public section
 
 noncomputable section
 

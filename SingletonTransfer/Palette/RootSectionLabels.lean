@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.ShadowSelectorFibers
-import SingletonTransfer.Palette.RootPatternCatalogue
+module
+
+public import SingletonTransfer.Palette.ShadowSelectorFibers
+public import SingletonTransfer.Palette.RootPatternCatalogue
 
 /-!
 # Actual root labels chosen from high sections
@@ -8,6 +10,8 @@ Priority only chooses among existing high sections. Adjacency excludes
 repeated labels; an unlabelled color has every root-section mass below
 the prescribed threshold.
 -/
+
+@[expose] public section
 
 noncomputable section
 

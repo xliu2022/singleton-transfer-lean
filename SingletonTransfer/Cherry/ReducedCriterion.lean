@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.TensorCriterion
-import SingletonTransfer.Cherry.ReducedTensorModel
+module
+
+public import SingletonTransfer.Cherry.TensorCriterion
+public import SingletonTransfer.Cherry.ReducedTensorModel
 
 /-! The actual reduced embedding criterion has no approximation or counting premise. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry

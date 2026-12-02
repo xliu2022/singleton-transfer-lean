@@ -1,6 +1,8 @@
-import SingletonTransfer.Hypergraph.ManyProductHeavyPins
-import SingletonTransfer.Hypergraph.HeavyPinsConcentration
-import SingletonTransfer.Hypergraph.ExactCoordinateClosure
+module
+
+public import SingletonTransfer.Hypergraph.ManyProductHeavyPins
+public import SingletonTransfer.Hypergraph.HeavyPinsConcentration
+public import SingletonTransfer.Hypergraph.ExactCoordinateClosure
 
 /-!
 # Closure cylinders with the sharp anchor moment error
@@ -9,6 +11,8 @@ All hypotheses below are original minimum codegrees and explicit scalar
 inequalities. The heavy values, their common coordinate, and the small
 co-neighborhood are constructed from the given independent set.
 -/
+
+@[expose] public section
 
 noncomputable section
 

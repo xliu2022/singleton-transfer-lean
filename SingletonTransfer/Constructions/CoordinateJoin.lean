@@ -1,5 +1,7 @@
-import SingletonTransfer.Constructions.FamilyJoinPartition
-import Mathlib.Data.Fintype.Sum
+module
+
+public import SingletonTransfer.Constructions.FamilyJoinPartition
+public import Mathlib.Data.Fintype.Sum
 
 /-!
 # The actual join in arbitrary uniformity
@@ -7,6 +9,8 @@ import Mathlib.Data.Fintype.Sum
 There is one data part carrying the original graph and `q` independent parts
 of order `t`.  Every injective tuple meeting two parts is an edge.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CoordinateJoin
 

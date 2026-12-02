@@ -1,5 +1,7 @@
-import SingletonTransfer.Reduced.Basic
-import SingletonTransfer.Reduced.SamplingBasic
+module
+
+public import SingletonTransfer.Reduced.Basic
+public import SingletonTransfer.Reduced.SamplingBasic
 
 /-!
 # Labelled sampling and projection of reduced embeddings
@@ -10,6 +12,8 @@ is an original edge. Any reduced embedding into the sampled system projects
 back to the original system. Repetitions do not identify original graph
 vertices: their index map is unchanged and remains injective.
 -/
+
+@[expose] public section
 
 noncomputable section
 

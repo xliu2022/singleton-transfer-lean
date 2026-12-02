@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.CoreAxisCloneSelection
-import SingletonTransfer.Palette.CoreAxisCorePartition
+module
+
+public import SingletonTransfer.Palette.CoreAxisCloneSelection
+public import SingletonTransfer.Palette.CoreAxisCorePartition
 
 /-! # A concentrated auxiliary coordinate yields the actual prescribed core partition -/
+
+@[expose] public section
 
 noncomputable section
 

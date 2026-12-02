@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.RootRepairBlockLabels
-import SingletonTransfer.Palette.ShadowAvoidanceDegree
+module
+
+public import SingletonTransfer.Palette.RootRepairBlockLabels
+public import SingletonTransfer.Palette.ShadowAvoidanceDegree
 
 /-!
 # Tests for every original color outside the repaired core
@@ -8,6 +10,8 @@ A high-degree color can avoid at most one surviving root block. If it
 avoids one, the actual missing data-square probability is small enough
 for the previously constructed bounded root-pinning theorem.
 -/
+
+@[expose] public section
 
 noncomputable section
 

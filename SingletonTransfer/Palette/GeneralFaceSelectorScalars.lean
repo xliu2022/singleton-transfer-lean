@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.HigherFaceSelectorScalars
+module
+
+public import SingletonTransfer.Palette.HigherFaceSelectorScalars
 
 /-!
 # The manuscript threshold for the general face selector
@@ -8,6 +10,8 @@ parameters follow from the stated bound `8 * T * choose T k`, with
 `T = 2^20 * h^2`.  This keeps the scalar conditions used by the selector
 separate from the additional conditions of the directed three-graph branch.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

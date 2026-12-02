@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.TotalColourApproximation
+module
+
+public import SingletonTransfer.Regularity.TotalColourApproximation
 
 /-! The source error for actual equitable pair splitting is the displayed
 rational expression; only the terminal host-order threshold is existential. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.RandomSplit

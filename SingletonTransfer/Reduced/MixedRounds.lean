@@ -1,7 +1,9 @@
-import SingletonTransfer.Reduced.Projection
-import SingletonTransfer.Reduced.Extensions
-import SingletonTransfer.Reduced.SamplingProducts
-import SingletonTransfer.Weighted.BoxMean
+module
+
+public import SingletonTransfer.Reduced.Projection
+public import SingletonTransfer.Reduced.Extensions
+public import SingletonTransfer.Reduced.SamplingProducts
+public import SingletonTransfer.Weighted.BoxMean
 
 /-!
 # Mixed densities of sampled reduced classes
@@ -12,6 +14,8 @@ The density of a mixed constituent is the actual product mean of its edge
 indicator. Replacing one positive round at a single coordinate is exactly
 the finite sample average of the old conditional density.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FaceRefinementFamily
-import SingletonTransfer.Regularity.PartiteTests
+module
+
+public import SingletonTransfer.Regularity.FaceRefinementFamily
+public import SingletonTransfer.Regularity.PartiteTests
 
 /-!
 # Clique-union tests measured by shared-face refinements
@@ -9,6 +11,8 @@ codimension-one subsets of an index edge. Thus the geometric witnesses used
 for refinement are precisely the local clique-union tests, and their images
 are the actual unordered crossing clique-union tests.
 -/
+
+@[expose] public section
 
 noncomputable section
 

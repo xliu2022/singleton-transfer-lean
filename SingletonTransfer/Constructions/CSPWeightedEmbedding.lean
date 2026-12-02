@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.CSPClauseSupports
-import SingletonTransfer.Weighted.PositiveInjectiveSampling
+module
+
+public import SingletonTransfer.Constructions.CSPClauseSupports
+public import SingletonTransfer.Weighted.PositiveInjectiveSampling
 
 /-! Actual supported injective embeddings of finite linear constraint systems. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP

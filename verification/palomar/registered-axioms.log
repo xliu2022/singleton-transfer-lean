@@ -1,0 +1,17 @@
+'SingletonTransfer.Registry.ordinary_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Registry.uniform_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Registry.vertex_pair_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Registry.rational_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Registry.cherry_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Registry.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Registry.ordinaryGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Registry.uniformGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Registry.vertexPairGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Registry.rationalGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Registry.cherryGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+computable: SingletonTransfer.Registry.bound
+computable: SingletonTransfer.Registry.ordinaryGraph
+computable: SingletonTransfer.Registry.uniformGraph
+computable: SingletonTransfer.Registry.vertexPairGraph
+computable: SingletonTransfer.Registry.rationalGraph
+computable: SingletonTransfer.Registry.cherryGraph

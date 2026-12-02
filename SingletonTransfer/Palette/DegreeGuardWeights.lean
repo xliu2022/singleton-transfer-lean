@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.CoordinateDegreeCloning
-import SingletonTransfer.Palette.CoordinateDegreeWeights
-import SingletonTransfer.Palette.EmpiricalWeights
+module
+
+public import SingletonTransfer.Palette.CoordinateDegreeCloning
+public import SingletonTransfer.Palette.CoordinateDegreeWeights
+public import SingletonTransfer.Palette.EmpiricalWeights
 
 /-!
 # Explicit positive rational weights for a degree guard
@@ -9,6 +11,8 @@ Prescribed colors and sampled positions are kept as separate colors. A
 small uniform component gives every color positive mass. Natural counts
 realize these weights with an explicitly bounded denominator.
 -/
+
+@[expose] public section
 
 noncomputable section
 

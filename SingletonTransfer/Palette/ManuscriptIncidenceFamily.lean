@@ -1,11 +1,15 @@
-import SingletonTransfer.Hypergraph.ReverseFaceOrder
-import SingletonTransfer.Palette.PositionPermutationCounts
-import SingletonTransfer.Density.DirectedFamilyTransport
-import SingletonTransfer.Constructions.DirectedJoinPartition
+module
+
+public import SingletonTransfer.Hypergraph.ReverseFaceOrder
+public import SingletonTransfer.Palette.PositionPermutationCounts
+public import SingletonTransfer.Density.DirectedFamilyTransport
+public import SingletonTransfer.Constructions.DirectedJoinPartition
 
 /-! The actual shadow-incidence family in the manuscript coordinate order.
 Reversal permutes the indexed vertex orders and gives literal injective
 palette maps in both directions, so both density and join classes agree. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

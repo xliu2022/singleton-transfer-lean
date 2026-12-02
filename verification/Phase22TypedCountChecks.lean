@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.StrongTypedCounting
-import SingletonTransfer.Hypergraph.EdgeDensity
+module
+
+public import SingletonTransfer.Regularity.StrongTypedCounting
+public import SingletonTransfer.Hypergraph.EdgeDensity
 
 /-! Two repeated-type positions give at least two distinct labelled embeddings. -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Cherry.ReservoirGaps
+module
+
+public import SingletonTransfer.Cherry.ReservoirGaps
 
 /-!
 # Coordinates of the pair--external-vertex incidences of a triangle
@@ -7,6 +9,8 @@ An ordered incidence is determined by its pair and its missing vertex.
 Consequently distinct triangle incidences are different independent
 observation coordinates. Every coordinate keeps the manuscript order.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry

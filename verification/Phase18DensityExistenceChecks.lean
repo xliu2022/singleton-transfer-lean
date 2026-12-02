@@ -1,9 +1,13 @@
-import SingletonTransfer.Regularity.TwoScaleDensity
-import SingletonTransfer.Regularity.TrivialPartition
+module
+
+public import SingletonTransfer.Regularity.TwoScaleDensity
+public import SingletonTransfer.Regularity.TrivialPartition
 
 /-! Applications of the uniform and explicit-bound two-scale density theorems.
 The error schedule oscillates with the coarse label count, and the test count
 uses both actual output size vectors. -/
+
+@[expose] public section
 
 noncomputable section
 

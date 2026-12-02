@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.FiniteCoordinateCleaning
-import SingletonTransfer.Reduced.CoordinateDensity
+module
+
+public import SingletonTransfer.Palette.FiniteCoordinateCleaning
+public import SingletonTransfer.Reduced.CoordinateDensity
 
 /-!
 # Actual forbidden-free reduced graphs after coordinate cleaning
@@ -8,6 +10,8 @@ A single retained color set is used in every face class. The new reduced
 graph projects through its inclusion to the original graph, and therefore
 preserves every forbidden-family exclusion.
 -/
+
+@[expose] public section
 
 noncomputable section
 

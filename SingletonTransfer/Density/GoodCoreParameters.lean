@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.GoodCoreCounts
+module
+
+public import SingletonTransfer.Density.GoodCoreCounts
 
 /-! # Positive good-core density from a fixed density of actual core copies -/
+
+@[expose] public section
 
 noncomputable section
 

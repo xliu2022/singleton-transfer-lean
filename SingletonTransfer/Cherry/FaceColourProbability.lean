@@ -1,8 +1,12 @@
-import SingletonTransfer.Cherry.LinkConcentration
-import SingletonTransfer.Cherry.SamplingParameters
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Cherry.LinkConcentration
+public import SingletonTransfer.Cherry.SamplingParameters
+public import SingletonTransfer.Weighted.SetSections
 
 /-! A uniform positive probability of actual cherry density under independent pair coloring. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

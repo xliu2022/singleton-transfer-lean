@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.EquitableProfileCounts
-import SingletonTransfer.Regularity.BalancedProfileMass
+module
+
+public import SingletonTransfer.Regularity.EquitableProfileCounts
+public import SingletonTransfer.Regularity.BalancedProfileMass
 
 /-!
 # Extracting dense profiles from actual regular multilayer cells
@@ -9,6 +11,8 @@ from the proved complex counting theorem. An actual exceptional assignment
 budget therefore controls the fraction of exceptional complete profiles.
 The retained-density estimate includes the three losses explicitly.
 -/
+
+@[expose] public section
 
 noncomputable section
 

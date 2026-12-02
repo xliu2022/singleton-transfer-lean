@@ -1,4 +1,6 @@
-import SingletonTransfer.Transforms.RationalPolynomialGrid
+module
+
+public import SingletonTransfer.Transforms.RationalPolynomialGrid
 
 /-!
 # Terminating executable search for a uniform polynomial tolerance
@@ -7,6 +9,8 @@ Compactness proves that a finite rational grid certificate exists. The
 algorithm searches only the decidable finite certificates, rather than
 testing a statement quantified over real points or arbitrary finite hosts.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.RationalPolynomial
 

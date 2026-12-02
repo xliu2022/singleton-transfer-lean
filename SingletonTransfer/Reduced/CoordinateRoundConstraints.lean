@@ -1,5 +1,7 @@
-import SingletonTransfer.Reduced.CoordinateReplacementTests
-import SingletonTransfer.Reduced.CoordinateSamplingBudget
+module
+
+public import SingletonTransfer.Reduced.CoordinateReplacementTests
+public import SingletonTransfer.Reduced.CoordinateSamplingBudget
 
 /-!
 # The finite local constraints in a coordinate-degree sampling round
@@ -8,6 +10,8 @@ Only finitely many round profiles and old sample occurrences are tested.
 The family of original colors enters through a relative exceptional-color
 fraction, so the same failure budget works for all class sizes.
 -/
+
+@[expose] public section
 
 noncomputable section
 

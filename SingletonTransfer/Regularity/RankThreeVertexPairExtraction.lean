@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.OriginalHostVertexPairDensity
-import SingletonTransfer.Regularity.RankThreeLowDegreeColours
-import SingletonTransfer.Reduced.CoordinateCleaning
+module
+
+public import SingletonTransfer.Regularity.OriginalHostVertexPairDensity
+public import SingletonTransfer.Regularity.RankThreeLowDegreeColours
+public import SingletonTransfer.Reduced.CoordinateCleaning
 
 /-!
 # Original-host vertex–pair density produces minimum-degree reductions
@@ -10,6 +12,8 @@ irregular mass. Testing unions of low-degree pair labels bounds their total
 fraction. A common color restriction then gives a genuinely minimum-degree
 reduced graph and preserves every original forbidden-family exclusion.
 -/
+
+@[expose] public section
 
 noncomputable section
 

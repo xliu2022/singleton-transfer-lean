@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.HostSourceExtension
+module
+
+public import SingletonTransfer.Regularity.HostSourceExtension
 
 /-!
 # Transport of actual source repairs into a fixed larger host
@@ -7,6 +9,8 @@ The same outside source is used for both extensions. Thus edits are exactly
 the image of the actual smaller-host edits, and their factorial-normalized
 mass only decreases when measured with the larger original host order.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.RainbowDegreeSampling
+module
+
+public import SingletonTransfer.Palette.RainbowDegreeSampling
 
 /-!
 # Influence of one sampled palette color
@@ -7,6 +9,8 @@ Changing one sampled color affects only ordered pairs containing its
 position. There are at most `2m` such pairs, so every fixed-color
 normalized coordinate degree has influence at most `2/m`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

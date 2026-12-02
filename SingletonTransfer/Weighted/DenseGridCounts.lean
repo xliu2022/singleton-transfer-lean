@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.DenseBox
-import SingletonTransfer.Regularity.TypeMapCollisions
+module
+
+public import SingletonTransfer.Weighted.DenseBox
+public import SingletonTransfer.Regularity.TypeMapCollisions
 
 /-!
 # Positive counts of actual complete injective grids
@@ -7,6 +9,8 @@ import SingletonTransfer.Regularity.TypeMapCollisions
 Finite Jensen gives the homomorphism count.  The birthday bound removes all
 global vertex collisions, so the remaining grids have disjoint coordinate sets.
 -/
+
+@[expose] public section
 
 noncomputable section
 

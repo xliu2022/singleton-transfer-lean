@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.CliqueSampling
-import SingletonTransfer.Weighted.CliqueMarginals
+module
+
+public import SingletonTransfer.Palette.CliqueSampling
+public import SingletonTransfer.Weighted.CliqueMarginals
 
 /-!
 # Exact clique marginals
@@ -9,6 +11,8 @@ bound with the exact k! * choose(n,k) coefficient. Finite convex separation
 and cyclic averaging then give an actual probability distribution whose
 marginal at every ordered position is the original weight.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

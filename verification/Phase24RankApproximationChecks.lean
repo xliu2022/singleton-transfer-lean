@@ -1,4 +1,8 @@
-import SingletonTransfer.Regularity.RankColourApproximation
+module
+
+public import SingletonTransfer.Regularity.RankColourApproximation
+
+@[expose] public section
 
 noncomputable section
 

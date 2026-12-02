@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.FiniteMeanInstances
-import SingletonTransfer.Palette.Weight
+module
+
+public import SingletonTransfer.Weighted.FiniteMeanInstances
+public import SingletonTransfer.Palette.Weight
 
 /-! Finite probability weights do not depend on the enumeration instance. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

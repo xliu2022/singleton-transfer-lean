@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ParentHierarchyPullback
+module
+
+public import SingletonTransfer.Regularity.ParentHierarchyPullback
 
 /-!
 # Arbitrary child profiles on a crossing local face
@@ -10,6 +12,8 @@ images. The explicit local parent profile below records those labels and
 uses an old default profile only away from that face. Thus the crossing
 relation and boundary identities apply to every child profile.
 -/
+
+@[expose] public section
 
 noncomputable section
 

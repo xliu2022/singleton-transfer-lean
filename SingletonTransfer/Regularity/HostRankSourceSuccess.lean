@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RankSourceSuccess
-import SingletonTransfer.Regularity.HostRankThreeSourceSuccess
+module
+
+public import SingletonTransfer.Regularity.RankSourceSuccess
+public import SingletonTransfer.Regularity.HostRankThreeSourceSuccess
 
 /-!
 # Successful arbitrary-rank source repair on the original host
@@ -8,6 +10,8 @@ The same actual terminal source is extended by the original source off
 the represented crossing assignments. Its original-host edit mass is at
 most the total average family budget, with no class-count or rank loss.
 -/
+
+@[expose] public section
 
 noncomputable section
 

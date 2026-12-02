@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.FaceColouring
-import SingletonTransfer.Palette.RootLabelling
+module
+
+public import SingletonTransfer.Palette.FaceColouring
+public import SingletonTransfer.Palette.RootLabelling
 
 /-!
 # Root labels on unordered faces
@@ -10,6 +12,8 @@ For an ordered face colouring, repeated roots are forbidden by the target
 palette. An all-star copy inherits a colouring by the deleted data palette;
 faces belonging to no edge are filled using one actual data colour.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

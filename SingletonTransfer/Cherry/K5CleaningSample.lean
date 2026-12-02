@@ -1,7 +1,9 @@
-import SingletonTransfer.Cherry.K5BlockSamplingTail
-import SingletonTransfer.Weighted.FiniteAvoidance
-import SingletonTransfer.Weighted.FinFirstEnergy
-import SingletonTransfer.Reduced.CoordinateSamplingBudget
+module
+
+public import SingletonTransfer.Cherry.K5BlockSamplingTail
+public import SingletonTransfer.Weighted.FiniteAvoidance
+public import SingletonTransfer.Weighted.FinFirstEnergy
+public import SingletonTransfer.Reduced.CoordinateSamplingBudget
 
 /-!
 # Cleaning rare cherries by an actual independent sample
@@ -11,6 +13,8 @@ cherry, integrating its two entries leaves an independent completion
 sample.  A finite Hoeffding bound and union bound therefore control all
 sampled cherries simultaneously, independently of the original alphabet.
 -/
+
+@[expose] public section
 
 noncomputable section
 

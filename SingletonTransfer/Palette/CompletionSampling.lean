@@ -1,9 +1,13 @@
-import SingletonTransfer.Palette.CompletionDegree
-import SingletonTransfer.Palette.RainbowDegreeSampling
-import SingletonTransfer.Density.SamplingPrefixExistence
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+
+public import SingletonTransfer.Palette.CompletionDegree
+public import SingletonTransfer.Palette.RainbowDegreeSampling
+public import SingletonTransfer.Density.SamplingPrefixExistence
+public import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! Concrete directed samples retain only distinct sample positions at every completion. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

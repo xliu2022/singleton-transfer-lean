@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.MixedCSP
-import Mathlib.Data.Fin.Embedding
+module
+
+public import SingletonTransfer.Constructions.MixedCSP
+public import Mathlib.Data.Fin.Embedding
 
 /-! Pad all bounded arities to one actual injective maximum-arity constraint system. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP.MixedSystem

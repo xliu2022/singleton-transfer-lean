@@ -1,6 +1,10 @@
-import SingletonTransfer.Cherry.K5PairSystem
+module
+
+public import SingletonTransfer.Cherry.K5PairSystem
 
 /-! Colour fractions are well defined on unordered pairs of indices. -/
+
+@[expose] public section
 
 noncomputable section
 

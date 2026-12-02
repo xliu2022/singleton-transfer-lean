@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.PrescribedSplitRegularity
-import SingletonTransfer.Regularity.EquitableFaceSplit
+module
+
+public import SingletonTransfer.Regularity.PrescribedSplitRegularity
+public import SingletonTransfer.Regularity.EquitableFaceSplit
 
 /-!
 # Uniform face splitting with arbitrary prescribed cell sizes
@@ -8,6 +10,8 @@ The class-order cutoff precedes the actual source, boundary and all target
 sizes. No positive lower bound on the individual colour probabilities is
 needed; the ambient boundary is the only set with a volume hypothesis.
 -/
+
+@[expose] public section
 
 noncomputable section
 

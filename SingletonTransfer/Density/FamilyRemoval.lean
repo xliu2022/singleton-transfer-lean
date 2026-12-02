@@ -1,6 +1,8 @@
-import SingletonTransfer.Density.Removal
-import SingletonTransfer.Regularity.LowerErrorBudget
-import SingletonTransfer.Hypergraph.SourceCopyTransport
+module
+
+public import SingletonTransfer.Density.Removal
+public import SingletonTransfer.Regularity.LowerErrorBudget
+public import SingletonTransfer.Hypergraph.SourceCopyTransport
 
 /-!
 # Finite-family closure of actual hypergraph removal
@@ -9,6 +11,8 @@ Apply each proved single-pattern removal theorem to the original host, then
 intersect the resulting actual subgraphs.  Each deletion is charged once in
 the union bound; all isolated pattern vertices remain in the copy counts.
 -/
+
+@[expose] public section
 
 noncomputable section
 

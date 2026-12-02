@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.ProductRootConcentration
-import SingletonTransfer.Palette.GeneralFaceSelectorScalars
+module
+
+public import SingletonTransfer.Hypergraph.ProductRootConcentration
+public import SingletonTransfer.Palette.GeneralFaceSelectorScalars
 
 /-! # Manuscript Lemma 4.16 with the stated root parameters
 
@@ -7,6 +9,8 @@ Here `r = 2/(2q+1)`, `ξ = r^3`, `T = 2^20 h^2`, and
 `η = (h-1)/T`. The manuscript threshold determines every scalar premise;
 the common order is chosen before the number of factors and their graphs.
 -/
+
+@[expose] public section
 
 noncomputable section
 

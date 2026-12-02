@@ -1,7 +1,9 @@
-import SingletonTransfer.Hypergraph.Faces
-import SingletonTransfer.Weighted.AlignedSampling
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Tactic.Linarith
+module
+
+public import SingletonTransfer.Hypergraph.Faces
+public import SingletonTransfer.Weighted.AlignedSampling
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Tactic.Linarith
 
 /-!
 # Cleaning a weighted family of bad index sets
@@ -10,6 +12,8 @@ Exact double counting gives an `m`-set on which every `k`-face has small
 weight, provided the total weight is small enough. This converts an average
 exceptional-mass bound into a simultaneous bound on all retained constituents.
 -/
+
+@[expose] public section
 
 noncomputable section
 

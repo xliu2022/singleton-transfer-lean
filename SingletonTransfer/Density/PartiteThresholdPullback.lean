@@ -1,6 +1,8 @@
-import SingletonTransfer.Density.PartiteNetwork
-import SingletonTransfer.Regularity.ExplicitUniformCells
-import SingletonTransfer.Weighted.LocalConstraintsUnionBound
+module
+
+public import SingletonTransfer.Density.PartiteNetwork
+public import SingletonTransfer.Regularity.ExplicitUniformCells
+public import SingletonTransfer.Weighted.LocalConstraintsUnionBound
 
 /-!
 # Deterministic pullback of partite deletions through actual clone fibres
@@ -10,6 +12,8 @@ cell survives. Every surviving base copy then lifts by the finite union
 bound. The cost of this pullback is bounded by the reciprocal retention
 error, uniformly in the number or sizes of colour fibres.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedPartite

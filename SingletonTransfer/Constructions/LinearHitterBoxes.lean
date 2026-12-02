@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.SamplingProbability
-import SingletonTransfer.Constructions.LinearHitterCounts
-import Mathlib.Data.Fintype.Powerset
+module
+
+public import SingletonTransfer.Density.SamplingProbability
+public import SingletonTransfer.Constructions.LinearHitterCounts
+public import Mathlib.Data.Fintype.Powerset
 
 /-! A simultaneous lower bound for hits in every large Cartesian box. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.LinearBoxHitter

@@ -1,8 +1,12 @@
-import SingletonTransfer.Cherry.LinkInfluence
-import SingletonTransfer.Cherry.LinkMean
-import SingletonTransfer.Probability.FiniteBoundedDifferences
+module
+
+public import SingletonTransfer.Cherry.LinkInfluence
+public import SingletonTransfer.Cherry.LinkMean
+public import SingletonTransfer.Probability.FiniteBoundedDifferences
 
 /-! Conditional and unconditional exponential lower tails for every actual link rectangle. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

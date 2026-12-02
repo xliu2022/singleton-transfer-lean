@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ComplexRefinementFibers
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+
+public import SingletonTransfer.Regularity.ComplexRefinementFibers
+public import Mathlib.Logic.Equiv.Fin.Basic
 
 /-!
 # Actual common refinements of multilayer labelings
@@ -9,6 +11,8 @@ product alphabet at each rank. Its complete-profile cells and lower
 boundaries are the actual intersections of the two old ones. Unused labels
 are retained, so the construction also covers empty alphabets and clusters.
 -/
+
+@[expose] public section
 
 noncomputable section
 

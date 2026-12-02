@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.Weight
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import SingletonTransfer.Palette.Weight
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
 
 /-!
 # Finite weighted kernels and the Schur estimate
@@ -10,6 +12,8 @@ The operator and its squared L² norm are actual finite sums. The Schur bound
 and preservation of constants and means are proved directly from row and
 column masses; no spectral or transport statement is assumed.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

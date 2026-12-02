@@ -1,9 +1,13 @@
-import SingletonTransfer.Density.GeneralCodegree
-import SingletonTransfer.Density.GeneralCodegreeSample
-import SingletonTransfer.Density.FullBlockDegreeBounds
-import SingletonTransfer.Density.MinCodegreeTests
+module
+
+public import SingletonTransfer.Density.GeneralCodegree
+public import SingletonTransfer.Density.GeneralCodegreeSample
+public import SingletonTransfer.Density.FullBlockDegreeBounds
+public import SingletonTransfer.Density.MinCodegreeTests
 
 /-! The single full-block test density equals the actual minimum-codegree threshold. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.GeneralCodegreeDensity
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.Product
-import SingletonTransfer.Constructions.FamilyJoinPartition
+module
+
+public import SingletonTransfer.Palette.Product
+public import SingletonTransfer.Constructions.FamilyJoinPartition
 
 /-! # Actual categorical products of simple uniform hypergraphs -/
+
+@[expose] public section
 
 noncomputable section
 

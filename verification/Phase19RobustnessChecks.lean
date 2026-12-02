@@ -1,8 +1,12 @@
-import SingletonTransfer.Regularity.RegularitySlicing
-import SingletonTransfer.Regularity.LabelEditBounds
-import SingletonTransfer.Regularity.RandomCellSplitEdits
+module
+
+public import SingletonTransfer.Regularity.RegularitySlicing
+public import SingletonTransfer.Regularity.LabelEditBounds
+public import SingletonTransfer.Regularity.RandomCellSplitEdits
 
 /-! Kernel checks for exact edits, slicing and actual label-fiber bounds. -/
+
+@[expose] public section
 
 noncomputable section
 

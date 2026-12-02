@@ -1,7 +1,9 @@
-import SingletonTransfer.Hypergraph.Uniform
-import SingletonTransfer.Palette.Forbidden
-import SingletonTransfer.Weighted.EmpiricalSampling
-import Mathlib.Data.Finset.Powerset
+module
+
+public import SingletonTransfer.Hypergraph.Uniform
+public import SingletonTransfer.Palette.Forbidden
+public import SingletonTransfer.Weighted.EmpiricalSampling
+public import Mathlib.Data.Finset.Powerset
 
 /-!
 # Ordinary edge density and homomorphism-free families
@@ -10,6 +12,8 @@ The finite density uses the standard denominator `choose(n,k)`. Its difference
 from the value of the uniform vertex weighting is at most `choose(k,2)/n`.
 All vertices, including isolated ones, remain in the finite vertex type.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.CoreAxisSections
-import SingletonTransfer.Hypergraph.AnchoredCrossEdge
+module
+
+public import SingletonTransfer.Palette.CoreAxisSections
+public import SingletonTransfer.Hypergraph.AnchoredCrossEdge
 
 /-! # Completing actual core-axis sections through support edges -/
+
+@[expose] public section
 
 noncomputable section
 

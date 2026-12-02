@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.StrongTopCounting
-import SingletonTransfer.Regularity.ShadowFaces
+module
+
+public import SingletonTransfer.Regularity.StrongTopCounting
+public import SingletonTransfer.Regularity.ShadowFaces
 
 /-!
 # Strong hypergraph counting with the exact shadow exponents
@@ -9,6 +11,8 @@ relations are full classes and contribute density one. Isolated vertices
 remain in the full assignment volume, and individual top densities may
 vary above their common positive floor.
 -/
+
+@[expose] public section
 
 noncomputable section
 

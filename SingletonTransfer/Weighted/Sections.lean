@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.PiKernel
-import SingletonTransfer.Weighted.IndependentSets
+module
+
+public import SingletonTransfer.Weighted.PiKernel
+public import SingletonTransfer.Weighted.IndependentSets
 
 /-!
 # Coordinate averages and first-level projections
@@ -7,6 +9,8 @@ import SingletonTransfer.Weighted.IndependentSets
 The coordinate average is an actual finite expectation after fixing one
 coordinate. This definition remains valid at colors of weight zero.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

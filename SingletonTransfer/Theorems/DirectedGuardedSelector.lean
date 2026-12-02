@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.DirectedRootConcentration
-import SingletonTransfer.Palette.DirectedSelectorScalars
-import SingletonTransfer.Palette.DirectedCliqueMarginals
-import SingletonTransfer.Palette.GuardedCoreSelection
+module
+
+public import SingletonTransfer.Palette.DirectedRootConcentration
+public import SingletonTransfer.Palette.DirectedSelectorScalars
+public import SingletonTransfer.Palette.DirectedCliqueMarginals
+public import SingletonTransfer.Palette.GuardedCoreSelection
 
 /-!
 # The directed guarded product selector at the stated polynomial q bound
@@ -10,6 +12,8 @@ The order cutoff is fixed before every factor count, guard, and core. All
 sections, marginals, kernels, and final labels are constructed from the
 literal finite relations and their original ordered completion bounds.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

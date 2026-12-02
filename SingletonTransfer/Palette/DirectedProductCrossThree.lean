@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.DirectedProductLinks
-import SingletonTransfer.Weighted.TwoLargeSections
-import SingletonTransfer.Weighted.SingleAnchorEvent
+module
+
+public import SingletonTransfer.Palette.DirectedProductLinks
+public import SingletonTransfer.Weighted.TwoLargeSections
+public import SingletonTransfer.Weighted.SingleAnchorEvent
 
 /-! Two large ordered product sections force the third cross-independent section to be small. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

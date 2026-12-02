@@ -1,7 +1,9 @@
-import SingletonTransfer.Density.UniformReducedUpper
-import SingletonTransfer.Regularity.OriginalHostRankSourceStabilization
-import SingletonTransfer.Regularity.RankGeometryReduction
-import SingletonTransfer.Regularity.RankOriginalHostErrorBudget
+module
+
+public import SingletonTransfer.Density.UniformReducedUpper
+public import SingletonTransfer.Regularity.OriginalHostRankSourceStabilization
+public import SingletonTransfer.Regularity.RankGeometryReduction
+public import SingletonTransfer.Regularity.RankOriginalHostErrorBudget
 
 /-!
 # The full uniform Turán palette characterization in every rank
@@ -14,6 +16,8 @@ actual source cleaning and strong embedding then construct the required
 dense forbidden-free reduced graph. No regularity, counting, embedding or
 reduced-approximation oracle remains in the density characterization.
 -/
+
+@[expose] public section
 
 noncomputable section
 

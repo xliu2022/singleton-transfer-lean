@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.MixedCSPPaddingBounds
-import SingletonTransfer.Constructions.CSPTestability
+module
+
+public import SingletonTransfer.Constructions.MixedCSPPaddingBounds
+public import SingletonTransfer.Constructions.CSPTestability
 
 /-! One actual assignment simultaneously nearly satisfies every bounded arity. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP

@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.CoreAxisCrossEdge
+module
+
+public import SingletonTransfer.Palette.CoreAxisCrossEdge
 
 /-! # Uniform lower section bounds suffice for actual core-axis completion -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Density.PartitionPartiteRemoval
-import SingletonTransfer.Density.PartiteNetworkContinuity
-import SingletonTransfer.Regularity.UnaryWeightApproximation
+module
+
+public import SingletonTransfer.Density.PartitionPartiteRemoval
+public import SingletonTransfer.Density.PartiteNetworkContinuity
+public import SingletonTransfer.Regularity.UnaryWeightApproximation
 
 /-!
 # Genuine weighted partite hypergraph removal
@@ -11,6 +13,8 @@ removal is pulled back by conditional density thresholds. Actual finite
 clone partitions approximate all real weights; finite closed repair choices
 retain an actual copy-free subnetwork in the limit.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedPartite

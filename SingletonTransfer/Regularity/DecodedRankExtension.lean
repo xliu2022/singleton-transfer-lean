@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.DecodedBoundaryRegularity
-import SingletonTransfer.Regularity.BalancedRankApproximation
+module
+
+public import SingletonTransfer.Regularity.DecodedBoundaryRegularity
+public import SingletonTransfer.Regularity.BalancedRankApproximation
 
 /-!
 # An actual next rank after decoding the lower hierarchy
@@ -16,6 +18,8 @@ This order is essential: the fine-volume factor still depends on that
 alphabet. These one-step results do not assert a self-consistent choice of
 the alphabet and the complexity of the earlier host regularization.
 -/
+
+@[expose] public section
 
 noncomputable section
 

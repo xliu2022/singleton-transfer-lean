@@ -1,10 +1,14 @@
-import SingletonTransfer.Hypergraph.ThreeGraphCodegreeEquivalence
-import SingletonTransfer.Constructions.DirectExamples
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Tactic.FinCases
+module
+
+public import SingletonTransfer.Hypergraph.ThreeGraphCodegreeEquivalence
+public import SingletonTransfer.Constructions.DirectExamples
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Tactic.FinCases
 
 /-! The literal five-vertex forbidden graph is equivalent to independent
 pair neighbourhoods. No induced-copy or distinctness assumption is hidden. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ThreeGraph
 

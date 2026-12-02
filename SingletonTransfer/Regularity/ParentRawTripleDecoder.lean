@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.LocalPairProfileRead
-import SingletonTransfer.Regularity.ParentPairSubfaces
+module
+
+public import SingletonTransfer.Regularity.LocalPairProfileRead
+public import SingletonTransfer.Regularity.ParentPairSubfaces
 
 /-!
 # Decoding an old raw triple profile from an actual child pair hierarchy
@@ -10,6 +12,8 @@ profile, applying the actual pair decoders, and returning to each old
 pair alphabet gives one old triple profile. On a parent-crossing triple
 it agrees exactly whenever its three decoded pair values agree.
 -/
+
+@[expose] public section
 
 noncomputable section
 

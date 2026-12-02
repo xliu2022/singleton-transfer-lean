@@ -1,6 +1,8 @@
-import SingletonTransfer.Constructions.RootExpansion
-import SingletonTransfer.Palette.Lagrangian
-import SingletonTransfer.Transforms.Phi
+module
+
+public import SingletonTransfer.Constructions.RootExpansion
+public import SingletonTransfer.Palette.Lagrangian
+public import SingletonTransfer.Transforms.Phi
 
 /-!
 # Exact Lagrangian of a root extension
@@ -9,6 +11,8 @@ The upper bound balances the root weights and normalizes the data weights.
 For equality, assign equal mass to every root and rescale an optimal data
 weighting. Thus Φ computes the capacity of the actual finite construction.
 -/
+
+@[expose] public section
 
 noncomputable section
 

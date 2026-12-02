@@ -1,6 +1,8 @@
-import SingletonTransfer.Cherry.K5FewBadHoles
-import SingletonTransfer.Cherry.K5HoleBicolourization
-import SingletonTransfer.Cherry.K5BicolouredFinite
+module
+
+public import SingletonTransfer.Cherry.K5FewBadHoles
+public import SingletonTransfer.Cherry.K5HoleBicolourization
+public import SingletonTransfer.Cherry.K5BicolouredFinite
 
 /-!
 # Five-clique forcing without a prescribed colouring
@@ -9,6 +11,8 @@ The two holes and the subsequent colouring are constructed inside the
 proof. The hypothesis is the actual completion density of the original
 pair system, on every distinct triple and every pair of colours.
 -/
+
+@[expose] public section
 
 noncomputable section
 

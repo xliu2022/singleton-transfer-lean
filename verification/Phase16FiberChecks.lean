@@ -1,11 +1,15 @@
-import SingletonTransfer.Regularity.FiberFaceTests
-import SingletonTransfer.Regularity.ComplexCliqueDomains
+module
+
+public import SingletonTransfer.Regularity.FiberFaceTests
+public import SingletonTransfer.Regularity.ComplexCliqueDomains
 
 /-!
 Finite checks for empty inside/outside choices, heterogeneous cluster
 sizes, actual sparse fibers, and the proper-face hypothesis in the
 geometric test representation.
 -/
+
+@[expose] public section
 
 noncomputable section
 

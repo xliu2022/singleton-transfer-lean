@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.Kernel
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import SingletonTransfer.Weighted.Kernel
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The scalar estimate for a heavy coordinate section
@@ -8,6 +10,8 @@ The spectral lower bound and the fourth-moment inequality imply the
 manuscript's exact constant. All variables are real scalars; no probability
 or projection facts are assumed beyond the displayed inequalities.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ComplexPartition
+module
+
+public import SingletonTransfer.Regularity.ComplexPartition
 
 /-!
 # Coherent actual relations from complete profiles
@@ -8,6 +10,8 @@ the face itself when its rank is selected. The resulting relations are
 automatically coherent. Their complete-complex domain is exactly the
 actual profile fiber, with no additional representation hypothesis.
 -/
+
+@[expose] public section
 
 noncomputable section
 

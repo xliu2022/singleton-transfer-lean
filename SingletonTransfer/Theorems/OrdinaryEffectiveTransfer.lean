@@ -1,5 +1,7 @@
-import SingletonTransfer.Theorems.OrdinaryTransfer
-import SingletonTransfer.Weighted.SelectorParametersComputable
+module
+
+public import SingletonTransfer.Theorems.OrdinaryTransfer
+public import SingletonTransfer.Weighted.SelectorParametersComputable
 
 /-!
 # Effective ordinary transfer from the finite input family
@@ -8,6 +10,8 @@ The threshold uses the manuscript's choice of the maximum forbidden order,
 and its natural-number computation equals the original formula exactly.
 Both the threshold and the resulting graph depend only on finite input data.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.OrdinaryTransfer
 
@@ -35,7 +39,7 @@ by the finite forbidden family. All proof arguments are erased by evaluation. -/
 def effectiveGraph (F : ∀ i, KGraph k (C i))
     (hF : ∀ i, (F i).edges.Nonempty) (hk : 3 ≤ k)
     (q : ℕ) (hq : computedThreshold k C ≤ q) :=
-  graph F hF
+  graph (q := q) F hF
     (fun i => (Finset.le_sup (f := fun i => Fintype.card (C i))
       (Finset.mem_univ i)).trans (le_max_right k _))
     hk (by simpa only [computedThreshold_eq] using hq)

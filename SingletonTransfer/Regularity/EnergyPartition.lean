@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.RefinementEnergy
+module
+
+public import SingletonTransfer.Regularity.RefinementEnergy
 
 /-!
 # Bounded finite approximation by witness refinements
@@ -9,6 +11,8 @@ number of labels is bounded independently of the size of the probability
 space and of the number of tests. This is a finite test-approximation lemma,
 not the multilevel hypergraph regularity and embedding theorem.
 -/
+
+@[expose] public section
 
 noncomputable section
 

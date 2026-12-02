@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.CardinalUniformFiberSplit
-import SingletonTransfer.Regularity.SelectedRankCompletion
-import SingletonTransfer.Regularity.HierarchyBudgets
+module
+
+public import SingletonTransfer.Regularity.CardinalUniformFiberSplit
+public import SingletonTransfer.Regularity.SelectedRankCompletion
+public import SingletonTransfer.Regularity.HierarchyBudgets
 
 /-!
 # Selected rank completion for all bounded index types
@@ -9,6 +11,8 @@ A numerical index bound controls both the concentration cutoff and the
 profile-volume denominator. The actual index type and all host data are
 supplied only after the cutoff has been fixed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

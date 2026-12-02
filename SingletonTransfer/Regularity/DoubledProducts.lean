@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.DoubledComplex
+module
+
+public import SingletonTransfer.Regularity.DoubledComplex
 
 /-!
 # Density products in a doubled complex
@@ -7,6 +9,8 @@ Faces inside the common index set occur once. Every other face occurs
 twice, so the density product is the shared product times the square of
 the outside product.
 -/
+
+@[expose] public section
 
 noncomputable section
 

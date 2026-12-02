@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HostCofacePartitionEnergy
-import SingletonTransfer.Regularity.FiniteHostState
+module
+
+public import SingletonTransfer.Regularity.HostCofacePartitionEnergy
+public import SingletonTransfer.Regularity.FiniteHostState
 
 /-!
 # A uniform budget for actual pair-label repair
@@ -9,6 +11,8 @@ raw-partition error. The resulting loss depends on the original source
 colour count, not on the raw pair alphabet. A positive target gain fixes
 the pair edit tolerance and a minimum old class count before that alphabet.
 -/
+
+@[expose] public section
 
 noncomputable section
 

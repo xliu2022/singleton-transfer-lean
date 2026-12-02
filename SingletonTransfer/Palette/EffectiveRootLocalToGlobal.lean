@@ -1,9 +1,13 @@
-import SingletonTransfer.Palette.EffectiveWeightedRootRepair
-import SingletonTransfer.Palette.EffectiveVertexPairParameters
-import SingletonTransfer.Palette.RootLocalToGlobal
+module
+
+public import SingletonTransfer.Palette.EffectiveWeightedRootRepair
+public import SingletonTransfer.Palette.EffectiveVertexPairParameters
+public import SingletonTransfer.Palette.RootLocalToGlobal
 
 /-! An executable local-to-global cutoff for the actual vertex-pair
 root labelling, before the capacity and all weighted host data. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 open WeightedKernel

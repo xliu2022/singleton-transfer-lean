@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.CoordinateJoinCounts
-import SingletonTransfer.Density.Test
+module
+
+public import SingletonTransfer.Constructions.CoordinateJoinCounts
+public import SingletonTransfer.Density.Test
 
 /-! # Finite test-density lower bounds for the actual coordinate join -/
+
+@[expose] public section
 
 noncomputable section
 

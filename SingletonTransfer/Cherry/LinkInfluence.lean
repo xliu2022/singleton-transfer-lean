@@ -1,9 +1,13 @@
-import SingletonTransfer.Cherry.StarColours
-import SingletonTransfer.Density.CherryLinks
-import SingletonTransfer.Hypergraph.TripleCollisions
-import SingletonTransfer.Density.FaceInfluence
+module
+
+public import SingletonTransfer.Cherry.StarColours
+public import SingletonTransfer.Density.CherryLinks
+public import SingletonTransfer.Hypergraph.TripleCollisions
+public import SingletonTransfer.Density.FaceInfluence
 
 /-! With the centre star fixed, one remaining pair color affects at most two ordered link pairs. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

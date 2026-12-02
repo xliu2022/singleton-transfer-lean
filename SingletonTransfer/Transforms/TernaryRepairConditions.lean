@@ -1,4 +1,6 @@
-import SingletonTransfer.Transforms.TernaryMassUniqueness
+module
+
+public import SingletonTransfer.Transforms.TernaryMassUniqueness
 
 /-!
 # The finite numerical conditions for extending repaired root labels
@@ -7,6 +9,8 @@ Every condition is strict at the actual balanced optimum. They control
 internal data degree, root-to-data links, cross-root nonneighbors, the
 exclusion of two root blocks, and pinning a color missing one root block.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

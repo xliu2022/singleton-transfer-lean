@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.LinearConstraints
-import SingletonTransfer.Regularity.TypeMapCollisions
+module
+
+public import SingletonTransfer.Constructions.LinearConstraints
+public import SingletonTransfer.Regularity.TypeMapCollisions
 
 /-! # Actual injective counts after all linear constraints -/
+
+@[expose] public section
 
 noncomputable section
 

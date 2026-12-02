@@ -1,9 +1,13 @@
-import SingletonTransfer.Cherry.K5BlockSamplingTail
-import SingletonTransfer.Weighted.FiniteAvoidance
-import SingletonTransfer.Reduced.CoordinateSamplingBudget
+module
+
+public import SingletonTransfer.Cherry.K5BlockSamplingTail
+public import SingletonTransfer.Weighted.FiniteAvoidance
+public import SingletonTransfer.Reduced.CoordinateSamplingBudget
 
 /-! One actual sample simultaneously preserves every constituent and
 avoids every prescribed rare cherry at every pair of sample positions. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.K5Sampling

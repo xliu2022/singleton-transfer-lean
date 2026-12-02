@@ -1,9 +1,13 @@
-import SingletonTransfer.Palette.RootRepairBlocks
-import SingletonTransfer.Palette.CoordinateDegreePushforward
-import SingletonTransfer.Weighted.AlignedSampling
+module
+
+public import SingletonTransfer.Palette.RootRepairBlocks
+public import SingletonTransfer.Palette.CoordinateDegreePushforward
+public import SingletonTransfer.Weighted.AlignedSampling
 
 /-! Literal original color sets and a deficient relation on the actual
 data set, with the quantitative conclusions of manuscript Lemma 5.7. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

@@ -1,6 +1,8 @@
-import SingletonTransfer.Density.Codegree
-import Mathlib.Topology.Order.Basic
-import Mathlib.Topology.Algebra.Ring.Real
+module
+
+public import SingletonTransfer.Density.Codegree
+public import Mathlib.Topology.Order.Basic
+public import Mathlib.Topology.Algebra.Ring.Real
 
 /-!
 # Finite extremal values and the limit bridge
@@ -13,6 +15,8 @@ The final bridge is a theorem with an explicit finite sampling premise.  It
 introduces no axiom: a concrete sampling proof must be supplied to obtain an
 unconditional convergence theorem.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CodegreeDensity
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankHostHierarchyExtension
-import SingletonTransfer.Regularity.RankCompletionErrorBudget
-import SingletonTransfer.Regularity.HierarchyBalanceIteration
+module
+
+public import SingletonTransfer.Regularity.RankHostHierarchyExtension
+public import SingletonTransfer.Regularity.RankCompletionErrorBudget
+public import SingletonTransfer.Regularity.HierarchyBalanceIteration
 
 /-!
 # Full finite-rank completion at arbitrary final vector error schedules
@@ -11,6 +13,8 @@ the same numerical budget. Thus a half-balanced source iteration supplies
 a full hierarchy at any prescribed positive final errors and balance,
 evaluated on the actual lower alphabet vector and actual class count.
 -/
+
+@[expose] public section
 
 noncomputable section
 

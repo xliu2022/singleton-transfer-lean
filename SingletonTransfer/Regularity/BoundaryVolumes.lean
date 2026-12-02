@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.EquitableProfileCounts
-import SingletonTransfer.Regularity.ComplexProfileRestriction
-import SingletonTransfer.Regularity.UniformCells
-import SingletonTransfer.Regularity.FaceTestCount
+module
+
+public import SingletonTransfer.Regularity.EquitableProfileCounts
+public import SingletonTransfer.Regularity.ComplexProfileRestriction
+public import SingletonTransfer.Regularity.UniformCells
+public import SingletonTransfer.Regularity.FaceTestCount
 
 /-!
 # Actual boundary volumes from global profile counts
@@ -12,6 +14,8 @@ relative volume bound to every local relation and lower boundary. A realized
 local profile extends to an actual global assignment, so the same estimate
 applies to every nonempty fibre of the local lower-profile label map.
 -/
+
+@[expose] public section
 
 noncomputable section
 

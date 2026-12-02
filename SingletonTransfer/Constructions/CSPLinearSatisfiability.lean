@@ -1,8 +1,12 @@
-import SingletonTransfer.Constructions.CSPLinearLift
-import SingletonTransfer.Constructions.CSPMajority
-import Mathlib.Data.Fin.Tuple.Basic
+module
+
+public import SingletonTransfer.Constructions.CSPLinearLift
+public import SingletonTransfer.Constructions.CSPMajority
+public import Mathlib.Data.Fin.Tuple.Basic
 
 /-! Every satisfying assignment of the linear lift descends by majority. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ComplexCountingStep
-import SingletonTransfer.Regularity.CountingDeletions
+module
+
+public import SingletonTransfer.Regularity.ComplexCountingStep
+public import SingletonTransfer.Regularity.CountingDeletions
 
 /-!
 # Product counting for actual finite partite complexes
@@ -13,6 +15,8 @@ The error budget is explicit. In particular, this theorem does not replace
 the hierarchy-sensitive embedding lemma when a top-layer error must be
 chosen independently of the lower-layer densities.
 -/
+
+@[expose] public section
 
 noncomputable section
 

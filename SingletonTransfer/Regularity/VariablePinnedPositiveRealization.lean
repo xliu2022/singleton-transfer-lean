@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.VariablePinnedFaceCatalogueExtraction
-import SingletonTransfer.Constructions.DependentPinnedExtensionCounts
+module
+
+public import SingletonTransfer.Regularity.VariablePinnedFaceCatalogueExtraction
+public import SingletonTransfer.Constructions.DependentPinnedExtensionCounts
 
 /-!
 # Positive density of a preselected realization at the exact parameters
@@ -8,6 +10,8 @@ The catalogue has every bounded alphabet size, the density threshold is
 real, and the auxiliary order depends on the selected catalogue member.
 Different core maps have disjoint full labelled extension fibers.
 -/
+
+@[expose] public section
 
 noncomputable section
 

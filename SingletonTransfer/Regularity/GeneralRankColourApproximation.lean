@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.CardinalUniformFiberColourApproximation
-import SingletonTransfer.Regularity.GeneralEncodedBoundary
-import SingletonTransfer.Regularity.GeneralRankColourExtension
+module
+
+public import SingletonTransfer.Regularity.CardinalUniformFiberColourApproximation
+public import SingletonTransfer.Regularity.GeneralEncodedBoundary
+public import SingletonTransfer.Regularity.GeneralRankColourExtension
 
 /-!
 # General rank extension with its source tolerance chosen first
@@ -12,6 +14,8 @@ cutoff then works for every actual index type below the bound. The same
 actual extension preserves the entire lower hierarchy and has exact new
 cell sizes, requested regularity and the paid profile-balance bound.
 -/
+
+@[expose] public section
 
 noncomputable section
 

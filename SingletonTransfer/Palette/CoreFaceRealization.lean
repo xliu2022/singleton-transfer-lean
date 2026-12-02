@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.FaceRealization
-import SingletonTransfer.Palette.CoreFacePalette
+module
+
+public import SingletonTransfer.Palette.FaceRealization
+public import SingletonTransfer.Palette.CoreFacePalette
 
 /-! # Finite face realizations with a fixed core and literal mixed neighborhoods -/
+
+@[expose] public section
 
 noncomputable section
 

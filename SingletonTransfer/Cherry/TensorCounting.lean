@@ -1,8 +1,12 @@
-import SingletonTransfer.Cherry.TensorModel
-import SingletonTransfer.Regularity.ProductCutReindex
-import SingletonTransfer.Constructions.LinearTensorCounting
+module
+
+public import SingletonTransfer.Cherry.TensorModel
+public import SingletonTransfer.Regularity.ProductCutReindex
+public import SingletonTransfer.Constructions.LinearTensorCounting
 
 /-! Product-cut errors telescope over the actual linearly intersecting triangle supports. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.TensorModel

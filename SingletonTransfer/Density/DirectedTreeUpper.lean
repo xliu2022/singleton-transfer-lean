@@ -1,9 +1,13 @@
-import SingletonTransfer.Constructions.DirectedTreeEmbedding
-import SingletonTransfer.Density.DirectedLargeSubsets
-import SingletonTransfer.Palette.DirectedPairs
-import SingletonTransfer.Transforms.PsiOneStepMargins
+module
+
+public import SingletonTransfer.Constructions.DirectedTreeEmbedding
+public import SingletonTransfer.Density.DirectedLargeSubsets
+public import SingletonTransfer.Palette.DirectedPairs
+public import SingletonTransfer.Transforms.PsiOneStepMargins
 
 /-! A density above the one-step rational value forces an actual directed tree. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.DirectedTree

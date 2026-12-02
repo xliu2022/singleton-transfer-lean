@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.TypedEmbedding
+module
+
+public import SingletonTransfer.Regularity.TypedEmbedding
 
 /-!
 # Proportional counts after removing typed collisions
@@ -7,6 +9,8 @@ Subtracting the birthday budget leaves a positive proportion of injective
 assignments. Distinct assignments give distinct actual vertex maps and
 distinct labelled hypergraph embeddings.
 -/
+
+@[expose] public section
 
 noncomputable section
 

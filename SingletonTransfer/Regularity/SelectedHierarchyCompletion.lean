@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.SelectedHierarchyRelations
-import SingletonTransfer.Regularity.HierarchyBudgets
+module
+
+public import SingletonTransfer.Regularity.SelectedHierarchyRelations
+public import SingletonTransfer.Regularity.HierarchyBudgets
 
 /-!
 # Actual regular completion of a selected hierarchy
@@ -10,6 +12,8 @@ faces, without changing any prescribed label. The output is one coherent,
 regular, approximately equitable hierarchy with balanced global profiles.
 All class-order thresholds precede the host and the prescribed template.
 -/
+
+@[expose] public section
 
 noncomputable section
 

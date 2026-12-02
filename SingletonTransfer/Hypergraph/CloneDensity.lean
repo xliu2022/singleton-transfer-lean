@@ -1,6 +1,8 @@
-import SingletonTransfer.Hypergraph.Blowup
-import SingletonTransfer.Hypergraph.EdgeDensity
-import SingletonTransfer.Palette.EmpiricalWeights
+module
+
+public import SingletonTransfer.Hypergraph.Blowup
+public import SingletonTransfer.Hypergraph.EdgeDensity
+public import SingletonTransfer.Palette.EmpiricalWeights
 
 /-!
 # Random finite clones and their ordinary densities
@@ -9,6 +11,8 @@ Sampling vertices with any probability weight gives actual finite clones.
 The exact empirical-value identity supplies dense clones of every order
 at least the arity, preserving all homomorphism-free conditions by projection.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

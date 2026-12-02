@@ -1,6 +1,8 @@
-import SingletonTransfer.Constructions.RootPinningSampleMap
-import SingletonTransfer.Constructions.RootCapacity
-import SingletonTransfer.Weighted.IndependentMarginals
+module
+
+public import SingletonTransfer.Constructions.RootPinningSampleMap
+public import SingletonTransfer.Constructions.RootCapacity
+public import SingletonTransfer.Weighted.IndependentMarginals
 
 /-!
 # Actual mixed-pair probabilities in formal-root samples
@@ -10,6 +12,8 @@ is the original data-pair probability multiplied by the square of the
 data mass. Restricting independent samples to any two distinct positions
 preserves this exact law.
 -/
+
+@[expose] public section
 
 noncomputable section
 

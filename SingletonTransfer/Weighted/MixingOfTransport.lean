@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.DenseRelation
-import Mathlib.Tactic.FieldSimp
+module
+
+public import SingletonTransfer.Weighted.DenseRelation
+public import Mathlib.Tactic.FieldSimp
 
 /-!
 # Completing a dense relation when a deficit transport is supplied
@@ -9,6 +11,8 @@ file. Its normalization, the supported doubly stochastic kernel, and the
 `3 * ε` mean-zero bound are all proved. Transport existence from the weighted
 Hall inequalities remains a separate step of the manuscript's kernel lemma.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

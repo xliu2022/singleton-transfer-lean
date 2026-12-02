@@ -1,9 +1,13 @@
-import SingletonTransfer.Weighted.OrderedTwoFill
-import SingletonTransfer.Weighted.PrescribedRetainedImages
-import SingletonTransfer.Palette.CompletionDegree
-import SingletonTransfer.Weighted.UniformDirectedKernel
+module
+
+public import SingletonTransfer.Weighted.OrderedTwoFill
+public import SingletonTransfer.Weighted.PrescribedRetainedImages
+public import SingletonTransfer.Palette.CompletionDegree
+public import SingletonTransfer.Weighted.UniformDirectedKernel
 
 /-! Ordered two-position completion links and their actual original-host degree bounds. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

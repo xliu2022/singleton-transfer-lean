@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.TrivialPartition
-import SingletonTransfer.Regularity.FaceRegularity
-import SingletonTransfer.Regularity.SimultaneousFaceRegularity
+module
+
+public import SingletonTransfer.Regularity.TrivialPartition
+public import SingletonTransfer.Regularity.FaceRegularity
+public import SingletonTransfer.Regularity.SimultaneousFaceRegularity
 
 /-!
 # A uniform bound for simultaneous top-face regularity
@@ -11,6 +13,8 @@ before the finite nonempty clusters and their host-edge relations. This is
 a top-face regularity statement on fixed clusters; lower layers of a regular
 complex are not asserted by this construction.
 -/
+
+@[expose] public section
 
 noncomputable section
 

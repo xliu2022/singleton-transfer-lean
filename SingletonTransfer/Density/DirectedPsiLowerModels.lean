@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.DirectedJoinLower
+module
+
+public import SingletonTransfer.Density.DirectedJoinLower
 
 /-! Actual models below each transformed admissible density give the transformed supremum. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.DirectedDensity
 

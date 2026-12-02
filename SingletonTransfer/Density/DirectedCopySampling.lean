@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.CopyCounts
-import SingletonTransfer.Palette.CompletionSampling
-import SingletonTransfer.Density.SamplingPrefixMass
+module
+
+public import SingletonTransfer.Palette.CopyCounts
+public import SingletonTransfer.Palette.CompletionSampling
+public import SingletonTransfer.Density.SamplingPrefixMass
 
 /-! Double counting actual copies in injective random directed samples. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

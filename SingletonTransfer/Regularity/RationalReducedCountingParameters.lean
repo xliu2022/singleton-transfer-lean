@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.RationalCountingBudgets
-import SingletonTransfer.Regularity.CompleteComplexFaces
+module
+
+public import SingletonTransfer.Regularity.RationalCountingBudgets
+public import SingletonTransfer.Regularity.CompleteComplexFaces
 
 /-! Executable finite face systems and reduced counting schedules. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.PartiteComplex
 

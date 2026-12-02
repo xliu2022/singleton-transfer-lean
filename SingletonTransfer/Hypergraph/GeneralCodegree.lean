@@ -1,8 +1,12 @@
-import SingletonTransfer.Hypergraph.OneFreeCoordinate
-import SingletonTransfer.Density.Test
-import Mathlib.Data.Finset.Sigma
+module
+
+public import SingletonTransfer.Hypergraph.OneFreeCoordinate
+public import SingletonTransfer.Density.Test
+public import Mathlib.Data.Finset.Sigma
 
 /-! # Actual coface degrees in arbitrary uniformity -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

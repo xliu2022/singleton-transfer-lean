@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SingletonTransfer.Registry.ordinary_transfer",
+    "SingletonTransfer.Registry.uniform_transfer",
+    "SingletonTransfer.Registry.vertex_pair_transfer",
+    "SingletonTransfer.Registry.rational_transfer",
+    "SingletonTransfer.Registry.cherry_transfer"
+  ],
+  "definition_names": [
+    "SingletonTransfer.Registry.bound",
+    "SingletonTransfer.Registry.ordinaryGraph",
+    "SingletonTransfer.Registry.uniformGraph",
+    "SingletonTransfer.Registry.vertexPairGraph",
+    "SingletonTransfer.Registry.rationalGraph",
+    "SingletonTransfer.Registry.cherryGraph"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": true
+}

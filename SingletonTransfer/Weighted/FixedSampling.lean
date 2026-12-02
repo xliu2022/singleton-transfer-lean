@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.Kernel
-import SingletonTransfer.Palette.RandomHom
+module
+
+public import SingletonTransfer.Weighted.Kernel
+public import SingletonTransfer.Palette.RandomHom
 
 /-!
 # Independent sampling with one coordinate fixed
@@ -7,6 +9,8 @@ import SingletonTransfer.Palette.RandomHom
 The probability of an assignment is the product of the weights outside the
 fixed coordinate. These finite-sum identities include zero vertex weights.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

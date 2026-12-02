@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.FirstLevelEnergy
-import SingletonTransfer.Weighted.TensorHeadCoordinates
+module
+
+public import SingletonTransfer.Weighted.FirstLevelEnergy
+public import SingletonTransfer.Weighted.TensorHeadCoordinates
 
 /-! # Head/tail recursion for actual first-level energy -/
+
+@[expose] public section
 
 noncomputable section
 

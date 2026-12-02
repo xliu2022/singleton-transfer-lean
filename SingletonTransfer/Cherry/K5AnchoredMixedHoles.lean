@@ -1,5 +1,7 @@
-import SingletonTransfer.Cherry.K5LeftMixedHoles
-import SingletonTransfer.Cherry.K5MiddleMixedHoles
+module
+
+public import SingletonTransfer.Cherry.K5LeftMixedHoles
+public import SingletonTransfer.Cherry.K5MiddleMixedHoles
 
 /-!
 # Actual holes from mixed neighbourhoods
@@ -9,6 +11,8 @@ retained indices, turns the ordered sparsity conclusions into symmetric
 pair-sets. Completion density gives their width. Every prescribed lower
 bound outside two old holes is retained on every distinct pair.
 -/
+
+@[expose] public section
 
 noncomputable section
 

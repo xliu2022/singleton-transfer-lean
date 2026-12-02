@@ -1,7 +1,11 @@
-import Mathlib.Topology.Order.Compact
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Mathlib.Topology.Order.Compact
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-! # Uniform stability of a continuous constraint on a compact set -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

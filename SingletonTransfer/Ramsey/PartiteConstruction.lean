@@ -1,5 +1,7 @@
-import SingletonTransfer.Ramsey.PartiteStructures
-import SingletonTransfer.Ramsey.Partite
+module
+
+public import SingletonTransfer.Ramsey.PartiteStructures
+public import SingletonTransfer.Ramsey.Partite
 
 /-!
 # Finite partite construction over a fixed set of parts
@@ -9,6 +11,8 @@ attachment extends the selected local copy to the whole structure. Iterating
 over all sets of parts gives a copy whose marked-face label depends only on
 the projection onto the parts.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Partite
 

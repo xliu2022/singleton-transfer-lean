@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.RainbowDegreeExpectation
-import SingletonTransfer.Palette.RainbowDegreeInfluence
-import SingletonTransfer.Probability.FixedWeightMeans
-import SingletonTransfer.Probability.FiniteBoundedDifferences
+module
+
+public import SingletonTransfer.Palette.RainbowDegreeExpectation
+public import SingletonTransfer.Palette.RainbowDegreeInfluence
+public import SingletonTransfer.Probability.FixedWeightMeans
+public import SingletonTransfer.Probability.FiniteBoundedDifferences
 
 /-!
 # Uniformly bounded rainbow witnesses for minimum coordinate degree
@@ -10,6 +12,8 @@ Condition on a sampled color, apply bounded differences to the remaining
 section statistic, and mix the conditional laws. The union has only `3m`
 events, regardless of the size of the original palette.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Cherry.K5Averaging
+module
+
+public import SingletonTransfer.Cherry.K5Averaging
 
 /-! Conditioning a large class and selecting a common neighbourhood by finite averaging. -/
+
+@[expose] public section
 
 noncomputable section
 

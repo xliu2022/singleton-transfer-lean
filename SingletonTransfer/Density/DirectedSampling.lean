@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.CompletionSampling
-import SingletonTransfer.Density.SamplingPrefixParameters
+module
+
+public import SingletonTransfer.Palette.CompletionSampling
+public import SingletonTransfer.Density.SamplingPrefixParameters
 
 /-! All three directed codegrees survive one actual injective sample. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

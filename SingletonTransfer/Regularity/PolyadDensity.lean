@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FacePartition
-import Mathlib.Tactic.Linarith
+module
+
+public import SingletonTransfer.Regularity.FacePartition
+public import Mathlib.Tactic.Linarith
 
 /-!
 # Density extraction from actual polyad counts
@@ -14,6 +16,8 @@ Balanced cell counts then yield an unweighted reduced constituent.  The
 regularity predicate is an input to this finite selection argument; no
 existence of a regular partition or embedding theorem is asserted here.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.FacePartition
 

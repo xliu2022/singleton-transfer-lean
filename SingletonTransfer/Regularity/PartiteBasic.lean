@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.FacePartition
-import Mathlib.Data.Fintype.Sigma
-import Mathlib.Data.Sigma.Basic
+module
+
+public import SingletonTransfer.Regularity.FacePartition
+public import Mathlib.Data.Fintype.Sigma
+public import Mathlib.Data.Sigma.Basic
 
 /-!
 # Crossing vertex assignments as actual unordered sets
@@ -10,6 +12,8 @@ assignment chooses exactly one vertex from each prescribed cluster. Its
 unordered image retains the cluster indices, and is in bijection with the
 crossing sets having that index support.
 -/
+
+@[expose] public section
 
 noncomputable section
 

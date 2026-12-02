@@ -1,8 +1,12 @@
-import SingletonTransfer.Weighted.FirstLevelEnergy
-import SingletonTransfer.Weighted.HypergraphSectionEnergyNumeric
-import Mathlib.Data.Finset.Max
+module
+
+public import SingletonTransfer.Weighted.FirstLevelEnergy
+public import SingletonTransfer.Weighted.HypergraphSectionEnergyNumeric
+public import Mathlib.Data.Finset.Max
 
 /-! # A genuine heavy coordinate section from the original first-level energy -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

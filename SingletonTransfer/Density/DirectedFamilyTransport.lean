@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.DirectedMonotonicity
+module
+
+public import SingletonTransfer.Density.DirectedMonotonicity
 
 /-! Directed family density depends on the actual forbidden relations, not their labels. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.DirectedDensity
 

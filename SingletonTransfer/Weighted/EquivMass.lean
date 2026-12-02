@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.IndependentMarginals
+module
+
+public import SingletonTransfer.Weighted.IndependentMarginals
 
 /-! Exact event masses under a bijective change of coordinate positions. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedKernel

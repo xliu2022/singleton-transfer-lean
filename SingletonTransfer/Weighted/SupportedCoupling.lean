@@ -1,8 +1,12 @@
-import SingletonTransfer.Weighted.ChannelTargetEmbedding
-import SingletonTransfer.Weighted.ChannelCrossMass
-import SingletonTransfer.Weighted.RectangularPiKernel
+module
+
+public import SingletonTransfer.Weighted.ChannelTargetEmbedding
+public import SingletonTransfer.Weighted.ChannelCrossMass
+public import SingletonTransfer.Weighted.RectangularPiKernel
 
 /-! # Genuine supported rectangular couplings and their finite products -/
+
+@[expose] public section
 
 noncomputable section
 

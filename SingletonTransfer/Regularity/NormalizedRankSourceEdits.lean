@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.ParentDecodedSourceEdits
-import SingletonTransfer.Regularity.HostEdgeWeight
-import SingletonTransfer.Regularity.RetainedRankEditBudget
+module
+
+public import SingletonTransfer.Regularity.ParentDecodedSourceEdits
+public import SingletonTransfer.Regularity.HostEdgeWeight
+public import SingletonTransfer.Regularity.RetainedRankEditBudget
 
 /-!
 # General-rank normalization of actual decoded host edits
@@ -9,6 +11,8 @@ The old edits, parent collisions and child decoder edits are all counts
 of actual unordered sets. Exact factorial normalization gives the same
 three-term budget at every rank, with the birthday coefficient choose(k,2).
 -/
+
+@[expose] public section
 
 noncomputable section
 

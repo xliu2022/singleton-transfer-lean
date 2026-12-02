@@ -1,6 +1,10 @@
-import SingletonTransfer.Constructions.MixedCSP
+module
+
+public import SingletonTransfer.Constructions.MixedCSP
 
 /-! Genuine constraint clones and pullback of shared local assignments. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP

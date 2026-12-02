@@ -1,4 +1,6 @@
-import SingletonTransfer.Hypergraph.PartiteCopies
+module
+
+public import SingletonTransfer.Hypergraph.PartiteCopies
 
 /-!
 # Instance-independent actual partite copy sets
@@ -7,6 +9,8 @@ The finite copy set is unchanged by the computational choice of equality
 on the original host. This explicit transport avoids unfolding large
 regularity objects when the source construction uses classical equality.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.AlignedSampling
+module
+
+public import SingletonTransfer.Weighted.AlignedSampling
 
 /-! A non-strict mean bound has an actual positive-weight witness. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

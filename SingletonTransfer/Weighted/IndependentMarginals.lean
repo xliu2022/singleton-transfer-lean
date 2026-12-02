@@ -1,6 +1,8 @@
-import SingletonTransfer.Weighted.AlignedSampling
-import SingletonTransfer.Weighted.BoxMean
-import Mathlib.Logic.Equiv.Set
+module
+
+public import SingletonTransfer.Weighted.AlignedSampling
+public import SingletonTransfer.Weighted.BoxMean
+public import Mathlib.Logic.Equiv.Set
 
 /-!
 # Actual marginals and collisions for independent unequal distributions
@@ -9,6 +11,8 @@ Every coordinate retains its own probability law. Restriction to distinct
 positions has exactly the corresponding product law. A union bound charges
 collisions to the largest actual atom, without requiring identical laws.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,11 +1,15 @@
-import SingletonTransfer.Hypergraph.Codegree
-import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
-import Mathlib.Tactic.Linarith
+module
+
+public import SingletonTransfer.Hypergraph.Codegree
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+public import Mathlib.Tactic.Linarith
 
 /-! A finite weighted extension count. All pairs and all exceptional vertices
 are explicit; the additive error is the cardinality of the embedded seed. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.F32
 

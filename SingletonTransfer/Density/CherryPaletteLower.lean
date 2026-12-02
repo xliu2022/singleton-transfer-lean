@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.CherryWeightedSeeds
+module
+
+public import SingletonTransfer.Density.CherryWeightedSeeds
 
 /-! Every genuinely deficient weighted palette gives a lower bound for
 the original cherry density. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CherryDensity
 

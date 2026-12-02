@@ -1,4 +1,6 @@
-import SingletonTransfer.Cherry.K5PairSystem
+module
+
+public import SingletonTransfer.Cherry.K5PairSystem
 
 /-!
 # Holes, links and exceptional cherries
@@ -6,6 +8,8 @@ import SingletonTransfer.Cherry.K5PairSystem
 Every mass below is an actual finite probability sum.  The same law can read
 different genuine reduced classes by the full pair-sample construction.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.UniformRestriction
+module
+
+public import SingletonTransfer.Weighted.UniformRestriction
 
 /-! # Additive expectation loss under independent coordinate law changes -/
+
+@[expose] public section
 
 noncomputable section
 

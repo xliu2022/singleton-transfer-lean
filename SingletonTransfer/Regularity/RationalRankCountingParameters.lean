@@ -1,9 +1,13 @@
-import SingletonTransfer.Regularity.RationalFixedBoundaryCounting
-import SingletonTransfer.Regularity.RankCountingParameters
+module
+
+public import SingletonTransfer.Regularity.RationalFixedBoundaryCounting
+public import SingletonTransfer.Regularity.RankCountingParameters
 
 /-! The genuine counted lift packaged with displayed rational schedules.
 The numerical functions are executable; casting them into the existing
 real-valued geometry interface introduces no choices of parameters. -/
+
+@[expose] public section
 
 noncomputable section
 

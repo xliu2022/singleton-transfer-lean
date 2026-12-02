@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.DensityColourRebalance
-import SingletonTransfer.Regularity.DisjointCellRegularity
+module
+
+public import SingletonTransfer.Regularity.DensityColourRebalance
+public import SingletonTransfer.Regularity.DisjointCellRegularity
 
 /-!
 # One actual recolouring from fine-cell rebalancing
@@ -12,6 +14,8 @@ label above the coarse label. Its actual edit cost is half the pointwise
 sum of the fine-to-target density changes, plus the independent rounding
 cost. Empty fibers require neither regularity mass nor concentration.
 -/
+
+@[expose] public section
 
 noncomputable section
 

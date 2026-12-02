@@ -1,7 +1,9 @@
-import SingletonTransfer.Cherry.K5DenseLinks
-import SingletonTransfer.Cherry.K5HoleMass
-import SingletonTransfer.Cherry.K5OrderedCoordinates
-import SingletonTransfer.Ramsey.ProductFaces
+module
+
+public import SingletonTransfer.Cherry.K5DenseLinks
+public import SingletonTransfer.Cherry.K5HoleMass
+public import SingletonTransfer.Cherry.K5OrderedCoordinates
+public import SingletonTransfer.Ramsey.ProductFaces
 
 /-!
 # Large holes among prescribed links
@@ -15,6 +17,8 @@ This is the weighted finite version of Lemma 4.3 of Berger--Piga--Reiher--
 Rödl--Schacht, arXiv:2206.07354. The dense outcome of product Ramsey is
 excluded by the explicit ten-edge construction in K5DenseLinks.
 -/
+
+@[expose] public section
 
 noncomputable section
 

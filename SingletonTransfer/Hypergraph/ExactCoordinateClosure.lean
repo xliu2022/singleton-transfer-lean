@@ -1,7 +1,11 @@
-import SingletonTransfer.Hypergraph.ExactAnchoredCrossEdge
-import SingletonTransfer.Hypergraph.ProductRootClosure
+module
+
+public import SingletonTransfer.Hypergraph.ExactAnchoredCrossEdge
+public import SingletonTransfer.Hypergraph.ProductRootClosure
 
 /-! # Closure cylinders with the exact `(m-1) ε` anchor budget -/
+
+@[expose] public section
 
 noncomputable section
 

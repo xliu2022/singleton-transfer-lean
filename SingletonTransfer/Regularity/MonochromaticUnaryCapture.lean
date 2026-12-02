@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.UniformUnaryRefinement
+module
+
+public import SingletonTransfer.Regularity.UniformUnaryRefinement
 
 /-!
 # Initial unary capture after actual monochromatic absorption
@@ -9,6 +11,8 @@ unary labeling on these actual blocks refines the initial parent pullback.
 The statement uses the actual label refinement and block data, with no
 regularity or balance premise.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.FaceColouring
+module
+
+public import SingletonTransfer.Palette.FaceColouring
 
 /-!
 # Realizing prescribed face colours as actual graph embeddings
@@ -7,6 +9,8 @@ When the face colours along an increasing vertex injection agree with an
 existing colouring, every source edge is an edge of the generated graph.
 This includes every source vertex, whether or not it is incident to an edge.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph.FaceColouring
 

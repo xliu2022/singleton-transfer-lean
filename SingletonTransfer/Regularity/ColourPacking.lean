@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.EquitableLabels
-import Mathlib.Data.Fintype.Sort
-import Mathlib.Data.Sigma.Order
+module
+
+public import SingletonTransfer.Regularity.EquitableLabels
+public import Mathlib.Data.Fintype.Sort
+public import Mathlib.Data.Sigma.Order
 
 /-!
 # Integer colour packing with a small decoding error
@@ -10,6 +12,8 @@ the old colour of its first point. For each old colour, all wrongly decoded
 points lie in a single bin. Thus the total loss is at most the number of old
 colours times the largest bin, without first balancing the old colours.
 -/
+
+@[expose] public section
 
 noncomputable section
 

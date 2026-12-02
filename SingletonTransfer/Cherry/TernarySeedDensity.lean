@@ -1,8 +1,12 @@
-import SingletonTransfer.Cherry.TernarySeedObstruction
-import SingletonTransfer.Density.CherryPaletteLower
+module
+
+public import SingletonTransfer.Cherry.TernarySeedObstruction
+public import SingletonTransfer.Density.CherryPaletteLower
 
 /-! Every fixed pair of colours has exactly one allowed completion in
 the explicit F₃ palette. Its uniform weight therefore witnesses 1/3. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CherrySeed
 

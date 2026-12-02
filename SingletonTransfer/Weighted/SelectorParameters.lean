@@ -1,8 +1,10 @@
-import SingletonTransfer.Weighted.MomentNumeric
-import Mathlib.Algebra.Order.Floor.Ring
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Data.Nat.Choose.Bounds
-import Mathlib.Tactic.FieldSimp
+module
+
+public import SingletonTransfer.Weighted.MomentNumeric
+public import Mathlib.Algebra.Order.Floor.Ring
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Data.Nat.Choose.Bounds
+public import Mathlib.Tactic.FieldSimp
 
 /-!
 # The explicit parameters of the palette product lemma
@@ -11,6 +13,8 @@ All estimates used by the selector are derived from the manuscript's single
 lower bound `q ≥ Q(k,h)`. The correction and density threshold are those
 already used in the moment estimates.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.SelectorParameters
 

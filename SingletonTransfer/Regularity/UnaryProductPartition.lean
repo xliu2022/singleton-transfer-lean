@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.UniformCells
-import SingletonTransfer.Regularity.EnergyPartition
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import SingletonTransfer.Regularity.UniformCells
+public import SingletonTransfer.Regularity.EnergyPartition
+public import Mathlib.Data.Fintype.BigOperators
 
 /-!
 # One vertex partition and its actual product cells
@@ -10,6 +12,8 @@ family of rectangular witnesses is recorded by actual unary membership
 bits. The resulting partition therefore refines the old partition and
 makes every witness measurable without introducing higher-face labels.
 -/
+
+@[expose] public section
 
 noncomputable section
 

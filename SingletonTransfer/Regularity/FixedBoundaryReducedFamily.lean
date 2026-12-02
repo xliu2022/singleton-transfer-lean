@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FixedBoundaryReducedEmbedding
-import SingletonTransfer.Regularity.RankThreeReducedFamily
+module
+
+public import SingletonTransfer.Regularity.FixedBoundaryReducedEmbedding
+public import SingletonTransfer.Regularity.RankThreeReducedFamily
 
 /-!
 # One fixed-boundary reduced embedding scale for a finite family
@@ -10,6 +12,8 @@ vertex cutoff works for the entire family and every coherent lower
 profile. Consequently a forbidden-free original host gives a genuinely
 forbidden-free reduced graph above each fixed lower profile.
 -/
+
+@[expose] public section
 
 noncomputable section
 

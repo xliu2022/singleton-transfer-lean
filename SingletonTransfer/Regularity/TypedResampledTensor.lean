@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.WeightedCellResampling
-import SingletonTransfer.Regularity.ProductCutRegularity
+module
+
+public import SingletonTransfer.Regularity.WeightedCellResampling
+public import SingletonTransfer.Regularity.ProductCutRegularity
 
 /-!
 # Actual product-cell tensors with probability laws at every label
@@ -9,6 +11,8 @@ laws. Zero-mass labels receive the ambient law. This agrees with ordinary
 conditional expectation wherever the ambient measure is nonzero, hence
 retains every product-cut approximation exactly.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.TypedProductPartition

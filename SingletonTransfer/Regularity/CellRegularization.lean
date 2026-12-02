@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RegularizeLabels
-import SingletonTransfer.Regularity.CellFamilyRegularity
+module
+
+public import SingletonTransfer.Regularity.RegularizeLabels
+public import SingletonTransfer.Regularity.CellFamilyRegularity
 
 /-!
 # Actual layer-to-layer regular approximation
@@ -10,6 +12,8 @@ regular on every fine polyad. The number of changed actual assignments is
 at most `c * δ * N` on each constituent. Densities are the resulting actual
 densities; neither equitability nor prescribed target densities is asserted.
 -/
+
+@[expose] public section
 
 noncomputable section
 

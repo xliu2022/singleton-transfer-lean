@@ -1,9 +1,13 @@
-import SingletonTransfer.Hypergraph.OneFreeCoordinate
-import SingletonTransfer.Palette.Embeddings
-import SingletonTransfer.Palette.Clone
-import SingletonTransfer.Weighted.IndependentSets
+module
+
+public import SingletonTransfer.Hypergraph.OneFreeCoordinate
+public import SingletonTransfer.Palette.Embeddings
+public import SingletonTransfer.Palette.Clone
+public import SingletonTransfer.Weighted.IndependentSets
 
 /-! Position-preserving completion degrees, with all palette inputs and distinct directed inputs. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

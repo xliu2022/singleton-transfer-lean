@@ -1,12 +1,16 @@
-import SingletonTransfer.Regularity.AmplifiedCountingTelescope
-import SingletonTransfer.Regularity.CommonFaceTestCounts
-import SingletonTransfer.Regularity.StrongTopCounting
+module
+
+public import SingletonTransfer.Regularity.AmplifiedCountingTelescope
+public import SingletonTransfer.Regularity.CommonFaceTestCounts
+public import SingletonTransfer.Regularity.StrongTopCounting
 
 /-!
 Kernel checks for positive test padding, finite simultaneous counts, and
 the empty top layer. The nullary zero-test example records why padding
 requires a positive source count.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.ComplexDomains
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Data.Finset.Powerset
+module
+
+public import SingletonTransfer.Regularity.ComplexDomains
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Data.Finset.Powerset
 
 /-!
 # Complete finite complexes and their layer counts
@@ -9,6 +11,8 @@ The complete pattern through rank `s` contains every nonempty index face
 of size at most `s`. Grouping these actual faces by their cardinality gives
 the exact binomial exponents and error multiplicities used in counting.
 -/
+
+@[expose] public section
 
 noncomputable section
 

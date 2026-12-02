@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.RankThreeOriginalHostExtraction
-import SingletonTransfer.Regularity.RankThreeFinalParameters
-import SingletonTransfer.Regularity.RankThreeEmbeddingParameters
-import SingletonTransfer.Regularity.PairHostSourceProgress
+module
+
+public import SingletonTransfer.Regularity.RankThreeOriginalHostExtraction
+public import SingletonTransfer.Regularity.RankThreeFinalParameters
+public import SingletonTransfer.Regularity.RankThreeEmbeddingParameters
+public import SingletonTransfer.Regularity.PairHostSourceProgress
 
 /-!
 # A final actual pair geometry produces the original-host reduction
@@ -10,6 +12,8 @@ This assembles the constructed embedding parameters with a successful
 actual source geometry. The original binary source and the induced host
 are identified literally through the same composite vertex embedding.
 -/
+
+@[expose] public section
 
 noncomputable section
 

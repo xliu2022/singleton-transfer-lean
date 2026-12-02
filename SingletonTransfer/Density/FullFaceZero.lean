@@ -1,11 +1,15 @@
-import SingletonTransfer.Density.FullFaceCounting
-import SingletonTransfer.Constructions.LinearConstraintInjectivity
-import SingletonTransfer.Theorems.DenseCopies
+module
+
+public import SingletonTransfer.Density.FullFaceCounting
+public import SingletonTransfer.Constructions.LinearConstraintInjectivity
+public import SingletonTransfer.Theorems.DenseCopies
 
 /-! Positive density for all codimension-one coordinate tests forces
 every fixed simple uniform hypergraph, with isolated vertices retained.
 Hence each nonempty forbidden family has density zero for these tests,
 and for any test system containing the full coordinate set. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.KGraph

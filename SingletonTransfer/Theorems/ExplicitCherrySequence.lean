@@ -1,6 +1,8 @@
-import SingletonTransfer.Theorems.CliqueFiveCherryDensity
-import SingletonTransfer.Theorems.ExplicitCherrySequenceLower
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import SingletonTransfer.Theorems.CliqueFiveCherryDensity
+public import SingletonTransfer.Theorems.ExplicitCherrySequenceLower
+public import Mathlib.Analysis.SpecificLimits.Basic
 
 /-!
 # The explicit effective cherry-density sequence
@@ -9,6 +11,8 @@ The already executable finite graph construction now has its numerical
 density, together with the explicit rational palette excluding it in
 every vertex order. The conclusions include the zero-root boundary case.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CherrySeed
 

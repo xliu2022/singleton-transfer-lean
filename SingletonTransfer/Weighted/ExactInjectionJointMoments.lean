@@ -1,11 +1,15 @@
-import SingletonTransfer.Weighted.ExactInjectionChannel
-import SingletonTransfer.Weighted.InjectionAnchorEvents
+module
+
+public import SingletonTransfer.Weighted.ExactInjectionChannel
+public import SingletonTransfer.Weighted.InjectionAnchorEvents
 
 /-! # The sharp number of correlation errors in an injection sample
 
 The one-position law is exactly uniform. Consequently peeling an ordered
 sample of size `s` incurs only `s - 1` correlation errors.
 -/
+
+@[expose] public section
 
 noncomputable section
 

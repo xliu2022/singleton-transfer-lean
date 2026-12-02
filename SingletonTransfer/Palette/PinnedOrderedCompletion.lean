@@ -1,11 +1,15 @@
-import SingletonTransfer.Palette.OrderedTwoCompletion
-import SingletonTransfer.Weighted.PrescribedRetainedAvoidance
-import SingletonTransfer.Weighted.PuncturedNeighborhood
-import SingletonTransfer.Weighted.SupportedCoupling
+module
+
+public import SingletonTransfer.Palette.OrderedTwoCompletion
+public import SingletonTransfer.Weighted.PrescribedRetainedAvoidance
+public import SingletonTransfer.Weighted.PuncturedNeighborhood
+public import SingletonTransfer.Weighted.SupportedCoupling
 
 /-! Actual ordered completion laws after arbitrary distinct positions are pinned.
 Both free coordinates use a genuine directed link; a fixed coordinate causes
 only the original one-sided completion deficit. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

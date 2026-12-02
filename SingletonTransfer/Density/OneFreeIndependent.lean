@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.OneFreeRestriction
-import SingletonTransfer.Constructions.FamilyJoinPartition
+module
+
+public import SingletonTransfer.Density.OneFreeRestriction
+public import SingletonTransfer.Constructions.FamilyJoinPartition
 
 /-! # Quantitative bounds on independent parts with one free coordinate -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

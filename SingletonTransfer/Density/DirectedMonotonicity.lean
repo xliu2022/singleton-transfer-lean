@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.Directed
+module
+
+public import SingletonTransfer.Density.Directed
 
 /-! Actual embedding monotonicity and invariance under bijective vertex relabelling. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.DirectedDensity
 

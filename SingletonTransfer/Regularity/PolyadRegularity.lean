@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.PolyadDensity
-import SingletonTransfer.Regularity.Relative
+module
+
+public import SingletonTransfer.Regularity.PolyadDensity
+public import SingletonTransfer.Regularity.Relative
 
 /-!
 # Selecting polyads with actual relative regularity
@@ -9,6 +11,8 @@ polyad's actual relative density.  A selected profile has a nonempty actual
 clique cell and satisfies the asserted relative-density threshold.  Thus the
 selected labels retain both properties required of reduced edges.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.FacePartition
 

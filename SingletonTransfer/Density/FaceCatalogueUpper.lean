@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.PinnedFaceCatalogueExtraction
-import SingletonTransfer.Density.GoodCoreParameters
-import SingletonTransfer.Density.HypergraphSupersaturation
+module
+
+public import SingletonTransfer.Regularity.PinnedFaceCatalogueExtraction
+public import SingletonTransfer.Density.GoodCoreParameters
+public import SingletonTransfer.Density.HypergraphSupersaturation
 
 /-!
 # The upper density bound for the same finite catalogue of prescribed realizations
@@ -9,6 +11,8 @@ All palette entries and all their realizations are fixed before the test
 system and its density surplus. Actual supersaturation, linear constraint
 counts, and exact-core extraction then force a member of that fixed family.
 -/
+
+@[expose] public section
 
 noncomputable section
 

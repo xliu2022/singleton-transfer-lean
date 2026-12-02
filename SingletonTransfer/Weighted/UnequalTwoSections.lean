@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.TwoLargeSections
+module
+
+public import SingletonTransfer.Weighted.TwoLargeSections
 
 /-! A two-section deviation estimate with distinct, actual section means. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedChannel

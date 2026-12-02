@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HierarchyDecoding
-import SingletonTransfer.Regularity.ComplexEditRegularity
+module
+
+public import SingletonTransfer.Regularity.HierarchyDecoding
+public import SingletonTransfer.Regularity.ComplexEditRegularity
 
 /-!
 # Actual boundary errors across different label alphabets
@@ -10,6 +12,8 @@ one, so these comparisons give one-sided leakage bounds for its cells
 and boundaries. They do not compare the volumes of fine and coarse cells.
 
 -/
+
+@[expose] public section
 
 noncomputable section
 

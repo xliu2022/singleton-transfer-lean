@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.CompletionSampling
+module
+
+public import SingletonTransfer.Palette.CompletionSampling
 
 /-! The third-position neighborhood with its actual ordered-pair interpretation. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

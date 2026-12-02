@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.PairHostGeometryRepair
-import SingletonTransfer.Regularity.GeneralRawPairHierarchyRepair
+module
+
+public import SingletonTransfer.Regularity.PairHostGeometryRepair
+public import SingletonTransfer.Regularity.GeneralRawPairHierarchyRepair
 
 /-!
 # An actual bounded raw repair of a bundled pair geometry
@@ -10,6 +12,8 @@ geometry and bounded raw face partition. The same constructed geometry
 has a genuine nested vertex embedding, real local discard budget, root
 unary preservation, and fixed-original-source Step and gain conclusions.
 -/
+
+@[expose] public section
 
 noncomputable section
 

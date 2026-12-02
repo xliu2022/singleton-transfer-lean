@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ChangedSourceEnergy
-import SingletonTransfer.Regularity.FamilyEnergyTransfer
+module
+
+public import SingletonTransfer.Regularity.ChangedSourceEnergy
+public import SingletonTransfer.Regularity.FamilyEnergyTransfer
 
 /-!
 # Changing actual source relations in a common face partition
@@ -9,6 +11,8 @@ spaces. For a colouring family, changing one assignment affects only its old
 and new colour, so no colour-count multiplier occurs in the edit charge.
 The same estimates compare raw gaps for any common coarse/fine pair.
 -/
+
+@[expose] public section
 
 noncomputable section
 

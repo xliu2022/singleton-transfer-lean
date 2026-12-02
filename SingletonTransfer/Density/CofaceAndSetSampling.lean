@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.CofaceSetWeights
+module
+
+public import SingletonTransfer.Density.CofaceSetWeights
 
 /-! # One actual class sample preserving coface weights and fixed neighborhoods -/
+
+@[expose] public section
 
 noncomputable section
 

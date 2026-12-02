@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.ExactRootAnchorWitnesses
-import SingletonTransfer.Palette.RootBlockWitnesses
+module
+
+public import SingletonTransfer.Palette.ExactRootAnchorWitnesses
+public import SingletonTransfer.Palette.RootBlockWitnesses
 
 /-! Sharp witness counts for identifying every root-block color and every
 outside color relative to a common root anchor system. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

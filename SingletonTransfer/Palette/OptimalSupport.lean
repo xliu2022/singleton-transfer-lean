@@ -1,8 +1,10 @@
-import SingletonTransfer.Palette.Induced
-import Mathlib.Data.Nat.Find
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Tactic.Ring
+module
+
+public import SingletonTransfer.Palette.Induced
+public import Mathlib.Data.Nat.Find
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Tactic.Ring
 
 /-!
 # Optimal weights of minimum support
@@ -12,6 +14,8 @@ palette the original polynomial value is their weighted average. Optimality
 therefore preserves the value at an endpoint, contradicting minimum support.
 Covering tuples are required to lie entirely in the positive support.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

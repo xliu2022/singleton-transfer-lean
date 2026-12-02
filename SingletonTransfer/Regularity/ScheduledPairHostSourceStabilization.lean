@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.ScheduledPairHostSourceStep
-import SingletonTransfer.Regularity.ScheduledPairHostSourceInvariant
-import SingletonTransfer.Regularity.PairHostGeometryConfiguration
-import SingletonTransfer.Regularity.GeometricRepairSchedule
+module
+
+public import SingletonTransfer.Regularity.ScheduledPairHostSourceStep
+public import SingletonTransfer.Regularity.ScheduledPairHostSourceInvariant
+public import SingletonTransfer.Regularity.PairHostGeometryConfiguration
+public import SingletonTransfer.Regularity.GeometricRepairSchedule
 
 /-!
 # Actual source stopping with scheduled errors, tests and terminal orders
@@ -11,6 +13,8 @@ divisibility-aware stopping theorem. No sequence, geometric one-step
 oracle, regular triple source or small-gap hypothesis is supplied.
 The initial geometry is explicit here; the next module constructs it.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Reduced.Basic
+module
+
+public import SingletonTransfer.Reduced.Basic
 
 /-!
 # Reconstructing a constituent from a face and an extension
@@ -8,6 +10,8 @@ coordinate belonging to the original face. These identities let simultaneous
 sampling constraints be stated on face/extension pairs and then used on every
 coordinate of every constituent.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ReducedGraph
 

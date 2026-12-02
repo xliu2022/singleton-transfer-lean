@@ -1,8 +1,12 @@
-import SingletonTransfer.Constructions.DirectedJoinPartition
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.Option
+module
+
+public import SingletonTransfer.Constructions.DirectedJoinPartition
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.Option
 
 /-! A finite decision procedure for literal root/data partitions, retaining every source vertex. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

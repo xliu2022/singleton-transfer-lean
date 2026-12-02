@@ -1,8 +1,12 @@
-import SingletonTransfer.Reduced.Contraction
+module
+
+public import SingletonTransfer.Reduced.Contraction
 
 /-! Three genuine transversals inhabited on every constituent of a
 prescribed number of indices. The class contraction and finite Ramsey
 theorem have already been proved, so the bound precedes all class sizes. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ReducedGraph
 

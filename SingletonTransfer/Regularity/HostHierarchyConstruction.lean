@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankHostGeometry
-import SingletonTransfer.Regularity.FullProfileSourceDecoder
-import SingletonTransfer.Regularity.UnaryHierarchyBase
+module
+
+public import SingletonTransfer.Regularity.RankHostGeometry
+public import SingletonTransfer.Regularity.FullProfileSourceDecoder
+public import SingletonTransfer.Regularity.UnaryHierarchyBase
 
 /-!
 # The actual host construction used in the induction over all ranks
@@ -12,6 +14,8 @@ divisor. Every error schedule sees the entire normalized alphabet and
 the actual final number of classes. All child classes have real parent
 embeddings; no oracle or numerical certificate replaces the geometry.
 -/
+
+@[expose] public section
 
 noncomputable section
 

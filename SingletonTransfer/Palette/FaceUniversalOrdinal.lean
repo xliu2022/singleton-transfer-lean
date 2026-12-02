@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.FaceRealizationUniversal
+module
+
+public import SingletonTransfer.Palette.FaceRealizationUniversal
 
 /-! # Universal face assignments on an actual finite ordinal -/
+
+@[expose] public section
 
 noncomputable section
 

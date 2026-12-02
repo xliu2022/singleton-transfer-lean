@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.HostRawFaceRepair
-import SingletonTransfer.Regularity.HostPatchRefinement
-import SingletonTransfer.Regularity.GeneralHostEnergyIncrement
-import SingletonTransfer.Regularity.FiniteHostState
+module
+
+public import SingletonTransfer.Regularity.HostRawFaceRepair
+public import SingletonTransfer.Regularity.HostPatchRefinement
+public import SingletonTransfer.Regularity.GeneralHostEnergyIncrement
+public import SingletonTransfer.Regularity.FiniteHostState
 
 /-!
 # Actual raw face repair and fixed-source energy at every rank
@@ -10,6 +12,8 @@ The same actual decoder controls both the numerical state Step and its
 energy loss. A genuine high average gap survives a real geometric repair
 whose original-host weighted lower-face edits satisfy the stated budget.
 -/
+
+@[expose] public section
 
 noncomputable section
 

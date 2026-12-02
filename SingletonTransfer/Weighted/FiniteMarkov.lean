@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.BoxMean
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Weighted.BoxMean
+public import SingletonTransfer.Weighted.SetSections
 
 /-! # Finite weighted Markov bounds with arbitrary nonnegative atoms -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

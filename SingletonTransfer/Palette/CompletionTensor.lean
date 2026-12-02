@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.CompletionDegree
-import SingletonTransfer.Regularity.ProductStepDegree
+module
+
+public import SingletonTransfer.Palette.CompletionDegree
+public import SingletonTransfer.Regularity.ProductStepDegree
 
 /-! All-input palette codegrees are the exact tensor completion means. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

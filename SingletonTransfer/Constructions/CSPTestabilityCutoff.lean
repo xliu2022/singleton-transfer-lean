@@ -1,6 +1,10 @@
-import SingletonTransfer.Constructions.CSPTestabilityParameters
+module
+
+public import SingletonTransfer.Constructions.CSPTestabilityParameters
 
 /-! Fine-cell floors and one uniform finite host cutoff after regularization. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FiniteCSP
 

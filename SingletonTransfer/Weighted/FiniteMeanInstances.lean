@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.Kernel
+module
+
+public import SingletonTransfer.Weighted.Kernel
 
 /-! Finite means do not depend on the chosen enumeration instance. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

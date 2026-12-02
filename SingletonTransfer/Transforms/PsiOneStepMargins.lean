@@ -1,6 +1,10 @@
-import SingletonTransfer.Transforms.Psi
+module
+
+public import SingletonTransfer.Transforms.Psi
 
 /-! Strict numerical margins for the one-step mixed tree embedding. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

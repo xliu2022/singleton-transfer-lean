@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.EquitableFaceSplit
+module
+
+public import SingletonTransfer.Regularity.EquitableFaceSplit
 
 /-!
 # Face splitting uniform over all bounded index sets
@@ -7,6 +9,8 @@ The concentration cutoff uses only an upper bound for the number of vertex
 classes. It is selected before the finite index type itself, as well as before
 the vertex classes, source, and actual ambient polyad.
 -/
+
+@[expose] public section
 
 noncomputable section
 

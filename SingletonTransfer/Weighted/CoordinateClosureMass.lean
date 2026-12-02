@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.RootPartitionFibers
+module
+
+public import SingletonTransfer.Weighted.RootPartitionFibers
 
 /-! Integrating a pointwise section bound outside an actual coordinate closure. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

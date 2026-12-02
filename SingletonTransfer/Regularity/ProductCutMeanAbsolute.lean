@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.ProductCutRegularity
-import SingletonTransfer.Weighted.LawMixture
+module
+
+public import SingletonTransfer.Regularity.ProductCutRegularity
+public import SingletonTransfer.Weighted.LawMixture
 
 /-! An actual weighted absolute-error bound controls every product-cut test. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

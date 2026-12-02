@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.AssignmentFibers
-import SingletonTransfer.Regularity.RegularityEdits
+module
+
+public import SingletonTransfer.Regularity.AssignmentFibers
+public import SingletonTransfer.Regularity.RegularityEdits
 
 /-!
 # Exact counts for assignment cylinders
@@ -10,6 +12,8 @@ times the number of outside choices. The same identity holds inside any
 larger face, including empty vertex classes. Union bounds then propagate
 actual relation edits to a whole finite complex.
 -/
+
+@[expose] public section
 
 noncomputable section
 

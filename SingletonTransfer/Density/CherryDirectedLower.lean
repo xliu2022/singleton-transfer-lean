@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.CherryWeightedSeeds
-import SingletonTransfer.Density.Directed
-import SingletonTransfer.Palette.RepeatCompletion
+module
+
+public import SingletonTransfer.Density.CherryWeightedSeeds
+public import SingletonTransfer.Density.Directed
+public import SingletonTransfer.Palette.RepeatCompletion
 
 /-! Directed face-palette density is bounded by the actual cherry density. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.CherryDensity

@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.HostRankTwoFullDomain
+module
+
+public import SingletonTransfer.Regularity.HostRankTwoFullDomain
 
 /-! Fixed-complexity contracts for the three actual pair-host constructions. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.ComplexPartition

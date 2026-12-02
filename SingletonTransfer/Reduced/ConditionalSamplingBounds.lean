@@ -1,5 +1,7 @@
-import SingletonTransfer.Reduced.SamplingProducts
-import SingletonTransfer.Density.SamplingUnion
+module
+
+public import SingletonTransfer.Reduced.SamplingProducts
+public import SingletonTransfer.Density.SamplingUnion
 
 /-!
 # Simultaneous conditional sampling estimates
@@ -10,6 +12,8 @@ Markov inequality bounds the fraction of samples that create too many new
 bad colors. The estimate depends on the number of profiles, not on class
 cardinalities.
 -/
+
+@[expose] public section
 
 noncomputable section
 

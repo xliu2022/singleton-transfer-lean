@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.Basic
-import Mathlib.Logic.Equiv.Fintype
-import Mathlib.Tactic.FinCases
+module
+
+public import SingletonTransfer.Palette.Basic
+public import Mathlib.Logic.Equiv.Fintype
+public import Mathlib.Tactic.FinCases
 
 /-!
 # Ordered complete symmetric cliques
@@ -9,6 +11,8 @@ Every injective selection of `k` positions must give an allowed tuple. When
 `2 ≤ k ≤ n` and the target palette is rainbow, this forces all `n` entries
 to be distinct. Thus repeated sampled colors are already among the failures.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

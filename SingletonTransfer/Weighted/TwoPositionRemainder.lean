@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.PrescribedRetainedAssembly
+module
+
+public import SingletonTransfer.Weighted.PrescribedRetainedAssembly
 
 /-! # Retained positions after reserving any two distinct positions -/
+
+@[expose] public section
 
 noncomputable section
 

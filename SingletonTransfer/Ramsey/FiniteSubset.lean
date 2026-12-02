@@ -1,7 +1,11 @@
-import SingletonTransfer.Ramsey.FiniteSets
-import Mathlib.Data.Finset.Preimage
+module
+
+public import SingletonTransfer.Ramsey.FiniteSets
+public import Mathlib.Data.Finset.Preimage
 
 /-! Finite face Ramsey theory on a specified subset of any ordered ambient type. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Ramsey
 

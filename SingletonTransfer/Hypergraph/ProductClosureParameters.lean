@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.ProductRootClosure
-import SingletonTransfer.Weighted.ClosureSamplingBudget
+module
+
+public import SingletonTransfer.Hypergraph.ProductRootClosure
+public import SingletonTransfer.Weighted.ClosureSamplingBudget
 
 /-!
 # Uniform parameter order for actual product closure cylinders
@@ -8,6 +10,8 @@ The radius and heavy-section threshold are chosen before the deficit and
 the requested outside-section error. The resulting class-order cutoff is
 chosen before the number of factors and before every actual input graph.
 -/
+
+@[expose] public section
 
 noncomputable section
 

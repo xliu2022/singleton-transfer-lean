@@ -1,8 +1,10 @@
-import Mathlib.Combinatorics.HalesJewett
-import Mathlib.Order.PiLex
-import Mathlib.Order.Hom.Basic
-import Mathlib.Data.Finset.Max
-import Mathlib.Data.Fintype.Pi
+module
+
+public import Mathlib.Combinatorics.HalesJewett
+public import Mathlib.Order.PiLex
+public import Mathlib.Order.Hom.Basic
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Fintype.Pi
 
 /-!
 # A finite partite Ramsey lemma for one designated face color
@@ -14,6 +16,8 @@ preserve the entire relation, including an uncolored value when the values
 are optional colors. Hales--Jewett makes all designated-color transversals
 in one such copy monochromatic.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Ramsey
 

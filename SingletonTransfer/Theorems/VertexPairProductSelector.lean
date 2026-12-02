@@ -1,5 +1,7 @@
-import SingletonTransfer.Theorems.WeightedShadowSelector
-import SingletonTransfer.Palette.ExplicitShadowSelectorParameters
+module
+
+public import SingletonTransfer.Theorems.WeightedShadowSelector
+public import SingletonTransfer.Palette.ExplicitShadowSelectorParameters
 
 /-!
 # Vertex-pair product selection at the explicit manuscript bound
@@ -8,6 +10,8 @@ This endpoint has no analytic, sampling, kernel, or numerical side
 premises. The actual positive weights need not maximize any objective.
 Rainbow factors suffice for the finite obstruction construction.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

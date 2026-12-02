@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.CoarseColourRebalance
-import SingletonTransfer.Regularity.DensityChangeRebalanceBudget
-import SingletonTransfer.Regularity.RegularitySlicing
+module
+
+public import SingletonTransfer.Regularity.CoarseColourRebalance
+public import SingletonTransfer.Regularity.DensityChangeRebalanceBudget
+public import SingletonTransfer.Regularity.RegularitySlicing
 
 /-!
 # Rebalancing colours through an energy-stable refinement
@@ -15,6 +17,8 @@ conclusion and the global edit bound.  The energy gaps pay for the actual
 density-change part of that bound, while integer rounding is counted once
 per fine label.  The random-test error only enters the regularity budget.
 -/
+
+@[expose] public section
 
 noncomputable section
 

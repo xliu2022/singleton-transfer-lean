@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.TypeMapPullback
-import SingletonTransfer.Regularity.ComplexRegularity
+module
+
+public import SingletonTransfer.Regularity.TypeMapPullback
+public import SingletonTransfer.Regularity.ComplexRegularity
 
 /-!
 # Face tests under locally injective type maps
@@ -8,6 +10,8 @@ Relabelling a face by its distinct types transports every union of face
 tests, with exactly the original number of tests. The construction is local
 to the selected face and does not require global injectivity of the type map.
 -/
+
+@[expose] public section
 
 noncomputable section
 

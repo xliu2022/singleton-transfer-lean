@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.PrescribedRetainedPositions
+module
+
+public import SingletonTransfer.Weighted.PrescribedRetainedPositions
 
 /-!
 # Assembling the original pins and an actual retained injection
@@ -7,6 +9,8 @@ The resulting map is injective on the union of prescribed and retained
 positions. Its unused values are exactly the remaining values after the
 retained injection inside the original unused-value set.
 -/
+
+@[expose] public section
 
 noncomputable section
 

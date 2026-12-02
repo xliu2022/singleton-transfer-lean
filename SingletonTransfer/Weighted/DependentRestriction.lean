@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.Sections
-import Mathlib.Logic.Equiv.Prod
+module
+
+public import SingletonTransfer.Weighted.Sections
+public import Mathlib.Logic.Equiv.Prod
 
 /-! # Exact marginals for a dependent family of independent coordinates -/
+
+@[expose] public section
 
 noncomputable section
 

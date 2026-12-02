@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.FinalConfigurationHostApproximation
-import SingletonTransfer.Regularity.AbsorbedColourRegularity
-import SingletonTransfer.Regularity.DecodedRankExtension
+module
+
+public import SingletonTransfer.Regularity.FinalConfigurationHostApproximation
+public import SingletonTransfer.Regularity.AbsorbedColourRegularity
+public import SingletonTransfer.Regularity.DecodedRankExtension
 
 /-!
 # One host approximation for every permitted final rank continuation
@@ -22,6 +24,8 @@ with an actual sufficiently accurate decoder for the absorbed hierarchy.
 The theorem neither constructs that prefix nor bounds possible final
 configurations of an unconstructed multirank hierarchy.
 -/
+
+@[expose] public section
 
 noncomputable section
 

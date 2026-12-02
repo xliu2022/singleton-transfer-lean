@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.ChannelDeviation
+module
+
+public import SingletonTransfer.Weighted.ChannelDeviation
 
 /-! # A lower-tail bound at an arbitrary positive gap from the actual mean -/
+
+@[expose] public section
 
 noncomputable section
 

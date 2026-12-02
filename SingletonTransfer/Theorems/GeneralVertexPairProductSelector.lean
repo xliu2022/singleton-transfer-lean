@@ -1,10 +1,14 @@
-import SingletonTransfer.Theorems.VertexPairProductSelector
-import SingletonTransfer.Palette.RainbowCoordinateDegrees
-import SingletonTransfer.Palette.RainbowRootLabelling
+module
+
+public import SingletonTransfer.Theorems.VertexPairProductSelector
+public import SingletonTransfer.Palette.RainbowCoordinateDegrees
+public import SingletonTransfer.Palette.RainbowRootLabelling
 
 /-! The weighted vertex--pair product lemma for arbitrary finite palettes.
 Only the forbidden source palettes are rainbow; the factors may contain
 repeated-color tuples. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.RootLabelling
-import SingletonTransfer.Palette.FiniteSearch
+module
+
+public import SingletonTransfer.Palette.RootLabelling
+public import SingletonTransfer.Palette.FiniteSearch
 
 /-!
 # A finite catalogue of bounded invalid root-labelled patterns
@@ -9,6 +11,8 @@ when it is invalid and every colour lies in a tuple. This broad catalogue
 contains all relevant rainbow quotients without choosing representatives of
 quotient isomorphism classes.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

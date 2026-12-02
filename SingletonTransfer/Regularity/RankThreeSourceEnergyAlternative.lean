@@ -1,10 +1,12 @@
-import SingletonTransfer.Regularity.CardinalUniformFamilyRefinement
-import SingletonTransfer.Regularity.CardinalUniformEnergyCostRebalance
-import SingletonTransfer.Regularity.HierarchyFaceEncodingExact
-import SingletonTransfer.Regularity.RankThreeEncodedBoundary
-import SingletonTransfer.Regularity.HostColourRepair
-import SingletonTransfer.Regularity.FamilyAverageEditBudget
-import SingletonTransfer.Regularity.ScheduledFaceRebalance
+module
+
+public import SingletonTransfer.Regularity.CardinalUniformFamilyRefinement
+public import SingletonTransfer.Regularity.CardinalUniformEnergyCostRebalance
+public import SingletonTransfer.Regularity.HierarchyFaceEncodingExact
+public import SingletonTransfer.Regularity.RankThreeEncodedBoundary
+public import SingletonTransfer.Regularity.HostColourRepair
+public import SingletonTransfer.Regularity.FamilyAverageEditBudget
+public import SingletonTransfer.Regularity.ScheduledFaceRebalance
 
 /-!
 # An actual rank-three source repair or an actual energy increment
@@ -16,6 +18,8 @@ is charged to the individual energy increments of that same refinement.
 The resulting alternative uses average family energy, so its successful
 branch pays a total edit budget without a constituent-count loss.
 -/
+
+@[expose] public section
 
 noncomputable section
 

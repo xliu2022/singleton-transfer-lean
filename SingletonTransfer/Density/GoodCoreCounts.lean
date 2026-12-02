@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.GoodTupleCoordinates
-import SingletonTransfer.Constructions.LinearConstraintInjectivity
-import SingletonTransfer.Theorems.DenseCopies
+module
+
+public import SingletonTransfer.Density.GoodTupleCoordinates
+public import SingletonTransfer.Constructions.LinearConstraintInjectivity
+public import SingletonTransfer.Theorems.DenseCopies
 
 /-! # Actual positive core counts satisfying every prescribed linear neighborhood constraint -/
+
+@[expose] public section
 
 noncomputable section
 

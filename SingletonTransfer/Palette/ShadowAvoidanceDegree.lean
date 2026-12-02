@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.FixedLinkTemplate
+module
+
+public import SingletonTransfer.Palette.FixedLinkTemplate
 
 /-!
 # An original coordinate link avoiding a whole color set
 -/
+
+@[expose] public section
 
 noncomputable section
 

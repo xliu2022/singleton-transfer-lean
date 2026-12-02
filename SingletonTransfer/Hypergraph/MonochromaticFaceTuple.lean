@@ -1,6 +1,10 @@
-import SingletonTransfer.Hypergraph.PairRootLabels
+module
+
+public import SingletonTransfer.Hypergraph.PairRootLabels
 
 /-! An ordered tuple block with one root on all faces is a literal monochromatic-root edge. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

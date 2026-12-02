@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.SuccessorRankAlphabet
+module
+
+public import SingletonTransfer.Regularity.SuccessorRankAlphabet
 
 /-!
 # Numerical counting budgets for a full successor hierarchy
@@ -8,6 +10,8 @@ budget and the new rank's counting charge. Each requested rank error is
 then intersected with that cap. Every quantity depends only on the actual
 alphabet vector and numerical class count, before any host is supplied.
 -/
+
+@[expose] public section
 
 noncomputable section
 

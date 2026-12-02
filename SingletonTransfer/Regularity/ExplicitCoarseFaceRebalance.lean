@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.ExplicitCoarseRebalance
+module
+
+public import SingletonTransfer.Regularity.ExplicitCoarseRebalance
 
 /-! Uniform face concentration with the displayed coarse source tolerance. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

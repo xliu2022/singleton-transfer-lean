@@ -1,6 +1,8 @@
-import SingletonTransfer.Hypergraph.Basic
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import SingletonTransfer.Hypergraph.Basic
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.BigOperators
 
 /-!
 # Finite-domain constraint systems with actual forbidden assignments
@@ -10,6 +12,8 @@ same unordered support may carry several constraints, and every occurrence
 is retained explicitly. Satisfaction is a genuine vertex labelling, and a
 constraint-preserving map pulls every satisfying labelling back.
 -/
+
+@[expose] public section
 
 noncomputable section
 

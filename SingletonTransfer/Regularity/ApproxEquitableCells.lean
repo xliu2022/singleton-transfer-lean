@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.RefinedBoundaryRegularity
+module
+
+public import SingletonTransfer.Regularity.RefinedBoundaryRegularity
 
 /-!
 # Approximate cell sizes on actual lower boundaries
@@ -8,6 +10,8 @@ cell with its reciprocal share of its own lower boundary. It imposes no
 integer rounding rule. Regular cell densities imply this condition by
 testing the whole boundary; empty boundaries contribute zero on both sides.
 -/
+
+@[expose] public section
 
 noncomputable section
 

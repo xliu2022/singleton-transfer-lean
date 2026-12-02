@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FixedBoundaryReducedEmbedding
-import SingletonTransfer.Regularity.ReducedComplexCounting
+module
+
+public import SingletonTransfer.Regularity.FixedBoundaryReducedEmbedding
+public import SingletonTransfer.Regularity.ReducedComplexCounting
 
 /-!
 # Counted lifts from actual fixed-boundary reduced graphs
@@ -8,6 +10,8 @@ Every selected reduced embedding gives an explicit positive proportion
 of actual original-host embeddings. The top tolerance is fixed before
 all lower alphabets and the counted family retains its cluster types.
 -/
+
+@[expose] public section
 
 noncomputable section
 

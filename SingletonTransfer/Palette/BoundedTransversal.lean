@@ -1,8 +1,10 @@
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Finset.Card
-import Mathlib.Data.Finset.Disjoint
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Data.Finset.Disjoint
+public import Mathlib.Tactic.Ring
 
 /-!
 # Bounded witnesses for the absence of a small transversal
@@ -11,6 +13,8 @@ At each node of a search tree choose a set missed by the deleted vertices, and
 branch on its vertices.  This finite argument bounds the union of all witnesses
 by `h * ∑ j ≤ q, h^j`.  Empty members and `h = 0` are included.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.BoundedTransversal
 

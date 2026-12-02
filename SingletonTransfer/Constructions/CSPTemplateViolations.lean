@@ -1,5 +1,7 @@
-import SingletonTransfer.Constructions.CSPSupportTemplate
-import SingletonTransfer.Regularity.UnaryProfileMass
+module
+
+public import SingletonTransfer.Constructions.CSPSupportTemplate
+public import SingletonTransfer.Regularity.UnaryProfileMass
 
 /-!
 # Actual host violations from a satisfying support template
@@ -9,6 +11,8 @@ small/repeated profile mass, the support density threshold, and the actual
 weighted coarse-to-selected density error. All quantities count actual
 forbidden clauses of the original host.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP

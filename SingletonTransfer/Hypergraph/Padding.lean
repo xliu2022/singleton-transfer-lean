@@ -1,7 +1,11 @@
-import SingletonTransfer.Hypergraph.Relabel
-import Mathlib.Logic.Equiv.Fintype
+module
+
+public import SingletonTransfer.Hypergraph.Relabel
+public import Mathlib.Logic.Equiv.Fintype
 
 /-! # Adding isolated vertices preserves eventual injective containment -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Reduced.SamplingBasic
+module
+
+public import SingletonTransfer.Reduced.SamplingBasic
 
 /-!
 # Simultaneous random colour splitting of a finite set
@@ -8,6 +10,8 @@ one colour changes any count by at most one. Finite bounded differences and
 a union bound over both signs, all colours and all tests give one actual
 colour map satisfying every prescribed discrepancy bound simultaneously.
 -/
+
+@[expose] public section
 
 noncomputable section
 

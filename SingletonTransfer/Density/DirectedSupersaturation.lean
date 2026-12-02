@@ -1,9 +1,13 @@
-import SingletonTransfer.Density.Directed
-import SingletonTransfer.Density.DirectedSampleMass
-import SingletonTransfer.Density.DirectedCopySampling
-import SingletonTransfer.Density.SamplingPrefixHalfBudget
+module
+
+public import SingletonTransfer.Density.Directed
+public import SingletonTransfer.Density.DirectedSampleMass
+public import SingletonTransfer.Density.DirectedCopySampling
+public import SingletonTransfer.Density.SamplingPrefixHalfBudget
 
 /-! Actual injective directed copy counts above the extremal threshold. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.DirectedDensity

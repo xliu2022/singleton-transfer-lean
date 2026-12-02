@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.FaceRealizationCounting
-import SingletonTransfer.Regularity.LowerErrorBudget
-import SingletonTransfer.Hypergraph.EdgeDensity
+module
+
+public import SingletonTransfer.Regularity.FaceRealizationCounting
+public import SingletonTransfer.Regularity.LowerErrorBudget
+public import SingletonTransfer.Hypergraph.EdgeDensity
 
 /-!
 # One counting scale for every bounded finite face realization
@@ -9,6 +11,8 @@ The source order bound and positive top density fix one top tolerance
 before any hierarchy alphabet. A later alphabet fixes all remaining
 parameters, uniformly for every source graph of the bounded order.
 -/
+
+@[expose] public section
 
 noncomputable section
 

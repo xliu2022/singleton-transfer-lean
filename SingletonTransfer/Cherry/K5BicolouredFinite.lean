@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.K5BicolouredForcing
-import SingletonTransfer.Cherry.K5PairReindex
+module
+
+public import SingletonTransfer.Cherry.K5BicolouredForcing
+public import SingletonTransfer.Cherry.K5PairReindex
 
 /-! The bicoloured five-clique bound for arbitrary finite index sets. -/
+
+@[expose] public section
 
 noncomputable section
 

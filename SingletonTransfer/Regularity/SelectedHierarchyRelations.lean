@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.SelectedRankCompletion
-import SingletonTransfer.Regularity.HierarchyBalanceIteration
+module
+
+public import SingletonTransfer.Regularity.SelectedRankCompletion
+public import SingletonTransfer.Regularity.HierarchyBalanceIteration
 
 /-!
 # Preserving a downward-closed family of hierarchy faces
@@ -9,6 +11,8 @@ relation and lower boundary there. Restricted regularity therefore survives
 completion on all other faces. The new-rank interface uses the same actual
 boundaries as the constructive splitting theorem.
 -/
+
+@[expose] public section
 
 noncomputable section
 

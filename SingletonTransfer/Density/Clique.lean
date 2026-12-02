@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.CliqueTests
-import SingletonTransfer.Density.Uniform
+module
+
+public import SingletonTransfer.Hypergraph.CliqueTests
+public import SingletonTransfer.Density.Uniform
 
 /-!
 # Uniform density tested on unordered cliques
@@ -9,6 +11,8 @@ all coordinate sets. Coordinate-test density implies this density, with the
 exact division of the additive error by `k!`. Repeated tuples in a coordinate
 domain increase the lower bound and require no additional collision error.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

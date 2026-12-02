@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.ScheduledPairHostSourceStabilization
-import SingletonTransfer.Regularity.ScheduledPairHostInitialGeometry
-import SingletonTransfer.Regularity.HostRankThreeSourceSuccess
+module
+
+public import SingletonTransfer.Regularity.ScheduledPairHostSourceStabilization
+public import SingletonTransfer.Regularity.ScheduledPairHostInitialGeometry
+public import SingletonTransfer.Regularity.HostRankThreeSourceSuccess
 
 /-!
 # Actual triple-source stabilization with scheduled final requests
@@ -11,6 +13,8 @@ class-order cutoff function, as well as divisibility and all actual data.
 A low branch meets that cutoff at early stopping. The fixed original-host
 energy gain remains independent of these scheduled requests.
 -/
+
+@[expose] public section
 
 noncomputable section
 

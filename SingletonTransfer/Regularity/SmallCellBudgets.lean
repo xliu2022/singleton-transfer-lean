@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.PrescribedLabels
+module
+
+public import SingletonTransfer.Regularity.PrescribedLabels
 
 /-!
 # Actual mass of small labelled cells
@@ -8,6 +10,8 @@ their disjoint label fibres. Their total mass is at most the number of
 labels times the threshold. A lower bound on a coarse ambient set converts
 this global count into a relative budget on that ambient set.
 -/
+
+@[expose] public section
 
 noncomputable section
 

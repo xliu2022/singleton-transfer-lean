@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.Embeddings
-import SingletonTransfer.Weighted.IndependentMarginals
-import SingletonTransfer.Density.SamplingInjection
+module
+
+public import SingletonTransfer.Palette.Embeddings
+public import SingletonTransfer.Weighted.IndependentMarginals
+public import SingletonTransfer.Density.SamplingInjection
 
 /-! Actual position-preserving homomorphisms and embeddings, retaining every source vertex. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

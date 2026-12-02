@@ -1,4 +1,6 @@
-import SingletonTransfer.Reduced.CoordinateRoundInvariant
+module
+
+public import SingletonTransfer.Reduced.CoordinateRoundInvariant
 
 /-!
 # The actual two-coordinate tests for one new sampling round
@@ -7,6 +9,8 @@ Each test fixes the color whose degree is being controlled and treats the
 newly sampled class as its variable. Its old average and sample average
 are exactly the preceding and updated mixed coordinate degrees.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,9 +1,13 @@
-import SingletonTransfer.Palette.CompletionDegree
-import Mathlib.Order.ConditionallyCompleteLattice.Basic
-import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import Mathlib.Tactic.Push
+module
+
+public import SingletonTransfer.Palette.CompletionDegree
+public import Mathlib.Order.ConditionallyCompleteLattice.Basic
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import Mathlib.Tactic.Push
 
 /-! Directed ternary minimum-codegree thresholds with actual injective forbidden copies. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.DirectedDensity
 

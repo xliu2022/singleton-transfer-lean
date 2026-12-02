@@ -1,9 +1,13 @@
-import SingletonTransfer.Density.Codegree
-import SingletonTransfer.Constructions.DirectExamples
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Tactic.FinCases
+module
+
+public import SingletonTransfer.Density.Codegree
+public import SingletonTransfer.Constructions.DirectExamples
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Tactic.FinCases
 
 /-! The one-edge forbidden graph has codegree threshold zero. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Direct
 

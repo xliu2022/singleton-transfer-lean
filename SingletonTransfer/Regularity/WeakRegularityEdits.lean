@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ActualCellTransport
-import SingletonTransfer.Regularity.LabelEditBounds
+module
+
+public import SingletonTransfer.Regularity.ActualCellTransport
+public import SingletonTransfer.Regularity.LabelEditBounds
 
 /-!
 # Weak regularity after actual source edits
@@ -14,6 +16,8 @@ Consequently the new weak exceptional mass is at most the old exceptional
 mass plus the edited fraction divided by `η`. The common exceptional event
 also works for all colours, so source edits are paid once in the union.
 -/
+
+@[expose] public section
 
 noncomputable section
 

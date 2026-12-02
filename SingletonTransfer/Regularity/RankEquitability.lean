@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RankExtension
-import SingletonTransfer.Regularity.EquitableLabels
+module
+
+public import SingletonTransfer.Regularity.RankExtension
+public import SingletonTransfer.Regularity.EquitableLabels
 
 /-!
 # Exact equitability in actual label hierarchies
@@ -8,6 +10,8 @@ Each higher face is divided equitably inside its own actual lower boundary.
 Adding one rank preserves all previous equal-size conditions and uses the
 new rank's exact quotient-and-remainder fibre sizes.
 -/
+
+@[expose] public section
 
 noncomputable section
 

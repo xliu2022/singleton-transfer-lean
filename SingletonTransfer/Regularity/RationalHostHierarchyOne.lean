@@ -1,9 +1,13 @@
-import SingletonTransfer.Regularity.RationalHierarchyOneParameters
-import SingletonTransfer.Regularity.RationalRankTwoFullDomain
-import SingletonTransfer.Regularity.HierarchyOneOfFullDomain
+module
+
+public import SingletonTransfer.Regularity.RationalHierarchyOneParameters
+public import SingletonTransfer.Regularity.RationalRankTwoFullDomain
+public import SingletonTransfer.Regularity.HierarchyOneOfFullDomain
 
 /-! An executable forward complexity for the genuine rank-one host
 hierarchy construction, before terminal order and divisibility requests. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

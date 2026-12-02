@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.AssignmentFibers
-import SingletonTransfer.Regularity.PartiteBasic
+module
+
+public import SingletonTransfer.Regularity.AssignmentFibers
+public import SingletonTransfer.Regularity.PartiteBasic
 
 /-!
 # Actual embeddings from satisfying cluster assignments
@@ -9,6 +11,8 @@ isolated source vertices. If its restrictions satisfy the host-edge
 relations, the resulting tagged vertex map is an injective graph embedding.
 An injective relabelling of cluster indices is also allowed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

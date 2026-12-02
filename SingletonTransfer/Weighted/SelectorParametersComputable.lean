@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.SelectorParameters
+module
+
+public import SingletonTransfer.Weighted.SelectorParameters
 
 /-!
 # Computing the original selector threshold with natural numbers
@@ -8,6 +10,8 @@ The reciprocal of the manuscript's `eta` is an integer `M`. Consequently
 The natural-number function `computedQ` therefore computes exactly the
 original threshold, without rounding errors or increasing the bound.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.SelectorParameters
 

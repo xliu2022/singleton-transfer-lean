@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.CoordinateDegreePushforward
-import SingletonTransfer.Weighted.CoordinateCardinality
+module
+
+public import SingletonTransfer.Palette.CoordinateDegreePushforward
+public import SingletonTransfer.Weighted.CoordinateCardinality
 
 /-!
 # Uniform ternary sections and unions of sections
@@ -8,6 +10,8 @@ Coordinate degrees of a finite ternary palette are the actual section
 cardinalities divided by the square of the alphabet size. Summing over any
 set of prescribed colors counts its union of sections exactly once.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.Lagrangian
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Logic.Equiv.Prod
-import Mathlib.Logic.Equiv.Set
+module
+
+public import SingletonTransfer.Palette.Lagrangian
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Logic.Equiv.Prod
+public import Mathlib.Logic.Equiv.Set
 
 /-!
 # Independent color assignments and the forbidden-palette gap
@@ -11,6 +13,8 @@ tuple has exactly the palette polynomial as its allowed-image probability;
 the remaining source colors, including isolated colors, contribute total mass
 one. A union bound then gives a uniform gap below one for a hom-free target.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

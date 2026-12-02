@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.RootRepairCore
-import SingletonTransfer.Palette.RootWitnesses
-import SingletonTransfer.Weighted.NormalizedImageMass
+module
+
+public import SingletonTransfer.Palette.RootRepairCore
+public import SingletonTransfer.Palette.RootWitnesses
+public import SingletonTransfer.Weighted.NormalizedImageMass
 
 /-!
 # Actual original color blocks of a stable repaired core
@@ -9,6 +11,8 @@ The normalized core labels determine literal subsets of the original
 palette. Their masses, data palette, root pinning tests, and shadow
 nonneighbor estimates are transported without changing the host.
 -/
+
+@[expose] public section
 
 noncomputable section
 

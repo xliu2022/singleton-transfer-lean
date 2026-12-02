@@ -1,7 +1,11 @@
-import SingletonTransfer.Hypergraph.Padding
-import SingletonTransfer.Density.Test
+module
+
+public import SingletonTransfer.Hypergraph.Padding
+public import SingletonTransfer.Density.Test
 
 /-! # Padding an actual forbidden family preserves every coordinate-test density -/
+
+@[expose] public section
 
 namespace SingletonTransfer.TestDensity
 

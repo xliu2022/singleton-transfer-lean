@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.UnaryCellWeights
-import SingletonTransfer.Weighted.IndependentMarginals
+module
+
+public import SingletonTransfer.Regularity.UnaryCellWeights
+public import SingletonTransfer.Weighted.IndependentMarginals
 
 /-!
 # Independent representatives of the actual coarse vertex cells
@@ -10,6 +12,8 @@ Summing weighted observations over any injective family of coarse profiles
 is bounded by the actual ambient expectation, with no factor for the number
 of partition cells.
 -/
+
+@[expose] public section
 
 noncomputable section
 

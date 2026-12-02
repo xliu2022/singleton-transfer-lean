@@ -1,6 +1,8 @@
-import SingletonTransfer.Hypergraph.ProductLinkBounds
-import SingletonTransfer.Weighted.ChannelObstruction
-import SingletonTransfer.Weighted.HypergraphIndependentNumeric
+module
+
+public import SingletonTransfer.Hypergraph.ProductLinkBounds
+public import SingletonTransfer.Weighted.ChannelObstruction
+public import SingletonTransfer.Weighted.HypergraphIndependentNumeric
 
 /-!
 # The actual independent-set measure bound for dense hypergraph products
@@ -11,6 +13,8 @@ is independent in the genuine ordinary links. Tóth's proved finite product
 bound and the proved channel variance estimate then force mass at most
 `r + r²/100`. No independent-set or conditioning oracle remains.
 -/
+
+@[expose] public section
 
 noncomputable section
 

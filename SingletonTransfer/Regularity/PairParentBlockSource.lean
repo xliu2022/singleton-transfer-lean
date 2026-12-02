@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.PairParentSourceRegularity
+module
+
+public import SingletonTransfer.Regularity.PairParentSourceRegularity
 
 /-!
 # The graph source on concrete monochromatic child blocks
@@ -7,6 +9,8 @@ The generic actual pair source bridge applies to the equal blocks already
 constructed from arbitrary unary labels. Monochromaticity and exact child
 cardinalities are discharged by the block construction itself.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.DirectedJoinPartition
-import SingletonTransfer.Palette.CompletionSampling
+module
+
+public import SingletonTransfer.Constructions.DirectedJoinPartition
+public import SingletonTransfer.Palette.CompletionSampling
 
 /-! A finite directed tree with two root blocks and a private child at every root pair. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.DirectedTree
 

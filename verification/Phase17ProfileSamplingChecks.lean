@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.ComplexProfileSampling
+module
+
+public import SingletonTransfer.Regularity.ComplexProfileSampling
 
 /-!
 Finite checks cover a strict coordinate subset, a nontrivial label
 permutation, complete-profile restriction, the empty face family, and
 selection of one common global label profile together with actual indices.
 -/
+
+@[expose] public section
 
 noncomputable section
 

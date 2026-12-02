@@ -1,7 +1,9 @@
-import SingletonTransfer.Transforms.Phi
-import Mathlib.RingTheory.Polynomial.Bernstein
-import Mathlib.Algebra.Algebra.Rat
-import Mathlib.Tactic.LinearCombination
+module
+
+public import SingletonTransfer.Transforms.Phi
+public import Mathlib.RingTheory.Polynomial.Bernstein
+public import Mathlib.Algebra.Algebra.Rat
+public import Mathlib.Tactic.LinearCombination
 
 /-!
 # Exact polynomial representatives of the scalar transformation
@@ -11,6 +13,8 @@ derivative is the lower-degree Bernstein polynomial of consecutive
 coefficient differences. These identities supply the actual polynomial
 equations used for the inverse and the algebraic-degree bounds.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.ForbiddenGap
-import SingletonTransfer.Palette.CoordinateClassCapacity
-import SingletonTransfer.Constructions.EffectiveRootPinning
-import SingletonTransfer.Palette.EffectiveRootRepairCore
+module
+
+public import SingletonTransfer.Palette.ForbiddenGap
+public import SingletonTransfer.Palette.CoordinateClassCapacity
+public import SingletonTransfer.Constructions.EffectiveRootPinning
+public import SingletonTransfer.Palette.EffectiveRootRepairCore
 
 /-!
 # Numerical parameters computed from the finite vertex-pair input
@@ -10,6 +12,8 @@ A sum of the input tuple counts supplies a positive rational forbidden
 gap without selecting an input member at runtime. The pinning and repair
 parameters are then executable functions of this gap and the root count.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Reduced.SamplingBounds
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+
+public import SingletonTransfer.Reduced.SamplingBounds
+public import Mathlib.Logic.Equiv.Fin.Basic
 
 /-!
 # Product densities under sampling and concatenation
@@ -8,6 +10,8 @@ All coordinate classes may have different finite types. Their densities are
 actual product-weighted averages; empirical weights count repeated sampled
 vertices through the pushforward of uniform labelled positions.
 -/
+
+@[expose] public section
 
 noncomputable section
 

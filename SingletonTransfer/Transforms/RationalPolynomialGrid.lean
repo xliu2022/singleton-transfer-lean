@@ -1,4 +1,6 @@
-import SingletonTransfer.Transforms.RationalPolynomialCertificate
+module
+
+public import SingletonTransfer.Transforms.RationalPolynomialCertificate
 
 /-!
 # Finite rational grid certificates for polynomial implications
@@ -7,6 +9,8 @@ Each certificate is a finite decidable collection of rational
 inequalities. Its soundness transfers the grid checks to every real
 point of the unit cube, with an explicit positive tolerance.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.RationalPolynomial
 

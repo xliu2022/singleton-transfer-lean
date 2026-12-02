@@ -1,7 +1,11 @@
-import SingletonTransfer.Hypergraph.F32IndependentNeighborhoods
-import Mathlib.Data.Finset.Prod
+module
+
+public import SingletonTransfer.Hypergraph.F32IndependentNeighborhoods
+public import Mathlib.Data.Finset.Prod
 
 /-! Actual single- and double-centre stars, with their injective witnesses. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.F32
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.HierarchyProfileCoordinateTests
-import SingletonTransfer.Regularity.OriginalHostTripleDensity
-import SingletonTransfer.Regularity.BalancedProfileMarginals
+module
+
+public import SingletonTransfer.Regularity.HierarchyProfileCoordinateTests
+public import SingletonTransfer.Regularity.OriginalHostTripleDensity
+public import SingletonTransfer.Regularity.BalancedProfileMarginals
 
 /-!
 # Original-host density inside an actual lower hierarchy profile
@@ -12,6 +14,8 @@ host density inequality has its original absolute error and no additional
 counting loss. Binary source colour one is precisely the induced original
 host relation restricted to this same lower boundary.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FaceRefinement
-import SingletonTransfer.Regularity.RefinementEnergy
+module
+
+public import SingletonTransfer.Regularity.FaceRefinement
+public import SingletonTransfer.Regularity.RefinementEnergy
 
 /-!
 # Energy increments from face-compatible witness refinements
@@ -8,6 +10,8 @@ The refinement is carried out on shared codimension-one faces. Its actual
 polyad profile determines each clique-union witness, so the general weighted
 energy identity applies without splitting whole vertex assignments directly.
 -/
+
+@[expose] public section
 
 noncomputable section
 

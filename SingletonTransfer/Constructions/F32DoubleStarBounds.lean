@@ -1,4 +1,6 @@
-import SingletonTransfer.Constructions.F32Stars
+module
+
+public import SingletonTransfer.Constructions.F32Stars
 
 /-! # The finite double-star load inequalities for `F₃,₂`
 
@@ -7,6 +9,8 @@ double-centre star. The vertex may itself belong to the star. The geometric
 restrictions follow from independent common neighbourhoods, before any
 averaging or density limit is taken.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.F32.StarWitness
 

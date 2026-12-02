@@ -1,8 +1,10 @@
-import SingletonTransfer.Regularity.ParentRawTripleHostErrors
-import SingletonTransfer.Regularity.RawPairHostSource
-import SingletonTransfer.Regularity.HostSourceTransport
-import SingletonTransfer.Regularity.HostParentCollisionMass
-import SingletonTransfer.Regularity.HostPairRepairBudget
+module
+
+public import SingletonTransfer.Regularity.ParentRawTripleHostErrors
+public import SingletonTransfer.Regularity.RawPairHostSource
+public import SingletonTransfer.Regularity.HostSourceTransport
+public import SingletonTransfer.Regularity.HostParentCollisionMass
+public import SingletonTransfer.Regularity.HostPairRepairBudget
 
 /-!
 # Actual raw triple-profile repair on one original host
@@ -14,6 +16,8 @@ parent-collision triples pay the entire raw-profile decoder error.
 No regularity of the supplied new pair hierarchy is assumed or needed
 for this transport and accounting step.
 -/
+
+@[expose] public section
 
 noncomputable section
 

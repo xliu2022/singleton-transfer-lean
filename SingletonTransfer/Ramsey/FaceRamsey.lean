@@ -1,8 +1,10 @@
-import SingletonTransfer.Ramsey.FaceSeed
-import SingletonTransfer.Ramsey.PartiteConstruction
-import SingletonTransfer.Ramsey.FiniteSets
-import Mathlib.Data.Sigma.Order
-import Mathlib.Data.Fintype.Sort
+module
+
+public import SingletonTransfer.Ramsey.FaceSeed
+public import SingletonTransfer.Ramsey.PartiteConstruction
+public import SingletonTransfer.Ramsey.FiniteSets
+public import Mathlib.Data.Sigma.Order
+public import Mathlib.Data.Fintype.Sort
 
 /-!
 # Ordered Ramsey extensions for one partial face color
@@ -13,6 +15,8 @@ label depend only on its part set; ordinary finite Ramsey then selects a
 copy whose marked faces all have one label. Ordering the final vertices by
 their base parts turns this into an ordered embedding on finite ordinals.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Ramsey
 

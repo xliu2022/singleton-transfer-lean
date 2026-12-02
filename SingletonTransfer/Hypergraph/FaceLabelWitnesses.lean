@@ -1,4 +1,6 @@
-import SingletonTransfer.Hypergraph.RootFaceLabels
+module
+
+public import SingletonTransfer.Hypergraph.RootFaceLabels
 
 /-!
 # Witnesses for the face compiler's label alternatives
@@ -8,6 +10,8 @@ copies can be composed with actual graph embeddings and transported back from
 a relabelled source. Two repeated coordinates on a tuple block give two
 different faces of its mapped edge.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

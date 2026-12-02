@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.RankCleanedRelations
-import SingletonTransfer.Regularity.RetainedCrossingGraph
-import SingletonTransfer.Regularity.RankHostGeometrySourceAlternative
-import SingletonTransfer.Regularity.OriginalHostTripleDensity
+module
+
+public import SingletonTransfer.Regularity.RankCleanedRelations
+public import SingletonTransfer.Regularity.RetainedCrossingGraph
+public import SingletonTransfer.Regularity.RankHostGeometrySourceAlternative
+public import SingletonTransfer.Regularity.OriginalHostTripleDensity
 
 /-!
 # Actual original-host edge budget for all-rank cleaning
@@ -12,6 +14,8 @@ discarded vertices; the remaining loss is exactly the sum of the local
 regularity and low-density deletions. Its whole bound uses the original
 host order and is independent of every hierarchy alphabet.
 -/
+
+@[expose] public section
 
 noncomputable section
 

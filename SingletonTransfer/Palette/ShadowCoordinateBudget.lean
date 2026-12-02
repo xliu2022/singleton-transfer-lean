@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.FiniteIndependentCoverMass
-import SingletonTransfer.Theorems.CoordinateBudget
-import SingletonTransfer.Weighted.CoordinateSlices
+module
+
+public import SingletonTransfer.Palette.FiniteIndependentCoverMass
+public import SingletonTransfer.Theorems.CoordinateBudget
+public import SingletonTransfer.Weighted.CoordinateSlices
 
 /-!
 # Coordinate concentration from dense shadow covers
@@ -9,6 +11,8 @@ The collision estimate supplies the square-root mass budget for unions of
 independent shadow sets. This is the coordinate selector for arbitrary
 positive factor weights; stationarity or optimality is not required.
 -/
+
+@[expose] public section
 
 noncomputable section
 

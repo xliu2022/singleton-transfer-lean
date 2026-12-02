@@ -1,6 +1,10 @@
-import SingletonTransfer.Ramsey.FiniteSubset
+module
+
+public import SingletonTransfer.Ramsey.FiniteSubset
 
 /-! Independent homogeneous blocks for colourings of products of face sets. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Ramsey
 

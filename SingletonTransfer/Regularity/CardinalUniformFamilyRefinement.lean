@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.HierarchyFaceRegularity
+module
+
+public import SingletonTransfer.Regularity.HierarchyFaceRegularity
 
 /-!
 # Numerical bounds for an actual common face refinement
@@ -8,6 +10,8 @@ the number of colours and a numerical upper bound for the index count.
 The resulting actual refinement bound therefore precedes the index type,
 the vertex classes, and all source colours.
 -/
+
+@[expose] public section
 
 noncomputable section
 

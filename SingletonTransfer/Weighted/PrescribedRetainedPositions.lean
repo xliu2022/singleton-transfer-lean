@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.PrescribedHeadTail
+module
+
+public import SingletonTransfer.Weighted.PrescribedHeadTail
 
 /-! # Explicit retained lists, including all their deterministic pinned entries -/
+
+@[expose] public section
 
 noncomputable section
 

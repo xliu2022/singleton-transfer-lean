@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ComplexDomains
-import SingletonTransfer.Regularity.PartiteSupport
+module
+
+public import SingletonTransfer.Regularity.ComplexDomains
+public import SingletonTransfer.Regularity.PartiteSupport
 
 /-!
 # Lower complex domains are actual clique domains
@@ -9,6 +11,8 @@ equivalent to imposing the codimension-one faces. Every smaller face lies
 in one of these larger faces. The resulting local domain therefore has
 exactly the usual unordered clique count in the supported lower graph.
 -/
+
+@[expose] public section
 
 noncomputable section
 

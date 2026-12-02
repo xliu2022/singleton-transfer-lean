@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.Faces
-import Mathlib.Data.Fintype.Pi
+module
+
+public import SingletonTransfer.Hypergraph.Faces
+public import Mathlib.Data.Fintype.Pi
 
 /-!
 # Finite palettes on all proper faces
@@ -8,6 +10,8 @@ Symbols live on typed faces of sizes from two to `k-1`. Allowed top cells
 read the complete proper-face profile, so a single global profile gives
 consistent symbols on shared faces.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

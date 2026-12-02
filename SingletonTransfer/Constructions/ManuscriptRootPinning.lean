@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.ManuscriptRootPinningBudget
+module
+
+public import SingletonTransfer.Constructions.ManuscriptRootPinningBudget
 
 /-! The root-forcing lemma with precisely the manuscript's dyadic sample
 condition, tolerance, and cardinality bound. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 open WeightedKernel

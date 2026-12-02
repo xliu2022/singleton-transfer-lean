@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.HypergraphSupersaturation
+module
+
+public import SingletonTransfer.Density.HypergraphSupersaturation
 
 /-! The unrestricted `a > π` quantifier in manuscript Lemma 4.2. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.TestDensity
 

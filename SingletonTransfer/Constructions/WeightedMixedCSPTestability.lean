@@ -1,6 +1,8 @@
-import SingletonTransfer.Constructions.MixedCSPTestability
-import SingletonTransfer.Constructions.CSPWeightedViolations
-import SingletonTransfer.Regularity.UnaryWeightApproximation
+module
+
+public import SingletonTransfer.Constructions.MixedCSPTestability
+public import SingletonTransfer.Constructions.CSPWeightedViolations
+public import SingletonTransfer.Regularity.UnaryWeightApproximation
 
 /-!
 # Mixed-arity satisfiability testing for arbitrary real variable weights
@@ -10,6 +12,8 @@ Actual uniform clones admit a common near-satisfying assignment; independent
 fibre representatives pull it back without loss. A finite closed union of
 assignment choices then extends the result to every real probability law.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP

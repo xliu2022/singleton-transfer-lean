@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.FaceRefinementFamily
+module
+
+public import SingletonTransfer.Regularity.FaceRefinementFamily
 
 /-!
 # Uniform size bounds for iterated face refinement
@@ -8,6 +10,8 @@ profiles. Splitting by `q` tests for each old profile therefore increases
 each face size to at most `t * 2^(t^k*q)`. Iterating this scalar bound keeps
 all size choices independent of the cluster orders.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

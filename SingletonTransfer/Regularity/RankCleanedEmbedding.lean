@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankCleanedRelations
-import SingletonTransfer.Regularity.ReducedComplexEmbedding
-import SingletonTransfer.Regularity.AssignmentCylinderCounts
+module
+
+public import SingletonTransfer.Regularity.RankCleanedRelations
+public import SingletonTransfer.Regularity.ReducedComplexEmbedding
+public import SingletonTransfer.Regularity.AssignmentCylinderCounts
 
 /-!
 # A surviving crossing copy gives an actual reduced embedding
@@ -11,6 +13,8 @@ form one coherent common profile, while its surviving edges select the
 corresponding regular dense tuples. No abstract compatibility assumption
 is introduced when passing from the cleaned host to the reduced graph.
 -/
+
+@[expose] public section
 
 noncomputable section
 

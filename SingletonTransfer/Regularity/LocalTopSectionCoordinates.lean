@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.TopFacePartition
+module
+
+public import SingletonTransfer.Regularity.TopFacePartition
 
 /-!
 # Exact reduced tuple and local top-section coordinates
@@ -9,6 +11,8 @@ equivalent actual finite types. Profile restriction commutes with adding
 the top labels, and each reduced tuple cell is precisely the corresponding
 local full-profile fibre above its fixed lower profile.
 -/
+
+@[expose] public section
 
 noncomputable section
 

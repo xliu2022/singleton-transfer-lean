@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.DirectedHomomorphism
+module
+
+public import SingletonTransfer.Density.DirectedHomomorphism
 
 /-! Complete directed blowups preserve the actual forbidden-copy threshold. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.DirectedDensity
 

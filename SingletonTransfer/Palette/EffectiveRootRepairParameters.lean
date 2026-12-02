@@ -1,11 +1,15 @@
-import SingletonTransfer.Density.EffectiveTernaryRemoval
-import SingletonTransfer.Palette.EffectiveRootPatternTestability
-import SingletonTransfer.Palette.RootPatternCatalogue
-import SingletonTransfer.Regularity.RationalRankTwoSchedules
+module
+
+public import SingletonTransfer.Density.EffectiveTernaryRemoval
+public import SingletonTransfer.Palette.EffectiveRootPatternTestability
+public import SingletonTransfer.Palette.RootPatternCatalogue
+public import SingletonTransfer.Regularity.RationalRankTwoSchedules
 
 /-! Finite executable envelopes for the weighted root-pattern repair.
 The numerical cutoff depends only on the label count, the maximum pattern
 order and the rational deletion allowance. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 open Regularity WeightedPartite

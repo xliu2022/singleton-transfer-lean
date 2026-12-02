@@ -1,6 +1,6 @@
 # finitetosingle 工程续接记录
 
-当前为第四十六阶段完整核验版。先读 `README.md`、`docs/phase46-completion.zh-CN.md`、`docs/manuscript-coverage.zh-CN.md` 和 `verification/phase46-audit-summary.json`。旧聊天全文不是继续工作的前提。
+第四十六阶段的完整核验保存在基线提交 `7737c30f529cc22e046218c3e6b9ebe37d670ebe`。当前 Palomar 版增加了定理 1.1 和 1.2 的独立陈述与证明比较。请从[工程说明](../README.md)进入当前登记文件，或阅读[论文 PDF](forbidden_families-original.pdf)和[逐条覆盖记录](manuscript-coverage.zh-CN.md)。
 
 ## 已完成与唯一原文勘误
 

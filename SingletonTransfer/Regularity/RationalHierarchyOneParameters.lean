@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.RationalRankTwoHostBounds
-import SingletonTransfer.Regularity.HostHierarchyConstructionBound
+module
+
+public import SingletonTransfer.Regularity.RationalRankTwoHostBounds
+public import SingletonTransfer.Regularity.HostHierarchyConstructionBound
 
 /-! The complete executable forward complexity at hierarchy rank two. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

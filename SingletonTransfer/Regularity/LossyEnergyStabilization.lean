@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.EnergyStabilization
-import Mathlib.Logic.Relation
+module
+
+public import SingletonTransfer.Regularity.EnergyStabilization
+public import Mathlib.Logic.Relation
 
 /-!
 # Constructing a bounded stopping step with a controlled energy loss
@@ -11,6 +13,8 @@ one-step existence premise; no sequence is supplied. Only step calls whose
 input size lies in the final finite bound are needed. Reachability from the
 initial state and the requested invariant are retained.
 -/
+
+@[expose] public section
 
 noncomputable section
 

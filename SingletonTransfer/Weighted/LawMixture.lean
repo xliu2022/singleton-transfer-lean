@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.LawDistance
-import SingletonTransfer.Weighted.FiniteRounding
+module
+
+public import SingletonTransfer.Weighted.LawDistance
+public import SingletonTransfer.Weighted.FiniteRounding
 
 /-!
 # Mixtures of actual finite probability laws
@@ -8,6 +10,8 @@ Finite averaging commutes with testing, contracts law distance, and
 commutes with independent products when the mixing coordinates are
 independent. These identities keep the reservoir experiments explicit.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedKernel

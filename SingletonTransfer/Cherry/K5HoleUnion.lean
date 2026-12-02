@@ -1,5 +1,7 @@
-import SingletonTransfer.Cherry.K5HoleClasses
-import SingletonTransfer.Cherry.K5LinkPreprocessing
+module
+
+public import SingletonTransfer.Cherry.K5HoleClasses
+public import SingletonTransfer.Cherry.K5LinkPreprocessing
 
 /-!
 # Unions of equivalent wide holes
@@ -7,6 +9,8 @@ import SingletonTransfer.Cherry.K5LinkPreprocessing
 The weighted finite form of Lemma 4.13 of
 Berger--Piga--Reiher--Rödl--Schacht, arXiv:2206.07354.
 -/
+
+@[expose] public section
 
 noncomputable section
 

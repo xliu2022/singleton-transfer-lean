@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.EffectiveDirectedTree
+module
+
+public import SingletonTransfer.Constructions.EffectiveDirectedTree
 
 /-! An executable normalization of a nonempty finite directed family, retaining
 every old vertex and adding only explicitly labelled isolated vertices. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

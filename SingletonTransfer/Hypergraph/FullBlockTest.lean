@@ -1,6 +1,10 @@
-import SingletonTransfer.Hypergraph.GeneralCodegree
+module
+
+public import SingletonTransfer.Hypergraph.GeneralCodegree
 
 /-! The single full block of all coordinates other than one designated position. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.TestSystem
 

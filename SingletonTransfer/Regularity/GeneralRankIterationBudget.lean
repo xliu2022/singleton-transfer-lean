@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.GeneralHostMassBudget
+module
+
+public import SingletonTransfer.Regularity.GeneralHostMassBudget
 
 /-!
 # Alphabet-independent repair and finite-iteration budgets at every rank
@@ -8,6 +10,8 @@ one positive repaired gain before any raw or repaired alphabet. A minimum
 class count controls collisions, and a finite number of high steps fits
 inside any requested positive total discard budget.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -9,8 +9,10 @@ StatsMLlib/Probability/Concentration/McDiarmid.lean.
 The local Hoeffding and independence prerequisites are replaced by proved
 results of the project's pinned mathlib. All declarations are namespaced.
 -/
-import SingletonTransfer.Probability.McDiarmidBasic
-import Mathlib.Tactic.Cases
+module
+
+public import SingletonTransfer.Probability.McDiarmidBasic
+public import Mathlib.Tactic.Cases
 
 /-!
 # McDiarmid's bounded-differences inequality
@@ -20,6 +22,8 @@ coordinates, bounds each centred increment by Hoeffding's lemma, and
 iterates the exponential-moment estimate. Both tails and zero variance
 budgets are included.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Probability
 

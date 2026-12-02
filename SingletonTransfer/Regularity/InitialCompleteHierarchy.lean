@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.InitialVertexPartitionBounds
-import SingletonTransfer.Regularity.RankEquitability
-import SingletonTransfer.Regularity.RankRegularity
+module
+
+public import SingletonTransfer.Regularity.InitialVertexPartitionBounds
+public import SingletonTransfer.Regularity.RankEquitability
+public import SingletonTransfer.Regularity.RankRegularity
 
 /-!
 # The complete initial hierarchy on the retained vertex blocks
@@ -10,6 +12,8 @@ cells and boundaries are full, its cells are exactly equitable, and it is
 regular at every positive error. Applied to an initial vertex partition,
 this is the initial family used before strengthened regularization.
 -/
+
+@[expose] public section
 
 noncomputable section
 

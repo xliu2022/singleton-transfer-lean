@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.HostRawTripleRepair
-import SingletonTransfer.Regularity.HostPatchRefinement
-import SingletonTransfer.Regularity.HostTripleEnergyIncrement
+module
+
+public import SingletonTransfer.Regularity.HostRawTripleRepair
+public import SingletonTransfer.Regularity.HostPatchRefinement
+public import SingletonTransfer.Regularity.HostTripleEnergyIncrement
 
 /-!
 # Actual geometric pair repair as a fixed-host step
@@ -11,6 +13,8 @@ mass has already been proved. Encoding those finite maps gives exactly
 the Step required by fixed-host stabilization. A quantified raw triple
 gain survives whenever the explicit repair budget fits below it.
 -/
+
+@[expose] public section
 
 noncomputable section
 

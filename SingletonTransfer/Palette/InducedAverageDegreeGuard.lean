@@ -1,10 +1,14 @@
-import SingletonTransfer.Palette.RelativeEmpiricalDegree
-import SingletonTransfer.Palette.UniformDegreeGuard
+module
+
+public import SingletonTransfer.Palette.RelativeEmpiricalDegree
+public import SingletonTransfer.Palette.UniformDegreeGuard
 
 /-! Degree-preserving extensions on actual induced color sets. Prescribed
 colors are padded to a fixed number of labels before sampling weights are
 aggregated. Thus both the sample bound and the common integer denominator
 depend only on `N` and the requested rational margin. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

@@ -1,9 +1,13 @@
-import SingletonTransfer.Constructions.DirectedJoinDegree
-import SingletonTransfer.Palette.CompletionInduced
-import SingletonTransfer.Density.Directed
+module
+
+public import SingletonTransfer.Constructions.DirectedJoinDegree
+public import SingletonTransfer.Palette.CompletionInduced
+public import SingletonTransfer.Density.Directed
 
 /-! Actual rounded joins establish the rational lower bound for every directed
 forbidden family outside the corresponding join class. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.DirectedDensity

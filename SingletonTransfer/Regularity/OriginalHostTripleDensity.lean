@@ -1,7 +1,9 @@
-import SingletonTransfer.Density.Test
-import SingletonTransfer.Regularity.PolyadClique
-import SingletonTransfer.Regularity.RankThreeReducedFamily
-import SingletonTransfer.Hypergraph.Blowup
+module
+
+public import SingletonTransfer.Density.Test
+public import SingletonTransfer.Regularity.PolyadClique
+public import SingletonTransfer.Regularity.RankThreeReducedFamily
+public import SingletonTransfer.Hypergraph.Blowup
 
 /-!
 # Original-host density on actual crossing triple classes
@@ -12,6 +14,8 @@ so the host test-density inequality transfers with its original absolute
 error. A binary source records precisely the original edges, and cloning
 along the actual vertex embedding identifies it with the retained host.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.UnionAmplification
+module
+
+public import SingletonTransfer.Regularity.UnionAmplification
 
 /-!
 # Overlap estimates from local and doubled counts
@@ -7,6 +9,8 @@ A three-quarter lower estimate for the local ambient domain and a
 five-quarter upper estimate for the doubled count give the second moment
 needed by union amplification. The sums include equal outside labels.
 -/
+
+@[expose] public section
 
 noncomputable section
 

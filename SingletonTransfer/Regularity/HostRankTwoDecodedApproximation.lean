@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.HostRankTwoApproximation
-import SingletonTransfer.Regularity.ParentDecodedSourceEdits
-import SingletonTransfer.Regularity.RetainedPairEditBudget
+module
+
+public import SingletonTransfer.Regularity.HostRankTwoApproximation
+public import SingletonTransfer.Regularity.ParentDecodedSourceEdits
+public import SingletonTransfer.Regularity.RetainedPairEditBudget
 
 /-!
 # Actual host decoding with the pair alphabet chosen before final errors
@@ -12,6 +14,8 @@ arbitrary final regularity, balance, and test schedules. Retained-volume
 normalization pays the old edits and new decoder edits within that budget;
 the actual parent-collision contribution is displayed separately.
 -/
+
+@[expose] public section
 
 noncomputable section
 

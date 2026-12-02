@@ -1,4 +1,8 @@
-import SingletonTransfer
+module
+
+public import SingletonTransfer
+
+@[expose] public section
 
 #check SingletonTransfer.Direct.density_direct_eq
 #check SingletonTransfer.Direct.direct_codegree_limit

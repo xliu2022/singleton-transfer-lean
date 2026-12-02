@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.Compatibility
-import SingletonTransfer.Palette.Product
-import SingletonTransfer.Constructions.RootClass
-import Mathlib.Logic.Equiv.Prod
+module
+
+public import SingletonTransfer.Palette.Compatibility
+public import SingletonTransfer.Palette.Product
+public import SingletonTransfer.Constructions.RootClass
+public import Mathlib.Logic.Equiv.Prod
 
 /-!
 # Tuple completion and distinguished-root separation
@@ -11,6 +13,8 @@ A target root cannot occur twice in the resulting allowed target tuple.
 When one coordinate is exceptional, its pair-covering tuple chooses the
 positions and all remaining coordinates complete that same pair of positions.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

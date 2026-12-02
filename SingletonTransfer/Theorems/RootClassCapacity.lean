@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.ClassCapacity
-import SingletonTransfer.Constructions.RootClassRepresentation
-import SingletonTransfer.Constructions.OrdinaryRoot
-import Mathlib.Topology.Order.Monotone
+module
+
+public import SingletonTransfer.Palette.ClassCapacity
+public import SingletonTransfer.Constructions.RootClassRepresentation
+public import SingletonTransfer.Constructions.OrdinaryRoot
+public import Mathlib.Topology.Order.Monotone
 
 /-!
 # Capacity of the literal root-deletion class
@@ -10,6 +12,8 @@ The general palette and ordinary hypergraph classes have separate data
 capacities. Each is transformed by Φ after allowing at most q distinguished
 roots. The proof covers all finite hosts, including empty deleted data parts.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

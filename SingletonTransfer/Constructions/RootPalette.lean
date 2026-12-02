@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.Weight
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Tactic.Ring
+module
+
+public import SingletonTransfer.Palette.Weight
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Tactic.Ring
 
 /-!
 # The actual root extension of a finite palette
@@ -10,6 +12,8 @@ Data colors and roots are different summands.  Only a repeated root is forbidden
 in a mixed tuple; repeated data colors are retained.  The ordinary hypergraph
 version is obtained separately by keeping the injective tuples.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

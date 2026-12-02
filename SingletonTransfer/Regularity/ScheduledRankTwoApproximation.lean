@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RankTwoColourApproximation
-import SingletonTransfer.Regularity.HierarchyBudgets
+module
+
+public import SingletonTransfer.Regularity.RankTwoColourApproximation
+public import SingletonTransfer.Regularity.HierarchyBudgets
 
 /-!
 # Pair approximation at errors chosen from the actual class count
@@ -10,6 +12,8 @@ count, while the source tolerance is still chosen before the test schedule.
 The final class-size cutoff is numerical and applies to any actual finite
 ordered index type of that cardinality.
 -/
+
+@[expose] public section
 
 noncomputable section
 

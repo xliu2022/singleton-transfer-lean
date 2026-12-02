@@ -1,4 +1,6 @@
-import SingletonTransfer.Density.TestPermutation
+module
+
+public import SingletonTransfer.Density.TestPermutation
 
 /-!
 # The nine three-coordinate test types
@@ -7,6 +9,8 @@ Empty tests and nonmaximal tests are removed before classifying the
 remaining antichain up to a coordinate permutation.  The finite search
 has only 256 possible input systems and nine representatives.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.TestSystem
 

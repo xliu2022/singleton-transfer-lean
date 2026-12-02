@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.IteratedDirectedTree
+module
+
+public import SingletonTransfer.Density.IteratedDirectedTree
 
 /-! The exact directed join-class capacity, defined by arbitrarily large actual finite hosts. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.DirectedJoinDensity

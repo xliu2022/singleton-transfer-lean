@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.PrescribedInjectionMarginals
-import SingletonTransfer.Weighted.InjectionChannelDomination
+module
+
+public import SingletonTransfer.Weighted.PrescribedInjectionMarginals
+public import SingletonTransfer.Weighted.InjectionChannelDomination
 
 /-! Exact unused-value laws and their uniform perturbation bounds. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.PrescribedInjection

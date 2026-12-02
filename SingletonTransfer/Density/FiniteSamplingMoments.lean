@@ -1,9 +1,13 @@
-import SingletonTransfer.Density.SamplingPair
-import SingletonTransfer.Density.SamplingUnion
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import SingletonTransfer.Density.SamplingPair
+public import SingletonTransfer.Density.SamplingUnion
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
 
 /-! Elementary moments and independence for finite uniform sampling. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.SamplingProbability

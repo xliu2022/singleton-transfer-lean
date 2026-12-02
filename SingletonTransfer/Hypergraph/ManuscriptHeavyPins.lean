@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.HeavyPinsConcentration
-import SingletonTransfer.Weighted.ClosureSamplingBudget
+module
+
+public import SingletonTransfer.Hypergraph.HeavyPinsConcentration
+public import SingletonTransfer.Weighted.ClosureSamplingBudget
 
 /-! # Manuscript Lemma 4.14 with its original parameter order
 
@@ -7,6 +9,8 @@ The radius is fixed by the heaviness threshold. The order is then chosen
 before the number of product factors and the actual graphs. Once a set of
 `k` different heavy pins exists, the conclusion covers every heavy pin.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.RankHostGeometry
+module
+
+public import SingletonTransfer.Regularity.RankHostGeometry
 
 /-!
 # Finite complexity of an actual arbitrary-rank geometry repair
@@ -8,6 +10,8 @@ the true raw face profiles. The bounded raw labels therefore yield the
 explicit size bound using the actual number of old crossing faces.
 No information about the discarded part of the old partition is removed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

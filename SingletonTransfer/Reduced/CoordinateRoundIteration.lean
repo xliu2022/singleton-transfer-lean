@@ -1,4 +1,6 @@
-import SingletonTransfer.Reduced.CoordinateRoundStep
+module
+
+public import SingletonTransfer.Reduced.CoordinateRoundStep
 
 /-!
 # Iteration of coordinate-degree sampling on nested index sets
@@ -6,6 +8,8 @@ import SingletonTransfer.Reduced.CoordinateRoundStep
 Only index thresholds are iterated. The numbers of rounds and occurrences,
 and the exceptional-color allowance, are already fixed.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ReducedGraph
 

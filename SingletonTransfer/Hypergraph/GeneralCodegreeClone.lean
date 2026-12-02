@@ -1,7 +1,11 @@
-import SingletonTransfer.Hypergraph.GeneralCodegree
-import SingletonTransfer.Hypergraph.Blowup
+module
+
+public import SingletonTransfer.Hypergraph.GeneralCodegree
+public import SingletonTransfer.Hypergraph.Blowup
 
 /-! Codegrees and actual induced samples in arbitrary uniformity. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

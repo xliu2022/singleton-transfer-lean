@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ActualCellTransport
-import SingletonTransfer.Regularity.ColourPacking
+module
+
+public import SingletonTransfer.Regularity.ActualCellTransport
+public import SingletonTransfer.Regularity.ColourPacking
 
 /-!
 # Deleting irregular and sparse actual cells
@@ -9,6 +11,8 @@ actual relative density exceeds the prescribed threshold. The deletion
 budget is the actual irregular assignment count plus the threshold times
 the whole assignment space. No factor for the number of labels appears.
 -/
+
+@[expose] public section
 
 noncomputable section
 

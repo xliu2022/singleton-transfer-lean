@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.FiberRegularSplit
-import SingletonTransfer.Regularity.BoundaryVolumes
-import SingletonTransfer.Regularity.RankRegularity
-import SingletonTransfer.Regularity.RankEquitability
+module
+
+public import SingletonTransfer.Regularity.FiberRegularSplit
+public import SingletonTransfer.Regularity.BoundaryVolumes
+public import SingletonTransfer.Regularity.RankRegularity
+public import SingletonTransfer.Regularity.RankEquitability
 
 /-!
 # Uniform regular equitable extension by one actual rank
@@ -12,6 +14,8 @@ number of cells. Gluing their labels gives an actual higher-rank labeling
 whose lower ranks are unchanged and whose full regularity and equitability
 are proved from the actual relation identities.
 -/
+
+@[expose] public section
 
 noncomputable section
 

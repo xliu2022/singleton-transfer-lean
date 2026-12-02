@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.EffectivePinnedCountingSample
-import SingletonTransfer.Regularity.PinnedCatalogueRealizationCount
-import SingletonTransfer.Palette.BoundedFaceCatalogueExtraction
+module
+
+public import SingletonTransfer.Regularity.EffectivePinnedCountingSample
+public import SingletonTransfer.Regularity.PinnedCatalogueRealizationCount
+public import SingletonTransfer.Palette.BoundedFaceCatalogueExtraction
 
 /-!
 # Quantitative extraction of a prescribed bounded realization over an exact core
@@ -10,6 +12,8 @@ are fixed before all regularity and host parameters. Every actual good core
 has a positive, uniformly bounded number of extensions to one of those
 same prescribed realizations, with the original core map fixed pointwise.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.EvaluationNaturality
-import SingletonTransfer.Hypergraph.TriangleFaceSupports
+module
+
+public import SingletonTransfer.Cherry.EvaluationNaturality
+public import SingletonTransfer.Hypergraph.TriangleFaceSupports
 
 /-! Actual bounded pair-variable tensors and their ordered graph counts. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry

@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.RankColourApproximation
+module
+
+public import SingletonTransfer.Regularity.RankColourApproximation
 
 /-!
 # Recovering an actual hierarchy from its prefix and top labels
@@ -8,6 +10,8 @@ original hierarchy exactly. Exact equitability can therefore be proved
 from an equitable prefix and the exact new-rank fibre sizes, even when
 the hierarchy was produced by an existential construction.
 -/
+
+@[expose] public section
 
 noncomputable section
 

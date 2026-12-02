@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.Test
+module
+
+public import SingletonTransfer.Density.Test
 
 /-! # The exact ordered-test cost of deleting unordered edges -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

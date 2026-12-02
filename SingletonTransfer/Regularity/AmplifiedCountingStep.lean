@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.DensityIndependentDiscrepancy
-import SingletonTransfer.Regularity.ComplexCountingStep
-import SingletonTransfer.Regularity.CliqueRegularityConversion
+module
+
+public import SingletonTransfer.Regularity.DensityIndependentDiscrepancy
+public import SingletonTransfer.Regularity.ComplexCountingStep
+public import SingletonTransfer.Regularity.CliqueRegularityConversion
 
 /-!
 # An amplified actual top-face counting step
@@ -10,6 +12,8 @@ then bounds their signed counting discrepancy at the later density scale.
 The required pair-overlap estimate is explicit, ready to be supplied by a
 doubled lower-complex count.
 -/
+
+@[expose] public section
 
 noncomputable section
 

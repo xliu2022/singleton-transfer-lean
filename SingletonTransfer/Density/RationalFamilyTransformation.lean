@@ -1,6 +1,8 @@
-import SingletonTransfer.Constructions.FiniteEdgeFamilyInput
-import SingletonTransfer.Density.IteratedMixedTree
-import SingletonTransfer.Density.TestPadding
+module
+
+public import SingletonTransfer.Constructions.FiniteEdgeFamilyInput
+public import SingletonTransfer.Density.IteratedMixedTree
+public import SingletonTransfer.Density.TestPadding
 
 /-!
 # The complete simultaneous rational finite-family transformation
@@ -9,6 +11,8 @@ Arbitrary input orders are normalized by adding actual isolated vertices.
 The same computable iterated family works for every one-free-coordinate
 test system, and every output excludes the original family's join class.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

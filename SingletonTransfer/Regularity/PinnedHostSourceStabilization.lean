@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.RankHostCapturedSets
+module
+
+public import SingletonTransfer.Regularity.RankHostCapturedSets
 
 /-! # Genuine source geometries avoiding a pinned core and refining its neighborhoods -/
+
+@[expose] public section
 
 noncomputable section
 

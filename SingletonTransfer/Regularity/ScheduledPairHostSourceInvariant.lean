@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.PairHostSourceProgress
+module
+
+public import SingletonTransfer.Regularity.PairHostSourceProgress
 
 /-!
 # Actual source iteration with output-dependent tests
@@ -7,6 +9,8 @@ The test count is evaluated on each actual pair alphabet and class count.
 The cumulative geometric and divisibility conditions concern the same
 state as the scheduled regularity condition.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.RationalRankSourceEnergy
-import SingletonTransfer.Regularity.RankSourceSuccess
+module
+
+public import SingletonTransfer.Regularity.RationalRankSourceEnergy
+public import SingletonTransfer.Regularity.RankSourceSuccess
 
 /-! The actual source-success alternative at a computable numerical refinement bound. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.ComplexPartition

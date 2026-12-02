@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.K5LinkHoles
-import SingletonTransfer.Ramsey.FiniteSubset
+module
+
+public import SingletonTransfer.Cherry.K5LinkHoles
+public import SingletonTransfer.Ramsey.FiniteSubset
 
 /-! Actual mixed completion sets and ordered-tuple Ramsey tools. -/
+
+@[expose] public section
 
 noncomputable section
 

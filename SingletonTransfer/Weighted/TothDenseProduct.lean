@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.TothFiniteProduct
-import Mathlib.Tactic.FieldSimp
+module
+
+public import SingletonTransfer.Weighted.TothFiniteProduct
+public import Mathlib.Tactic.FieldSimp
 
 /-!
 # The actual independent-set bound for products of dense finite graphs
@@ -8,6 +10,8 @@ The minimum-degree assumption is on the original finite factors. The tensor
 conclusion is obtained from the proved neighborhood decomposition, without
 assuming a product independence theorem.
 -/
+
+@[expose] public section
 
 noncomputable section
 

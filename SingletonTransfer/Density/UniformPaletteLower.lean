@@ -1,5 +1,7 @@
-import SingletonTransfer.Density.FaceConcentration
-import SingletonTransfer.Palette.ClassCapacity
+module
+
+public import SingletonTransfer.Density.FaceConcentration
+public import SingletonTransfer.Palette.ClassCapacity
 
 /-!
 # The palette lower bound for actual uniform Turán density
@@ -9,6 +11,8 @@ forbidden-free graphs satisfying every complete-layer coordinate test.
 Taking first the weight supremum and then the finite-palette supremum gives
 the lower half of the manuscript's uniform palette characterization.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.UniformDensity
 

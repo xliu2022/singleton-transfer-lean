@@ -1,8 +1,12 @@
-import SingletonTransfer.Regularity.RationalTypedCounting
-import SingletonTransfer.Regularity.RationalReducedCountingParameters
-import SingletonTransfer.Regularity.ReducedComplexEmbedding
+module
+
+public import SingletonTransfer.Regularity.RationalTypedCounting
+public import SingletonTransfer.Regularity.RationalReducedCountingParameters
+public import SingletonTransfer.Regularity.ReducedComplexEmbedding
 
 /-! Rational strong counting lifts actual coherent reduced embeddings. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.PartiteComplex
 

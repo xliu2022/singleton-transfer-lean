@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.HostRankThreeHierarchy
-import SingletonTransfer.Regularity.EqualHostSubdivision
-import SingletonTransfer.Regularity.ParentEmbeddingFactorization
+module
+
+public import SingletonTransfer.Regularity.HostRankThreeHierarchy
+public import SingletonTransfer.Regularity.EqualHostSubdivision
+public import SingletonTransfer.Regularity.ParentEmbeddingFactorization
 
 /-!
 # Complete rank-three hierarchies from any positive old class count
@@ -12,6 +14,8 @@ number of preliminary slices without imposing a new condition on the old
 class count. The final complexity bound still precedes every requested
 terminal order and divisibility parameter.
 -/
+
+@[expose] public section
 
 noncomputable section
 

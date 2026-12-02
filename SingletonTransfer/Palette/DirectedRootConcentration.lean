@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.DirectedClosureParameters
-import SingletonTransfer.Weighted.RootPartitionConcentration
-import SingletonTransfer.Weighted.CoordinateClosureMass
+module
+
+public import SingletonTransfer.Palette.DirectedClosureParameters
+public import SingletonTransfer.Weighted.RootPartitionConcentration
+public import SingletonTransfer.Weighted.CoordinateClosureMass
 
 /-! Root concentration for actual ordered products, with an order cutoff independent of the factor count. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

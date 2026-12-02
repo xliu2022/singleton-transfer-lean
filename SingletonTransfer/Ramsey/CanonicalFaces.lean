@@ -1,4 +1,6 @@
-import SingletonTransfer.Ramsey.FaceRamsey
+module
+
+public import SingletonTransfer.Ramsey.FaceRamsey
 
 /-!
 # Canonical labels on all colored faces
@@ -7,6 +9,8 @@ Iterating the one-color ordered face Ramsey theorem over the original
 colors gives a copy in which the new label of a colored face depends only
 on its original color. The complete partial coloring is preserved.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Ramsey
 

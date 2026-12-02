@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.RationalSourceStep
-import SingletonTransfer.Regularity.RationalRankIterationReal
-import SingletonTransfer.Regularity.SourceStabilizationBound
-import SingletonTransfer.Regularity.ParentEmbeddingFactorization
+module
+
+public import SingletonTransfer.Regularity.RationalSourceStep
+public import SingletonTransfer.Regularity.RationalRankIterationReal
+public import SingletonTransfer.Regularity.SourceStabilizationBound
+public import SingletonTransfer.Regularity.ParentEmbeddingFactorization
 
 /-!
 # Actual arbitrary-rank original-host source stabilization from construction
@@ -13,6 +15,8 @@ colours are preserved together, and the final real parent coordinates are
 recovered from the same host embedding. The complexity bound precedes all
 terminal class-order and divisibility requests.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.RankHostGeometry
 

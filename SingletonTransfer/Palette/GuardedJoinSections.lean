@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.GuardedSections
-import SingletonTransfer.Weighted.RootPartitionFibers
+module
+
+public import SingletonTransfer.Palette.GuardedSections
+public import SingletonTransfer.Weighted.RootPartitionFibers
 
 /-! Literal root sections of a join partition, including sections at vertices outside the guard. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

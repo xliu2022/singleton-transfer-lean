@@ -1,8 +1,12 @@
-import SingletonTransfer.Regularity.ExplicitRankTwoColourApproximation
-import SingletonTransfer.Regularity.ScheduledRankTwoApproximation
+module
+
+public import SingletonTransfer.Regularity.ExplicitRankTwoColourApproximation
+public import SingletonTransfer.Regularity.ScheduledRankTwoApproximation
 
 /-! The source schedule for the actual pair hierarchy is explicit before
 all face-test and terminal-order requests. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.ComplexPartition

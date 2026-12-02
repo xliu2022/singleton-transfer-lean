@@ -1,5 +1,7 @@
-import SingletonTransfer.Reduced.BadSets
-import SingletonTransfer.Reduced.SamplingBounds
+module
+
+public import SingletonTransfer.Reduced.BadSets
+public import SingletonTransfer.Reduced.SamplingBounds
 
 /-!
 # One round of simultaneous sampling
@@ -8,6 +10,8 @@ A tail estimate for each extension is turned into a single choice of
 samples on a large surviving index set.  The sample length is chosen
 before the desired number of surviving indices.
 -/
+
+@[expose] public section
 
 noncomputable section
 

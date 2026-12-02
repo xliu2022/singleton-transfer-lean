@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.K5Holes
-import SingletonTransfer.Weighted.FiniteRounding
+module
+
+public import SingletonTransfer.Cherry.K5Holes
+public import SingletonTransfer.Weighted.FiniteRounding
 
 /-! Actual simultaneous column choices and weighted double-occurrence counting. -/
+
+@[expose] public section
 
 noncomputable section
 

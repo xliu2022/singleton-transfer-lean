@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ParentSourceEditCounts
-import SingletonTransfer.Regularity.HierarchyColourEnergy
+module
+
+public import SingletonTransfer.Regularity.ParentSourceEditCounts
+public import SingletonTransfer.Regularity.HierarchyColourEnergy
 
 /-!
 # One actual host source before and after vertex refinement
@@ -10,6 +12,8 @@ from the genuine joint vertex embedding; it is not a separate hypothesis.
 The actual edit transport therefore also bounds source energy changes on
 any one hierarchy on the retained child classes.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Hypergraph.Faces
-import Mathlib.Data.Finset.Card
+module
+
+public import SingletonTransfer.Hypergraph.Faces
+public import Mathlib.Data.Finset.Card
 
 /-! The pair supports of distinct triangles intersect in at most one variable. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Face

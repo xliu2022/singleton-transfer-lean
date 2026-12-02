@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.HierarchyFaceEncoding
+module
+
+public import SingletonTransfer.Regularity.HierarchyFaceEncoding
 
 /-!
 # Absorbing face refinements into an actual hierarchy
@@ -8,6 +10,8 @@ the top lower layer. Its labels inject into one common finite alphabet;
 all smaller-rank labels are retained. On every top index edge the resulting
 complete hierarchy fibers are exactly the face-partition polyads.
 -/
+
+@[expose] public section
 
 noncomputable section
 

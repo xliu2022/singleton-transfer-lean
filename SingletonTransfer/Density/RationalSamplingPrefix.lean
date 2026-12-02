@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.SamplingPrefixParameters
-import Mathlib.Data.Rat.Floor
+module
+
+public import SingletonTransfer.Density.SamplingPrefixParameters
+public import Mathlib.Data.Rat.Floor
 
 /-! Executable rational sample orders for the polynomial exponential tail budget. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.SamplingBounds
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Cherry.CountReplacement
-import SingletonTransfer.Cherry.FreshCountIdentity
-import SingletonTransfer.Cherry.ReferencePalette
+module
+
+public import SingletonTransfer.Cherry.CountReplacement
+public import SingletonTransfer.Cherry.FreshCountIdentity
+public import SingletonTransfer.Cherry.ReferencePalette
 
 /-!
 # Quantitative counting from a genuine retained profile seed
@@ -9,6 +11,8 @@ The only input is the actual homomorphism density in the retained palette.
 The count is over the actual target pair variables. Reservoir replacement,
 fresh independent incidences, and finite Jensen give every displayed loss.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.EvaluationModel

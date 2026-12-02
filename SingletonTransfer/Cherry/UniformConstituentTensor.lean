@@ -1,6 +1,8 @@
-import SingletonTransfer.Cherry.TensorCounting
-import SingletonTransfer.Reduced.CoordinateDensity
-import SingletonTransfer.Palette.CompletionFilling
+module
+
+public import SingletonTransfer.Cherry.TensorCounting
+public import SingletonTransfer.Reduced.CoordinateDensity
+public import SingletonTransfer.Palette.CompletionFilling
 
 /-!
 # Uniform reduced constituents as actual tensor models
@@ -9,6 +11,8 @@ All reduced classes have the same actual alphabet. The common tensor
 space is that alphabet itself, so positive tensor counts immediately
 give reduced embeddings with every source vertex retained.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.ReducedGraph

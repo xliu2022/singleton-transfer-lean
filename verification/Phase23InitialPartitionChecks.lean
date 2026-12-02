@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.InitialCompleteHierarchy
+module
+
+public import SingletonTransfer.Regularity.InitialCompleteHierarchy
 
 /-! Focused checks for the actual host partition and empty-boundary convention. -/
+
+@[expose] public section
 
 noncomputable section
 

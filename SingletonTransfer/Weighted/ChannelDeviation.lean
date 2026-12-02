@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.RectangularKernel
-import SingletonTransfer.Weighted.BoxMean
+module
+
+public import SingletonTransfer.Weighted.RectangularKernel
+public import SingletonTransfer.Weighted.BoxMean
 
 /-! # Actual event and lower-tail estimates for finite stationary channels -/
+
+@[expose] public section
 
 noncomputable section
 

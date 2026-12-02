@@ -1,4 +1,6 @@
-import SingletonTransfer.Constructions.TypedRuleCompiler
+module
+
+public import SingletonTransfer.Constructions.TypedRuleCompiler
 
 /-!
 # The complete finite catalogue used by the face-rule compiler
@@ -7,6 +9,8 @@ It includes every decorated single edge and every decorated input graph,
 with all vertex types and all higher-face labels explicit. The catalogue
 therefore expresses the actual root and data admissibility conditions.
 -/
+
+@[expose] public section
 
 noncomputable section
 

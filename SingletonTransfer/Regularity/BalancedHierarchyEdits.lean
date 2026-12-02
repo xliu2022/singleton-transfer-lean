@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.ApproxEquitableCells
-import SingletonTransfer.Regularity.BalancedProfileEdits
-import SingletonTransfer.Regularity.UniformHierarchyEdits
+module
+
+public import SingletonTransfer.Regularity.ApproxEquitableCells
+public import SingletonTransfer.Regularity.BalancedProfileEdits
+public import SingletonTransfer.Regularity.UniformHierarchyEdits
 
 /-!
 # Uniform edits preserving a balanced approximate hierarchy
@@ -11,6 +13,8 @@ regularity and approximate cell sizes follow from stability, while both
 profile-volume bounds are transported through the actual edit counts.
 The output regularity errors need not satisfy another counting budget.
 -/
+
+@[expose] public section
 
 noncomputable section
 

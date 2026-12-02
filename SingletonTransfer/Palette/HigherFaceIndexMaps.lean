@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.HigherFaces
-import Mathlib.Data.Finset.Preimage
+module
+
+public import SingletonTransfer.Palette.HigherFaces
+public import Mathlib.Data.Finset.Preimage
 
 /-!
 # Exact proper-face and local-profile maps along an index injection
@@ -7,6 +9,8 @@ import Mathlib.Data.Finset.Preimage
 Every proper subface of an image edge has a unique preimage. Thus the
 entire dependent local profile is carried by a genuine equivalence.
 -/
+
+@[expose] public section
 
 noncomputable section
 
@@ -79,7 +83,7 @@ theorem localProfileIndexEquiv_restrict (f : B ↪ A) (p : Profile C) (e : Face 
   rw [Equiv.symm_apply_apply]
   rfl
 
-private def extendDependent {X : Type u} {Y : Type v} {D : Y → Type w}
+def extendDependent {X : Type u} {Y : Type v} {D : Y → Type w}
     (f : X ↪ Y) (p : ∀ x, D (f x)) (default : ∀ y, D y) : ∀ y, D y :=
   fun y => if h : ∃ x, f x = y then h.choose_spec ▸ p h.choose else default y
 

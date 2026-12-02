@@ -1,7 +1,11 @@
-import SingletonTransfer.Hypergraph.FullBlockTest
-import SingletonTransfer.Density.SamplingPrefixExistence
+module
+
+public import SingletonTransfer.Hypergraph.FullBlockTest
+public import SingletonTransfer.Density.SamplingPrefixExistence
 
 /-! A full-block test directly bounds the proportion of all low-degree prefixes. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.KGraph

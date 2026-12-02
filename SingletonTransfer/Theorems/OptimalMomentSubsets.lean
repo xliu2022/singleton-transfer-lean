@@ -1,6 +1,8 @@
-import SingletonTransfer.Theorems.OptimalMoments
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
-import Mathlib.Analysis.Real.Sqrt
+module
+
+public import SingletonTransfer.Theorems.OptimalMoments
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+public import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # Mass bounds for small sets of optimal colors
@@ -9,6 +11,8 @@ The maximum-weight and second-moment conclusions give the two bounds used
 in the later coordinate budget argument. Finite Cauchy--Schwarz applies
 directly to each selected set, including the empty set.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.MixedTreeRootCounts
-import SingletonTransfer.Constructions.RectangleReindex
+module
+
+public import SingletonTransfer.Constructions.MixedTreeRootCounts
+public import SingletonTransfer.Constructions.RectangleReindex
 
 /-! # Actual injective roots satisfying every prescribed transversal constraint -/
+
+@[expose] public section
 
 noncomputable section
 

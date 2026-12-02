@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.CloneDensity
-import SingletonTransfer.Weighted.DenseSamples
+module
+
+public import SingletonTransfer.Hypergraph.CloneDensity
+public import SingletonTransfer.Weighted.DenseSamples
 
 /-!
 # Many copies of a dense small hypergraph
@@ -8,6 +10,8 @@ Uniform independent sampling first gives many dense clones. Discarding the
 colliding samples leaves injective maps, and grouping them by their actual
 clone graph supplies one dense finite graph with many embeddings.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

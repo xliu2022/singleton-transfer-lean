@@ -1,4 +1,6 @@
-import Mathlib.Data.Finset.Card
+module
+
+public import Mathlib.Data.Finset.Card
 
 /-!
 # Gluing every higher-face label on a linear family of actual supports
@@ -7,6 +9,8 @@ A set of at least two vertices belongs to at most one member of a linear
 support family. Arbitrary local face labels therefore extend to one global
 assignment, with no compatibility premise.
 -/
+
+@[expose] public section
 
 noncomputable section
 

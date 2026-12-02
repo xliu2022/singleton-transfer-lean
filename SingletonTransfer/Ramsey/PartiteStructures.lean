@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.Faces
-import Mathlib.Tactic.Push
+module
+
+public import SingletonTransfer.Hypergraph.Faces
+public import Mathlib.Tactic.Push
 
 /-!
 # Partial colourings on finite partite vertex sets
@@ -8,6 +10,8 @@ A face chooses one vertex in each of a prescribed set of parts. Strong
 partite embeddings preserve every colour, including the absence of a colour.
 The free attachment construction keeps the projection onto parts explicit.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Partite
 

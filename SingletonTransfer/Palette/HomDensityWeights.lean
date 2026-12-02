@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.CopyCounts
-import SingletonTransfer.Reduced.SamplingProducts
-import SingletonTransfer.Weighted.FiniteMeanInstances
+module
+
+public import SingletonTransfer.Palette.CopyCounts
+public import SingletonTransfer.Reduced.SamplingProducts
+public import SingletonTransfer.Weighted.FiniteMeanInstances
 
 /-! Continuous actual homomorphism densities and exact clone pushforwards. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

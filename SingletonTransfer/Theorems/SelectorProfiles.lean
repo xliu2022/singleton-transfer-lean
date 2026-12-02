@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.CliqueCompletion
-import SingletonTransfer.Palette.SelectorGeometry
+module
+
+public import SingletonTransfer.Palette.CliqueCompletion
+public import SingletonTransfer.Palette.SelectorGeometry
 
 /-!
 # Recovering one factor from good cofactor profiles
@@ -9,6 +11,8 @@ Disjointness of these root sets bounds the number of colors that must be
 deleted. A forbidden homomorphism on the remaining colors would map into the
 root-free target by assigning distinct profiles to its colors.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

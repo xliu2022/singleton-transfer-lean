@@ -1,8 +1,12 @@
-import SingletonTransfer.Constructions.EffectiveLinearHitter
-import SingletonTransfer.Constructions.FiniteCSP
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+
+public import SingletonTransfer.Constructions.EffectiveLinearHitter
+public import SingletonTransfer.Constructions.FiniteCSP
+public import Mathlib.Logic.Equiv.Fin.Basic
 
 /-! Uniform sizes and disjoint tag boxes for a finite CSP lift. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP

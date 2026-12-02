@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.Relative
-import Mathlib.Analysis.Real.Sqrt
+module
+
+public import SingletonTransfer.Regularity.Relative
+public import Mathlib.Analysis.Real.Sqrt
 
 /-!
 # Total recolouring from an average family-energy budget
@@ -9,6 +11,8 @@ once. Thus the admissible raw energy gap is proportional to the number
 of faces, while the resulting edit count is proportional to their total
 assignment volume. No small per-face energy gap is required.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

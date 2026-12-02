@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.PinnedProductChannel
-import SingletonTransfer.Weighted.PinnedProductMarginals
+module
+
+public import SingletonTransfer.Weighted.PinnedProductChannel
+public import SingletonTransfer.Weighted.PinnedProductMarginals
 
 /-! # Actual simultaneous membership estimates under all prescribed pins -/
+
+@[expose] public section
 
 noncomputable section
 

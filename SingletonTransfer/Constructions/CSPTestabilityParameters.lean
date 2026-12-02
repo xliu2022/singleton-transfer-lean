@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.CSPTagBlocks
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import SingletonTransfer.Constructions.CSPTagBlocks
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-! A noncircular scalar schedule for actual finite CSP testability. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FiniteCSP
 

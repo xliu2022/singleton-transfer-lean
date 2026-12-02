@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RegularitySlicing
-import SingletonTransfer.Regularity.BoundaryVolumes
-import SingletonTransfer.Regularity.ComplexRefinement
+module
+
+public import SingletonTransfer.Regularity.RegularitySlicing
+public import SingletonTransfer.Regularity.BoundaryVolumes
+public import SingletonTransfer.Regularity.ComplexRefinement
 
 /-!
 # Regularity on actual refined boundaries
@@ -11,6 +13,8 @@ volume. Global profile counting supplies that volume for a regular refined
 hierarchy. The restricted relation is exactly the old own-label colour on
 the new boundary; no exact equitability of that colour is asserted.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.FaceColouring
-import SingletonTransfer.Palette.HomDensityProduct
-import SingletonTransfer.Weighted.FiniteMeanInstances
+module
+
+public import SingletonTransfer.Palette.FaceColouring
+public import SingletonTransfer.Palette.HomDensityProduct
+public import SingletonTransfer.Weighted.FiniteMeanInstances
 
 /-! Actual face-palette homomorphisms are the ordered edge constraints of the graph. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.KGraph

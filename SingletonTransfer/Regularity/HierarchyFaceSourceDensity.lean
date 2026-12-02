@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.HierarchyFacePaletteDensity
-import SingletonTransfer.Regularity.RankOriginalProfileCleaning
-import SingletonTransfer.Regularity.OriginalHostProfileDensity
+module
+
+public import SingletonTransfer.Regularity.HierarchyFacePaletteDensity
+public import SingletonTransfer.Regularity.RankOriginalProfileCleaning
+public import SingletonTransfer.Regularity.OriginalHostProfileDensity
 
 /-!
 # Face-palette density with the original source's bad-profile charge
@@ -10,6 +12,8 @@ original source color is therefore a regular nonempty edge polyad. The
 palette loss is charged directly to the already controlled source-profile
 fraction, with no conversion back through assignment mass.
 -/
+
+@[expose] public section
 
 noncomputable section
 

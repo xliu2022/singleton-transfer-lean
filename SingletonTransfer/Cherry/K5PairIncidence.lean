@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.K5PairSystem
-import SingletonTransfer.Cherry.ReducedTensorModel
+module
+
+public import SingletonTransfer.Cherry.K5PairSystem
+public import SingletonTransfer.Cherry.ReducedTensorModel
 
 /-! The symmetric incidence system reads the actual reduced pair labels. -/
+
+@[expose] public section
 
 noncomputable section
 

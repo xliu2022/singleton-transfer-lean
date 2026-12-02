@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.SimultaneousFaceRegularity
+module
+
+public import SingletonTransfer.Regularity.SimultaneousFaceRegularity
 
 /-!
 # Profile energy for a finite family of actual edge sets
@@ -7,6 +9,8 @@ One common face partition is used for every colour and every constituent.
 Its total energy is the sum of the existing constituent energies. A witness
 for any one member increases this sum, while all other members are monotone.
 -/
+
+@[expose] public section
 
 noncomputable section
 

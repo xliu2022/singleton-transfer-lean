@@ -1,7 +1,11 @@
-import SingletonTransfer.Theorems.EffectiveDirectedSingleton
-import SingletonTransfer.Constructions.EffectiveDirectedNormalization
+module
+
+public import SingletonTransfer.Theorems.EffectiveDirectedSingleton
+public import SingletonTransfer.Constructions.EffectiveDirectedNormalization
 
 /-! The executable directed singleton with canonical encodings of every input colour. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

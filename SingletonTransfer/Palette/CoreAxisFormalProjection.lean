@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.CoreAxisTypes
+module
+
+public import SingletonTransfer.Palette.CoreAxisTypes
 
 /-! # Formal auxiliary copies and literal pinned coordinate projections -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CoreAxis
 

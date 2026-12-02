@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.CoordinateDegreeWeights
-import SingletonTransfer.Weighted.FiniteMarkov
+module
+
+public import SingletonTransfer.Palette.CoordinateDegreeWeights
+public import SingletonTransfer.Weighted.FiniteMarkov
 
 /-!
 # Actual coordinate-degree losses from tuple deletions
@@ -8,6 +10,8 @@ The mean loss at each fixed position is exactly the deleted tuple mass.
 Markov's inequality therefore removes only a controlled color mass while
 making every surviving coordinate loss uniformly small.
 -/
+
+@[expose] public section
 
 noncomputable section
 

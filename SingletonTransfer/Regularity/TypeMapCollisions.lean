@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.DenseBox
-import SingletonTransfer.Regularity.TypeMapPullback
+module
+
+public import SingletonTransfer.Weighted.DenseBox
+public import SingletonTransfer.Regularity.TypeMapPullback
 
 /-!
 # Removing collisions among repeated cluster types
@@ -9,6 +11,8 @@ globally injective vertex map. The birthday bound controls all such bad
 assignments and leaves an actual injective assignment in every sufficiently
 dense family, uniformly over the type map and all equal-size clusters.
 -/
+
+@[expose] public section
 
 noncomputable section
 

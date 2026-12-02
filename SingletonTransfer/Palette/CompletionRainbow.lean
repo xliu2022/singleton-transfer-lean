@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.CompletionSampling
-import SingletonTransfer.Weighted.EmpiricalSampling
+module
+
+public import SingletonTransfer.Palette.CompletionSampling
+public import SingletonTransfer.Weighted.EmpiricalSampling
 
 /-! Removing repeated tuple positions costs at most two completions. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

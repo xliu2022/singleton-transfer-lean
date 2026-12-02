@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.LabelEditBounds
-import SingletonTransfer.Regularity.ComplexRefinementFibers
-import SingletonTransfer.Regularity.FaceTestAmbientEdits
-import SingletonTransfer.Regularity.PolyadClique
+module
+
+public import SingletonTransfer.Regularity.LabelEditBounds
+public import SingletonTransfer.Regularity.ComplexRefinementFibers
+public import SingletonTransfer.Regularity.FaceTestAmbientEdits
+public import SingletonTransfer.Regularity.PolyadClique
 
 /-!
 # Exact discrepancy aggregation over disjoint cells
@@ -13,6 +15,8 @@ costs only that density difference times its size. Uncontrolled cells may
 instead pay their entire volume. No factor depending on the number of
 cells or tests is introduced by aggregation.
 -/
+
+@[expose] public section
 
 noncomputable section
 

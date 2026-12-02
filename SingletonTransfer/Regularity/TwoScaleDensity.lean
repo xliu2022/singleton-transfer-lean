@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.TwoScaleFaceRegularity
-import SingletonTransfer.Regularity.FamilyEnergyTransfer
+module
+
+public import SingletonTransfer.Regularity.TwoScaleFaceRegularity
+public import SingletonTransfer.Regularity.FamilyEnergyTransfer
 
 /-!
 # Two-scale regularization preserving actual polyad densities
@@ -9,6 +11,8 @@ common regular fine partition. The total normalized number of assignments
 where any specified colour/constituent changes density by at least `η` is
 at most the prescribed budget `ε`. Both partitions retain the initial data.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.RationalRankTwoHostBounds
+module
+
+public import SingletonTransfer.Regularity.RationalRankTwoHostBounds
 
 /-! Actual host-compatible pair sources at the executable forward bound. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.ComplexPartition

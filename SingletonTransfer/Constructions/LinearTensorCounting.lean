@@ -1,4 +1,6 @@
-import SingletonTransfer.Constructions.LinearTensorSections
+module
+
+public import SingletonTransfer.Constructions.LinearTensorSections
 
 /-!
 # Genuine product-cut counting for linear systems of bounded tensors
@@ -8,6 +10,8 @@ are fixed, linearity makes every remaining factor a one-variable product,
 so each replacement costs one absolute cut error. The final bound depends
 only on the number of constraints, not on any coordinate alphabet.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteConstraints

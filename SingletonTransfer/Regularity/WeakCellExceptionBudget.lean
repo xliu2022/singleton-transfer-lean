@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.SmallCellBudgets
+module
+
+public import SingletonTransfer.Regularity.SmallCellBudgets
 
 /-!
 # Combining irregular and small fine cells
@@ -8,6 +10,8 @@ source colour. Every other actual point lies either in a small fine cell
 or in a per-colour irregular assignment set. Counting this finite union
 gives the exceptional mass budget used by coarse colour rebalancing.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Cherry.K5LinkPreprocessing
+module
+
+public import SingletonTransfer.Cherry.K5LinkPreprocessing
 
 /-!
 # Mixed-link configurations for the two-transversal hole lemmas
@@ -7,6 +9,8 @@ The contradiction uses actual completion masses and the homogeneous link
 classification. No union lemma or missing two-transversal assertion is
 assumed here.
 -/
+
+@[expose] public section
 
 noncomputable section
 

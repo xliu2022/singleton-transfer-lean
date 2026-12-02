@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.LabelEditBounds
+module
+
+public import SingletonTransfer.Regularity.LabelEditBounds
 
 /-!
 # Actual errors of fibre-dependent decoding
@@ -9,6 +11,8 @@ Composing two approximations adds their errors and, when the lower profile
 has changed, the actual profile-change error. All bounds count actual
 points and also apply inside a prescribed ambient set.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.IndependentMarginals
+module
+
+public import SingletonTransfer.Weighted.IndependentMarginals
 
 /-!
 # Exact finite rounding of fractional coordinate tests
@@ -7,6 +9,8 @@ Independent Bernoulli membership choices express every product of bounded
 coordinate functions as an average of actual box indicators. This finite
 identity supplies the product-cut extension without an integration oracle.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedKernel

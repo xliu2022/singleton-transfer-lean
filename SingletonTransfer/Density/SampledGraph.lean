@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.Codegree
-import SingletonTransfer.Hypergraph.Relation
+module
+
+public import SingletonTransfer.Hypergraph.Codegree
+public import SingletonTransfer.Hypergraph.Relation
 
 /-!
 # An induced hypergraph on an injectively sampled vertex set
@@ -8,6 +10,8 @@ The vertex labels of the sample are retained, while the edge relation is
 exactly the pullback of the host relation. This makes the counting statements
 used in probabilistic sampling agree with the combinatorial codegrees.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ThreeGraph
 

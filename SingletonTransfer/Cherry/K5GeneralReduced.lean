@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.K5GeneralForcing
-import SingletonTransfer.Cherry.K5PairDensity
+module
+
+public import SingletonTransfer.Cherry.K5GeneralForcing
+public import SingletonTransfer.Cherry.K5PairDensity
 
 /-! Actual reduced five-cliques from ordinary completion density. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Cherry
 

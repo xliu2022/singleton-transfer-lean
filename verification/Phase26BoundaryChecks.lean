@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.DecodedBoundaryEdits
+module
+
+public import SingletonTransfer.Regularity.DecodedBoundaryEdits
 
 /-!
 Zero decoding errors do not permit volume-free passage from an old boundary
@@ -10,6 +12,8 @@ boundary at its own actual density 1/2 and the same error; a legitimate
 one-face-test witnesses failure. Thus recentering the density does not
 remove the missing fine-volume condition.
 -/
+
+@[expose] public section
 
 noncomputable section
 

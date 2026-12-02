@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.RankTwoBoundaryVolumes
-import SingletonTransfer.Regularity.HierarchyFaceEncodingExact
-import SingletonTransfer.Regularity.PolyadRegularity
-import SingletonTransfer.Regularity.LocalPairProfileRead
+module
+
+public import SingletonTransfer.Regularity.RankTwoBoundaryVolumes
+public import SingletonTransfer.Regularity.HierarchyFaceEncodingExact
+public import SingletonTransfer.Regularity.PolyadRegularity
+public import SingletonTransfer.Regularity.LocalPairProfileRead
 
 /-!
 # The actual reduced face partition of a balanced pair hierarchy
@@ -12,6 +14,8 @@ complete local hierarchy profile. The resulting face partition has exactly
 `a 2` vertices in every reduced class, and every actual triple polyad has
 the nominal volume `n^3 / (a 2)^3`, with the original balance error.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Reduced.RoundIteration
-import SingletonTransfer.Reduced.RoundConclusion
+module
+
+public import SingletonTransfer.Reduced.RoundIteration
+public import SingletonTransfer.Reduced.RoundConclusion
 
 /-!
 # Density-preserving contraction of finite reduced hypergraphs
@@ -14,6 +16,8 @@ This proves the finite contraction step in LSWZ Lemma 2.6. The full profile
 family is used in the sampling budget, which enlarges the sufficient sample
 length while keeping it independent of the final index-set size.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ReducedGraph
 

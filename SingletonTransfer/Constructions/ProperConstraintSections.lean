@@ -1,8 +1,12 @@
-import SingletonTransfer.Constructions.LinearConstraintCounts
-import SingletonTransfer.Hypergraph.TestSystem
+module
+
+public import SingletonTransfer.Constructions.LinearConstraintCounts
+public import SingletonTransfer.Hypergraph.TestSystem
 
 /-! Proper overlaps of arbitrary constraints become actual full-face
 coordinate tests after the outside variables have been fixed. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteConstraints

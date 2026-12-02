@@ -1,5 +1,7 @@
-import SingletonTransfer.Constructions.Direct
-import Mathlib.Tactic.Ring
+module
+
+public import SingletonTransfer.Constructions.Direct
+public import Mathlib.Tactic.Ring
 
 /-!
 # Exact edge counts of the direct construction
@@ -7,6 +9,8 @@ import Mathlib.Tactic.Ring
 Every edge is uniquely a root edge, a child edge, or a bridge edge.  The proof
 constructs this finite bijection for the actual edge set of the gadget.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Direct
 

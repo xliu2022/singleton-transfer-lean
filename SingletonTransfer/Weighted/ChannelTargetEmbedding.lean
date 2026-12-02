@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.ChannelSourceEmbedding
+module
+
+public import SingletonTransfer.Weighted.ChannelSourceEmbedding
 
 /-! # Extending a channel along an actual target embedding -/
+
+@[expose] public section
 
 noncomputable section
 

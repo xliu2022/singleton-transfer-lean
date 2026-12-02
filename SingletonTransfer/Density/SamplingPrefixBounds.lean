@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.SamplingBounds
+module
+
+public import SingletonTransfer.Density.SamplingBounds
 
 /-! Uniform numerical tail bounds after conditioning on any fixed number of positions. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.SamplingBounds
 

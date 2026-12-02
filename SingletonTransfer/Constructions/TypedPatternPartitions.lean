@@ -1,5 +1,7 @@
-import SingletonTransfer.Constructions.TypedPatternGraph
-import SingletonTransfer.Constructions.FamilyJoinPartition
+module
+
+public import SingletonTransfer.Constructions.TypedPatternGraph
+public import SingletonTransfer.Constructions.FamilyJoinPartition
 
 /-!
 # Pulling an actual join partition back to every typed pattern
@@ -7,6 +9,8 @@ import SingletonTransfer.Constructions.FamilyJoinPartition
 The common type coloring comes from one finite graph. The returned
 partitions use that same coloring on every occurrence of every type.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.TupleSupport
-import SingletonTransfer.Palette.Embeddings
-import Mathlib.Data.Fintype.Sum
+module
+
+public import SingletonTransfer.Palette.TupleSupport
+public import SingletonTransfer.Palette.Embeddings
+public import Mathlib.Data.Fintype.Sum
 
 /-! Extend an actual embedding on all used colors while retaining every isolated source color. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

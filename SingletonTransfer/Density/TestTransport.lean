@@ -1,7 +1,11 @@
-import SingletonTransfer.Hypergraph.OneFreeCoordinate
-import SingletonTransfer.Density.Test
+module
+
+public import SingletonTransfer.Hypergraph.OneFreeCoordinate
+public import SingletonTransfer.Density.Test
 
 /-! # Coordinate-test density under exact vertex relabelling -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

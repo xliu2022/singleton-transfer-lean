@@ -1,4 +1,6 @@
-import SingletonTransfer.Hypergraph.PartiteRemovalTransfer
+module
+
+public import SingletonTransfer.Hypergraph.PartiteRemovalTransfer
 
 /-!
 # Quantitative removal interfaces for actual finite hypergraphs
@@ -7,6 +9,8 @@ These propositions state genuine edge deletions and actual finite copy
 counts. Their numerical parameters precede the host. The finite conversion
 below takes a proved partite removal theorem to ordinary removal.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.SamplingProbability
-import SingletonTransfer.Density.FiniteSamplingMoments
-import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
+module
+
+public import SingletonTransfer.Density.SamplingProbability
+public import SingletonTransfer.Density.FiniteSamplingMoments
+public import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
 
 /-! # Actual finite Hoeffding bounds for arbitrary bounded completion weights -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.HierarchyFaceProfiles
-import SingletonTransfer.Regularity.FixedBoundaryEmbeddingRelations
-import SingletonTransfer.Palette.FaceRealization
+module
+
+public import SingletonTransfer.Regularity.HierarchyFaceProfiles
+public import SingletonTransfer.Regularity.FixedBoundaryEmbeddingRelations
+public import SingletonTransfer.Palette.FaceRealization
 
 /-!
 # The actual regular face palette of a hierarchy and an original graph
@@ -9,6 +11,8 @@ Every allowed local profile is a nonempty original polyad. Its source
 relation consists of original host edges, is regular at its actual
 density, and meets the specified positive density threshold.
 -/
+
+@[expose] public section
 
 noncomputable section
 

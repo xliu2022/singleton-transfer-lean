@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.NestedHostRetention
+module
+
+public import SingletonTransfer.Regularity.NestedHostRetention
 
 /-!
 # Finite-prefix retention for actual changing host types
@@ -10,6 +12,8 @@ give an additive original-host budget for every finite prefix. The step
 embeddings and their local budgets remain explicit inputs; this module
 does not construct the geometric steps themselves.
 -/
+
+@[expose] public section
 
 noncomputable section
 

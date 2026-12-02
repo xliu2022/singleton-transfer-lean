@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.StrongTopCounting
-import SingletonTransfer.Regularity.TypedEmbedding
+module
+
+public import SingletonTransfer.Regularity.StrongTopCounting
+public import SingletonTransfer.Regularity.TypedEmbedding
 
 /-!
 # Strong actual embeddings with repeated cluster types
@@ -9,6 +11,8 @@ then determine a lower tolerance, a common top test count, and an order
 cutoff. Counting followed by collision removal produces an actual graph
 embedding with the prescribed, possibly noninjective, cluster projection.
 -/
+
+@[expose] public section
 
 noncomputable section
 

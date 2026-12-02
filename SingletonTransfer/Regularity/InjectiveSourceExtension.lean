@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.LabelEditBounds
+module
+
+public import SingletonTransfer.Regularity.LabelEditBounds
 
 /-!
 # Exact source edits after extension along an injection
@@ -7,6 +9,8 @@ A source on a smaller actual domain is extended to a fixed ambient domain.
 The ambient source is retained outside the injected image. Every edited
 point therefore has one and only one preimage, so its edit count is exact.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.PackedCellSplit
-import SingletonTransfer.Regularity.PrescribedSplitRegularity
+module
+
+public import SingletonTransfer.Regularity.PackedCellSplit
+public import SingletonTransfer.Regularity.PrescribedSplitRegularity
 
 /-!
 # Equitable regular colours approximating an arbitrary colour partition
@@ -9,6 +11,8 @@ to each new colour. Its prescribed splits control all tests simultaneously.
 The old regularity errors and the one-point equitable rounding error then
 give regularity at the common reciprocal density.
 -/
+
+@[expose] public section
 
 noncomputable section
 

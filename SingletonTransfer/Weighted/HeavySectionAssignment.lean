@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.HeavyAssignments
+module
+
+public import SingletonTransfer.Weighted.HeavyAssignments
 
 /-!
 # Heavy root assignments before choosing whole shadow slices
@@ -7,6 +9,8 @@ Only full-product independence is needed to choose an anchor. This keeps
 the conclusion usable when different colors in one factor need not
 cooccur, and the subsequent slice is a set rather than a singleton.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

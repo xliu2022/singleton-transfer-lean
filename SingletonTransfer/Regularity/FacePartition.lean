@@ -1,6 +1,8 @@
-import SingletonTransfer.Reduced.Basic
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Data.Fintype.Pi
+module
+
+public import SingletonTransfer.Reduced.Basic
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Data.Fintype.Pi
 
 /-!
 # Labelled face partitions and their polyads
@@ -15,6 +17,8 @@ surjectivity of the individual face partitions does not assert that every
 polyad has a clique.  The exact cardinality identities below retain the sizes
 of all fibers; no equal-size hypothesis is hidden in the construction.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

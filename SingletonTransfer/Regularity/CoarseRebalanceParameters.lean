@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.EquitableFaceSplit
+module
+
+public import SingletonTransfer.Regularity.EquitableFaceSplit
 
 /-!
 # Uniform budgets for coarse colour rebalancing
@@ -12,6 +14,8 @@ pays for all actual face-test concentration inequalities at that order.
 These are sufficient budgets for supplied finite coarse/fine structures;
 no existence of a coarse/fine structure is asserted here.
 -/
+
+@[expose] public section
 
 noncomputable section
 

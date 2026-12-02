@@ -1,5 +1,7 @@
-import SingletonTransfer.Cherry.TensorModel
-import SingletonTransfer.Hypergraph.PairCompletionCoordinates
+module
+
+public import SingletonTransfer.Cherry.TensorModel
+public import SingletonTransfer.Hypergraph.PairCompletionCoordinates
 
 /-!
 # Genuine evaluation models from separately approximated constituents
@@ -7,6 +9,8 @@ import SingletonTransfer.Hypergraph.PairCompletionCoordinates
 Each pair--external-vertex evaluation is read from its unique triangle.
 Thus the threshold relation and all-input completion degrees are exact.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.TensorModel

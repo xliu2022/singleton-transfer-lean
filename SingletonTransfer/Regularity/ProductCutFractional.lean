@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.ProductCutRegularity
-import SingletonTransfer.Weighted.FiniteRounding
+module
+
+public import SingletonTransfer.Regularity.ProductCutRegularity
+public import SingletonTransfer.Weighted.FiniteRounding
 
 /-! Product-cut bounds apply to genuine fractional products without size loss. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

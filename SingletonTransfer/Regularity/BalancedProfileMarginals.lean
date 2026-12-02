@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.BalancedProfileEdits
-import SingletonTransfer.Regularity.ComplexProfileSampling
-import SingletonTransfer.Regularity.AssignmentCylinderCounts
+module
+
+public import SingletonTransfer.Regularity.BalancedProfileEdits
+public import SingletonTransfer.Regularity.ComplexProfileSampling
+public import SingletonTransfer.Regularity.AssignmentCylinderCounts
 
 /-!
 # Exact marginalization of balanced complete profiles
@@ -11,6 +13,8 @@ exactly the cylinder of the local fibre. Cancelling the positive number of
 outside assignments therefore preserves the original relative balance error.
 The local denominator is the number of local profiles, not the ambient one.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.PinnedProductSampling
+module
+
+public import SingletonTransfer.Weighted.PinnedProductSampling
 
 /-!
 # Dimension-free perturbation of the actual pinned product marginals
@@ -7,6 +9,8 @@ All excluded values together number exactly `k`. Thus every pinned point
 differs from the uniform law on its prescribed section by at most `2k/n`,
 even when the product has arbitrarily many factors.
 -/
+
+@[expose] public section
 
 noncomputable section
 

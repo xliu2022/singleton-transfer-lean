@@ -1,6 +1,8 @@
-import SingletonTransfer.Constructions.RootCapacity
-import SingletonTransfer.Constructions.OrdinaryRoot
-import Mathlib.Topology.Order.Monotone
+module
+
+public import SingletonTransfer.Constructions.RootCapacity
+public import SingletonTransfer.Constructions.OrdinaryRoot
+public import Mathlib.Topology.Order.Monotone
 
 /-!
 # Root capacity of an indexed family
@@ -9,6 +11,8 @@ The family may have arbitrarily many palettes and different finite color types.
 Continuity of Φ passes from individual Lagrangians to their supremum. The simple
 ordinary constructions have the same supremum by the data-cloning estimate.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.RationalRemovalSchedules
+module
+
+public import SingletonTransfer.Regularity.RationalRemovalSchedules
 
 /-! Executable finite decisions and the classical proof-side decisions
 give exactly the same displayed counting schedule. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.ComplexPartition

@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.Product
-import SingletonTransfer.Palette.Embeddings
+module
+
+public import SingletonTransfer.Palette.Product
+public import SingletonTransfer.Palette.Embeddings
 
 /-! Actual finite product embeddings under a bijection of named factors. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

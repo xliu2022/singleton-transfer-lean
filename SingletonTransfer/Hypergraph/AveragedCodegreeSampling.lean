@@ -1,9 +1,13 @@
-import SingletonTransfer.Hypergraph.GeneralCodegree
-import SingletonTransfer.Palette.ConditionalSampling
-import SingletonTransfer.Weighted.PairwiseCollisionBound
-import SingletonTransfer.Weighted.FixedFreeSplit
+module
+
+public import SingletonTransfer.Hypergraph.GeneralCodegree
+public import SingletonTransfer.Palette.ConditionalSampling
+public import SingletonTransfer.Weighted.PairwiseCollisionBound
+public import SingletonTransfer.Weighted.FixedFreeSplit
 
 /-! # Actual averaged codegrees control sampling with one prescribed vertex -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.BoundedFaceCatalogueExtraction
-import SingletonTransfer.Palette.BoundedFaceCatalogueDecision
+module
+
+public import SingletonTransfer.Palette.BoundedFaceCatalogueExtraction
+public import SingletonTransfer.Palette.BoundedFaceCatalogueDecision
 
 /-!
 # The bounded catalogue at an arbitrary real degree threshold
@@ -8,6 +10,8 @@ The threshold is used only in finite cardinality inequalities. All palette
 data retain the original finite bounded encoding and all core links outside
 the prescribed family remain empty.
 -/
+
+@[expose] public section
 
 noncomputable section
 

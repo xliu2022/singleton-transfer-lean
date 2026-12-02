@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.AlignedSampling
-import SingletonTransfer.Weighted.BoxMean
+module
+
+public import SingletonTransfer.Weighted.AlignedSampling
+public import SingletonTransfer.Weighted.BoxMean
 
 /-!
 # Finite weighted conditional averages
@@ -9,6 +11,8 @@ Conditional averages are actual weighted fiber sums divided by fiber mass.
 Zero-mass cells have average zero. The weighted pairing identity is proved
 directly from these finite sums, including zero-mass cells.
 -/
+
+@[expose] public section
 
 noncomputable section
 

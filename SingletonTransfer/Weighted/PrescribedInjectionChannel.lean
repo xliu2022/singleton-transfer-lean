@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.PrescribedInjection
+module
+
+public import SingletonTransfer.Weighted.PrescribedInjection
 
 /-! The centered channel on actual unused values, with the uniform pin-count bound. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.PrescribedInjection

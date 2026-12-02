@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.CSPWeightedEmbedding
-import SingletonTransfer.Weighted.EquivMass
+module
+
+public import SingletonTransfer.Constructions.CSPWeightedEmbedding
+public import SingletonTransfer.Weighted.EquivMass
 
 /-! Ordered clause densities supply the actual support-based embedding hypothesis. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP

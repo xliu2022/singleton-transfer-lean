@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.RationalRankIterationBudget
+module
+
+public import SingletonTransfer.Regularity.RationalRankIterationBudget
 
 /-! The executable rational schedule satisfies the original real-valued rank iteration contract. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

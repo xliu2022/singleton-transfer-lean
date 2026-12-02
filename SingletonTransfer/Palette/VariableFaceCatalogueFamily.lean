@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.VariableFaceCatalogueRealThreshold
-import SingletonTransfer.Palette.EffectiveCoreAxisRealizations
+module
+
+public import SingletonTransfer.Palette.VariableFaceCatalogueRealThreshold
+public import SingletonTransfer.Palette.EffectiveCoreAxisRealizations
 
 /-!
 # The exhaustive finite list for finitely many prescribed cores
@@ -7,6 +9,8 @@ import SingletonTransfer.Palette.EffectiveCoreAxisRealizations
 The core identifier and every actual alphabet size are finite data.
 Duplicating this list supplies at least two factors, as in the manuscript.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.VariableFaceCatalogue
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HierarchyFaceEncodingExact
-import SingletonTransfer.Regularity.RankTwoBoundaryVolumes
+module
+
+public import SingletonTransfer.Regularity.HierarchyFaceEncodingExact
+public import SingletonTransfer.Regularity.RankTwoBoundaryVolumes
 
 /-!
 # Actual volumes of exact pair-profile encodings
@@ -7,6 +9,8 @@ import SingletonTransfer.Regularity.RankTwoBoundaryVolumes
 The encoded face partition has exactly the original pair-profile fibres.
 Its coarse-volume floor therefore follows from actual global balance.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.ComplexPartition

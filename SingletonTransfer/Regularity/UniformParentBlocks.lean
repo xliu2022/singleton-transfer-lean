@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.VertexRefinementClasses
-import SingletonTransfer.Regularity.InitialVertexPartitionBounds
+module
+
+public import SingletonTransfer.Regularity.VertexRefinementClasses
+public import SingletonTransfer.Regularity.InitialVertexPartitionBounds
 
 /-!
 # Uniform equal child classes preserving arbitrary parent colours
@@ -13,6 +15,8 @@ Every parent is cut into equal monochromatic actual subsets. Different
 children of the same parent remain jointly embedded, every parent has a
 child, and exact retained/discarded counts accompany the fractional bound.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.FacePartition
-import Mathlib.Data.Fintype.Card
-import Mathlib.Data.Set.Operations
+module
+
+public import SingletonTransfer.Regularity.FacePartition
+public import Mathlib.Data.Fintype.Card
+public import Mathlib.Data.Set.Operations
 
 /-!
 # Refining face partitions by actual witness sets
@@ -11,6 +13,8 @@ every refined face cell is nonempty and its number of labels is bounded by
 the old count times `2^q`. A union of `q` intersections of these face tests
 is measurable in the refined polyad profile.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.ChannelDeviation
-import SingletonTransfer.Weighted.HeavySectionNumeric
+module
+
+public import SingletonTransfer.Weighted.ChannelDeviation
+public import SingletonTransfer.Weighted.HeavySectionNumeric
 
 /-! # Scalar consequences of the proved event and moment bounds -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

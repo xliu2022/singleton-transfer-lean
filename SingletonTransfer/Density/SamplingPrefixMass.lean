@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.SamplingPrefixExistence
+module
+
+public import SingletonTransfer.Density.SamplingPrefixExistence
 
 /-! A quantitative mass bound for simultaneous injective prefix samples. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.SamplingProbability

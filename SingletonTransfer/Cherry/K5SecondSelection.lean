@@ -1,6 +1,10 @@
-import SingletonTransfer.Cherry.K5BicolouredModel
+module
+
+public import SingletonTransfer.Cherry.K5BicolouredModel
 
 /-! The two large candidate grids intersect the selected 145-neighbourhood. -/
+
+@[expose] public section
 
 noncomputable section
 

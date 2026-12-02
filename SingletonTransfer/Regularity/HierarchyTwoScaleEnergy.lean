@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.HierarchyHostRegularity
+module
+
+public import SingletonTransfer.Regularity.HierarchyHostRegularity
 
 /-!
 # Hierarchy-preserving two-scale regularization with the raw energy gap
@@ -14,6 +16,8 @@ Absorption produces coherent hierarchies with exactly the same actual
 polyad fibers and energies. Smaller-rank labels are retained. The replaced
 layer is not asserted to be balanced or equitable.
 -/
+
+@[expose] public section
 
 noncomputable section
 

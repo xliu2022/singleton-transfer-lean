@@ -1,10 +1,12 @@
-import SingletonTransfer.Palette.ShadowSelectorParameters
-import SingletonTransfer.Palette.ShadowCoordinateBudget
-import SingletonTransfer.Palette.ShadowSelectorStars
-import SingletonTransfer.Palette.RootSectionLabels
-import SingletonTransfer.Palette.StarCliqueDeficiency
-import SingletonTransfer.Weighted.HeavySectionAssignment
-import SingletonTransfer.Weighted.SetSliceAssignments
+module
+
+public import SingletonTransfer.Palette.ShadowSelectorParameters
+public import SingletonTransfer.Palette.ShadowCoordinateBudget
+public import SingletonTransfer.Palette.ShadowSelectorStars
+public import SingletonTransfer.Palette.RootSectionLabels
+public import SingletonTransfer.Palette.StarCliqueDeficiency
+public import SingletonTransfer.Weighted.HeavySectionAssignment
+public import SingletonTransfer.Weighted.SetSliceAssignments
 
 /-!
 # The actual weighted dense-shadow product selector
@@ -14,6 +16,8 @@ clique distribution, heavy section, shadow slice, root label, and forbidden
 homomorphism used below is constructed from the actual palettes. The
 numerical hypotheses are isolated in a scalar parameter record.
 -/
+
+@[expose] public section
 
 noncomputable section
 

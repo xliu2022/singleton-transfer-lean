@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.DirectedNormalization
+module
+
+public import SingletonTransfer.Density.DirectedNormalization
 
 /-! Computable canonical labels for finite families with explicit encodings. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

@@ -1,7 +1,9 @@
-import SingletonTransfer.Cherry.K5ConditionedModel
-import SingletonTransfer.Cherry.K5DegreeNumerics
-import SingletonTransfer.Cherry.K5ColourBalance
-import SingletonTransfer.Cherry.K5PairFractions
+module
+
+public import SingletonTransfer.Cherry.K5ConditionedModel
+public import SingletonTransfer.Cherry.K5DegreeNumerics
+public import SingletonTransfer.Cherry.K5ColourBalance
+public import SingletonTransfer.Cherry.K5PairFractions
 
 /-!
 # Bicoloured reduced incidence systems of monochromatic degree above one third
@@ -9,6 +11,8 @@ import SingletonTransfer.Cherry.K5PairFractions
 The index bound is chosen before the alphabet and all probability weights.
 The output is an actual ten-edge five-vertex witness.
 -/
+
+@[expose] public section
 
 noncomputable section
 

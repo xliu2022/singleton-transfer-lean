@@ -1,8 +1,12 @@
-import SingletonTransfer.Cherry.K5AvoidingTransversals
-import SingletonTransfer.Cherry.K5PairDensity
+module
+
+public import SingletonTransfer.Cherry.K5AvoidingTransversals
+public import SingletonTransfer.Cherry.K5PairDensity
 
 /-! Ordered triples, their actual pair faces and the reversal from
 deletion coordinates to the usual ij,ik,jk convention. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.K5Sampling

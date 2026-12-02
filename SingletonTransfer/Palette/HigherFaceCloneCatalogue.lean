@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.BoundedFaceCatalogue
-import SingletonTransfer.Constructions.CloneConstraintFaces
-import SingletonTransfer.Constructions.FiniteEdgeFamilyInput
+module
+
+public import SingletonTransfer.Palette.BoundedFaceCatalogue
+public import SingletonTransfer.Constructions.CloneConstraintFaces
+public import SingletonTransfer.Constructions.FiniteEdgeFamilyInput
 
 /-! # The actual clone cores and linear prescribed tuples used by the face catalogue -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FaceCatalogue
 

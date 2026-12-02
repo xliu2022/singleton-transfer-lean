@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.ComplexLabelEdits
-import SingletonTransfer.Regularity.ComplexProfileRestriction
-import SingletonTransfer.Regularity.DecodedLabelEdits
+module
+
+public import SingletonTransfer.Regularity.ComplexLabelEdits
+public import SingletonTransfer.Regularity.ComplexProfileRestriction
+public import SingletonTransfer.Regularity.DecodedLabelEdits
 
 /-!
 # Compatible decoding of actual multilayer hierarchies
@@ -11,6 +13,8 @@ an actual old-alphabet hierarchy and a global profile map which commute with
 actual vertex assignments. Errors on the face labels control the error of
 this explicitly constructed profile map.
 -/
+
+@[expose] public section
 
 noncomputable section
 

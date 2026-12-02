@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RefinementEnergy
-import SingletonTransfer.Regularity.LabelEditBounds
+module
+
+public import SingletonTransfer.Regularity.RefinementEnergy
+public import SingletonTransfer.Regularity.LabelEditBounds
 
 /-!
 # Energy stability under actual changes of the source
@@ -9,6 +11,8 @@ Polarization bounds the energy change by twice the weighted `L¹` change.
 For actual finite colourings the resulting bound uses actual changed-point
 counts, has no cell-volume hypothesis, and includes unused partition labels.
 -/
+
+@[expose] public section
 
 noncomputable section
 

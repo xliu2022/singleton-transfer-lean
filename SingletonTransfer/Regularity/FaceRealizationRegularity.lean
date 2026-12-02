@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.FaceRealizationRelations
+module
+
+public import SingletonTransfer.Regularity.FaceRealizationRelations
 
 /-!
 # Genuine lower and top regularity for finite palette realizations
@@ -7,6 +9,8 @@ Every edge uses its certified original polyad. Local profile consistency
 identifies all shared lower relations, while local injectivity of the type
 map transports the actual face tests without changing any parameter.
 -/
+
+@[expose] public section
 
 noncomputable section
 

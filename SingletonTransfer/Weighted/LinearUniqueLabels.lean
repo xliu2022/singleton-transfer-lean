@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.LinearChromaticWitness
-import SingletonTransfer.Hypergraph.Faces
+module
+
+public import SingletonTransfer.Constructions.LinearChromaticWitness
+public import SingletonTransfer.Hypergraph.Faces
 
 /-! # A high-chromatic linear constraint selects a clone with at most one label -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,8 +1,12 @@
-import SingletonTransfer.Regularity.RationalCountingInstances
-import SingletonTransfer.Density.CountingHypergraphRemoval
+module
+
+public import SingletonTransfer.Regularity.RationalCountingInstances
+public import SingletonTransfer.Density.CountingHypergraphRemoval
 
 /-! The genuine cleaning/counting proof with an explicit rational copy
 modulus, given the displayed forward source-complexity bound. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.KGraph

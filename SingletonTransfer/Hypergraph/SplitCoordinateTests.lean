@@ -1,4 +1,6 @@
-import SingletonTransfer.Hypergraph.OneFreeCoordinate
+module
+
+public import SingletonTransfer.Hypergraph.OneFreeCoordinate
 
 /-!
 # Splitting one coordinate from the remaining coordinates
@@ -8,6 +10,8 @@ coordinate and a relation on all the other coordinates. At arity three
 they give the usual vertex–pair tests, including tuples with repetitions
 in the tested domain.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.TestSystem
 

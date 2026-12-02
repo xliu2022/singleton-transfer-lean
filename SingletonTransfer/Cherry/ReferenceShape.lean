@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.EvaluationNaturality
-import SingletonTransfer.Cherry.OrderedReservoir
+module
+
+public import SingletonTransfer.Cherry.EvaluationNaturality
+public import SingletonTransfer.Cherry.OrderedReservoir
 
 /-! One fixed five-index reference law is shared by every source order. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.ReferenceShape

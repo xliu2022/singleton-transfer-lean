@@ -1,5 +1,7 @@
-import SingletonTransfer.Density.UniformRankThreeUpper
-import SingletonTransfer.Theorems.UniformPaletteTransfer
+module
+
+public import SingletonTransfer.Density.UniformRankThreeUpper
+public import SingletonTransfer.Theorems.UniformPaletteTransfer
 
 /-!
 # The full uniform rank-three finite-family-to-single-graph transfer
@@ -9,6 +11,8 @@ palette-capacity transformation. The unconditional actual uniform density
 characterization now identifies both capacities with the corresponding
 uniform Turán densities, completing this transfer in rank three.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.UniformPaletteTransfer
 

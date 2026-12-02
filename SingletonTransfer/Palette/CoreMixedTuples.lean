@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.CoreFacePalette
+module
+
+public import SingletonTransfer.Palette.CoreFacePalette
 
 /-! # A literal ordering of a core face followed by one auxiliary extension -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CoreFacePalette
 

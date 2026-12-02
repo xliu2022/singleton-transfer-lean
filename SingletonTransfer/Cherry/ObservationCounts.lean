@@ -1,7 +1,9 @@
-import SingletonTransfer.Cherry.IncidenceCoordinates
-import SingletonTransfer.Cherry.EvaluationModel
-import SingletonTransfer.Weighted.NestedLaws
-import SingletonTransfer.Reduced.SamplingProducts
+module
+
+public import SingletonTransfer.Cherry.IncidenceCoordinates
+public import SingletonTransfer.Cherry.EvaluationModel
+public import SingletonTransfer.Weighted.NestedLaws
+public import SingletonTransfer.Reduced.SamplingProducts
 
 /-!
 # Counts of actual evaluation edges as tests of pair observation laws
@@ -11,6 +13,8 @@ pairs. The event is exactly the product of the source graph's edge tests.
 Law replacement therefore has an error bounded by the sum over actual
 source pairs, independently of the evaluation alphabet.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry

@@ -1,5 +1,7 @@
-import SingletonTransfer.Cherry.TensorCriterion
-import SingletonTransfer.Density.DirectedWeightedSeeds
+module
+
+public import SingletonTransfer.Cherry.TensorCriterion
+public import SingletonTransfer.Density.DirectedWeightedSeeds
 
 /-!
 # Uniform positive tensor margins before every constituent alphabet
@@ -8,6 +10,8 @@ The seed fixes a positive count before the product-cut error, the step
 alphabet, and the required index order. Every constituent is approximated
 separately, and the exact linear-support bound recovers a positive original count.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry

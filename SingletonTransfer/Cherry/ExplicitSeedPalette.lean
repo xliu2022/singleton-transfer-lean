@@ -1,9 +1,13 @@
-import SingletonTransfer.Cherry.TernarySeedDensity
-import Mathlib.Data.Fintype.Sum
+module
+
+public import SingletonTransfer.Cherry.TernarySeedDensity
+public import Mathlib.Data.Fintype.Sum
 
 /-! The explicit palette with three F₃ data colours and `q` named roots.
 Each root has weight `2/(2q+3)` and each data colour has weight `1/(2q+3)`.
 Repeated roots are allowed unless all three inputs are that same root. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CherrySeed
 

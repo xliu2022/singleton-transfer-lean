@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.LocalSubprofileRead
-import SingletonTransfer.Regularity.ParentPairSubfaces
+module
+
+public import SingletonTransfer.Regularity.LocalSubprofileRead
+public import SingletonTransfer.Regularity.ParentPairSubfaces
 
 /-!
 # Decoding an old raw upper-face profile from an actual child lower-face hierarchy
@@ -10,6 +12,8 @@ profile, applying the actual lower-face decoders, and returning to each old
 lower-face alphabet gives one old upper-face profile. On a parent-crossing upper-face
 it agrees exactly whenever its all decoded lower-face values agree.
 -/
+
+@[expose] public section
 
 noncomputable section
 

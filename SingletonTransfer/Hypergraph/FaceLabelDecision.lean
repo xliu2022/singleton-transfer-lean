@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.RootFaceLabels
-import Mathlib.Data.Nat.Find
+module
+
+public import SingletonTransfer.Hypergraph.RootFaceLabels
+public import Mathlib.Data.Nat.Find
 
 /-!
 # Finite decisions for face-label obstructions
@@ -9,6 +11,8 @@ copy is checked by enumerating vertex functions, testing injectivity and
 edge preservation, and then inspecting every source edge-face. These are
 executable decisions for the original predicates involving actual embeddings.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.RankHostGeometrySourceAlternative
+module
+
+public import SingletonTransfer.Regularity.RankHostGeometrySourceAlternative
 
 /-!
 # The same successful rank geometry inside another host
@@ -8,6 +10,8 @@ label and local source edit. The actual discarded vertices satisfy the
 usual composition budget. This terminal transport makes no energy claim
 about the auxiliary outside partition.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.BlowupEmbeddings
-import SingletonTransfer.Weighted.DenseBox
-import SingletonTransfer.Weighted.FiniteMeanInstances
+module
+
+public import SingletonTransfer.Palette.BlowupEmbeddings
+public import SingletonTransfer.Weighted.DenseBox
+public import SingletonTransfer.Weighted.FiniteMeanInstances
 
 /-! The exact weighted Jensen lower bound for complete directed blowups. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

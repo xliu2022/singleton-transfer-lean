@@ -1,6 +1,8 @@
-import SingletonTransfer.Theorems.SingleCoreAxisSelector
-import SingletonTransfer.Hypergraph.FiniteManuscriptRootConcentration
-import SingletonTransfer.Palette.SingleCoreAxisCompiler
+module
+
+public import SingletonTransfer.Theorems.SingleCoreAxisSelector
+public import SingletonTransfer.Hypergraph.FiniteManuscriptRootConcentration
+public import SingletonTransfer.Palette.SingleCoreAxisCompiler
 
 /-!
 # The product selector for every manuscript-admissible finite order
@@ -10,6 +12,8 @@ root-section exclusions. The final theorem assumes exactly the finite
 order conditions printed in the manuscript and adds no asymptotic cutoff.
 The type space remains the exact zero/one-core space.
 -/
+
+@[expose] public section
 
 noncomputable section
 

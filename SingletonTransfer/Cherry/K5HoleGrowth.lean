@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.K5HoleGrowthConstruction
+module
+
+public import SingletonTransfer.Cherry.K5HoleGrowthConstruction
 
 /-! The full hole-growth alternative of Lemma 4.17. The input accuracy
 is chosen independently of the index and vertex types. -/
+
+@[expose] public section
 
 noncomputable section
 

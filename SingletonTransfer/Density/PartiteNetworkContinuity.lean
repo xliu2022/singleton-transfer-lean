@@ -1,5 +1,7 @@
-import SingletonTransfer.Density.PartiteNetwork
-import Mathlib.Topology.Algebra.Polynomial
+module
+
+public import SingletonTransfer.Density.PartiteNetwork
+public import Mathlib.Topology.Algebra.Polynomial
 
 /-!
 # Finite closed repair choices for weighted partite networks
@@ -9,6 +11,8 @@ subnetwork deletion cost are ordinary finite polynomials in the weights.
 The existence of a copy-free subnetwork within a fixed cost is therefore
 a finite union of closed conditions.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedPartite

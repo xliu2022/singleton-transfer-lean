@@ -1,6 +1,8 @@
-import SingletonTransfer.Theorems.HigherFaceCatalogueProduct
-import SingletonTransfer.Density.RationalFamilyTransformation
-import SingletonTransfer.Density.FullBlockCodegreeIdentity
+module
+
+public import SingletonTransfer.Theorems.HigherFaceCatalogueProduct
+public import SingletonTransfer.Density.RationalFamilyTransformation
+public import SingletonTransfer.Density.FullBlockCodegreeIdentity
 
 /-!
 # The simultaneous rational finite-family-to-singleton theorem in every uniformity
@@ -10,6 +12,8 @@ every coordinate-test system whose union has one free coordinate. The same
 output has the corresponding minimum-codegree density and lies outside
 the actual finite-family join class.
 -/
+
+@[expose] public section
 
 noncomputable section
 

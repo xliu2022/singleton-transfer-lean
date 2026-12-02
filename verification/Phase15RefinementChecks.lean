@@ -1,14 +1,18 @@
-import SingletonTransfer.Regularity.FaceRegularity
-import SingletonTransfer.Regularity.FaceRefinementCliqueTests
-import SingletonTransfer.Regularity.TrivialPartition
-import Mathlib.Tactic.FinCases
-import Mathlib.SetTheory.Cardinal.Finite
+module
+
+public import SingletonTransfer.Regularity.FaceRegularity
+public import SingletonTransfer.Regularity.FaceRefinementCliqueTests
+public import SingletonTransfer.Regularity.TrivialPartition
+public import Mathlib.Tactic.FinCases
+public import Mathlib.SetTheory.Cardinal.Finite
 
 /-!
 Kernel checks of attained-label compression and actual face-test semantics.
 Two identical tests on a singleton face distinguish only two patterns, not
 all four possible membership-bit strings. Empty test families add no labels.
 -/
+
+@[expose] public section
 
 noncomputable section
 

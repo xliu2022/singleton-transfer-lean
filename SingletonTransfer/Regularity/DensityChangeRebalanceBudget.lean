@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.FaceEnergyTransfer
+module
+
+public import SingletonTransfer.Regularity.FaceEnergyTransfer
 
 /-!
 # Energy budgets for changing prescribed colour densities
@@ -9,6 +11,8 @@ costs used when rebalancing each fine cell towards its coarse cell's colour
 distribution.  The bounds below retain the actual size of each constituent;
 they do not require a lower bound on individual fine-cell sizes.
 -/
+
+@[expose] public section
 
 noncomputable section
 

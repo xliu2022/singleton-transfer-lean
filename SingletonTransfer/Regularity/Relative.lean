@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.BoxMean
+module
+
+public import SingletonTransfer.Weighted.BoxMean
 
 /-!
 # Relative regularity and unnormalized discrepancies
@@ -7,6 +9,8 @@ All quantities are actual finite counts. Relative density is zero on an
 empty ambient set. Regularity controls density on large tests; the equivalent
 discrepancy estimates control every test, including small and empty ones.
 -/
+
+@[expose] public section
 
 noncomputable section
 

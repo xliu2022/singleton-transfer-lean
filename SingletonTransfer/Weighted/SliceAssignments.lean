@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.SetSections
-import Mathlib.Data.Finset.Sigma
+module
+
+public import SingletonTransfer.Weighted.SetSections
+public import Mathlib.Data.Finset.Sigma
 
 /-!
 # Finite assignments of roots to coordinate slices
@@ -8,6 +10,8 @@ An assignment records either no slice or one coordinate and color. The color
 sets, root counts, coverage estimate, and grouped union bound below are all
 computed from this finite assignment.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

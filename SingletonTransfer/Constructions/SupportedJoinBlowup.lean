@@ -1,10 +1,14 @@
-import SingletonTransfer.Constructions.DirectedJoinPartition
-import SingletonTransfer.Palette.TupleSupport
-import SingletonTransfer.Palette.BlowupEmbeddings
-import Mathlib.Combinatorics.Pigeonhole
+module
+
+public import SingletonTransfer.Constructions.DirectedJoinPartition
+public import SingletonTransfer.Palette.TupleSupport
+public import SingletonTransfer.Palette.BlowupEmbeddings
+public import Mathlib.Combinatorics.Pigeonhole
 
 /-! A finite blowup restores every isolated source colour after a
 join obstruction has been constructed on the actual tuple supports. -/
+
+@[expose] public section
 
 noncomputable section
 

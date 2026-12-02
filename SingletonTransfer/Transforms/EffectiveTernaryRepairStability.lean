@@ -1,6 +1,8 @@
-import SingletonTransfer.Transforms.TernaryPolynomialSemantics
-import SingletonTransfer.Transforms.TernaryPolynomialApproximation
-import SingletonTransfer.Transforms.RationalPolynomialGridSearch
+module
+
+public import SingletonTransfer.Transforms.TernaryPolynomialSemantics
+public import SingletonTransfer.Transforms.TernaryPolynomialApproximation
+public import SingletonTransfer.Transforms.RationalPolynomialGridSearch
 
 /-!
 # Executable uniform ternary repair stability
@@ -10,6 +12,8 @@ Its predicate checks only rational polynomial values on a finite grid.
 The theorem covers every real deficient capacity and every actual mass
 vector in the required range, before any palette is chosen.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

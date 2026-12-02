@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FamilyFaceRegularity
-import SingletonTransfer.Regularity.HostFaceRegularity
+module
+
+public import SingletonTransfer.Regularity.FamilyFaceRegularity
+public import SingletonTransfer.Regularity.HostFaceRegularity
 
 /-!
 # Actual irregular-clique counts for a family of hosts
@@ -8,6 +10,8 @@ The same refinement works for every host in a finite family. The normalized
 bad mass is converted to actual clique counts in each constituent, using the
 existing identification of face tests with genuine hypergraph clique tests.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ApproximateRefinementEnergy
+module
+
+public import SingletonTransfer.Regularity.ApproximateRefinementEnergy
 
 /-!
 # Energy retained by compatible approximate hierarchy decoding
@@ -9,6 +11,8 @@ global decoder. Their measured face-label errors pay for all lost energy.
 Source-relation changes can then be charged separately on the same new
 hierarchy, using actual assignment counts throughout.
 -/
+
+@[expose] public section
 
 noncomputable section
 

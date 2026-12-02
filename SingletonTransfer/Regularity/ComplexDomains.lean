@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.AssignmentFibers
-import Mathlib.Data.Finset.Max
+module
+
+public import SingletonTransfer.Regularity.AssignmentFibers
+public import Mathlib.Data.Finset.Max
 
 /-!
 # Actual domains of finite partite complexes
@@ -9,6 +11,8 @@ subfaces. Each face has an actual finite relation. The lower domain of a
 face imposes every proper nonempty subface relation. Deleting a largest
 face preserves the pattern and leaves all of that face's lower conditions.
 -/
+
+@[expose] public section
 
 noncomputable section
 

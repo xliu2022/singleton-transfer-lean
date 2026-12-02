@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.TothProductExpansion
-import Mathlib.Logic.Equiv.Prod
+module
+
+public import SingletonTransfer.Weighted.TothProductExpansion
+public import Mathlib.Logic.Equiv.Prod
 
 /-! # Finite dependent tensor products preserve independent-neighborhood expansion -/
+
+@[expose] public section
 
 noncomputable section
 

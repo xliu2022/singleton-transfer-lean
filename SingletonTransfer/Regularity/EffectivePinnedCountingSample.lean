@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.PinnedHostSourceStabilization
-import SingletonTransfer.Regularity.SampledHostFacePalette
-import SingletonTransfer.Regularity.UniformFaceRealizationCoefficient
-import SingletonTransfer.Regularity.PinnedPaletteNumerics
-import SingletonTransfer.Density.RationalSamplingPrefix
+module
+
+public import SingletonTransfer.Regularity.PinnedHostSourceStabilization
+public import SingletonTransfer.Regularity.SampledHostFacePalette
+public import SingletonTransfer.Regularity.UniformFaceRealizationCoefficient
+public import SingletonTransfer.Regularity.PinnedPaletteNumerics
+public import SingletonTransfer.Density.RationalSamplingPrefix
 
 /-! # An executable rational cutoff for the pinned counting sample -/
+
+@[expose] public section
 
 noncomputable section
 

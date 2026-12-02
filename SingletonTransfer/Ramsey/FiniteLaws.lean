@@ -1,5 +1,7 @@
-import SingletonTransfer.Ramsey.FiniteFamily
-import SingletonTransfer.Weighted.LawGrid
+module
+
+public import SingletonTransfer.Ramsey.FiniteFamily
+public import SingletonTransfer.Weighted.LawGrid
 
 /-!
 # Simultaneous ordered homogenization of finite probability observations
@@ -9,6 +11,8 @@ finite face Ramsey theory therefore supplies one increasing index set on
 which all discrete records agree and every law of the same ordered shape
 is close in the full finite law distance.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Ramsey

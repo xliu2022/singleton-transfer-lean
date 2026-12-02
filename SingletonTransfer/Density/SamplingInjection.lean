@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.FiniteSamplingMoments
-import Mathlib.Logic.Equiv.Set
+module
+
+public import SingletonTransfer.Density.FiniteSamplingMoments
+public import Mathlib.Logic.Equiv.Set
 
 /-! Exact conditioning on an arbitrary injective list of sample positions. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.SamplingProbability

@@ -1,11 +1,14 @@
-import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
-import Mathlib.Topology.Algebra.Ring.Real
-import Mathlib.Topology.Order.Compact
-import Mathlib.Data.Fintype.CardEmbedding
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Positivity
+module
+
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
+public import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
+public import Mathlib.Topology.Algebra.Ring.Real
+public import Mathlib.Topology.Order.Compact
+public import Mathlib.Data.Fintype.CardEmbedding
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Positivity
 
 /-!
 # Balancing root weights
@@ -14,6 +17,8 @@ The elementary symmetric sum of nonnegative weights with prescribed total
 is largest at equal weights.  The proof uses pair averaging and compactness:
 among maximizers choose one with least squared norm, which must be constant.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Density.Ordinary
+module
+
+public import SingletonTransfer.Density.Ordinary
 
 /-!
 # The actual finite-family join class in arbitrary uniformity
@@ -6,6 +8,8 @@ import SingletonTransfer.Density.Ordinary
 The data part is forbidden-family free in the injective sense.  Independent
 parts and isolated vertices are retained exactly by pullback along embeddings.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

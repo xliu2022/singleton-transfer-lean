@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Weighted.SetSections
 
 /-!
 # Uniform section bounds at an unlabelled color
@@ -9,6 +11,8 @@ the small missing-shadow mass. All other primary sections are bounded
 by cross-independence. This controls every color, not merely almost all
 colors with respect to the factor weight.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.DecodedHierarchyEnergy
-import SingletonTransfer.Regularity.ComplexRefinement
+module
+
+public import SingletonTransfer.Regularity.DecodedHierarchyEnergy
+public import SingletonTransfer.Regularity.ComplexRefinement
 
 /-!
 # Compatible hierarchy decoding on every actual constituent
@@ -9,6 +11,8 @@ actual profile factors through the new local profile. A global profile
 error bound bounds each local error fraction by exact cylinder counts.
 Thus no unrelated constituent decoders or volume assumptions are needed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

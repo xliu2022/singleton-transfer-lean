@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.GeneralCodegreeForcing
+module
+
+public import SingletonTransfer.Density.GeneralCodegreeForcing
 
 /-! Finite families with two or three different actual vertex types. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

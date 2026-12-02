@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.K5FiniteAveraging
-import SingletonTransfer.Cherry.K5FiveIndices
+module
+
+public import SingletonTransfer.Cherry.K5FiniteAveraging
+public import SingletonTransfer.Cherry.K5FiveIndices
 
 /-! Many uniformly dense links contain an actual five-index witness. -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.CoordinateClassCapacity
-import SingletonTransfer.Constructions.RootCoordinateCapacity
-import SingletonTransfer.Theorems.RootClassCapacity
+module
+
+public import SingletonTransfer.Palette.CoordinateClassCapacity
+public import SingletonTransfer.Constructions.RootCoordinateCapacity
+public import SingletonTransfer.Theorems.RootClassCapacity
 
 /-!
 # The vertex–pair capacity of the full root-deletion class
@@ -10,6 +12,8 @@ data palettes. The upper bound includes empty deleted data parts. For the
 reverse bound one isolated data color permits the attained root formula,
 and continuity of Phi passes through the unrestricted class supremum.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

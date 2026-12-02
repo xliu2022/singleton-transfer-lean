@@ -1,9 +1,13 @@
-import SingletonTransfer.Density.EffectiveDirectedCatalogueUpper
-import SingletonTransfer.Palette.DirectedCatalogueSearch
-import SingletonTransfer.Density.DirectedCatalogueBounds
-import SingletonTransfer.Density.DirectedRationalFamily
+module
+
+public import SingletonTransfer.Density.EffectiveDirectedCatalogueUpper
+public import SingletonTransfer.Palette.DirectedCatalogueSearch
+public import SingletonTransfer.Density.DirectedCatalogueBounds
+public import SingletonTransfer.Density.DirectedRationalFamily
 
 /-! A complete executable directed singleton construction on finitely labelled input families. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FiniteVariableDirectedFamily
 

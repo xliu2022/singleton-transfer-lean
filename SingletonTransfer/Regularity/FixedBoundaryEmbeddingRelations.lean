@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.RankThreeReducedEmbedding
+module
+
+public import SingletonTransfer.Regularity.RankThreeReducedEmbedding
 
 /-!
 # Coherent relations for lifting with a fixed lower profile
@@ -8,6 +10,8 @@ the source-rank relations by original host edges inside that profile leaves
 all lower boundaries unchanged. Genuine full-profile realizability makes
 the lower regularity hypotheses unconditional on those same relations.
 -/
+
+@[expose] public section
 
 noncomputable section
 

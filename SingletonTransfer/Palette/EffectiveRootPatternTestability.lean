@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.RootPatternTestability
-import SingletonTransfer.Constructions.EffectiveMixedCSPTestability
+module
+
+public import SingletonTransfer.Palette.RootPatternTestability
+public import SingletonTransfer.Constructions.EffectiveMixedCSPTestability
 
 /-! A computable rational local cutoff controls actual weighted invalid
 root patterns, uniformly before all palette orders and real weights. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

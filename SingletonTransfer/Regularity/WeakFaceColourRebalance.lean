@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.ExceptionalEnergyRebalance
-import SingletonTransfer.Regularity.CoarseRebalanceParameters
-import SingletonTransfer.Regularity.WeakCellExceptionBudget
+module
+
+public import SingletonTransfer.Regularity.ExceptionalEnergyRebalance
+public import SingletonTransfer.Regularity.CoarseRebalanceParameters
+public import SingletonTransfer.Regularity.WeakCellExceptionBudget
 
 /-!
 # Actual face-colour rebalancing from weak fine regularity
@@ -17,6 +19,8 @@ and aggregate the disjoint discrepancies on each actual coarse cell.
 The same global recolouring has coarse face regularity and the requested
 actual edit bound.
 -/
+
+@[expose] public section
 
 noncomputable section
 

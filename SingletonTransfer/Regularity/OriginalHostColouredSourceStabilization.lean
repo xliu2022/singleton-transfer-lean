@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.OriginalHostRankSourceStabilization
-import SingletonTransfer.Regularity.EqualHostSubdivision
+module
+
+public import SingletonTransfer.Regularity.OriginalHostRankSourceStabilization
+public import SingletonTransfer.Regularity.EqualHostSubdivision
 
 /-! # Original-host source stabilization preserving arbitrary finite vertex colors
 
@@ -8,6 +10,8 @@ the original host. The final equal classes are monochromatic for those
 labels, and the complexity bound is still fixed before every terminal
 class-order and divisibility request.
 -/
+
+@[expose] public section
 
 noncomputable section
 

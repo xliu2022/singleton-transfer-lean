@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.ExplicitCoarseFaceRebalance
-import SingletonTransfer.Regularity.FixedEnergyFaceRebalance
+module
+
+public import SingletonTransfer.Regularity.ExplicitCoarseFaceRebalance
+public import SingletonTransfer.Regularity.FixedEnergyFaceRebalance
 
 /-! Actual selected-coarse recolouring with an explicit source tolerance. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

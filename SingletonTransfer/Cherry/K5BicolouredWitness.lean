@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.K5FirstSelection
-import SingletonTransfer.Cherry.K5SecondSelection
+module
+
+public import SingletonTransfer.Cherry.K5FirstSelection
+public import SingletonTransfer.Cherry.K5SecondSelection
 
 /-! A simultaneous witness of all ten edges from monochromatic class degrees. -/
+
+@[expose] public section
 
 noncomputable section
 

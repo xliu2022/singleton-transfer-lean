@@ -1,6 +1,8 @@
-import SingletonTransfer.Reduced.SamplingBasic
-import SingletonTransfer.Weighted.AlignedSampling
-import Mathlib.Data.Fintype.CardEmbedding
+module
+
+public import SingletonTransfer.Reduced.SamplingBasic
+public import SingletonTransfer.Weighted.AlignedSampling
+public import Mathlib.Data.Fintype.CardEmbedding
 
 /-!
 # Exact single-position marginals of actual uniform injections
@@ -9,6 +11,8 @@ The sample space consists of the finite type of embeddings. Permuting the
 target shows that every value has the same fiber weight; normalization then
 gives the uniform marginal. No probabilistic representation is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

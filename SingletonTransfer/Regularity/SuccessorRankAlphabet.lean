@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HierarchyAlphabetTransport
-import SingletonTransfer.Regularity.RankSourceSuccess
+module
+
+public import SingletonTransfer.Regularity.HierarchyAlphabetTransport
+public import SingletonTransfer.Regularity.RankSourceSuccess
 
 /-!
 # Adding one future rank alphabet without changing any actual old label
@@ -8,6 +10,8 @@ The next rank may be chosen after the complete lower geometry. Exact
 alphabet transport preserves every actual old relation and a successful
 regular source, including its unchanged total edit count.
 -/
+
+@[expose] public section
 
 noncomputable section
 

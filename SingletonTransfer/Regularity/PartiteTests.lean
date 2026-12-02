@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.PartiteClique
-import SingletonTransfer.Regularity.CliqueRegular
+module
+
+public import SingletonTransfer.Regularity.PartiteClique
+public import SingletonTransfer.Regularity.CliqueRegular
 
 /-!
 # Local and unordered crossing clique-union tests
@@ -8,6 +10,8 @@ The local tests are unions of clique domains of actual subrelations of the
 lower face relations. Their unordered images are exactly the crossing parts
 of unions of cliques of actual lower subgraphs. Both directions are proved.
 -/
+
+@[expose] public section
 
 noncomputable section
 

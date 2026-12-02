@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.DecodedLabelEdits
-import SingletonTransfer.Regularity.RankColourApproximation
-import SingletonTransfer.Regularity.ComplexLabelEdits
+module
+
+public import SingletonTransfer.Regularity.DecodedLabelEdits
+public import SingletonTransfer.Regularity.RankColourApproximation
+public import SingletonTransfer.Regularity.ComplexLabelEdits
 
 /-!
 # Global error of actual rank approximation
@@ -10,6 +12,8 @@ lower profile of the actual vertices. Its global error is the same fraction
 as its error on each lower boundary. Changes in those lower profiles are
 explicitly charged when another approximation is composed with it.
 -/
+
+@[expose] public section
 
 noncomputable section
 

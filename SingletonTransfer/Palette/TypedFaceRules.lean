@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.HigherFaces
+module
+
+public import SingletonTransfer.Palette.HigherFaces
 
 /-!
 # Actual finite graphs defined by complete typed face rules
@@ -7,6 +9,8 @@ Only faces of sizes two through `k-1` are read. An edge is admitted when
 one of its injective orderings satisfies the rule; no invariance or
 representation assumption is needed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

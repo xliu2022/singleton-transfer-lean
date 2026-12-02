@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.Directed
-import SingletonTransfer.Palette.CompletionInduced
+module
+
+public import SingletonTransfer.Density.Directed
+public import SingletonTransfer.Palette.CompletionInduced
 
 /-! Every sufficiently large high-codegree subset contains an actual input relation. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.DirectedDensity

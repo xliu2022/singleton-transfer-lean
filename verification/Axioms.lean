@@ -1,4 +1,8 @@
-import SingletonTransfer
+module
+
+public import SingletonTransfer
+
+@[expose] public section
 
 #print axioms SingletonTransfer.Direct.density_direct_eq
 #print axioms SingletonTransfer.Direct.direct_codegree_transfer

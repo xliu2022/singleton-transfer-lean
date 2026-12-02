@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.SharpCollision
-import SingletonTransfer.Palette.Blowup
+module
+
+public import SingletonTransfer.Palette.SharpCollision
+public import SingletonTransfer.Palette.Blowup
 
 /-!
 # Rainbow cloning with the manuscript's error bound
@@ -8,6 +10,8 @@ All data colors are copied L times, and exactly the tuples with distinct
 copies are retained. The projection is an actual homomorphism to the original
 palette, so every forbidden homomorphism remains forbidden.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.UniformInjectionExtension
-import SingletonTransfer.Weighted.RectangularPiKernel
+module
+
+public import SingletonTransfer.Weighted.UniformInjectionExtension
+public import SingletonTransfer.Weighted.RectangularPiKernel
 
 /-! # Actual coordinatewise injection laws and their punctured product sections -/
+
+@[expose] public section
 
 noncomputable section
 

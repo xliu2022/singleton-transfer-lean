@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.DenseSamples
-import Mathlib.Algebra.BigOperators.Option
+module
+
+public import SingletonTransfer.Weighted.DenseSamples
+public import Mathlib.Algebra.BigOperators.Option
 
 /-! # Literal root fibers, data fibers, and their coordinate sections -/
+
+@[expose] public section
 
 noncomputable section
 

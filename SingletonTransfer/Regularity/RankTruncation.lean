@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ComplexProfileRestriction
+module
+
+public import SingletonTransfer.Regularity.ComplexProfileRestriction
 
 /-!
 # Truncating actual label hierarchies by rank
@@ -7,6 +9,8 @@ Discarding higher-rank labels keeps every lower label and every lower
 actual relation unchanged. The same operation on independent profiles
 commutes with taking the profile of an actual assignment.
 -/
+
+@[expose] public section
 
 noncomputable section
 

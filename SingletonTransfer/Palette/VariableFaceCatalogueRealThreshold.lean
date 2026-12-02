@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.VariableFaceCatalogue
-import Mathlib.Algebra.Order.Floor.Ring
+module
+
+public import SingletonTransfer.Palette.VariableFaceCatalogue
+public import Mathlib.Algebra.Order.Floor.Ring
 
 /-!
 # Real catalogue thresholds are finite integer cutoffs
@@ -9,6 +11,8 @@ Thus every real threshold has exactly the same list as the rational
 threshold `ceil(d*n)/n`. The enumerator itself still takes ordinary
 rational data; this theorem identifies its exact real-threshold list.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.VariableFaceCatalogue
 

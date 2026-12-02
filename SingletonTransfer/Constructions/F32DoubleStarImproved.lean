@@ -1,6 +1,10 @@
-import SingletonTransfer.Constructions.F32DoubleStarBounds
+module
+
+public import SingletonTransfer.Constructions.F32DoubleStarBounds
 
 /-! # The improved double-star load when `K₄³` and a longer star are absent -/
+
+@[expose] public section
 
 namespace SingletonTransfer.F32.StarWitness
 

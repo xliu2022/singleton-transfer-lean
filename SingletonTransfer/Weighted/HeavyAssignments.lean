@@ -1,6 +1,8 @@
-import SingletonTransfer.Theorems.HeavySection
-import SingletonTransfer.Weighted.ProductIndependentSets
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Theorems.HeavySection
+public import SingletonTransfer.Weighted.ProductIndependentSets
+public import SingletonTransfer.Weighted.SetSections
 
 /-!
 # Assigning a heavy fiber to one coordinate slice
@@ -9,6 +11,8 @@ Each heavy independent fiber has a section of prescribed positive mass.
 Cross-independence of its other sections bounds the mass outside that slice.
 The assignment retains the number of fibers, including repeated slice choices.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

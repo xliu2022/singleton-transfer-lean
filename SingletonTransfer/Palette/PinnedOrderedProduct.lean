@@ -1,10 +1,14 @@
-import SingletonTransfer.Palette.PinnedOrderedCompletion
-import SingletonTransfer.Palette.Product
-import SingletonTransfer.Constructions.DirectedJoinPartition
-import SingletonTransfer.Weighted.PinnedConditionalProduct
-import SingletonTransfer.Weighted.ProductMeanLoss
+module
+
+public import SingletonTransfer.Palette.PinnedOrderedCompletion
+public import SingletonTransfer.Palette.Product
+public import SingletonTransfer.Constructions.DirectedJoinPartition
+public import SingletonTransfer.Weighted.PinnedConditionalProduct
+public import SingletonTransfer.Weighted.ProductMeanLoss
 
 /-! Actual completion laws in ordered products with reserved pins in distinct coordinates. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.PinnedProduct

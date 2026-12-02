@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ReducedComplexEmbedding
-import SingletonTransfer.Regularity.StrongTypedCounting
+module
+
+public import SingletonTransfer.Regularity.ReducedComplexEmbedding
+public import SingletonTransfer.Regularity.StrongTypedCounting
 
 /-!
 # Proportional actual counts from coherent reduced embeddings
@@ -9,6 +11,8 @@ also give a positive proportion of distinct actual embeddings. The top
 tolerance precedes every lower density, while the resulting count retains
 all prescribed cluster types and all isolated target vertices.
 -/
+
+@[expose] public section
 
 noncomputable section
 

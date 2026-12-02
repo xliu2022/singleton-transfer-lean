@@ -1,8 +1,10 @@
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
-import Mathlib.Analysis.Real.Sqrt
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
 
 /-!
 # Elementary bounds for a coordinate budget
@@ -11,6 +13,8 @@ Once one coordinate carries more than `1 - 1/(2*b)` of the budget, the
 remaining coordinates have total section mass below one half. A finite
 product estimate then gives the manuscript's lower bound `(1 - x j)/4`.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CoordinateBudget
 

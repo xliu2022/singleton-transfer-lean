@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.PiKernel
-import SingletonTransfer.Weighted.IndependentSets
+module
+
+public import SingletonTransfer.Weighted.PiKernel
+public import SingletonTransfer.Weighted.IndependentSets
 
 /-!
 # Independent sets in actual finite products of weighted kernels
@@ -7,6 +9,8 @@ import SingletonTransfer.Weighted.IndependentSets
 The product weights and kernel entries are the finite products defined in
 `PiKernel`. The operator estimate is supplied by the proved tensor theorem.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Constructions.LinearConstraintCounts
+module
+
+public import SingletonTransfer.Constructions.LinearConstraintCounts
 
 /-! # Exact coordinate transport of rectangle lower bounds -/
+
+@[expose] public section
 
 noncomputable section
 

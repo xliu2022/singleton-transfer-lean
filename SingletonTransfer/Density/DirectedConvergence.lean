@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.DirectedExtremal
-import SingletonTransfer.Density.DirectedSampling
+module
+
+public import SingletonTransfer.Density.DirectedExtremal
+public import SingletonTransfer.Density.DirectedSampling
 
 /-! The extremal directed minimum-codegree limit exists for every forbidden family. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.DirectedDensity
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.ChannelDeviation
+module
+
+public import SingletonTransfer.Weighted.ChannelDeviation
 
 /-! # Finite moments restricted to an actual event -/
+
+@[expose] public section
 
 noncomputable section
 

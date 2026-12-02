@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.GuardedJoinSections
-import SingletonTransfer.Palette.DirectedGuards
-import SingletonTransfer.Weighted.PairUniqueLabels
+module
+
+public import SingletonTransfer.Palette.GuardedJoinSections
+public import SingletonTransfer.Palette.DirectedGuards
+public import SingletonTransfer.Weighted.PairUniqueLabels
 
 /-! Two distinct full vertices cannot share two regular root labels. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

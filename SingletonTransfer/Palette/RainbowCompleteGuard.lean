@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.DirectedGuards
-import SingletonTransfer.Palette.FiniteSearch
+module
+
+public import SingletonTransfer.Palette.DirectedGuards
+public import SingletonTransfer.Palette.FiniteSearch
 
 /-! The complete rainbow relation supplies an actual member of every sufficiently large guard catalogue. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

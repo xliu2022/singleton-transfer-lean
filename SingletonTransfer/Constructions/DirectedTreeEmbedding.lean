@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.DirectedTree
-import SingletonTransfer.Palette.GreedyFamily
+module
+
+public import SingletonTransfer.Constructions.DirectedTree
+public import SingletonTransfer.Palette.GreedyFamily
 
 /-! Gluing actual disjoint roots and actual disjoint children, preserving all tuple positions. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.DirectedTree

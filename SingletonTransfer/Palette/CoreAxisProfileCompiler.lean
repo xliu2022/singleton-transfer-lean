@@ -1,12 +1,16 @@
-import SingletonTransfer.Palette.CoreAxisProfileCatalogue
-import SingletonTransfer.Constructions.TypedFaceGluing
-import SingletonTransfer.Constructions.TypedPatternGraphMembership
+module
+
+public import SingletonTransfer.Palette.CoreAxisProfileCatalogue
+public import SingletonTransfer.Constructions.TypedFaceGluing
+public import SingletonTransfer.Constructions.TypedPatternGraphMembership
 
 /-! # An actual finite graph forces common-profile type admissibility
 
 Every actual edge carries one coordinate profile, and that profile agrees
 with a single global label on each of its faces of size at least two.
 -/
+
+@[expose] public section
 
 noncomputable section
 

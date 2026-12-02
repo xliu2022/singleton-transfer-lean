@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.PairHostGeometryRehost
-import SingletonTransfer.Regularity.OrdinalHostCoordinates
+module
+
+public import SingletonTransfer.Regularity.PairHostGeometryRehost
+public import SingletonTransfer.Regularity.OrdinalHostCoordinates
 
 /-!
 # Numerical equal subdivision of actual old classes
@@ -9,6 +11,8 @@ injected children. Only its remainder is omitted. The number of children is
 fixed before the actual input, and a numerical order cutoff makes that
 remainder as small as requested while meeting a later inner order cutoff.
 -/
+
+@[expose] public section
 
 noncomputable section
 

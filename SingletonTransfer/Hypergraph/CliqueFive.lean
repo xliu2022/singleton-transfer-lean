@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.FaceFamily
+module
+
+public import SingletonTransfer.Palette.FaceFamily
 
 /-! The complete three-uniform hypergraph on five actual vertices. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

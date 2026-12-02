@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ScheduledFaceBound
-import Mathlib.Logic.Relation
+module
+
+public import SingletonTransfer.Regularity.ScheduledFaceBound
+public import Mathlib.Logic.Relation
 
 /-!
 # Backward class-order schedules for geometric repair
@@ -15,6 +17,8 @@ one-step contract. It allows stage-dependent invariants and an early good
 branch. The geometric one-step constructor itself remains an explicit
 input, rather than being inferred from a numerical energy inequality.
 -/
+
+@[expose] public section
 
 noncomputable section
 

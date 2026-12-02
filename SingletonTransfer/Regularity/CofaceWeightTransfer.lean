@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.RankHostCofaceDensity
-import SingletonTransfer.Density.FacePrefixAveraging
+module
+
+public import SingletonTransfer.Regularity.RankHostCofaceDensity
+public import SingletonTransfer.Density.FacePrefixAveraging
 
 /-! # Transferring actual host coface density through controlled profile losses -/
+
+@[expose] public section
 
 noncomputable section
 

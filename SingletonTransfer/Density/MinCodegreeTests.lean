@@ -1,7 +1,11 @@
-import SingletonTransfer.Hypergraph.GeneralCodegreeClone
-import SingletonTransfer.Density.SamplingPrefixExistence
+module
+
+public import SingletonTransfer.Hypergraph.GeneralCodegreeClone
+public import SingletonTransfer.Density.SamplingPrefixExistence
 
 /-! Minimum codegree implies every test avoiding one position, with the exact collision error. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.KGraph

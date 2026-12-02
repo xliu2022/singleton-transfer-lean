@@ -1,9 +1,13 @@
-import SingletonTransfer.Density.Test
-import SingletonTransfer.Palette.CoordinateDegreeCloning
-import SingletonTransfer.Weighted.EmpiricalSampling
+module
+
+public import SingletonTransfer.Density.Test
+public import SingletonTransfer.Palette.CoordinateDegreeCloning
+public import SingletonTransfer.Weighted.EmpiricalSampling
 
 /-! The actual singleton-coordinate test follows from the minimum
 conditional degree, with its exact finite normalization. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer

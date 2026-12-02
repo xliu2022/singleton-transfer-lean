@@ -1,6 +1,10 @@
-import SingletonTransfer.Constructions.CSPTagBlocks
+module
+
+public import SingletonTransfer.Constructions.CSPTagBlocks
 
 /-! The actual tagged linear lift of every ordered finite constraint. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP

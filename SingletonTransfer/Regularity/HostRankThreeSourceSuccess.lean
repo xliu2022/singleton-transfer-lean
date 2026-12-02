@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RankThreeSourceSuccess
-import SingletonTransfer.Regularity.HostEdgeWeight
+module
+
+public import SingletonTransfer.Regularity.RankThreeSourceSuccess
+public import SingletonTransfer.Regularity.HostEdgeWeight
 
 /-!
 # Successful triple-source repair on the original host
@@ -8,6 +10,8 @@ The actual repaired source extends to the original host while preserving
 all sets outside the embedded crossing assignments. An average face-edit
 budget pays the full original-host edit mass without an index-count loss.
 -/
+
+@[expose] public section
 
 noncomputable section
 

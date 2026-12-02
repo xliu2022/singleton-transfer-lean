@@ -1,5 +1,7 @@
-import SingletonTransfer.Constructions.DirectCounts
-import Mathlib.Tactic.NormNum
+module
+
+public import SingletonTransfer.Constructions.DirectCounts
+public import Mathlib.Tactic.NormNum
 
 /-!
 # Small exact examples of the direct construction
@@ -7,6 +9,8 @@ import Mathlib.Tactic.NormNum
 These statements count the vertices and actual edge sets of the constructed
 hypergraphs. They do not assume a numerical codegree-density theorem.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Direct
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.DirectedProductHeavySection
-import SingletonTransfer.Weighted.PinnedSliceDeletion
+module
+
+public import SingletonTransfer.Palette.DirectedProductHeavySection
+public import SingletonTransfer.Weighted.PinnedSliceDeletion
 
 /-! Distinct heavy pins in an actual independent set of an ordered product. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.CellRegularization
-import SingletonTransfer.Regularity.HierarchyHostRegularity
-import SingletonTransfer.Regularity.RefinedBoundaryRegularity
+module
+
+public import SingletonTransfer.Regularity.CellRegularization
+public import SingletonTransfer.Regularity.HierarchyHostRegularity
+public import SingletonTransfer.Regularity.RefinedBoundaryRegularity
 
 /-!
 # Repairing source colours on actual hierarchy boundaries
@@ -14,6 +16,8 @@ The refined codimension-one layer need not be equitable. This construction
 produces its source-colour regularity and compatibility, not the subsequent
 equitable approximation of that layer.
 -/
+
+@[expose] public section
 
 noncomputable section
 

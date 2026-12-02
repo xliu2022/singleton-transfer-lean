@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.HigherFaceCompleteTuple
+module
+
+public import SingletonTransfer.Palette.HigherFaceCompleteTuple
 
 /-! # Injective face-alphabet relabeling preserves actual supports and clique marginals -/
+
+@[expose] public section
 
 noncomputable section
 

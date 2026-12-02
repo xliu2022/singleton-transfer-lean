@@ -1,7 +1,9 @@
-import SingletonTransfer.Theorems.CoordinateBudget
-import SingletonTransfer.Theorems.OptimalMomentSubsets
-import SingletonTransfer.Weighted.CoordinateSlices
-import Mathlib.Algebra.BigOperators.Field
+module
+
+public import SingletonTransfer.Theorems.CoordinateBudget
+public import SingletonTransfer.Theorems.OptimalMomentSubsets
+public import SingletonTransfer.Weighted.CoordinateSlices
+public import Mathlib.Algebra.BigOperators.Field
 
 /-!
 # Coordinate budgets for optimal palette weights
@@ -10,6 +12,8 @@ The optimal-weight moment bounds supply both section-mass bounds in the
 coordinate budget lemma. The integer `n i` counts assigned roots and may
 exceed the number of distinct selected colors, as in the product selector.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

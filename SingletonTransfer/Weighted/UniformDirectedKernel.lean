@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.MixingKernel
-import SingletonTransfer.Reduced.SamplingBasic
+module
+
+public import SingletonTransfer.Weighted.MixingKernel
+public import SingletonTransfer.Reduced.SamplingBasic
 
 /-! Actual mixing kernels for finite directed relations with dense rows and columns. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedKernel

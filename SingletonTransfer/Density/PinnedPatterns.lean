@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.DirectedGuards
-import SingletonTransfer.Density.SamplingPrefixExistence
+module
+
+public import SingletonTransfer.Palette.DirectedGuards
+public import SingletonTransfer.Density.SamplingPrefixExistence
 
 /-! Two-slot prefix patterns combine fixed core vertices with genuinely new sample vertices. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.SamplingProbability

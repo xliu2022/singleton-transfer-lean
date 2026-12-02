@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.ComplexCountingTests
-import SingletonTransfer.Regularity.CompleteComplexFaces
-import SingletonTransfer.Regularity.FiberFaceTests
+module
+
+public import SingletonTransfer.Regularity.ComplexCountingTests
+public import SingletonTransfer.Regularity.CompleteComplexFaces
+public import SingletonTransfer.Regularity.FiberFaceTests
 
 /-!
 End-to-end counting checks with exact discrepancies. In the main example
@@ -8,6 +10,8 @@ each unary relation has density 1/2, while the pair relation has conditional
 density 1 in its singleton lower domain. The actual count is therefore
 4*(1/2)^2*1=1. The zero errors are supplied as genuine discrepancies.
 -/
+
+@[expose] public section
 
 noncomputable section
 

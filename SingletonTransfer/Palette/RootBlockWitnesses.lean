@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.RootAnchorSystems
-import SingletonTransfer.Palette.AnchoredRootLabelling
-import SingletonTransfer.Palette.ShadowSelection
+module
+
+public import SingletonTransfer.Palette.RootAnchorSystems
+public import SingletonTransfer.Palette.AnchoredRootLabelling
+public import SingletonTransfer.Palette.ShadowSelection
 
 /-!
 # Bounded canonical labels on the surviving root blocks
@@ -10,6 +12,8 @@ label witness. Uniting these witnesses identifies the original color.
 Local satisfiability then proves that each root block is independent in
 the shadow of the original palette.
 -/
+
+@[expose] public section
 
 noncomputable section
 

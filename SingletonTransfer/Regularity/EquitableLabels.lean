@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.LabelRebalance
-import Mathlib.Data.Fintype.Fin
-import Mathlib.Data.Nat.Cast.Order.Field
+module
+
+public import SingletonTransfer.Regularity.LabelRebalance
+public import Mathlib.Data.Fintype.Fin
+public import Mathlib.Data.Nat.Cast.Order.Field
 
 /-!
 # Equitable finite labels
@@ -8,6 +10,8 @@ import Mathlib.Data.Nat.Cast.Order.Field
 The first `N % q` colours have `N / q + 1` points and the remaining colours
 have `N / q` points. Empty colours are allowed when `N < q`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,9 +1,13 @@
-import SingletonTransfer.Palette.EffectiveVertexPairCatalogue
-import SingletonTransfer.Theorems.VertexPairTransfer
+module
+
+public import SingletonTransfer.Palette.EffectiveVertexPairCatalogue
+public import SingletonTransfer.Theorems.VertexPairTransfer
 
 /-! The complete executable vertex-pair transfer. Both the catalogue
 cutoff and its compiled single hypergraph are computed from the finite
 input. All actual-host density and root-face conclusions are proved. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.VertexPairPaletteTransfer
 open Palette
@@ -76,7 +80,7 @@ theorem effectiveGraph_spec
   exact effectiveCutoff_capacity_spec F hF hsize hh hq
 
 omit [Nonempty ι] [∀ i, DecidableEq (V i)] in
-private theorem computed_colour_size (i : ι) : (Fintype.card (V i)).choose 2 ≤ colourBound V :=
+theorem computed_colour_size (i : ι) : (Fintype.card (V i)).choose 2 ≤ colourBound V :=
   (Finset.le_sup (f := fun j => (Fintype.card (V j)).choose 2) (Finset.mem_univ i)).trans
     (le_max_right 3 _)
 

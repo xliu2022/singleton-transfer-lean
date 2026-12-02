@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.UnaryProductPartition
-import SingletonTransfer.Regularity.CellEnergy
-import SingletonTransfer.Regularity.FaceRegularityBound
+module
+
+public import SingletonTransfer.Regularity.UnaryProductPartition
+public import SingletonTransfer.Regularity.CellEnergy
+public import SingletonTransfer.Regularity.FaceRegularityBound
 
 /-!
 # Relative rectangle regularity through genuine unary refinements
@@ -10,6 +12,8 @@ its unary sides for every bad cell gives an actual common vertex partition
 with energy gain at least the fourth power of the requested error whenever
 the bad product cells have at least that total probability.
 -/
+
+@[expose] public section
 
 noncomputable section
 

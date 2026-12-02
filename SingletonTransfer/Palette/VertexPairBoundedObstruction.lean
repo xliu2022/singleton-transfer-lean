@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.RootLocalToGlobal
-import SingletonTransfer.Palette.BoundedRainbowCoordinateDegree
-import SingletonTransfer.Constructions.RootCoordinateClassCapacity
+module
+
+public import SingletonTransfer.Palette.RootLocalToGlobal
+public import SingletonTransfer.Palette.BoundedRainbowCoordinateDegree
+public import SingletonTransfer.Constructions.RootCoordinateClassCapacity
 
 /-!
 # Unconditional bounded vertex-pair obstructions
@@ -10,6 +12,8 @@ host alphabet. A genuine rainbow sample preserves any strict degree gap.
 Its small invalid induced palette projects to a small induced palette of
 the original host; validity would pull back through that actual map.
 -/
+
+@[expose] public section
 
 noncomputable section
 

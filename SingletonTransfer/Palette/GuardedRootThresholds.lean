@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.GuardedJoinSections
+module
+
+public import SingletonTransfer.Palette.GuardedJoinSections
 
 /-! A root label with three sufficiently large full-vertex sections cannot contain an ordered tuple. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

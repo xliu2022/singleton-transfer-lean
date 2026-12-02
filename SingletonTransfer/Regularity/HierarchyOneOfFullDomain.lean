@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.HostHierarchyConstructionBound
-import SingletonTransfer.Regularity.RankTwoHostConstructionBounds
-import SingletonTransfer.Regularity.EqualHostSubdivision
-import SingletonTransfer.Regularity.ParentEmbeddingFactorization
+module
+
+public import SingletonTransfer.Regularity.HostHierarchyConstructionBound
+public import SingletonTransfer.Regularity.RankTwoHostConstructionBounds
+public import SingletonTransfer.Regularity.EqualHostSubdivision
+public import SingletonTransfer.Regularity.ParentEmbeddingFactorization
 
 /-! The actual rank-one hierarchy construction from a fixed-complexity
 pair source, retaining the displayed complexity throughout. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

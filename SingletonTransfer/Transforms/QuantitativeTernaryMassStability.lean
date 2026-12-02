@@ -1,8 +1,12 @@
-import SingletonTransfer.Transforms.TernaryMassUniqueness
+module
+
+public import SingletonTransfer.Transforms.TernaryMassUniqueness
 
 /-! Explicit quadratic stability of the ternary root objective. These
 estimates retain the manuscript's error parameter instead of selecting a
 compactness tolerance. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 open scoped BigOperators

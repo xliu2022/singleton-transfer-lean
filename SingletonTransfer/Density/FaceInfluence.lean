@@ -1,6 +1,8 @@
-import SingletonTransfer.Density.FaceSampling
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Nat.Choose.Bounds
+module
+
+public import SingletonTransfer.Density.FaceSampling
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Nat.Choose.Bounds
 
 /-!
 # The effect of changing one face colour
@@ -9,6 +11,8 @@ A changed `(k-1)`-face affects only the edges containing that face. There
 are at most `n` such unordered edges and at most `k! n` ordered edge tuples.
 The same bound holds after restricting to any coordinate-test domain.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

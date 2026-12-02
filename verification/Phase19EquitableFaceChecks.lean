@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.EquitableFaceSplit
+module
+
+public import SingletonTransfer.Regularity.EquitableFaceSplit
 
 /-!
 Applications of the uniform actual-face splitting theorem. The cutoff is
 chosen before all vertex classes, polyads and edge sets. Both the hypergraph
 and the one-face boundary cases retain actual quotient/remainder sizes.
 -/
+
+@[expose] public section
 
 noncomputable section
 

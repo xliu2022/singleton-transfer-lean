@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.VertexClassTests
-import SingletonTransfer.Regularity.RegularitySlicing
+module
+
+public import SingletonTransfer.Regularity.VertexClassTests
+public import SingletonTransfer.Regularity.RegularitySlicing
 
 /-!
 # Relative regularity on actual vertex subclasses
@@ -8,6 +10,8 @@ The size of the new actual boundary controls the slicing loss. Coordinate
 injections carry every new face test to an old one, so the density and test
 count stay unchanged and the error grows by the reciprocal volume ratio.
 -/
+
+@[expose] public section
 
 noncomputable section
 

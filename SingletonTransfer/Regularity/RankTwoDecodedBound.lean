@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.RankTwoHostConstructionBounds
+module
+
+public import SingletonTransfer.Regularity.RankTwoHostConstructionBounds
 
 /-! Actual retained-host decoding preserves the displayed forward bound. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.ComplexPartition

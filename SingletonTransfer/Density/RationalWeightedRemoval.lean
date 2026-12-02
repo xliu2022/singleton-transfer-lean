@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.RationalHypergraphRemoval
+module
+
+public import SingletonTransfer.Density.RationalHypergraphRemoval
 
 /-! The arbitrary-real-weight removal tolerance is an explicit rational
 function of the displayed forward hierarchy bound. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedPartite
 

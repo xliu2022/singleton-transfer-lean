@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.CellEnergy
+module
+
+public import SingletonTransfer.Regularity.CellEnergy
 
 /-!
 Actual four-point computations for signed cell witnesses. Opposite
 discrepancies cancel in the unsigned sum but not in the signed test used
 by the energy-increment proof. All computations are kernel proofs over ℝ.
 -/
+
+@[expose] public section
 
 noncomputable section
 

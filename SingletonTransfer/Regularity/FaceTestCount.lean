@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FaceRegularityStep
-import Mathlib.Data.Fintype.Powerset
+module
+
+public import SingletonTransfer.Regularity.FaceRegularityStep
+public import Mathlib.Data.Fintype.Powerset
 
 /-!
 # Finite families of actual face tests
@@ -8,6 +10,8 @@ The witness codes count all possible shared-face tests. Restricting their
 unions to an actual ambient polyad and adjoining the whole ambient set gives
 a finite test family suitable for random splitting, including a size test.
 -/
+
+@[expose] public section
 
 noncomputable section
 

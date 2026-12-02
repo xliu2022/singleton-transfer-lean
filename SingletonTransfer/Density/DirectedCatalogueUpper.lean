@@ -1,10 +1,14 @@
-import SingletonTransfer.Density.DirectedPinnedSampling
-import SingletonTransfer.Palette.DirectedCatalogueReceives
-import SingletonTransfer.Palette.DirectedGuardMargin
-import SingletonTransfer.Density.DirectedBlowup
-import SingletonTransfer.Density.DirectedLargeSubsets
+module
+
+public import SingletonTransfer.Density.DirectedPinnedSampling
+public import SingletonTransfer.Palette.DirectedCatalogueReceives
+public import SingletonTransfer.Palette.DirectedGuardMargin
+public import SingletonTransfer.Density.DirectedBlowup
+public import SingletonTransfer.Density.DirectedLargeSubsets
 
 /-! A single fixed finite guard catalogue has density at most its core family. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette.DirectedGuardCatalogue

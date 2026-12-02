@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.ParentAssignmentCounts
-import SingletonTransfer.Regularity.ParentColourSource
-import SingletonTransfer.Regularity.ChangedSourceFamilyEnergy
+module
+
+public import SingletonTransfer.Regularity.ParentAssignmentCounts
+public import SingletonTransfer.Regularity.ParentColourSource
+public import SingletonTransfer.Regularity.ChangedSourceFamilyEnergy
 
 /-!
 # Actual source-edit transport through vertex refinement
@@ -11,6 +13,8 @@ inherited edit count without a child-face multiplicity factor. An arbitrary
 source on parent-colliding faces pays precisely their assignment volume.
 All normalizations refer to actual vertex and assignment cardinalities.
 -/
+
+@[expose] public section
 
 noncomputable section
 

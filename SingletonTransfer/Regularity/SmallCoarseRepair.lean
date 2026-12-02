@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RegularizeLabels
-import SingletonTransfer.Regularity.SmallCellBudgets
-import SingletonTransfer.Regularity.LabelEditBounds
+module
+
+public import SingletonTransfer.Regularity.RegularizeLabels
+public import SingletonTransfer.Regularity.SmallCellBudgets
+public import SingletonTransfer.Regularity.LabelEditBounds
 
 /-!
 # Completing coarse regularity by recolouring small cells
@@ -10,6 +12,8 @@ Make each other cell monochromatic. This preserves all regularity already
 proved on the large cells and costs at most label-count times the size
 threshold, without a lower volume assumption on the original partition.
 -/
+
+@[expose] public section
 
 noncomputable section
 

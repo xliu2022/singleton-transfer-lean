@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.BoundedFaceCatalogue
-import SingletonTransfer.Palette.HigherFaceMarginalDecision
+module
+
+public import SingletonTransfer.Palette.BoundedFaceCatalogue
+public import SingletonTransfer.Palette.HigherFaceMarginalDecision
 
 /-! # Ordinary executable enumeration of the exact bounded palette catalogue -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FaceCatalogue
 

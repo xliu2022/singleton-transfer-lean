@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.CopyCounts
-import SingletonTransfer.Weighted.FreshObservationCount
+module
+
+public import SingletonTransfer.Palette.CopyCounts
+public import SingletonTransfer.Weighted.FreshObservationCount
 
 /-! Actual homomorphism density as the product of its ordered tuple tests. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

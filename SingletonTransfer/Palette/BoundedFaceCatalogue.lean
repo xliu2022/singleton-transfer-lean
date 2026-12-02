@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.BoundedHigherFacePalette
-import SingletonTransfer.Palette.CompleteHigherFacePalette
-import SingletonTransfer.Palette.CoreFacePalette
+module
+
+public import SingletonTransfer.Palette.BoundedHigherFacePalette
+public import SingletonTransfer.Palette.CompleteHigherFacePalette
+public import SingletonTransfer.Palette.CoreFacePalette
 
 /-! # The actual finite list of bounded face palettes over prescribed cores -/
+
+@[expose] public section
 
 noncomputable section
 

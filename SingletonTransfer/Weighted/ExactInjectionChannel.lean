@@ -1,6 +1,8 @@
-import SingletonTransfer.Weighted.UniformInjectionExtension
-import SingletonTransfer.Weighted.InjectionChannelContraction
-import Mathlib.Analysis.SpecialFunctions.Sqrt
+module
+
+public import SingletonTransfer.Weighted.UniformInjectionExtension
+public import SingletonTransfer.Weighted.InjectionChannelContraction
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
 
 /-!
 # The exact norm of averaging outside an ordered injection
@@ -9,6 +11,8 @@ The second moment is computed under the actual uniform injection law.
 Splitting off one position proves the finite-population variance identity,
 including the empty injection, before taking its square root.
 -/
+
+@[expose] public section
 
 noncomputable section
 

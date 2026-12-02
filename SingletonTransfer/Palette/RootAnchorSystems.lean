@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.RootWitnesses
+module
+
+public import SingletonTransfer.Palette.RootWitnesses
 
 /-!
 # Common root anchors and finite label witnesses
@@ -7,6 +9,8 @@ All sets in these certificates are actual induced color sets. Enlarging a
 witness preserves its force, and finitely many neighboring witnesses can
 be united to determine a color's label relative to the same anchors.
 -/
+
+@[expose] public section
 
 noncomputable section
 

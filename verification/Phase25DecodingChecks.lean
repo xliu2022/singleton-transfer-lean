@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.RankDecodedApproximation
+module
+
+public import SingletonTransfer.Regularity.RankDecodedApproximation
 
 /-!
 The profile-change term in a composite decoder is essential. In this
 one-point example both individual colour decodings are exact, but changing
 only the lower profile makes the composite decoder wrong everywhere.
 -/
+
+@[expose] public section
 
 open SingletonTransfer.Regularity
 

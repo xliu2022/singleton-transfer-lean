@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.GeometricRepairSchedule
+module
+
+public import SingletonTransfer.Regularity.GeometricRepairSchedule
 
 /-! Executable finite-box envelopes and forward recurrences on decidably finite coordinates. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

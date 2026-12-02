@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.HigherFaceSampling
-import SingletonTransfer.Hypergraph.ProductEmbedding
-import Mathlib.Data.Finset.Sum
+module
+
+public import SingletonTransfer.Palette.HigherFaceSampling
+public import SingletonTransfer.Hypergraph.ProductEmbedding
+public import Mathlib.Data.Finset.Sum
 
 /-! # Face palettes with a prescribed core and literal extension neighborhoods -/
+
+@[expose] public section
 
 noncomputable section
 

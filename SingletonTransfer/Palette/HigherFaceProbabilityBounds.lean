@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.HigherFaceCodegreeFormula
+module
+
+public import SingletonTransfer.Palette.HigherFaceCodegreeFormula
 
 /-! # Bounds on the genuine independent-profile probabilities -/
+
+@[expose] public section
 
 noncomputable section
 

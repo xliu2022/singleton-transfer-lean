@@ -1,8 +1,12 @@
-import SingletonTransfer.Regularity.RankHostSetCounts
-import SingletonTransfer.Regularity.CofaceAssignmentCounts
-import SingletonTransfer.Regularity.FaceTestCount
+module
+
+public import SingletonTransfer.Regularity.RankHostSetCounts
+public import SingletonTransfer.Regularity.CofaceAssignmentCounts
+public import SingletonTransfer.Regularity.FaceTestCount
 
 /-! # Actual original-host test density averaged over retained class cofaces -/
+
+@[expose] public section
 
 noncomputable section
 

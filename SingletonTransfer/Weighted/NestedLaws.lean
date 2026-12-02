@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.FiniteRounding
+module
+
+public import SingletonTransfer.Weighted.FiniteRounding
 
 /-! Exact independent product laws under currying and disjoint coordinate blocks. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedKernel

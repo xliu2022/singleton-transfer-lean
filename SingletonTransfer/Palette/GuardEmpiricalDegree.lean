@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.RainbowDegreeConcentration
-import SingletonTransfer.Palette.EmpiricalWeights
-import SingletonTransfer.Palette.NormalizedCoordinateRestriction
+module
+
+public import SingletonTransfer.Palette.RainbowDegreeConcentration
+public import SingletonTransfer.Palette.EmpiricalWeights
+public import SingletonTransfer.Palette.NormalizedCoordinateRestriction
 
 /-!
 # Empirical degree guards retaining prescribed colors
@@ -10,6 +12,8 @@ sample position. A union over the prescribed colors and the actual sample
 positions therefore retains every required color, independently of the
 ambient palette size.
 -/
+
+@[expose] public section
 
 noncomputable section
 

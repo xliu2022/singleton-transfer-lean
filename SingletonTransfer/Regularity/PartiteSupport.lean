@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.PartiteRegularity
+module
+
+public import SingletonTransfer.Regularity.PartiteRegularity
 
 /-!
 # Removing the crossing restriction at the top regularity layer
@@ -8,6 +10,8 @@ lower graph is automatically crossing. If all lower edges are supported on
 the prescribed clusters, a clique of that cluster count meets every cluster.
 This identifies local regularity with the existing actual `CliqueRegular`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

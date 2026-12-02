@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.LawDistance
-import SingletonTransfer.Weighted.CoordinateSlices
+module
+
+public import SingletonTransfer.Weighted.LawDistance
+public import SingletonTransfer.Weighted.CoordinateSlices
 
 /-!
 # Conditioning an actual finite probability weight on a color set
@@ -8,6 +10,8 @@ The normalized restriction is an actual finite probability distribution.
 Its full-space law differs from the original law by exactly twice the
 deleted mass, so every bounded product test has a dimension-only loss.
 -/
+
+@[expose] public section
 
 noncomputable section
 

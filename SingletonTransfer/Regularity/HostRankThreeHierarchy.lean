@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.HostRankThreeScheduledSourceStabilization
-import SingletonTransfer.Regularity.RankThreeBalancedCompletionSchedule
-import SingletonTransfer.Regularity.HostRankThreeRegularApproximation
+module
+
+public import SingletonTransfer.Regularity.HostRankThreeScheduledSourceStabilization
+public import SingletonTransfer.Regularity.RankThreeBalancedCompletionSchedule
+public import SingletonTransfer.Regularity.HostRankThreeRegularApproximation
 
 /-!
 # An actual full rank-three host hierarchy
@@ -11,6 +13,8 @@ pay the requested final profile balance. The triple alphabet can be
 selected before all final error and test schedules. All hierarchy and
 decoded-source conclusions concern the same actual objects.
 -/
+
+@[expose] public section
 
 noncomputable section
 

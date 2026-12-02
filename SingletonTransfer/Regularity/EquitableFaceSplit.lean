@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.BalancedCellSplit
-import SingletonTransfer.Regularity.FaceTestCount
-import SingletonTransfer.Regularity.SplitSizeBounds
+module
+
+public import SingletonTransfer.Regularity.BalancedCellSplit
+public import SingletonTransfer.Regularity.FaceTestCount
+public import SingletonTransfer.Regularity.SplitSizeBounds
 
 /-!
 # Uniform equitable splitting against actual face tests
@@ -10,6 +12,8 @@ the ambient polyad. The exponential count of face tests has degree `k-1`,
 while the concentration exponent has degree `k`. Exact rebalancing then
 gives equitable actual cells and preserves every permitted face test.
 -/
+
+@[expose] public section
 
 noncomputable section
 

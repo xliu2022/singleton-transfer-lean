@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.CoreAxisTypes
-import SingletonTransfer.Palette.TypedPatternCatalogue
+module
+
+public import SingletonTransfer.Palette.CoreAxisTypes
+public import SingletonTransfer.Palette.TypedPatternCatalogue
 
 /-! # The finite catalogue of common-profile core-axis patterns
 
@@ -7,6 +9,8 @@ One complete proper-face profile in each coordinate is retained throughout
 an input pattern. This finite subcatalogue suffices for the actual product
 selector, whose root and data tests have exactly this form.
 -/
+
+@[expose] public section
 
 noncomputable section
 

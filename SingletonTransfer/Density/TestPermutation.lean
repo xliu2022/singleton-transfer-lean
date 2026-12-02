@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.TestReduction
+module
+
+public import SingletonTransfer.Density.TestReduction
 
 /-! Coordinate permutations biject actual test domains and preserve unordered host edges. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer

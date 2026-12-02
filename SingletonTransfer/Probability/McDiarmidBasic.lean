@@ -8,8 +8,10 @@ edcd3104f1eaf6b2eba9d2fc7ecb0f09aa7f606f. The expectation bound follows
 Probability/Moments/Expectation.lean; Hoeffding's bound below instead uses
 the already proved theorem in the project's pinned mathlib.
 -/
-import Mathlib.Probability.Moments.SubGaussian
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Mathlib.Probability.Moments.SubGaussian
+public import Mathlib.MeasureTheory.Integral.Prod
 
 /-!
 # Integral bounds used by the bounded-differences proof
@@ -17,6 +19,8 @@ import Mathlib.MeasureTheory.Integral.Prod
 The elementary expectation estimate and the exact Hoeffding exponent used
 by the explicit integral martingale argument.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Probability
 

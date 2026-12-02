@@ -1,7 +1,9 @@
-import SingletonTransfer.Cherry.K5HoleCleaning
-import SingletonTransfer.Cherry.K5CleaningSample
-import SingletonTransfer.Cherry.K5HoleHomogeneity
-import SingletonTransfer.Cherry.K5OrderedCoordinates
+module
+
+public import SingletonTransfer.Cherry.K5HoleCleaning
+public import SingletonTransfer.Cherry.K5CleaningSample
+public import SingletonTransfer.Cherry.K5HoleHomogeneity
+public import SingletonTransfer.Cherry.K5OrderedCoordinates
 
 /-!
 # Actual bicolourization after cleaning two holes
@@ -12,6 +14,8 @@ every pair, every edge is nonmonochromatic, and its monochromatic
 completion density exceeds `1/3 + ε/8`. An explicit pairwise pullback
 preserves five-clique freeness.
 -/
+
+@[expose] public section
 
 noncomputable section
 

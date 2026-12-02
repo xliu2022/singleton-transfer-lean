@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.EquitableProfileExtraction
-import SingletonTransfer.Regularity.ComplexProfileSampling
+module
+
+public import SingletonTransfer.Regularity.EquitableProfileExtraction
+public import SingletonTransfer.Regularity.ComplexProfileSampling
 
 /-!
 # Cleaning actual locally regular profile systems
@@ -10,6 +12,8 @@ uniform marginals yield one common global label choice and a clean index
 subset. Every selected local profile has a real vertex realization; a
 single global vertex realization is neither assumed nor asserted.
 -/
+
+@[expose] public section
 
 noncomputable section
 

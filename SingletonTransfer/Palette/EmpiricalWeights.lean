@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.EmpiricalSampling
-import SingletonTransfer.Palette.OptimalSupport
+module
+
+public import SingletonTransfer.Weighted.EmpiricalSampling
+public import SingletonTransfer.Palette.OptimalSupport
 
 /-!
 # Empirical palette weights
@@ -8,6 +10,8 @@ A sample of length `m` supplies integer color counts and a weighting with
 denominator exactly `m`. For rainbow palettes its expected value is the
 original value multiplied by the exact injective-position probability.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

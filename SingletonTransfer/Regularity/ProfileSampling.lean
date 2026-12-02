@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.AssignmentFibers
-import SingletonTransfer.Regularity.BalancedProfileMass
-import SingletonTransfer.Reduced.SamplingProducts
-import Mathlib.Logic.Equiv.Set
+module
+
+public import SingletonTransfer.Regularity.AssignmentFibers
+public import SingletonTransfer.Regularity.BalancedProfileMass
+public import SingletonTransfer.Reduced.SamplingProducts
+public import Mathlib.Logic.Equiv.Set
 
 /-!
 # Uniform marginals for actual coordinate restrictions
@@ -11,6 +13,8 @@ Splitting into selected and unselected coordinates proves the marginal
 identity. Injective reindexing and bijective relabeling therefore preserve
 the uniform distribution on the selected local profiles.
 -/
+
+@[expose] public section
 
 noncomputable section
 

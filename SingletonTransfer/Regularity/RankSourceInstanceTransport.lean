@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankHostGeometrySourceAlternative
-import SingletonTransfer.Regularity.OriginalHostTripleDensity
-import SingletonTransfer.Regularity.RankHostCleaningBudget
+module
+
+public import SingletonTransfer.Regularity.RankHostGeometrySourceAlternative
+public import SingletonTransfer.Regularity.OriginalHostTripleDensity
+public import SingletonTransfer.Regularity.RankHostCleaningBudget
 
 /-!
 # Equality-instance transport for actual original-edge source success
@@ -8,6 +10,8 @@ import SingletonTransfer.Regularity.RankHostCleaningBudget
 Both the finite edge indicator and its actual image source are unchanged
 by computational choices of equality on the original host.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.RankHostGeometry
 

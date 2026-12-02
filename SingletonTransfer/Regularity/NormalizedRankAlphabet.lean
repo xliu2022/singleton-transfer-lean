@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.HierarchyAlphabetTransport
+module
+
+public import SingletonTransfer.Regularity.HierarchyAlphabetTransport
 
 /-!
 # Canonical unused alphabet entries without changing actual labels
@@ -8,6 +10,8 @@ is one outside its actual ranks. This keeps every actual relation, source
 decoder and structural condition. Consequently a finite list of active
 alphabet entries determines the entire alphabet used by a size schedule.
 -/
+
+@[expose] public section
 
 noncomputable section
 

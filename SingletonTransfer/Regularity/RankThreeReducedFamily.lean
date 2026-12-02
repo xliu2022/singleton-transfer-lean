@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.RankThreeReducedEmbedding
-import SingletonTransfer.Regularity.CommonFaceTestCounts
-import SingletonTransfer.Regularity.LowerErrorBudget
-import SingletonTransfer.Regularity.HierarchyBudgets
+module
+
+public import SingletonTransfer.Regularity.RankThreeReducedEmbedding
+public import SingletonTransfer.Regularity.CommonFaceTestCounts
+public import SingletonTransfer.Regularity.LowerErrorBudget
+public import SingletonTransfer.Regularity.HierarchyBudgets
 
 /-!
 # A common actual reduced-embedding scale for a finite forbidden family
@@ -12,6 +14,8 @@ cutoff suffice simultaneously for the entire finite forbidden family.
 Stronger actual regularity maps each reduced embedding into the constituent
 system required for its source graph, and hence into the original host.
 -/
+
+@[expose] public section
 
 noncomputable section
 

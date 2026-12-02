@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.PairHostSourceProgress
-import SingletonTransfer.Regularity.ScheduledPairHostGeometryRepairBound
+module
+
+public import SingletonTransfer.Regularity.PairHostSourceProgress
+public import SingletonTransfer.Regularity.ScheduledPairHostGeometryRepairBound
 
 /-!
 # The actual bounded source-success or geometric-progress step
@@ -9,6 +11,8 @@ from H. Its low branch contains a real regular repaired source. Its high
 branch is fed into the actual bounded geometric repair. Thus the one-step
 contract used in finite stopping has no geometric-existence oracle.
 -/
+
+@[expose] public section
 
 noncomputable section
 

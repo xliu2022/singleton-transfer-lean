@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RawPairHostSource
-import SingletonTransfer.Regularity.HostRankTwoFullDomain
+module
+
+public import SingletonTransfer.Regularity.RawPairHostSource
+public import SingletonTransfer.Regularity.HostRankTwoFullDomain
 
 /-!
 # Constructing the next pair hierarchy from actual raw face labels
@@ -11,6 +13,8 @@ and a genuine full-host approximation of those old labels. All numerical
 bounds precede the actual host and raw partition; the new alphabet also
 precedes arbitrary requested final error and test schedules.
 -/
+
+@[expose] public section
 
 noncomputable section
 

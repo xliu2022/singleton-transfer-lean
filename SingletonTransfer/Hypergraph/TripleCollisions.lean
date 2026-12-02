@@ -1,8 +1,12 @@
-import SingletonTransfer.Hypergraph.TripleSlices
-import SingletonTransfer.Hypergraph.OrderedPair
-import SingletonTransfer.Weighted.AlignedSampling
+module
+
+public import SingletonTransfer.Hypergraph.TripleSlices
+public import SingletonTransfer.Hypergraph.OrderedPair
+public import SingletonTransfer.Weighted.AlignedSampling
 
 /-! Exact pair orientations and the three linear diagonal losses in a centre slice. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

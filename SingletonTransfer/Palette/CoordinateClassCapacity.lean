@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.CoordinateDegreeWeights
-import SingletonTransfer.Palette.ClassCapacity
+module
+
+public import SingletonTransfer.Palette.CoordinateDegreeWeights
+public import SingletonTransfer.Palette.ClassCapacity
 
 /-!
 # Coordinate-degree capacities over all finite palettes
@@ -9,6 +11,8 @@ isolated color preserve the supported-coordinate degree capacity. These
 facts let the deficient-class objective include palettes with an empty
 color type without imposing an artificial nonemptiness restriction.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

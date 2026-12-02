@@ -1,8 +1,12 @@
-import SingletonTransfer.Weighted.NormalizedRestriction
+module
+
+public import SingletonTransfer.Weighted.NormalizedRestriction
 
 /-!
 # Original masses of normalized induced color sets
 -/
+
+@[expose] public section
 
 noncomputable section
 

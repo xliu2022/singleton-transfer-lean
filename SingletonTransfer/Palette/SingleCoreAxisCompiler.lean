@@ -1,5 +1,7 @@
-import SingletonTransfer.Theorems.SingleCoreAxisSelector
-import SingletonTransfer.Palette.CoreAxisColouredComputation
+module
+
+public import SingletonTransfer.Theorems.SingleCoreAxisSelector
+public import SingletonTransfer.Palette.CoreAxisColouredComputation
 
 /-!
 # Exact manuscript axis types and the full coloured compiler
@@ -8,6 +10,8 @@ The admissible coloring is defined only on points with zero or one core
 coordinate. The selector proved on this exact domain accepts the stronger
 admissibility returned by the arbitrary actual-face compiler.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.SingleCoreAxis
 

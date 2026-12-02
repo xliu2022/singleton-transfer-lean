@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HierarchyTwoScaleEnergy
-import SingletonTransfer.Regularity.HierarchyColourEnergy
+module
+
+public import SingletonTransfer.Regularity.HierarchyTwoScaleEnergy
+public import SingletonTransfer.Regularity.HierarchyColourEnergy
 
 /-!
 # Exact hierarchy cells and energy under face-profile encoding
@@ -9,6 +11,8 @@ the entire actual partition on every next-rank constituent. These identities
 allow an actual raw face refinement to be tested against the energy of the
 original hierarchy without changing the original source.
 -/
+
+@[expose] public section
 
 noncomputable section
 

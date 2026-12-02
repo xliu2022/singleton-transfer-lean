@@ -1,6 +1,8 @@
-import SingletonTransfer.Constructions.RootClassRepresentation
-import SingletonTransfer.Palette.FiniteModel
-import Mathlib.Tactic.Push
+module
+
+public import SingletonTransfer.Constructions.RootClassRepresentation
+public import SingletonTransfer.Palette.FiniteModel
+public import Mathlib.Tactic.Push
 
 /-!
 # Root labels characterize maps into the root-deletion class
@@ -10,6 +12,8 @@ root `r`. A valid labelling prohibits repeating a root on an allowed tuple
 and leaves a deficient induced data palette. Its map to the explicit root
 extension keeps each data color distinct, even when there are no data colors.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

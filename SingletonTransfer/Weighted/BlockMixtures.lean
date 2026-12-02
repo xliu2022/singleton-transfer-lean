@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.EmpiricalBlockLaws
-import SingletonTransfer.Weighted.LawMixture
+module
+
+public import SingletonTransfer.Weighted.EmpiricalBlockLaws
+public import SingletonTransfer.Weighted.LawMixture
 
 /-!
 # Conditional empirical products are actual mixtures of sampled observations
@@ -8,6 +10,8 @@ Each block position is sampled independently. Interchanging the finite sums
 identifies the resulting joint observation law exactly, even when every
 observation depends on the same latent pair variable.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedKernel

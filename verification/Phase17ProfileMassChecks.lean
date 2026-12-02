@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.BalancedProfileMass
+module
+
+public import SingletonTransfer.Regularity.BalancedProfileMass
 
 /-!
 Actual unequal fibers test the balance loss and the inclusive density
 threshold. The small fiber occupies half the labels but only a quarter
 of the actual ambient set, so the lower balance factor is necessary.
 -/
+
+@[expose] public section
 
 noncomputable section
 

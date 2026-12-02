@@ -1,6 +1,8 @@
-import SingletonTransfer.Transforms.CompactStability
-import Mathlib.Data.Rat.Floor
-import Mathlib.Topology.Instances.Real.Lemmas
+module
+
+public import SingletonTransfer.Transforms.CompactStability
+public import Mathlib.Data.Rat.Floor
+public import Mathlib.Topology.Instances.Real.Lemmas
 
 /-!
 # Rational polynomial expressions with certified bounds
@@ -10,6 +12,8 @@ negation and products. Evaluation, bounds and Lipschitz constants are
 executable rational computations. Their real interpretations are used to
 verify finite certificates for uniform scalar implications.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

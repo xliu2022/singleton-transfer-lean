@@ -1,7 +1,9 @@
-import SingletonTransfer.Hypergraph.Codegree
-import Mathlib.Order.ConditionallyCompleteLattice.Basic
-import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import Mathlib.Tactic.Push
+module
+
+public import SingletonTransfer.Hypergraph.Codegree
+public import Mathlib.Order.ConditionallyCompleteLattice.Basic
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import Mathlib.Tactic.Push
 
 /-!
 # The asymptotic codegree threshold
@@ -14,6 +16,8 @@ formulation for every finite vertex type.
 This is the limsup threshold. Its equivalence with a limit of the finite
 extremal codegrees requires a sampling theorem and is not asserted here.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CodegreeDensity
 

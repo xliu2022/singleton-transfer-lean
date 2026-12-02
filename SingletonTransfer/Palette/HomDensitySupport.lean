@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.ShadowFaceFamily
-import SingletonTransfer.Palette.HomDensityRestriction
+module
+
+public import SingletonTransfer.Palette.ShadowFaceFamily
+public import SingletonTransfer.Palette.HomDensityRestriction
 
 /-!
 # Actual shadow coordinates in weighted palette counts
@@ -8,6 +10,8 @@ An unused source colour integrates to one. Consequently conditioning the
 host palette costs one retained-mass factor per used source colour, with
 no contribution from isolated source colours.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

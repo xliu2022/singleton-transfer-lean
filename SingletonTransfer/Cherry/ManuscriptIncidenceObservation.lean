@@ -1,9 +1,13 @@
-import SingletonTransfer.Cherry.ManuscriptObservation
-import SingletonTransfer.Palette.ManuscriptIncidenceCounts
-import SingletonTransfer.Density.CherryCountingCriterion
+module
+
+public import SingletonTransfer.Cherry.ManuscriptObservation
+public import SingletonTransfer.Palette.ManuscriptIncidenceCounts
+public import SingletonTransfer.Density.CherryCountingCriterion
 
 /-! The manuscript's exact observation constant and density criterion
 with seeds on its actual ordered shadow-incidence relation. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Cherry
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.NormalizedCoordinateRestriction
-import SingletonTransfer.Palette.RootLabelLinkBounds
-import SingletonTransfer.Transforms.TernaryRepairStability
+module
+
+public import SingletonTransfer.Palette.NormalizedCoordinateRestriction
+public import SingletonTransfer.Palette.RootLabelLinkBounds
+public import SingletonTransfer.Transforms.TernaryRepairStability
 
 /-!
 # An actual stable core after weighted root repair
@@ -10,6 +12,8 @@ Deleting a small tuple mass gives an induced surviving color set, its
 actual normalized weight, inherited valid labels, and all proved numerical
 conditions for extending those labels in the original palette.
 -/
+
+@[expose] public section
 
 noncomputable section
 

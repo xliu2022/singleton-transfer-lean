@@ -1,6 +1,8 @@
-import SingletonTransfer.Probability.FiniteBoundedDifferences
-import SingletonTransfer.Density.SamplingCounting
-import SingletonTransfer.Weighted.EmpiricalSampling
+module
+
+public import SingletonTransfer.Probability.FiniteBoundedDifferences
+public import SingletonTransfer.Density.SamplingCounting
+public import SingletonTransfer.Weighted.EmpiricalSampling
 
 /-!
 # Uniform finite sampling for reduced-graph contraction
@@ -8,6 +10,8 @@ import SingletonTransfer.Weighted.EmpiricalSampling
 The averages are finite sums. A sample is a function on its labelled positions,
 so repeated vertices are allowed and are counted with their multiplicities.
 -/
+
+@[expose] public section
 
 noncomputable section
 

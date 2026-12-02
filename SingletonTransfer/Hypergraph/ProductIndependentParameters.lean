@@ -1,7 +1,11 @@
-import SingletonTransfer.Hypergraph.ProductIndependentMass
-import SingletonTransfer.Weighted.ClosureSamplingBudget
+module
+
+public import SingletonTransfer.Hypergraph.ProductIndependentMass
+public import SingletonTransfer.Weighted.ClosureSamplingBudget
 
 /-! # A common order cutoff for the actual independent-set bound -/
+
+@[expose] public section
 
 noncomputable section
 

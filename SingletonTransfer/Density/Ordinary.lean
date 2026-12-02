@@ -1,8 +1,10 @@
-import SingletonTransfer.Hypergraph.EdgeDensity
-import SingletonTransfer.Hypergraph.Relabel
-import Mathlib.Order.ConditionallyCompleteLattice.Basic
-import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import Mathlib.Tactic.Push
+module
+
+public import SingletonTransfer.Hypergraph.EdgeDensity
+public import SingletonTransfer.Hypergraph.Relabel
+public import Mathlib.Order.ConditionallyCompleteLattice.Basic
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import Mathlib.Tactic.Push
 
 /-!
 # Ordinary Turán density of a forbidden family
@@ -12,6 +14,8 @@ normalization by the number of possible edges. A density is realizable when
 arbitrarily large hosts avoiding every injective forbidden copy attain it.
 Relabelling makes the use of `Fin n` independent of vertex representation.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.SplitCoordinateTests
-import SingletonTransfer.Density.Test
+module
+
+public import SingletonTransfer.Hypergraph.SplitCoordinateTests
+public import SingletonTransfer.Density.Test
 
 /-!
 # Actual vertex–pair density and its link-deficit formulation
@@ -10,6 +12,8 @@ the worst pair test consists exactly of pairs whose link count falls
 below the requested density. Summing these deficits eliminates the need
 to union-bound over all pair relations in random constructions.
 -/
+
+@[expose] public section
 
 noncomputable section
 

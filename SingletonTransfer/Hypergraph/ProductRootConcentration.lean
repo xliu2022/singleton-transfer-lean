@@ -1,8 +1,12 @@
-import SingletonTransfer.Hypergraph.ProductClosureParameters
-import SingletonTransfer.Hypergraph.ProductIndependentParameters
-import SingletonTransfer.Weighted.RootPartitionConcentration
+module
+
+public import SingletonTransfer.Hypergraph.ProductClosureParameters
+public import SingletonTransfer.Hypergraph.ProductIndependentParameters
+public import SingletonTransfer.Weighted.RootPartitionConcentration
 
 /-! # The actual root concentration theorem for every finite dense product -/
+
+@[expose] public section
 
 noncomputable section
 

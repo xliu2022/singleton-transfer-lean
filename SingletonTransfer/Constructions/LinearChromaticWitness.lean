@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.CSPColoring
-import SingletonTransfer.Hypergraph.ColoringRelabel
+module
+
+public import SingletonTransfer.Constructions.CSPColoring
+public import SingletonTransfer.Hypergraph.ColoringRelabel
 
 /-! A finite, explicitly bounded search for a linear hypergraph of high weak chromatic number. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.LinearChromatic
 

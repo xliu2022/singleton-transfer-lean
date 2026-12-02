@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.CompleteComplexCounts
+module
+
+public import SingletonTransfer.Regularity.CompleteComplexCounts
 
 /-!
 Exact layer multiplicities, ranks above the index-set size, and a complete
 singleton layer with zero discrepancy error are checked on actual finite
 relations. The singleton example needs no zero-error RegularOn premise.
 -/
+
+@[expose] public section
 
 noncomputable section
 

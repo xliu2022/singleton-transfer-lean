@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.JointDecodedPartitionEnergy
-import SingletonTransfer.Regularity.HostEdgeWeight
-import SingletonTransfer.Regularity.ComplexProfileRestriction
+module
+
+public import SingletonTransfer.Regularity.JointDecodedPartitionEnergy
+public import SingletonTransfer.Regularity.HostEdgeWeight
+public import SingletonTransfer.Regularity.ComplexProfileRestriction
 
 /-!
 # Actual changing child systems in one original-host potential
@@ -15,6 +17,8 @@ The energy theorem works at every rank for supplied actual decoded data.
 Constructing those data from a rank-two host theorem only closes rank two;
 it does not supply the compatible lower-face decoders needed at rank three.
 -/
+
+@[expose] public section
 
 noncomputable section
 

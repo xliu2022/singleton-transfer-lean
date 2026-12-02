@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.FiniteCatalogue
-import SingletonTransfer.Palette.PairGuards
-import SingletonTransfer.Palette.Product
+module
+
+public import SingletonTransfer.Palette.FiniteCatalogue
+public import SingletonTransfer.Palette.PairGuards
+public import SingletonTransfer.Palette.Product
 
 /-!
 # The guarded finite catalogue and its product
@@ -9,6 +11,8 @@ Each bounded base candidate is paired with every finite choice of guard
 positions. A Boolean flag selects the general or symmetric guard relation on
 the same color type. All enumerations and the actual product are computable.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette.GuardedCatalogue
 

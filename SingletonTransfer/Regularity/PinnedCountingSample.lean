@@ -1,8 +1,10 @@
-import SingletonTransfer.Regularity.PinnedHostSourceStabilization
-import SingletonTransfer.Regularity.SampledHostFacePalette
-import SingletonTransfer.Regularity.UniformFaceRealizationCoefficient
-import SingletonTransfer.Regularity.PinnedPaletteNumerics
-import SingletonTransfer.Density.SamplingPrefixParameters
+module
+
+public import SingletonTransfer.Regularity.PinnedHostSourceStabilization
+public import SingletonTransfer.Regularity.SampledHostFacePalette
+public import SingletonTransfer.Regularity.UniformFaceRealizationCoefficient
+public import SingletonTransfer.Regularity.PinnedPaletteNumerics
+public import SingletonTransfer.Density.SamplingPrefixParameters
 
 /-!
 # A fixed sample size before all original-host counting parameters
@@ -12,6 +14,8 @@ Their top counting tolerance is then fixed before any hierarchy alphabet.
 All host errors and order cutoffs precede the actual host, its prescribed
 core, and its captured neighborhoods.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.UniformFaceRealizationCoefficient
-import SingletonTransfer.Regularity.RankHostCapturedSets
-import SingletonTransfer.Palette.HigherFaceIndexRealization
-import SingletonTransfer.Palette.HigherFaceMaps
-import SingletonTransfer.Palette.CoreFaceRealizationCounting
+module
+
+public import SingletonTransfer.Regularity.UniformFaceRealizationCoefficient
+public import SingletonTransfer.Regularity.RankHostCapturedSets
+public import SingletonTransfer.Palette.HigherFaceIndexRealization
+public import SingletonTransfer.Palette.HigherFaceMaps
+public import SingletonTransfer.Palette.CoreFaceRealizationCounting
 
 /-! # Original-host counts for bounded catalogue realizations fixing the exact core -/
+
+@[expose] public section
 
 noncomputable section
 

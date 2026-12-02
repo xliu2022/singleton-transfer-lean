@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankHostHierarchyExtension
-import SingletonTransfer.Regularity.HostHierarchyConstruction
-import SingletonTransfer.Regularity.RankTwoReducedPartition
+module
+
+public import SingletonTransfer.Regularity.RankHostHierarchyExtension
+public import SingletonTransfer.Regularity.HostHierarchyConstruction
+public import SingletonTransfer.Regularity.RankTwoReducedPartition
 
 /-!
 # The same completed hierarchy as the next actual host geometry
@@ -10,6 +12,8 @@ embedding. The complete successor hierarchy is packaged with a trivial
 outside label. Its whole-profile source decoder reads exactly the preserved
 boundary and new label of the same actual assignment.
 -/
+
+@[expose] public section
 
 noncomputable section
 

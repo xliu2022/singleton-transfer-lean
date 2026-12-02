@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.FixedBoundaryReducedFamily
-import SingletonTransfer.Regularity.RankBalancedCompletionSchedule
-import SingletonTransfer.Regularity.RankThreeFinalParameters
+module
+
+public import SingletonTransfer.Regularity.FixedBoundaryReducedFamily
+public import SingletonTransfer.Regularity.RankBalancedCompletionSchedule
+public import SingletonTransfer.Regularity.RankThreeFinalParameters
 
 /-!
 # Actual finite-rank embedding and final counting parameters
@@ -12,6 +14,8 @@ profile counting budget at the actual number of classes. Thus the same
 actual hierarchy gives both the sharp balance used by extraction and the
 one-test regularity used by the forbidden-embedding theorem.
 -/
+
+@[expose] public section
 
 noncomputable section
 

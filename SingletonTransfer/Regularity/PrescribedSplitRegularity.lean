@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.PrescribedCellSplit
-import SingletonTransfer.Regularity.Relative
+module
+
+public import SingletonTransfer.Regularity.PrescribedCellSplit
+public import SingletonTransfer.Regularity.Relative
 
 /-!
 # Regular cells at arbitrary prescribed proportions
@@ -8,6 +10,8 @@ When the source is regular at its actual density, a piece of prescribed
 size `m` has target density `m / |Ω|`. The weighted source discrepancy and
 the simultaneous test-count error are kept separate.
 -/
+
+@[expose] public section
 
 noncomputable section
 

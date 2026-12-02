@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.RootLabelTemplate
-import SingletonTransfer.Palette.CoordinateRectangleLoss
-import SingletonTransfer.Palette.RootForcing
+module
+
+public import SingletonTransfer.Palette.RootLabelTemplate
+public import SingletonTransfer.Palette.CoordinateRectangleLoss
+public import SingletonTransfer.Palette.RootForcing
 
 /-!
 # Actual link and shadow bounds from repaired root labels
@@ -9,6 +11,8 @@ The numerical available-mass expressions control literal missing pairs.
 All conclusions pass through a genuine homomorphism into the original
 palette, so the data tests and shadow nonneighbors concern that palette.
 -/
+
+@[expose] public section
 
 noncomputable section
 

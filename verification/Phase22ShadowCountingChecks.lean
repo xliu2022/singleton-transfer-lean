@@ -1,5 +1,9 @@
-import SingletonTransfer.Regularity.StrongShadowCounting
-import SingletonTransfer.Regularity.TypedEmbedding
+module
+
+public import SingletonTransfer.Regularity.StrongShadowCounting
+public import SingletonTransfer.Regularity.TypedEmbedding
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.UnaryRepresentativeWeights
-import SingletonTransfer.Regularity.EnergyTransfer
+module
+
+public import SingletonTransfer.Regularity.UnaryRepresentativeWeights
+public import SingletonTransfer.Regularity.EnergyTransfer
 
 /-!
 # Actual errors observed by coarse-cell representatives
@@ -9,6 +11,8 @@ coarse/fine density change is controlled by the actual energy gap, and
 small fine cells carry at most their number times the mass cutoff. These
 are the three concrete terms used in the representative selection.
 -/
+
+@[expose] public section
 
 noncomputable section
 

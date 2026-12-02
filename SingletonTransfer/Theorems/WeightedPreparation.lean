@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.OptimalSupport
-import SingletonTransfer.Palette.ConditionalDegreeBounds
-import SingletonTransfer.Palette.RainbowCloning
+module
+
+public import SingletonTransfer.Palette.OptimalSupport
+public import SingletonTransfer.Palette.ConditionalDegreeBounds
+public import SingletonTransfer.Palette.RainbowCloning
 
 /-!
 # Preparing palettes for the weighted product argument
@@ -9,6 +11,8 @@ Rainbow cloning preserves any strict density margin once enough copies are
 taken. Passing to a minimum optimal support then gives an actual induced
 palette with positive weights, pair coverage, and the stationarity identities.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

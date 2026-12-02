@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.ShadowSelectorScalars
+module
+
+public import SingletonTransfer.Palette.ShadowSelectorScalars
 
 /-!
 # The manuscript bound supplies every weighted-selector parameter
@@ -6,6 +8,8 @@ import SingletonTransfer.Palette.ShadowSelectorScalars
 The tuple length and all scalar choices are explicit. In particular the
 record has no unproved numerical premise once `q ≥ 2^100 h^8` and `h ≥ 1`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

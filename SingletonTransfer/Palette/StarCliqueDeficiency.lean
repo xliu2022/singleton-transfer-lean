@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.RootSectionProbability
-import SingletonTransfer.Theorems.SelectorSampling
+module
+
+public import SingletonTransfer.Palette.RootSectionProbability
+public import SingletonTransfer.Theorems.SelectorSampling
 
 /-!
 # Data deficiency from a uniform bound on star colors
@@ -9,6 +11,8 @@ palette. Exact cofactor marginals and a finite union bound supply an
 actual forbidden homomorphism entirely inside the target data palette,
 unless the selected factor data palette is already deficient.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.ActualCellCleaning
-import SingletonTransfer.Regularity.RankOriginalSourceRegularity
-import SingletonTransfer.Regularity.RankReducedIrregularMass
-import SingletonTransfer.Regularity.PartiteClique
+module
+
+public import SingletonTransfer.Regularity.ActualCellCleaning
+public import SingletonTransfer.Regularity.RankOriginalSourceRegularity
+public import SingletonTransfer.Regularity.RankReducedIrregularMass
+public import SingletonTransfer.Regularity.PartiteClique
 
 /-!
 # Actual original-edge cleaning at all ranks
@@ -11,6 +13,8 @@ cells and in cells of density at most the cutoff. Source success controls
 the total irregular assignment cost without any alphabet factor. Every
 surviving actual assignment gives a selected fixed-boundary reduced tuple.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,9 +1,13 @@
-import SingletonTransfer.Regularity.UnionAmplification
+module
+
+public import SingletonTransfer.Regularity.UnionAmplification
 
 /-!
 Kernel checks for union amplification, repeated sampled labels, empty
 ambient sets, exact second moments, and domination by a larger family.
 -/
+
+@[expose] public section
 
 noncomputable section
 

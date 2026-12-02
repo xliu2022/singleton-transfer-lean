@@ -1,9 +1,13 @@
-import SingletonTransfer.Palette.EncodedFaceFamily
-import SingletonTransfer.Palette.TupleSupport
-import SingletonTransfer.Density.DirectedHomomorphism
+module
+
+public import SingletonTransfer.Palette.EncodedFaceFamily
+public import SingletonTransfer.Palette.TupleSupport
+public import SingletonTransfer.Density.DirectedHomomorphism
 
 /-! Computable incidence palettes on actual shadow faces. Every ordering
 of the original full vertex set is retained, including its isolates. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

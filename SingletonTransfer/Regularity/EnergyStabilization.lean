@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ScheduledFaceBound
-import SingletonTransfer.Regularity.FiniteEnergy
+module
+
+public import SingletonTransfer.Regularity.ScheduledFaceBound
+public import SingletonTransfer.Regularity.FiniteEnergy
 
 /-!
 # Bounded energy stabilization across two partition scales
@@ -9,6 +11,8 @@ current coarse state. Its complexity bound is allowed to be nonmonotone.
 Energy stabilization finds one coarse/fine pair with a prescribed small
 energy gap; it does not claim the same error at the fine state's parameters.
 -/
+
+@[expose] public section
 
 noncomputable section
 

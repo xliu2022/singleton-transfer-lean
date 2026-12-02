@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.FamilyFaceRegularityCounts
+module
+
+public import SingletonTransfer.Regularity.FamilyFaceRegularityCounts
 
 /-!
 # Regularizing every cell of an actual upper-face partition
@@ -9,6 +11,8 @@ regularity theorem to choose one refinement of all shared `(k-1)`-faces.
 The label fibers remain the actual prescribed upper cells. Their individual
 and summed irregular masses are controlled by the same refinement.
 -/
+
+@[expose] public section
 
 noncomputable section
 

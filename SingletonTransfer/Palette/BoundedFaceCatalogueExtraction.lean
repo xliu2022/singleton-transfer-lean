@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.BoundedFaceCatalogue
+module
+
+public import SingletonTransfer.Palette.BoundedFaceCatalogue
 
 /-! # Every dense actual face palette has a certified bounded catalogue representative -/
+
+@[expose] public section
 
 noncomputable section
 

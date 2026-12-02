@@ -1,5 +1,7 @@
-import SingletonTransfer.Cherry.K5Averaging
-import SingletonTransfer.Cherry.K5Bicolouring
+module
+
+public import SingletonTransfer.Cherry.K5Averaging
+public import SingletonTransfer.Cherry.K5Bicolouring
 
 /-!
 # Symmetric pair incidence systems
@@ -8,6 +10,8 @@ The three arguments after the indices belong to the pairs `ij`, `ik`, and
 `jk`, respectively.  A common finite alphabet avoids dependent casts while
 retaining the incidence of all three actual pair classes.
 -/
+
+@[expose] public section
 
 noncomputable section
 

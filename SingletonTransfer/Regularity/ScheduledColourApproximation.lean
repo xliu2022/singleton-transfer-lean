@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.UniformColourApproximation
-import SingletonTransfer.Regularity.LowerErrorBudget
-import SingletonTransfer.Regularity.ScheduledFaceBound
-import SingletonTransfer.Regularity.CommonFaceTestCounts
+module
+
+public import SingletonTransfer.Regularity.UniformColourApproximation
+public import SingletonTransfer.Regularity.LowerErrorBudget
+public import SingletonTransfer.Regularity.ScheduledFaceBound
+public import SingletonTransfer.Regularity.CommonFaceTestCounts
 
 /-!
 # Colour approximation at final parameter schedules
@@ -17,6 +19,8 @@ alphabet sizes are evaluated at the actual selected vector. This supplies
 uniform local choices; constructing a host hierarchy with the source
 regularity remains a separate step.
 -/
+
+@[expose] public section
 
 noncomputable section
 

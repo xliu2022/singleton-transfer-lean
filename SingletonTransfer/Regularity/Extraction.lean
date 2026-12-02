@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.PolyadRegularity
+module
+
+public import SingletonTransfer.Regularity.PolyadRegularity
 
 /-!
 # An additive loss budget for reduced extraction
@@ -7,6 +9,8 @@ The exact polyad count yields a rational density bound. The following
 inequality puts its five errors on a common additive scale. When their sum
 is at most `ε`, the actual selected reduced graph is `(d-ε)`-dense.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

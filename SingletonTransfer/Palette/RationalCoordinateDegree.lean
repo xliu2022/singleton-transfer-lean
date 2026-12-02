@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.AverageCoordinateDegree
-import SingletonTransfer.Palette.RationalWeights
-import SingletonTransfer.Palette.ShadowSelectorParameters
-import SingletonTransfer.Palette.EmpiricalWeights
+module
+
+public import SingletonTransfer.Palette.AverageCoordinateDegree
+public import SingletonTransfer.Palette.RationalWeights
+public import SingletonTransfer.Palette.ShadowSelectorParameters
+public import SingletonTransfer.Palette.EmpiricalWeights
 
 /-!
 # Rational coordinate-degree certificates
@@ -9,6 +11,8 @@ import SingletonTransfer.Palette.EmpiricalWeights
 Finite sums over a rational probability vector give executable degree
 tests. Their casts agree exactly with the real weighted degrees.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

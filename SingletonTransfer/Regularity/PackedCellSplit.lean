@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.ColourPacking
-import SingletonTransfer.Regularity.FiberLabeling
-import SingletonTransfer.Regularity.PrescribedCellSplit
+module
+
+public import SingletonTransfer.Regularity.ColourPacking
+public import SingletonTransfer.Regularity.FiberLabeling
+public import SingletonTransfer.Regularity.PrescribedCellSplit
 
 /-!
 # Packing actual colour cells with simultaneous test control
@@ -9,6 +11,8 @@ The integer transport is realised by splitting each old colour separately.
 The resulting global labels have the prescribed sizes, a small decoding
 error, and simultaneous count estimates on every supplied test.
 -/
+
+@[expose] public section
 
 noncomputable section
 

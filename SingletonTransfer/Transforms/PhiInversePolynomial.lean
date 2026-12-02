@@ -1,6 +1,10 @@
-import SingletonTransfer.Transforms.PhiMaximizer
+module
+
+public import SingletonTransfer.Transforms.PhiMaximizer
 
 /-! The degree-reduced polynomial that parametrizes the inverse of Phi. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer

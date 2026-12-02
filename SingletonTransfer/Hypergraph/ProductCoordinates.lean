@@ -1,6 +1,10 @@
-import SingletonTransfer.Hypergraph.CategoricalProduct
+module
+
+public import SingletonTransfer.Hypergraph.CategoricalProduct
 
 /-! # Literal coordinate maps for categorical products -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

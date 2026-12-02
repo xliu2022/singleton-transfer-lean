@@ -1,5 +1,7 @@
-import SingletonTransfer.Constructions.RootDegreeSections
-import SingletonTransfer.Palette.RainbowDegreeSampling
+module
+
+public import SingletonTransfer.Constructions.RootDegreeSections
+public import SingletonTransfer.Palette.RainbowDegreeSampling
 
 /-!
 # Collapsing sampled formal roots to an actual distinguished color
@@ -9,6 +11,8 @@ the corresponding actual two-data tuples are present, collapsing every
 formal-root occurrence gives a genuine homomorphism of the rainbow sample
 into the original palette.
 -/
+
+@[expose] public section
 
 noncomputable section
 

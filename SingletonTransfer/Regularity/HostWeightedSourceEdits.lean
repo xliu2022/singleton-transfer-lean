@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.HostCofacePartitionEnergy
-import SingletonTransfer.Regularity.HostFaceProfileEdits
-import SingletonTransfer.Regularity.HostSourceTransport
+module
+
+public import SingletonTransfer.Regularity.HostCofacePartitionEnergy
+public import SingletonTransfer.Regularity.HostFaceProfileEdits
+public import SingletonTransfer.Regularity.HostSourceTransport
 
 /-!
 # Actual source edit mass under cofaces and host transport
@@ -9,6 +11,8 @@ Only sets of the source rank carry weight. Thus arbitrary changes on other
 set sizes never enter a coface error estimate. Transport to a larger fixed
 host preserves actual sets and can only decrease their normalized mass.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ComplexDomains
-import Mathlib.Logic.Equiv.Basic
+module
+
+public import SingletonTransfer.Regularity.ComplexDomains
+public import Mathlib.Logic.Equiv.Basic
 
 /-!
 # Pulling actual relations back along locally injective type maps
@@ -9,6 +11,8 @@ where it is injective, assignments and their lower domains are nevertheless
 carried by exact finite bijections. This is the form needed for doubled
 complexes, whose two copies share the vertices of one face.
 -/
+
+@[expose] public section
 
 noncomputable section
 

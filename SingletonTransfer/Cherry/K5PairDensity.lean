@@ -1,6 +1,10 @@
-import SingletonTransfer.Cherry.K5PairIncidence
+module
+
+public import SingletonTransfer.Cherry.K5PairIncidence
 
 /-! Exact completion degrees and pair colours on the common sample space. -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,9 +1,13 @@
-import SingletonTransfer.Palette.CompletionDegree
-import SingletonTransfer.Palette.HomDensityWeights
-import SingletonTransfer.Weighted.EmpiricalSampling
-import SingletonTransfer.Weighted.IndependentMarginals
+module
+
+public import SingletonTransfer.Palette.CompletionDegree
+public import SingletonTransfer.Palette.HomDensityWeights
+public import SingletonTransfer.Weighted.EmpiricalSampling
+public import SingletonTransfer.Weighted.IndependentMarginals
 
 /-! Filling only repeated tuples makes all palette inputs legal without creating injective rainbow copies. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

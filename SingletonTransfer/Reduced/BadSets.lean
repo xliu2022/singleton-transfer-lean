@@ -1,6 +1,8 @@
-import SingletonTransfer.Reduced.BadSetsInterpolation
-import SingletonTransfer.Ramsey.FiniteSets
-import Mathlib.Combinatorics.Enumerative.DoubleCounting
+module
+
+public import SingletonTransfer.Reduced.BadSetsInterpolation
+public import SingletonTransfer.Ramsey.FiniteSets
+public import Mathlib.Combinatorics.Enumerative.DoubleCounting
 
 /-!
 # Simultaneous avoidance of small forbidden sets
@@ -9,6 +11,8 @@ This is the finite combinatorial content of Lin--Sun--Wang--Zhou,
 Lemma 2.8 (arXiv:2605.15105v1).  The classes are arbitrary nonempty
 finite types; no reduced hypergraph structure is needed.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.BadSets
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.UniformCoordinateSections
-import SingletonTransfer.Weighted.UniformRestriction
+module
+
+public import SingletonTransfer.Palette.UniformCoordinateSections
+public import SingletonTransfer.Weighted.UniformRestriction
 
 /-!
 # Minimum coordinate degree after restricting the color set
@@ -7,6 +9,8 @@ import SingletonTransfer.Weighted.UniformRestriction
 Restricting a ternary palette to an actual nonempty subset of colors costs
 at most three times the omitted proportion in every surviving section.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,9 @@
-import SingletonTransfer.Weighted.AlignedSampling
-import SingletonTransfer.Palette.CliqueAvoidance
-import SingletonTransfer.Palette.Product
-import Mathlib.Data.Fintype.EquivFin
+module
+
+public import SingletonTransfer.Weighted.AlignedSampling
+public import SingletonTransfer.Palette.CliqueAvoidance
+public import SingletonTransfer.Palette.Product
+public import Mathlib.Data.Fintype.EquivFin
 
 /-!
 # Good complete profiles from actual clique distributions
@@ -11,6 +13,8 @@ complete tuple in the product palette along aligned positions. A small bad set
 leaves enough good positions in a positive-weight sample. This works for the
 empty coordinate family as well.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

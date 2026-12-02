@@ -1,5 +1,7 @@
-import SingletonTransfer.Transforms.TernaryMassUniqueness
-import SingletonTransfer.Transforms.CompactStability
+module
+
+public import SingletonTransfer.Transforms.TernaryMassUniqueness
+public import SingletonTransfer.Transforms.CompactStability
 
 /-!
 # Uniform stability of the ternary root-mass vector
@@ -9,6 +11,8 @@ compact domain includes that density, its actual crossing, and all root
 masses. Uniqueness at zero deficit is proved algebraically in the imported
 module, so no stability hypothesis is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

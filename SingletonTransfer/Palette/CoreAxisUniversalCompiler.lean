@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.CoreAxisProfileCompiler
-import SingletonTransfer.Palette.CoreAxisUniversalEmbedding
+module
+
+public import SingletonTransfer.Palette.CoreAxisProfileCompiler
+public import SingletonTransfer.Palette.CoreAxisUniversalEmbedding
 
 /-! # The finite compiler for actual pinned universal face-palette realizations -/
+
+@[expose] public section
 
 noncomputable section
 

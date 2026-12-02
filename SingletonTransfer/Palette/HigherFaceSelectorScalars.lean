@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.DirectedSelectorScalars
-import SingletonTransfer.Hypergraph.ProductClosureParameters
+module
+
+public import SingletonTransfer.Palette.DirectedSelectorScalars
+public import SingletonTransfer.Hypergraph.ProductClosureParameters
 
 /-! # An explicit integer threshold supplies the general face-selector parameters -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

@@ -1,9 +1,13 @@
-import SingletonTransfer.Regularity.RationalRankCountingParameters
-import SingletonTransfer.Regularity.RationalCopyBudget
-import SingletonTransfer.Regularity.SourceStabilizationBound
+module
+
+public import SingletonTransfer.Regularity.RationalRankCountingParameters
+public import SingletonTransfer.Regularity.RationalCopyBudget
+public import SingletonTransfer.Regularity.SourceStabilizationBound
 
 /-! Rational deletion budgets and the exact forward source bound needed
 by the computable removal modulus. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.ComplexPartition
 

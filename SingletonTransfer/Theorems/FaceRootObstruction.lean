@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.RootFaceLabels
-import SingletonTransfer.Palette.FaceFamily
+module
+
+public import SingletonTransfer.Hypergraph.RootFaceLabels
+public import SingletonTransfer.Palette.FaceFamily
 
 /-!
 # A root-face dichotomy excludes every root-class colouring
@@ -10,6 +12,8 @@ order pulls the target's root labels back to those faces. The repeated-root
 alternative contradicts the target relation; an all-star copy contradicts the
 deficiency of the target's deleted data palette.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

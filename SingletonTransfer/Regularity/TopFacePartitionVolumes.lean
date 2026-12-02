@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.TopFacePartition
-import SingletonTransfer.Regularity.RankCompletionErrorBudget
+module
+
+public import SingletonTransfer.Regularity.TopFacePartition
+public import SingletonTransfer.Regularity.RankCompletionErrorBudget
 
 /-!
 # Actual cell and boundary volumes over a common lower profile
@@ -9,6 +11,8 @@ tuple above a fixed lower profile has the same nominal volume. Summing
 these genuine disjoint cells also gives the corresponding lower-boundary
 volume, without any independent boundary-size assumption.
 -/
+
+@[expose] public section
 
 noncomputable section
 

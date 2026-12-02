@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.Weight
-import Mathlib.Topology.Algebra.Ring.Real
-import Mathlib.Topology.Order.Compact
-import Mathlib.Tactic.FieldSimp
+module
+
+public import SingletonTransfer.Palette.Weight
+public import Mathlib.Topology.Algebra.Ring.Real
+public import Mathlib.Topology.Order.Compact
+public import Mathlib.Tactic.FieldSimp
 
 /-!
 # Palette Lagrangians
@@ -9,6 +11,8 @@ import Mathlib.Tactic.FieldSimp
 The palette polynomial attains its maximum on the probability simplex. The
 supremum definition includes zero so that the empty color set has value zero.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

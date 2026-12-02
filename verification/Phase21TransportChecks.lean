@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.ActualCellTransport
-import SingletonTransfer.Regularity.AmplificationParameters
+module
+
+public import SingletonTransfer.Regularity.ActualCellTransport
+public import SingletonTransfer.Regularity.AmplificationParameters
 
 /-!
 Kernel checks for actual-cell transport, including unused labels, empty
 spaces, zero thresholds, and the order of the amplification parameters.
 -/
+
+@[expose] public section
 
 noncomputable section
 

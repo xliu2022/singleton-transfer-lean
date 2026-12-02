@@ -1,8 +1,10 @@
-import SingletonTransfer.Density.FaceInfluence
-import SingletonTransfer.Density.FaceSamplingBounds
-import SingletonTransfer.Density.Uniform
-import SingletonTransfer.Probability.WeightedMeasure
-import SingletonTransfer.Probability.BoundedDifferences
+module
+
+public import SingletonTransfer.Density.FaceInfluence
+public import SingletonTransfer.Density.FaceSamplingBounds
+public import SingletonTransfer.Density.Uniform
+public import SingletonTransfer.Probability.WeightedMeasure
+public import SingletonTransfer.Probability.BoundedDifferences
 
 /-!
 # Simultaneous density of the random face-colouring construction
@@ -11,6 +13,8 @@ The influence bound gives an exponential tail for each actual coordinate-test
 count. There are only `2^(choose(k,k-2)*n^(k-2))` test collections. A finite
 union bound therefore produces one colouring satisfying every test at once.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FamilyFaceEnergy
-import SingletonTransfer.Regularity.ScheduledFaceBound
+module
+
+public import SingletonTransfer.Regularity.FamilyFaceEnergy
+public import SingletonTransfer.Regularity.ScheduledFaceBound
 
 /-!
 # Common face regularity for a finite family
@@ -10,6 +12,8 @@ The number of tests is evaluated on the output partition's actual size
 vector; its prescribed function need not be monotone. The initial face
 partition is retained by refinement.
 -/
+
+@[expose] public section
 
 noncomputable section
 

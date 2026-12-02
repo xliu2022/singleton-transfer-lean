@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.NormalizedRestriction
+module
+
+public import SingletonTransfer.Weighted.NormalizedRestriction
 
 /-! Actual finite conditioning loses at most the removed mass on a bounded test. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedKernel

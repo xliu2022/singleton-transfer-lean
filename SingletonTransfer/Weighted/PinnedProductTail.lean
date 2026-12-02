@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.PinnedProductSampling
-import SingletonTransfer.Weighted.PrescribedRetainedChannel
+module
+
+public import SingletonTransfer.Weighted.PinnedProductSampling
+public import SingletonTransfer.Weighted.PrescribedRetainedChannel
 
 /-! # Actual retained-anchor laws in the simultaneous pinned experiment -/
+
+@[expose] public section
 
 noncomputable section
 

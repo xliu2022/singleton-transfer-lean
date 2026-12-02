@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.CompleteComplexFaces
+module
+
+public import SingletonTransfer.Regularity.CompleteComplexFaces
 
 /-!
 # Actual multilayer labels and complete profiles
@@ -8,6 +10,8 @@ the prescribed rank. Actual vertex assignments determine such profiles.
 Their fibers are a disjoint cover, including any unrealized profiles.
 No equal-size or realizability assumption is part of this construction.
 -/
+
+@[expose] public section
 
 noncomputable section
 

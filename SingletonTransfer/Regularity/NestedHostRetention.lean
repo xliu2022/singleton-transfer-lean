@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.DiscardedVertexMass
-import SingletonTransfer.Regularity.HostCofacePartitionEnergy
+module
+
+public import SingletonTransfer.Regularity.DiscardedVertexMass
+public import SingletonTransfer.Regularity.HostCofacePartitionEnergy
 
 /-!
 # Actual discarded vertices under nested host embeddings
@@ -11,6 +13,8 @@ telescopes across nested domains. Local discard budgets give a cumulative
 budget in the original host, and the existing actual-edge counting lemma
 turns that budget into a rank-times-discard bound.
 -/
+
+@[expose] public section
 
 noncomputable section
 

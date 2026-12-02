@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.RootPatternCatalogue
+module
+
+public import SingletonTransfer.Palette.RootPatternCatalogue
 
 /-!
 # The actual colors occurring in palette tuples
@@ -7,6 +9,8 @@ Removing isolated colors leaves a full-support palette. When there is an
 allowed tuple, the original palette maps back to this support by sending
 its isolated colors to one supported color.
 -/
+
+@[expose] public section
 
 noncomputable section
 

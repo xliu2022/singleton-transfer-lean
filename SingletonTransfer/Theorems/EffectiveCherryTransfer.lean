@@ -1,9 +1,13 @@
-import SingletonTransfer.Theorems.EncodedDirectedSingleton
-import SingletonTransfer.Palette.EncodedFaceFamily
-import SingletonTransfer.Theorems.EffectivePairFaceCompiler
-import SingletonTransfer.Theorems.CherryTransfer
+module
+
+public import SingletonTransfer.Theorems.EncodedDirectedSingleton
+public import SingletonTransfer.Palette.EncodedFaceFamily
+public import SingletonTransfer.Theorems.EffectivePairFaceCompiler
+public import SingletonTransfer.Theorems.CherryTransfer
 
 /-! The complete executable cherry transfer on finitely encoded hypergraph families. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CherryTransfer
 

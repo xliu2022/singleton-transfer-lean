@@ -1,13 +1,15 @@
-import SingletonTransfer.Density.ThreeTestClassification
-import SingletonTransfer.Density.EmptyTests
-import SingletonTransfer.Density.SingletonTests
-import SingletonTransfer.Density.FullFaceZero
-import SingletonTransfer.Density.TestFamilyTransport
-import SingletonTransfer.Theorems.OrdinaryEffectiveTransfer
-import SingletonTransfer.Theorems.UniformRankThreeTransfer
-import SingletonTransfer.Theorems.EffectiveVertexPairTransfer
-import SingletonTransfer.Theorems.EffectiveCherryTransfer
-import SingletonTransfer.Theorems.GeneralEffectiveRationalSingleton
+module
+
+public import SingletonTransfer.Density.ThreeTestClassification
+public import SingletonTransfer.Density.EmptyTests
+public import SingletonTransfer.Density.SingletonTests
+public import SingletonTransfer.Density.FullFaceZero
+public import SingletonTransfer.Density.TestFamilyTransport
+public import SingletonTransfer.Theorems.OrdinaryEffectiveTransfer
+public import SingletonTransfer.Theorems.UniformRankThreeTransfer
+public import SingletonTransfer.Theorems.EffectiveVertexPairTransfer
+public import SingletonTransfer.Theorems.EffectiveCherryTransfer
+public import SingletonTransfer.Theorems.GeneralEffectiveRationalSingleton
 
 /-!
 # An executable transfer for every three-coordinate test system
@@ -17,6 +19,8 @@ The common threshold is a maximum of four existing computable bounds.
 Every branch returns the full edge set on a finite ordinal; the ordinary
 branch uses the explicit encoding of its original product vertex type.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ThreeTestTransfer
 
@@ -42,19 +46,19 @@ def threshold {l : ℕ} (orders : Fin l → ℕ) : ℕ :=
       (max (VertexPairPaletteTransfer.computedThreshold (fun a => Fin (orders a)))
         (manuscriptRationalSingletonBound 3 orders)))
 
-private theorem ordinary_bound {l q : ℕ} {orders : Fin l → ℕ} (hq : threshold orders ≤ q) :
+theorem ordinary_bound {l q : ℕ} {orders : Fin l → ℕ} (hq : threshold orders ≤ q) :
     OrdinaryTransfer.computedThreshold 3 (fun a => Fin (orders a)) ≤ q :=
   (le_max_left _ _).trans hq
 
-private theorem uniform_bound {l q : ℕ} {orders : Fin l → ℕ} (hq : threshold orders ≤ q) :
+theorem uniform_bound {l q : ℕ} {orders : Fin l → ℕ} (hq : threshold orders ≤ q) :
     UniformPaletteTransfer.computedThreshold 3 (fun a => Fin (orders a)) ≤ q :=
   (le_max_left _ _).trans ((le_max_right _ _).trans hq)
 
-private theorem pair_bound {l q : ℕ} {orders : Fin l → ℕ} (hq : threshold orders ≤ q) :
+theorem pair_bound {l q : ℕ} {orders : Fin l → ℕ} (hq : threshold orders ≤ q) :
     VertexPairPaletteTransfer.computedThreshold (fun a => Fin (orders a)) ≤ q :=
   (le_max_left _ _).trans ((le_max_right _ _).trans ((le_max_right _ _).trans hq))
 
-private theorem rational_bound {l q : ℕ} {orders : Fin l → ℕ} (hq : threshold orders ≤ q) :
+theorem rational_bound {l q : ℕ} {orders : Fin l → ℕ} (hq : threshold orders ≤ q) :
     manuscriptRationalSingletonBound 3 orders ≤ q :=
   (le_max_right _ _).trans ((le_max_right _ _).trans ((le_max_right _ _).trans hq))
 
@@ -86,12 +90,12 @@ def singleEdge : KGraph 3 (Fin 3) where
 theorem singleEdge_edges_nonempty : singleEdge.edges.Nonempty :=
   singleton_nonempty _
 
-private theorem colour_bound_pos {l : ℕ} (orders : Fin l → ℕ) :
+theorem colour_bound_pos {l : ℕ} (orders : Fin l → ℕ) :
     1 ≤ VertexPairPaletteTransfer.colourBound (fun a => Fin (orders a)) := by
   unfold VertexPairPaletteTransfer.colourBound
   omega
 
-private theorem colour_size {l : ℕ} (orders : Fin l → ℕ) (a : Fin l) :
+theorem colour_size {l : ℕ} (orders : Fin l → ℕ) (a : Fin l) :
     (Fintype.card (Fin (orders a))).choose 2 ≤
       VertexPairPaletteTransfer.colourBound (fun b => Fin (orders b)) :=
   (Finset.le_sup (f := fun b => (Fintype.card (Fin (orders b))).choose 2)

@@ -1,7 +1,9 @@
-import SingletonTransfer.Density.Extremal
-import SingletonTransfer.Density.SampledGraph
-import SingletonTransfer.Density.SamplingBounds
-import SingletonTransfer.Density.SamplingExistence
+module
+
+public import SingletonTransfer.Density.Extremal
+public import SingletonTransfer.Density.SampledGraph
+public import SingletonTransfer.Density.SamplingBounds
+public import SingletonTransfer.Density.SamplingExistence
 
 /-!
 # Sampling codegrees and the ordinary extremal limit
@@ -10,6 +12,8 @@ The probability lemma selects an injective sample. The graph on the sample
 uses exactly the induced edge relation. The sample order depends only on the
 error, and the host cutoff is chosen afterwards.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CodegreeSampling
 

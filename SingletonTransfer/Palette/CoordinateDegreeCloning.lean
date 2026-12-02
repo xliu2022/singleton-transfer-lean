@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.CoordinateDegreeSections
-import SingletonTransfer.Palette.RationalWeights
+module
+
+public import SingletonTransfer.Palette.CoordinateDegreeSections
+public import SingletonTransfer.Palette.RationalWeights
 
 /-!
 # Exact coordinate degrees in full clones
@@ -9,6 +11,8 @@ after aggregating all remaining independent color weights. In particular,
 integer multiplicities realize a rational weighting by one uniformly
 weighted palette, with no loss in any coordinate degree.
 -/
+
+@[expose] public section
 
 noncomputable section
 

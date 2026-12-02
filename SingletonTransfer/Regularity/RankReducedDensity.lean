@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankReducedIrregularMass
-import SingletonTransfer.Regularity.TopFacePartitionVolumes
-import SingletonTransfer.Reduced.Restriction
+module
+
+public import SingletonTransfer.Regularity.RankReducedIrregularMass
+public import SingletonTransfer.Regularity.TopFacePartitionVolumes
+public import SingletonTransfer.Reduced.Restriction
 
 /-!
 # Dense reduced graphs over one fixed common lower profile
@@ -11,6 +13,8 @@ profile is regular for the original source and has sufficient actual
 source density. Real balance bounds and the actual cleaned bad-section
 fraction give the displayed density loss on a genuine index restriction.
 -/
+
+@[expose] public section
 
 noncomputable section
 

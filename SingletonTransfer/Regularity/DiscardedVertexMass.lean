@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ParentCollisionMass
-import SingletonTransfer.Regularity.UniformParentBlocks
+module
+
+public import SingletonTransfer.Regularity.ParentCollisionMass
+public import SingletonTransfer.Regularity.UniformParentBlocks
 
 /-!
 # Actual edges lost at discarded vertices
@@ -9,6 +11,8 @@ An unordered edge meeting that complement is charged through all its
 orderings. The resulting loss is independent of parent collisions and
 of subsequent source recolouring on retained crossing faces.
 -/
+
+@[expose] public section
 
 noncomputable section
 

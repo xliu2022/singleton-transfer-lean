@@ -1,6 +1,10 @@
-import SingletonTransfer.Transforms.TernaryRepairConditions
+module
+
+public import SingletonTransfer.Transforms.TernaryRepairConditions
 
 /-! Explicit perturbation bounds for the available root-link mass. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 open scoped BigOperators

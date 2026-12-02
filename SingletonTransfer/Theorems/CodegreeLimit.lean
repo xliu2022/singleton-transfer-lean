@@ -1,6 +1,8 @@
-import SingletonTransfer.Density.CodegreeSampling
-import SingletonTransfer.Density.ExtremalNumber
-import SingletonTransfer.Theorems.DirectCodegree
+module
+
+public import SingletonTransfer.Density.CodegreeSampling
+public import SingletonTransfer.Density.ExtremalNumber
+public import SingletonTransfer.Theorems.DirectCodegree
 
 /-!
 # The usual codegree limit and Theorem 4.25
@@ -9,6 +11,8 @@ The finite sampling theorem identifies the threshold with the limit of the
 integer extremal codegree numbers. No sampling hypothesis remains in the
 results exported from this module.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CodegreeDensity
 

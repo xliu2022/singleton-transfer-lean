@@ -1,9 +1,13 @@
-import SingletonTransfer.Regularity.ComputableFiniteSchedules
-import SingletonTransfer.Regularity.RationalUnaryRegularityBound
-import SingletonTransfer.Regularity.HierarchyTwoScaleEnergy
-import SingletonTransfer.Regularity.CardinalUniformFamilyRefinement
+module
+
+public import SingletonTransfer.Regularity.ComputableFiniteSchedules
+public import SingletonTransfer.Regularity.RationalUnaryRegularityBound
+public import SingletonTransfer.Regularity.HierarchyTwoScaleEnergy
+public import SingletonTransfer.Regularity.CardinalUniformFamilyRefinement
 
 /-! Exact executable rational versions of the actual face-regularity complexity recurrences. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

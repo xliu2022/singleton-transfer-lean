@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.ParentFaceAssignments
-import SingletonTransfer.Regularity.ParentCollisionMass
-import SingletonTransfer.Regularity.TypeMapTests
+module
+
+public import SingletonTransfer.Regularity.ParentFaceAssignments
+public import SingletonTransfer.Regularity.ParentCollisionMass
+public import SingletonTransfer.Regularity.TypeMapTests
 
 /-!
 # Actual assignment counts under joint vertex refinement
@@ -11,6 +13,8 @@ child vertex union embeds into the old vertex union. Thus a sum of inherited
 error counts pays each old assignment at most once, independently of the
 number of child faces above an old face.
 -/
+
+@[expose] public section
 
 noncomputable section
 

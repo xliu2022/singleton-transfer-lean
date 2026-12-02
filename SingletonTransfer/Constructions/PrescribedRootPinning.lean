@@ -1,8 +1,12 @@
-import SingletonTransfer.Constructions.BoundedRootPinning
+module
+
+public import SingletonTransfer.Constructions.BoundedRootPinning
 
 /-! Bounded root pinning with a prescribed sample budget. This retains the
 sample size needed when stating the extension bound with the manuscript's
 literal parameters. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

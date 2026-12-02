@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.CompletionSampling
-import SingletonTransfer.Palette.DirectedPairs
+module
+
+public import SingletonTransfer.Palette.CompletionSampling
+public import SingletonTransfer.Palette.DirectedPairs
 
 /-! An actual auxiliary vertex set extends every ordered pair of the full relation. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

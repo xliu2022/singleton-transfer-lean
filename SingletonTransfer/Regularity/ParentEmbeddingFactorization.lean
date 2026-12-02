@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.VertexRefinementClasses
+module
+
+public import SingletonTransfer.Regularity.VertexRefinementClasses
 
 /-!
 # A real parent map from index-monochromatic retained classes
@@ -8,6 +10,8 @@ embedding factors through genuine coordinate embeddings into those old
 classes. The parent map and all coordinate maps are constructed from the
 given embedding; no geometric factorization is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

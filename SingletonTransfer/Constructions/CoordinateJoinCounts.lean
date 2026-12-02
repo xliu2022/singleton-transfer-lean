@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.CoordinateJoin
-import SingletonTransfer.Hypergraph.OneFreeCoordinate
+module
+
+public import SingletonTransfer.Constructions.CoordinateJoin
+public import SingletonTransfer.Hypergraph.OneFreeCoordinate
 
 /-! # Exact finite losses in the one-free-coordinate join -/
+
+@[expose] public section
 
 noncomputable section
 

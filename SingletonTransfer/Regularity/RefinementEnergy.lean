@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.FiniteEnergy
+module
+
+public import SingletonTransfer.Regularity.FiniteEnergy
 
 /-!
 # Energy increments under finite refinement
@@ -8,6 +10,8 @@ labels have equal coarse labels. The exact energy difference is a weighted
 square norm. A witness set can be made measurable by splitting every old
 cell by its membership bit, and its squared discrepancy forces energy growth.
 -/
+
+@[expose] public section
 
 noncomputable section
 

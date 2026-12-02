@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.DirectedCliqueMarginals
-import SingletonTransfer.Weighted.UniformInjectionSampling
-import SingletonTransfer.Palette.CountsUniformProjection
-import SingletonTransfer.Weighted.SupportedCoupling
+module
+
+public import SingletonTransfer.Palette.DirectedCliqueMarginals
+public import SingletonTransfer.Weighted.UniformInjectionSampling
+public import SingletonTransfer.Palette.CountsUniformProjection
+public import SingletonTransfer.Weighted.SupportedCoupling
 
 /-!
 # Complete-subrelation marginals at small orders, and the omitted order bound
@@ -11,6 +13,8 @@ T ≤ n. Uniform injections give exactly uniform marginals in these cases.
 The original unrestricted statement has a genuine n=1, T=2 counterexample;
 it is recorded explicitly below, rather than silently adding a premise.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

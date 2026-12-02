@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.EquitableChunks
+module
+
+public import SingletonTransfer.Regularity.EquitableChunks
 
 /-!
 # Equal-size chunks refining old labels
@@ -6,6 +8,8 @@ import SingletonTransfer.Regularity.EquitableChunks
 Full chunks retain their old label. All leftover points form one actual
 remainder set, with fewer than `h` points from each old fibre.
 -/
+
+@[expose] public section
 
 noncomputable section
 

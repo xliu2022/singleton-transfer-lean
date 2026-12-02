@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.PairHostGeometry
-import SingletonTransfer.Regularity.HostRawTripleRepairStep
+module
+
+public import SingletonTransfer.Regularity.PairHostGeometry
+public import SingletonTransfer.Regularity.HostRawTripleRepairStep
 
 /-!
 # Actual raw repair preserves the fixed-host geometric state
@@ -9,6 +11,8 @@ Its size is bounded by the actual old face count times T cubed. The true
 pair source and common decoder supply the numerical Step for the bundled
 geometry, while the unchanged original H supplies the same strict gain.
 -/
+
+@[expose] public section
 
 noncomputable section
 

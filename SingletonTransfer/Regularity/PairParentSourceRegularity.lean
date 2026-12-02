@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.UnaryParentSourceRegularity
-import SingletonTransfer.Regularity.FaceTestCount
+module
+
+public import SingletonTransfer.Regularity.UnaryParentSourceRegularity
+public import SingletonTransfer.Regularity.FaceTestCount
 
 /-!
 # Explicit graph source regularity on equal actual child blocks
@@ -10,6 +12,8 @@ If every old class has order `n`, every child class has order `h`, and
 below depends only on this pointwise block parameter and the requested
 child source error; it does not depend on a later uniform host bound.
 -/
+
+@[expose] public section
 
 noncomputable section
 

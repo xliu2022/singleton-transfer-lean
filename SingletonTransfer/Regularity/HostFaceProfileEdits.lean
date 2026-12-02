@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.HostCofacePartitionEnergy
+module
+
+public import SingletonTransfer.Regularity.HostCofacePartitionEnergy
 
 /-!
 # Actual deletion-face profiles and their error sets
@@ -9,6 +11,8 @@ Consequently a profile changes exactly when an actual deletion face changes.
 This is an equality of real error sets with the lower-error coface closure,
 not an assumed pointwise decoding or energy condition.
 -/
+
+@[expose] public section
 
 noncomputable section
 

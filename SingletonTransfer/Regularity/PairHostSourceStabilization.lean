@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.PairHostSourceStep
-import SingletonTransfer.Regularity.PairHostGeometryConfiguration
-import SingletonTransfer.Regularity.GeometricRepairSchedule
+module
+
+public import SingletonTransfer.Regularity.PairHostSourceStep
+public import SingletonTransfer.Regularity.PairHostGeometryConfiguration
+public import SingletonTransfer.Regularity.GeometricRepairSchedule
 
 /-!
 # A constructed finite geometric triple-source stabilization
@@ -10,6 +12,8 @@ divisibility-aware stopping theorem. No sequence, geometric one-step
 oracle, regular triple source or small-gap hypothesis is supplied.
 The initial geometry is explicit here; the next module constructs it.
 -/
+
+@[expose] public section
 
 noncomputable section
 

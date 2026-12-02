@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.GeneralRankSourceEnergyAlternative
+module
+
+public import SingletonTransfer.Regularity.GeneralRankSourceEnergyAlternative
 
 /-!
 # Actual arbitrary-rank source success and its uniform alternative
@@ -8,6 +10,8 @@ hierarchy, regular at its own actual densities and within the true total
 face-edit budget. The other branch constructs a genuine captured raw
 refinement with an alphabet-independent average energy increment.
 -/
+
+@[expose] public section
 
 noncomputable section
 

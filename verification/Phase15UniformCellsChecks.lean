@@ -1,4 +1,8 @@
-import SingletonTransfer.Regularity.UniformCells
+module
+
+public import SingletonTransfer.Regularity.UniformCells
+
+@[expose] public section
 
 open SingletonTransfer SingletonTransfer.Regularity SingletonTransfer.WeightedKernel
 open SingletonTransfer.Reduced.Sampling

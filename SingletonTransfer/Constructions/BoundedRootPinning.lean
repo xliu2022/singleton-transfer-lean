@@ -1,8 +1,10 @@
-import SingletonTransfer.Constructions.RootPinningGain
-import SingletonTransfer.Constructions.RootPinningJointSampling
-import SingletonTransfer.Constructions.RootPinningSampleSize
-import SingletonTransfer.Palette.BoundedRootForcing
-import SingletonTransfer.Palette.CoordinateClassCapacity
+module
+
+public import SingletonTransfer.Constructions.RootPinningGain
+public import SingletonTransfer.Constructions.RootPinningJointSampling
+public import SingletonTransfer.Constructions.RootPinningSampleSize
+public import SingletonTransfer.Palette.BoundedRootForcing
+public import SingletonTransfer.Palette.CoordinateClassCapacity
 
 /-!
 # A bounded actual witness forcing a color to be a root
@@ -12,6 +14,8 @@ their weights, and the deficient capacity. A formal-root sample gives
 `q+1` genuine non-deficient admissions. All cross tuples are retained in
 one induced palette of the promised bounded size.
 -/
+
+@[expose] public section
 
 noncomputable section
 

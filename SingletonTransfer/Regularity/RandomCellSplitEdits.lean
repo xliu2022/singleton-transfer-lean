@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RandomCellSplitSets
-import SingletonTransfer.Regularity.LabelEditBounds
+module
+
+public import SingletonTransfer.Regularity.RandomCellSplitSets
+public import SingletonTransfer.Regularity.LabelEditBounds
 
 /-!
 # Transferring actual split counts through label rebalancing
@@ -8,6 +10,8 @@ The subtype label fibers and their mapped ambient cells have identical
 cardinalities. Rebalancing labels therefore changes every ambient test
 count by at most the number of labels actually changed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

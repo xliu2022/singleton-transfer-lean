@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.HostSourceExtension
+module
+
+public import SingletonTransfer.Regularity.HostSourceExtension
 
 /-!
 # The actual bounded lower-face labels as one whole-host source
@@ -9,6 +11,8 @@ label. The source is defined on all unordered host vertex sets, using a
 fixed default outside the original crossing lower-faces. No new label partition
 or relower-face is supplied as an assumption.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ComplexRefinement
+module
+
+public import SingletonTransfer.Regularity.ComplexRefinement
 
 /-!
 # Exact aggregation across multilayer refinements
@@ -7,6 +9,8 @@ Every coarse profile fiber is the disjoint union of the realized fine
 profile fibers that induce it. The formulas retain empty coarse fibers
 and count any prescribed actual subset, without equal-volume assumptions.
 -/
+
+@[expose] public section
 
 noncomputable section
 

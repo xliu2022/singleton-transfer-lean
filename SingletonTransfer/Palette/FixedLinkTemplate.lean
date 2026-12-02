@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.CoordinateRectangleLoss
-import SingletonTransfer.Palette.RootLabelTemplate
-import SingletonTransfer.Palette.RootForcing
+module
+
+public import SingletonTransfer.Palette.CoordinateRectangleLoss
+public import SingletonTransfer.Palette.RootLabelTemplate
+public import SingletonTransfer.Palette.RootForcing
 
 /-!
 # Actual fixed-link majorants
@@ -9,6 +11,8 @@ A prescribed coordinate section can be completed according to an actual
 pair relation. Its exact mass bounds both the original degree and the
 missing mass on every retained rectangle.
 -/
+
+@[expose] public section
 
 noncomputable section
 

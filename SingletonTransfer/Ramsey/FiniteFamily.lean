@@ -1,6 +1,10 @@
-import SingletonTransfer.Ramsey.FiniteSets
+module
+
+public import SingletonTransfer.Ramsey.FiniteSets
 
 /-! One increasing index set homogenizes any finite list of finite face colours. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Ramsey

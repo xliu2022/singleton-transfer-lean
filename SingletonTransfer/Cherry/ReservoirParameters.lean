@@ -1,4 +1,6 @@
-import SingletonTransfer.Cherry.ReservoirCounting
+module
+
+public import SingletonTransfer.Cherry.ReservoirCounting
 
 /-!
 # Reservoir parameters with the quantitative seed fixed before the alphabet
@@ -6,6 +8,8 @@ import SingletonTransfer.Cherry.ReservoirCounting
 The positive final count depends only on the finite source bounds and seed.
 Only the block size and observation precision depend on the evaluation alphabet.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry

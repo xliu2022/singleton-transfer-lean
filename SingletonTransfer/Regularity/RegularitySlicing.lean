@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RegularityEdits
-import SingletonTransfer.Regularity.UnionDiscrepancy
+module
+
+public import SingletonTransfer.Regularity.RegularityEdits
+public import SingletonTransfer.Regularity.UnionDiscrepancy
 
 /-!
 # Restricting and changing the ambient set
@@ -10,6 +12,8 @@ allows new ambient points when intersecting a new test with the old ambient
 set gives an admissible old test. Neither statement assumes that an arbitrary
 subset of a regular relation remains regular.
 -/
+
+@[expose] public section
 
 noncomputable section
 

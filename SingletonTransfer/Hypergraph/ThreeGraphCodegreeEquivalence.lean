@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.Codegree
-import SingletonTransfer.Density.GeneralCodegree
+module
+
+public import SingletonTransfer.Density.Codegree
+public import SingletonTransfer.Density.GeneralCodegree
 
 /-! The two finite three-graph representations have identical embeddings,
 neighbourhoods, and asymptotic minimum-codegree densities. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

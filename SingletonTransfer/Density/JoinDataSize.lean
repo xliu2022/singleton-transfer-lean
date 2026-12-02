@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.OneFreeIndependent
-import Mathlib.Algebra.BigOperators.Option
+module
+
+public import SingletonTransfer.Density.OneFreeIndependent
+public import Mathlib.Algebra.BigOperators.Option
 
 /-! # Quantitative size of the forbidden-family-free part of a join partition -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

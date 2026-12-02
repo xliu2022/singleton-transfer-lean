@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.RankTwoReducedPartition
-import SingletonTransfer.Regularity.RankThreeOriginalSourceRegularity
-import SingletonTransfer.Regularity.Cleaning
-import SingletonTransfer.Reduced.Restriction
+module
+
+public import SingletonTransfer.Regularity.RankTwoReducedPartition
+public import SingletonTransfer.Regularity.RankThreeOriginalSourceRegularity
+public import SingletonTransfer.Regularity.Cleaning
+public import SingletonTransfer.Reduced.Restriction
 
 /-!
 # Actual dense reduced graphs from successful rank-three source repair
@@ -12,6 +14,8 @@ graph keeps every pair-label class and only the regular dense original
 source polyads. Its density loss is explicit, and the cleaning budget
 does not depend on the final pair alphabet.
 -/
+
+@[expose] public section
 
 noncomputable section
 

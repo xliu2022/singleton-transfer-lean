@@ -1,11 +1,15 @@
-import SingletonTransfer.Hypergraph.FaceRealization
-import SingletonTransfer.Hypergraph.PairRootTransport
-import SingletonTransfer.Hypergraph.MonochromaticFaceTuple
-import SingletonTransfer.Palette.JoinLabelObstruction
-import SingletonTransfer.Palette.FaceTemplate
-import SingletonTransfer.Ramsey.CanonicalFaces
+module
+
+public import SingletonTransfer.Hypergraph.FaceRealization
+public import SingletonTransfer.Hypergraph.PairRootTransport
+public import SingletonTransfer.Hypergraph.MonochromaticFaceTuple
+public import SingletonTransfer.Palette.JoinLabelObstruction
+public import SingletonTransfer.Palette.FaceTemplate
+public import SingletonTransfer.Ramsey.CanonicalFaces
 
 /-! Actual finite face realization for independent-root directed join obstructions. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

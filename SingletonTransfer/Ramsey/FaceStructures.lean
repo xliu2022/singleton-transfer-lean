@@ -1,6 +1,8 @@
-import SingletonTransfer.Ramsey.PartiteStructures
-import Mathlib.Logic.Function.Basic
-import Mathlib.Data.Fintype.Sigma
+module
+
+public import SingletonTransfer.Ramsey.PartiteStructures
+public import Mathlib.Logic.Function.Basic
+public import Mathlib.Data.Fintype.Sigma
 
 /-!
 # Actual faces of partite structures
@@ -10,6 +12,8 @@ of all parts. Extending a partite relation by the uncolored value gives an
 actual partial face coloring. Strong partite embeddings preserve this whole
 coloring, including nontransversal faces.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Partite
 

@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.SamplingInjection
-import SingletonTransfer.Density.SamplingPrefixBounds
-import SingletonTransfer.Density.SamplingProbability
+module
+
+public import SingletonTransfer.Density.SamplingInjection
+public import SingletonTransfer.Density.SamplingPrefixBounds
+public import SingletonTransfer.Density.SamplingProbability
 
 /-! Genuine conditional Hoeffding bounds for arbitrary finite neighborhood systems. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.SamplingProbability

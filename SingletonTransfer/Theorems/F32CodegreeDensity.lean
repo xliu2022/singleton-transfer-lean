@@ -1,11 +1,15 @@
-import SingletonTransfer.Constructions.F32StarBase
-import SingletonTransfer.Constructions.F32StarCodegreeBounds
-import SingletonTransfer.Constructions.F32CyclicTripartite
-import SingletonTransfer.Density.SmallGraphFamilies
+module
+
+public import SingletonTransfer.Constructions.F32StarBase
+public import SingletonTransfer.Constructions.F32StarCodegreeBounds
+public import SingletonTransfer.Constructions.F32CyclicTripartite
+public import SingletonTransfer.Density.SmallGraphFamilies
 
 /-! The independent-neighbourhood threshold, proved internally. The finite
 double-star induction uses the already verified blow-up comparison; its
 lower bound is the actual cyclic tripartite construction. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.F32
 

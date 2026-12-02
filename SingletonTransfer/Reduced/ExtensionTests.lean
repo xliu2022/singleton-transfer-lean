@@ -1,4 +1,6 @@
-import SingletonTransfer.Reduced.MixedRounds
+module
+
+public import SingletonTransfer.Reduced.MixedRounds
 
 /-!
 # Conditional tests indexed by a face and an extension
@@ -7,6 +9,8 @@ Simultaneous sampling is indexed by a face `X` and a new index `z`.
 Their union determines the constituent, and the coordinate belonging to
 `X` is set to round zero before taking its conditional density.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.CoordinateDeletion
-import SingletonTransfer.Weighted.NormalizedRestriction
+module
+
+public import SingletonTransfer.Palette.CoordinateDeletion
+public import SingletonTransfer.Weighted.NormalizedRestriction
 
 /-!
 # Literal missing rectangles in a prescribed coordinate link
@@ -8,6 +10,8 @@ A rectangle allowed by a superrelation can lose only the actual coordinate
 mass deleted from that superrelation. Normalizing a data square divides
 this precise loss by the square of its actual color mass.
 -/
+
+@[expose] public section
 
 noncomputable section
 

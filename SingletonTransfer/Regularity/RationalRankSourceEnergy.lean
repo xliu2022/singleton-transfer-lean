@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.GeneralRankSourceEnergyAlternative
-import SingletonTransfer.Regularity.ExplicitCardinalEnergyCost
-import SingletonTransfer.Regularity.RationalRawSourceParameters
-import SingletonTransfer.Regularity.RationalRawSourceContracts
+module
+
+public import SingletonTransfer.Regularity.GeneralRankSourceEnergyAlternative
+public import SingletonTransfer.Regularity.ExplicitCardinalEnergyCost
+public import SingletonTransfer.Regularity.RationalRawSourceParameters
+public import SingletonTransfer.Regularity.RationalRawSourceContracts
 
 /-!
 # Actual arbitrary-rank source success or an average energy increment
@@ -13,6 +15,8 @@ source. The high-gap threshold depends only on the edit budget and the
 source colour count; it is independent of the current alphabet and index
 count. This supplies the source half of a general geometric iteration.
 -/
+
+@[expose] public section
 
 noncomputable section
 

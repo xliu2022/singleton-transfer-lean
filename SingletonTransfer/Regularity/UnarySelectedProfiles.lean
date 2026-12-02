@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.UnaryRepresentativeSelection
+module
+
+public import SingletonTransfer.Regularity.UnaryRepresentativeSelection
 
 /-!
 # Actual selected fine labels for every coarse label
@@ -8,6 +10,8 @@ labels receive the fine label of one active cell. Thus every selected fine
 cell has positive controlled mass, including labels used only by isolated
 vertices in a later linear lift.
 -/
+
+@[expose] public section
 
 noncomputable section
 

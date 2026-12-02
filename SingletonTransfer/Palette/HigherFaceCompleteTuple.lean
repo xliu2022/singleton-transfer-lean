@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.HigherFaceSampling
+module
+
+public import SingletonTransfer.Palette.HigherFaceSampling
 
 /-! # A coloured clique gives one literal complete profile graph -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FacePalette
 

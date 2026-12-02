@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.Sections
-import SingletonTransfer.Weighted.CoordinateSlices
+module
+
+public import SingletonTransfer.Weighted.Sections
+public import SingletonTransfer.Weighted.CoordinateSlices
 
 /-!
 # Finite weighted sections
@@ -7,6 +9,8 @@ import SingletonTransfer.Weighted.CoordinateSlices
 The section at a coordinate value is a set in the complementary product.
 Its mass agrees with the conditional average of the original indicator.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

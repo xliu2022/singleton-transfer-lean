@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.CoordinateDegreeSections
+module
+
+public import SingletonTransfer.Palette.CoordinateDegreeSections
 
 /-!
 # Scaling, positive support, and attained least coordinate degrees
@@ -8,6 +10,8 @@ probability weighting has a positive support color and, at positive arity,
 an actual least coordinate degree on that support. This least value is
 bounded by the compact degree capacity proved earlier.
 -/
+
+@[expose] public section
 
 noncomputable section
 

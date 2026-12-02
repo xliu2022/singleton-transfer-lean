@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.HierarchyAlphabetTransport
-import SingletonTransfer.Regularity.FiniteHostState
-import SingletonTransfer.Regularity.HostPartitionEnergy
-import SingletonTransfer.Regularity.HostRetentionChain
+module
+
+public import SingletonTransfer.Regularity.HierarchyAlphabetTransport
+public import SingletonTransfer.Regularity.FiniteHostState
+public import SingletonTransfer.Regularity.HostPartitionEnergy
+public import SingletonTransfer.Regularity.HostRetentionChain
 
 /-!
 # Actual finite-rank geometries inside one fixed original host
@@ -17,6 +19,8 @@ data. A child repair retains the old raw partition outside the new geometry,
 and root unary constancy and actual discarded-vertex budgets are preserved
 by the real nested vertex embeddings.
 -/
+
+@[expose] public section
 
 noncomputable section
 

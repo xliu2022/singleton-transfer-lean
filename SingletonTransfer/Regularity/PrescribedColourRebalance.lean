@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ColourApproximationRegularity
+module
+
+public import SingletonTransfer.Regularity.ColourApproximationRegularity
 
 /-!
 # Rebalancing named colours with simultaneous test control
@@ -10,6 +12,8 @@ old colour with simultaneous test-count control.  The random splitting
 error affects the test estimates only; it does not increase the number
 of changed labels.
 -/
+
+@[expose] public section
 
 noncomputable section
 

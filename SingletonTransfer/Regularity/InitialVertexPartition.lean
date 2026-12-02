@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.LabelChunks
+module
+
+public import SingletonTransfer.Regularity.LabelChunks
 
 /-!
 # An actual initial vertex partition outside a pinned core
@@ -7,6 +9,8 @@ The old label classes outside the core are cut into full blocks. The core and
 all incomplete blocks form one exceptional set. The blocks are indexed by a
 finite ordinal, and their disjoint union embeds into the original vertex set.
 -/
+
+@[expose] public section
 
 noncomputable section
 

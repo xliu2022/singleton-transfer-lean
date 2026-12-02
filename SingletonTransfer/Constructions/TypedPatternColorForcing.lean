@@ -1,6 +1,10 @@
-import SingletonTransfer.Constructions.TypedPatternRows
+module
+
+public import SingletonTransfer.Constructions.TypedPatternRows
 
 /-! # Every coloring of the actual lift realizes all typed pattern colors -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Transforms.BernsteinPolynomial
-import Mathlib.Algebra.Polynomial.BigOperators
+module
+
+public import SingletonTransfer.Transforms.BernsteinPolynomial
+public import Mathlib.Algebra.Polynomial.BigOperators
 
 /-!
 # Coefficient differences and rational degree bounds
@@ -8,6 +10,8 @@ The first and second differences of (q)_j/q^j are exact rational
 identities. Their signs give the endpoint derivatives and strict
 concavity used to invert the scalar transformation.
 -/
+
+@[expose] public section
 
 noncomputable section
 

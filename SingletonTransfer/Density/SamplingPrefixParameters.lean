@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.SamplingPrefixBounds
+module
+
+public import SingletonTransfer.Density.SamplingPrefixBounds
 
 /-! A finite sample size, a positive bad-prefix allowance, and a host cutoff in that order. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.SamplingBounds
 

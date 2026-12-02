@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.Lagrangian
-import Mathlib.Logic.Function.Basic
+module
+
+public import SingletonTransfer.Palette.Lagrangian
+public import Mathlib.Logic.Function.Basic
 
 /-!
 # Cloning colors
@@ -7,6 +9,8 @@ import Mathlib.Logic.Function.Basic
 A cloning is the full inverse image of a relation under a map of colors. If the
 map is onto, every old color has at least one copy and the Lagrangian is unchanged.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

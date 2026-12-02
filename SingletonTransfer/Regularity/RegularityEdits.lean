@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.Relative
-import Mathlib.Data.Finset.SymmDiff
+module
+
+public import SingletonTransfer.Regularity.Relative
+public import Mathlib.Data.Finset.SymmDiff
 
 /-!
 # Regularity under actual edits
@@ -8,6 +10,8 @@ Changing a relation affects every test count by at most the number of edited
 points in that test. These exact finite bounds transfer discrepancy and
 relative regularity, with an explicit allowance for a changed density target.
 -/
+
+@[expose] public section
 
 noncomputable section
 

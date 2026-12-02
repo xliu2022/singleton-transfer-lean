@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Weighted.SetSections
 
 /-! # Selecting actual points after excluding two controlled bad events -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

@@ -1,9 +1,13 @@
-import SingletonTransfer.Hypergraph.ManuscriptRootConcentration
-import SingletonTransfer.Hypergraph.ManuscriptRootOrderConditions
-import SingletonTransfer.Hypergraph.ExactFiniteProductClosure
-import SingletonTransfer.Hypergraph.ProductIndependentMass
+module
+
+public import SingletonTransfer.Hypergraph.ManuscriptRootConcentration
+public import SingletonTransfer.Hypergraph.ManuscriptRootOrderConditions
+public import SingletonTransfer.Hypergraph.ExactFiniteProductClosure
+public import SingletonTransfer.Hypergraph.ProductIndependentMass
 
 /-! # Lemma 4.16 for every order in the manuscript's explicit finite list -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.KGraph

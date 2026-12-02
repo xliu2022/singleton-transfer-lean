@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.JointHostColourApproximation
-import SingletonTransfer.Regularity.LowerErrorBudget
-import SingletonTransfer.Regularity.CommonFaceTestCounts
+module
+
+public import SingletonTransfer.Regularity.JointHostColourApproximation
+public import SingletonTransfer.Regularity.LowerErrorBudget
+public import SingletonTransfer.Regularity.CommonFaceTestCounts
 
 /-!
 # Host colour approximation robust to later final configurations
@@ -20,6 +22,8 @@ This does not construct a multirank completion or prove a bound on its
 parameters. A finite set of possible completions, or its bound depending
 only on the coarse size vector, must be prescribed in advance.
 -/
+
+@[expose] public section
 
 noncomputable section
 

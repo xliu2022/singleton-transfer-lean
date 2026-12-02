@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.ParentCollisionMass
+module
+
+public import SingletonTransfer.Regularity.ParentCollisionMass
 
 /-! Kernel checks for genuine sibling classes and actual parent-collision mass. -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Theorems.VertexPairPaletteTransfer
-import SingletonTransfer.Density.VertexPairUpper
+module
+
+public import SingletonTransfer.Theorems.VertexPairPaletteTransfer
+public import SingletonTransfer.Density.VertexPairUpper
 
 /-!
 # The full vertex-pair density transformation
@@ -10,6 +12,8 @@ vertex-pair Turán density, together with the full root-face dichotomy.
 Its finite construction is executable once the catalogue cutoff is
 given; this module proves existence of a sufficient cutoff.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.VertexPairPaletteTransfer
 

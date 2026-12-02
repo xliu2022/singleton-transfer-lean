@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.DirectedProductUnequalCross
-import SingletonTransfer.Palette.PositionPermutation
+module
+
+public import SingletonTransfer.Palette.DirectedProductUnequalCross
+public import SingletonTransfer.Palette.PositionPermutation
 
 /-! Two small positive sections and one three-quarter section contain an actual ordered tuple. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

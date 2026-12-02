@@ -1,5 +1,7 @@
-import SingletonTransfer.Reduced.CoordinateRoundAdvance
-import SingletonTransfer.Reduced.BadSets
+module
+
+public import SingletonTransfer.Reduced.CoordinateRoundAdvance
+public import SingletonTransfer.Reduced.BadSets
 
 /-!
 # Simultaneous coordinate-degree sampling on a large index subset
@@ -9,6 +11,8 @@ bad-set avoidance theorem chooses one sample in every pair class while
 retaining any prescribed number of indices. No sample size depends on that
 requested index count.
 -/
+
+@[expose] public section
 
 noncomputable section
 

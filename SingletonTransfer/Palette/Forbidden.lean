@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.Induced
-import SingletonTransfer.Palette.Blowup
+module
+
+public import SingletonTransfer.Palette.Induced
+public import SingletonTransfer.Palette.Blowup
 
 /-!
 # Deficiency for an indexed forbidden family
@@ -7,6 +9,8 @@ import SingletonTransfer.Palette.Blowup
 A palette is deficient precisely when no forbidden member maps to it. The
 family and its members retain all colors, including isolated ones.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

@@ -1,7 +1,9 @@
-import SingletonTransfer.Constructions.RootCoordinateDegrees
-import SingletonTransfer.Constructions.RootCapacity
-import SingletonTransfer.Palette.CoordinateDegreeWeights
-import SingletonTransfer.Transforms.TernaryDegreeBounds
+module
+
+public import SingletonTransfer.Constructions.RootCoordinateDegrees
+public import SingletonTransfer.Constructions.RootCapacity
+public import SingletonTransfer.Palette.CoordinateDegreeWeights
+public import SingletonTransfer.Transforms.TernaryDegreeBounds
 
 /-!
 # Exact coordinate-degree capacity of the ternary root construction
@@ -12,6 +14,8 @@ Their minimum is at most Phi. Conversely, an optimal data weighting and
 the proved scalar crossing give an actual weighting of the root palette
 whose supported coordinate degrees are all at least Phi.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Hypergraph.PairRootLabels
+module
+
+public import SingletonTransfer.Hypergraph.PairRootLabels
 
 /-! All-face data copies and monochromatic roots transport along the actual vertex maps. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

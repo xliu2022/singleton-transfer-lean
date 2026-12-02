@@ -1,5 +1,7 @@
-import SingletonTransfer.Theorems.GeneralEffectiveCatalogueProduct
-import SingletonTransfer.Theorems.GeneralRationalSingleton
+module
+
+public import SingletonTransfer.Theorems.GeneralEffectiveCatalogueProduct
+public import SingletonTransfer.Theorems.GeneralRationalSingleton
 
 /-!
 # An executable rational singleton at the manuscript threshold
@@ -8,6 +10,8 @@ The input is an actual finite family of labelled hypergraphs. The output
 contains its finite vertex count and its complete edge set. Every search
 uses decidable finite tests; its termination proof is erased at runtime.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

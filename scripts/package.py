@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
 """Package portable source, pinned dependencies, and verification records."""
 import argparse,hashlib,json,pathlib,tempfile,zipfile
+from module_artifacts import artifacts_match
 root=pathlib.Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser()
 parser.add_argument('--output',type=pathlib.Path,default=root/'singleton_transfer_lean.zip')
 parser.add_argument('--include-verified-cache',action='store_true',
                     help='retain hash-verified project artifacts for later incremental continuation')
 args=parser.parse_args()
-files=[root/x for x in ['README.md','SingletonTransfer.lean','lakefile.toml','lake-manifest.json','lean-toolchain','.gitignore']]
-files += [p for base in ['SingletonTransfer','docs','verification'] for p in (root/base).rglob('*') if p.is_file()]
-files += [root/'scripts'/x for x in ['rebuild.py','replay.py','package.py']]
+files=[root/x for x in ['README.md','LICENSE','SingletonTransfer.lean','Challenge.lean','Solution.lean',
+                         'comparator.json','formalization.yaml','lakefile.toml','lake-manifest.json',
+                         'lean-toolchain','.gitignore']]
+tex_auxiliary_suffixes = ('.aux', '.fdb_latexmk', '.fls', '.log', '.out', '.synctex.gz')
+files += [p for base in ['SingletonTransfer','docs','verification','.github/workflows'] for p in (root/base).rglob('*')
+          if p.is_file() and p.name != '.DS_Store' and '__pycache__' not in p.parts
+          and not (base == 'docs' and p.name.endswith(tex_auxiliary_suffixes))]
+files += [root/'scripts'/x for x in ['rebuild.py','replay.py','package.py','module_artifacts.py']]
 cache_count=0
 checked_hashes={}
 if args.include_verified_cache:
@@ -34,11 +40,13 @@ if args.include_verified_cache:
         compiled=(root/'.lake/verification/lib/lean').joinpath(*row['module'].split('.')).with_suffix('.olean')
         if row.get('returncode')!=0 or row.get('warnings')!=0 or \
                 digest(source)!=row.get('source_sha256') or \
-                not compiled.is_file() or digest(compiled)!=row.get('olean_sha256'):
+                not artifacts_match(row,compiled):
             raise SystemExit('Unverified project cache entry: '+row['module'])
-        files.append(compiled)
+        for suffix,expected_sha in row['artifact_sha256'].items():
+            part=compiled.with_suffix(suffix)
+            files.append(part)
+            checked_hashes[part]=expected_sha
         checked_hashes[source]=row['source_sha256']
-        checked_hashes[compiled]=row['olean_sha256']
         cache_count+=1
 files=sorted(set(files),key=lambda p:str(p.relative_to(root)))
 args.output.parent.mkdir(parents=True,exist_ok=True)

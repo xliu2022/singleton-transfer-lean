@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.TensorKernel
-import Mathlib.Logic.Equiv.Prod
+module
+
+public import SingletonTransfer.Weighted.TensorKernel
+public import Mathlib.Logic.Equiv.Prod
 
 /-!
 # Finite dependent products of weighted kernels
@@ -10,6 +12,8 @@ binary product theorem, and transporting back along `Equiv.piSplitAt`.
 Empty products are included: their kernel is constant one and annihilates
 every mean-zero function.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

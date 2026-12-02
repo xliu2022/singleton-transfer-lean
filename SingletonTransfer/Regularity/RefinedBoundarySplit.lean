@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.RefinedBoundaryRegularity
-import SingletonTransfer.Regularity.FiberLabeling
-import SingletonTransfer.Regularity.EquitableFaceSplit
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+
+public import SingletonTransfer.Regularity.RefinedBoundaryRegularity
+public import SingletonTransfer.Regularity.FiberLabeling
+public import SingletonTransfer.Regularity.EquitableFaceSplit
+public import Mathlib.Logic.Equiv.Fin.Basic
 
 /-!
 # Equitable regular colour refinements on actual boundaries
@@ -11,6 +13,8 @@ splits are glued into one finite label. The new label remembers the old
 colour exactly. Sizes are exact quotient-and-remainder shares of that old
 colour; their deviation from a common ambient share is also bounded.
 -/
+
+@[expose] public section
 
 noncomputable section
 

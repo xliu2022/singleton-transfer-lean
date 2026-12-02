@@ -1,10 +1,14 @@
-import SingletonTransfer.Hypergraph.CliqueFive
-import SingletonTransfer.Hypergraph.FaceIncidenceSums
-import Mathlib.Data.ZMod.Basic
+module
+
+public import SingletonTransfer.Hypergraph.CliqueFive
+public import SingletonTransfer.Hypergraph.FaceIncidenceSums
+public import Mathlib.Data.ZMod.Basic
 
 /-! The explicit three-colour seed: the sum of the face colours is one
 in F₃. In K₅³ every pair occurs exactly three times, whereas there are
 ten triples. Summing the edge equations proves the obstruction. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CherrySeed
 

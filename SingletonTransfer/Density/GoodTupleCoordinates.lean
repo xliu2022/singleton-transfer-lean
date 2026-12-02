@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.GoodTupleRectangles
-import SingletonTransfer.Constructions.RectangleTransport
+module
+
+public import SingletonTransfer.Density.GoodTupleRectangles
+public import SingletonTransfer.Constructions.RectangleTransport
 
 /-! # Good-neighborhood tuples on ordinary finite coordinates -/
+
+@[expose] public section
 
 noncomputable section
 

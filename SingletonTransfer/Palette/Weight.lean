@@ -1,9 +1,11 @@
-import SingletonTransfer.Palette.Basic
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
-import Mathlib.Basic.Real.Basic
-import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
-import Mathlib.Tactic.Positivity
+module
+
+public import SingletonTransfer.Palette.Basic
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
+public import Mathlib.Tactic.Positivity
 
 /-!
 # Probability weights and palette polynomials
@@ -11,6 +13,8 @@ import Mathlib.Tactic.Positivity
 The value of a palette is the probability that independent colors, sampled from
 one weight function, form an allowed ordered tuple. All sums below are finite.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

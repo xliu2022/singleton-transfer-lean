@@ -1,11 +1,15 @@
-import SingletonTransfer.Hypergraph.ProductRootClosure
-import SingletonTransfer.Palette.GeneralFaceSelectorScalars
+module
+
+public import SingletonTransfer.Hypergraph.ProductRootClosure
+public import SingletonTransfer.Palette.GeneralFaceSelectorScalars
 
 /-! # The displayed finite order conditions for manuscript Lemma 4.16
 
 The parameter `m` in this file is `k-3`, so the manuscript's anchor count
 `k-2` is `m+1`. All powers and constants below are the original ones.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.KGraph

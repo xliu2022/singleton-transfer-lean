@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.PrescribedLabels
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import SingletonTransfer.Regularity.PrescribedLabels
+public import Mathlib.Data.Fintype.BigOperators
 
 /-!
 # Equal-size chunks of actual finite cells
@@ -8,6 +10,8 @@ Each old finite cell is divided into full chunks of the prescribed size and a
 remainder whose size is exactly the division remainder. The construction also
 works for empty old cells and cells smaller than one full chunk.
 -/
+
+@[expose] public section
 
 noncomputable section
 

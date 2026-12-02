@@ -1,8 +1,12 @@
-import SingletonTransfer.Cherry.K5SimultaneousSample
-import SingletonTransfer.Reduced.InhabitedTransversals
+module
+
+public import SingletonTransfer.Cherry.K5SimultaneousSample
+public import SingletonTransfer.Reduced.InhabitedTransversals
 
 /-! Sampled constituent palettes are literal inverse images of the
 original relations. Their cardinal density equals the sampled block mean. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.K5Sampling

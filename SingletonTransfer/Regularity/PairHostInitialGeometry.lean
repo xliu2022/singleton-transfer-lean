@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.PairHostGeometry
-import SingletonTransfer.Regularity.HostRankTwoFullDomain
-import SingletonTransfer.Regularity.OrdinalHostCoordinates
+module
+
+public import SingletonTransfer.Regularity.PairHostGeometry
+public import SingletonTransfer.Regularity.HostRankTwoFullDomain
+public import SingletonTransfer.Regularity.OrdinalHostCoordinates
 
 /-!
 # Constructing the actual initial regular pair geometry
@@ -12,6 +14,8 @@ No initial regular or balanced pair hierarchy is assumed. Initial unary
 colours are constant on the actual retained classes, and the true discarded
 set satisfies the requested original-host budget.
 -/
+
+@[expose] public section
 
 noncomputable section
 

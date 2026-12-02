@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.Test
-import Mathlib.Data.Finset.Max
+module
+
+public import SingletonTransfer.Density.Test
+public import Mathlib.Data.Finset.Max
 
 /-! Exact removal of nonmaximal and empty-coordinate tests. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

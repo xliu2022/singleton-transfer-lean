@@ -1,8 +1,10 @@
-import SingletonTransfer.Palette.Weight
-import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import Mathlib.Data.Finset.Card
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import SingletonTransfer.Palette.Weight
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
 
 /-!
 # Integer targets for arbitrary finite probability vectors
@@ -13,6 +15,8 @@ total, preserve zero masses, and differ from each prescribed mass by less
 than one. The subsequent bounds express rebalancing costs as half an
 integer L1 distance and then as density variation plus rounding.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Density.FamilyRemoval
-import SingletonTransfer.Density.TestEdits
+module
+
+public import SingletonTransfer.Density.FamilyRemoval
+public import SingletonTransfer.Density.TestEdits
 
 /-!
 # Actual test-density supersaturation from proved finite-family removal
@@ -7,6 +9,8 @@ import SingletonTransfer.Density.TestEdits
 The entire copy count includes isolated vertices.  Deleting at most
 `η*/(2k!) n^k` unordered edges preserves the test density at error `η*`.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.TestDensity
 

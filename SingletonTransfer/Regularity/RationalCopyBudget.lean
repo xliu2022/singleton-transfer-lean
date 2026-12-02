@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.RationalReducedCountingParameters
-import SingletonTransfer.Regularity.FixedBoundaryCopyBudget
+module
+
+public import SingletonTransfer.Regularity.RationalReducedCountingParameters
+public import SingletonTransfer.Regularity.FixedBoundaryCopyBudget
 
 /-! Executable rational versions of the original-host copy coefficients. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.ComplexPartition
 

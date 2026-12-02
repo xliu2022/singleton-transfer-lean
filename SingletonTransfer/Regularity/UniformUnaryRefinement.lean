@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.UnaryHierarchyBase
-import SingletonTransfer.Regularity.SelectedHierarchyRelations
+module
+
+public import SingletonTransfer.Regularity.UnaryHierarchyBase
+public import SingletonTransfer.Regularity.SelectedHierarchyRelations
 
 /-!
 # A uniform actual unary base for every later target alphabet
@@ -14,6 +16,8 @@ Higher target alphabets are unrestricted here, since the constructed base
 only has rank one. This theorem does not assert a higher-rank regularity
 conclusion at those later alphabets.
 -/
+
+@[expose] public section
 
 noncomputable section
 

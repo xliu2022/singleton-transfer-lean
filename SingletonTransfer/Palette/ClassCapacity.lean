@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.FiniteModel
-import SingletonTransfer.Palette.Forbidden
+module
+
+public import SingletonTransfer.Palette.FiniteModel
+public import SingletonTransfer.Palette.Forbidden
 
 /-!
 # Capacities of the deficient classes
@@ -8,6 +10,8 @@ Capacities range over all finite orders. Relabeling to `Fin n` preserves both
 homomorphism-freeness and the Lagrangian. Adding one isolated data color makes
 the data type nonempty without changing its value or forbidden-family status.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

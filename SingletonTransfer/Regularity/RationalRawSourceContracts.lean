@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.RationalRawSourceParameters
-import SingletonTransfer.Regularity.BoundedRankSourceRebalance
+module
+
+public import SingletonTransfer.Regularity.RationalRawSourceParameters
+public import SingletonTransfer.Regularity.BoundedRankSourceRebalance
 
 /-! Exact numerical contracts for the actual rational raw-source bound. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.ComplexPartition

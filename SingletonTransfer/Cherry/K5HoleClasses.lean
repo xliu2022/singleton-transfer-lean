@@ -1,4 +1,6 @@
-import SingletonTransfer.Cherry.K5HoleTransitivity
+module
+
+public import SingletonTransfer.Cherry.K5HoleTransitivity
 
 /-!
 # At most two intersection classes of wide holes
@@ -7,6 +9,8 @@ The error bound is chosen before the number of holes, the requested index
 set size, and the finite probability space. The conclusion supplies actual
 two-valued labels whose equality is exactly intersection on the selected set.
 -/
+
+@[expose] public section
 
 noncomputable section
 

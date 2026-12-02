@@ -1,6 +1,10 @@
-import SingletonTransfer.Hypergraph.PairRootTransport
+module
+
+public import SingletonTransfer.Hypergraph.PairRootTransport
 
 /-! The original edge-face pair-label condition is invariant under vertex relabelling. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

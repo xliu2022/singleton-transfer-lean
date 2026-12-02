@@ -1,4 +1,6 @@
-import SingletonTransfer.Density.FaceSamplingBounds
+module
+
+public import SingletonTransfer.Density.FaceSamplingBounds
 
 /-!
 # Uniform size bounds for splitting actual cells
@@ -7,6 +9,8 @@ The number of face tests grows exponentially in `n^(k-1)`, whereas the
 colour-count tail decays exponentially in `n^k`. A linear cutoff in the
 class order also absorbs the rounding cost of equitable rebalancing.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.SplitSizeBounds
 

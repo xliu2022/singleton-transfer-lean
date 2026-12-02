@@ -1,5 +1,7 @@
-import SingletonTransfer.Cherry.K5LinkHoles
-import SingletonTransfer.Cherry.K5HoleTransitivity
+module
+
+public import SingletonTransfer.Cherry.K5LinkHoles
+public import SingletonTransfer.Cherry.K5HoleTransitivity
 
 /-!
 # Simultaneous preprocessing of inhabited transversals
@@ -10,6 +12,8 @@ precede the finite alphabet, probability law, pair system and prescribed
 transversals.  The hole and intersection conclusions use their actual
 finite probability masses.
 -/
+
+@[expose] public section
 
 noncomputable section
 

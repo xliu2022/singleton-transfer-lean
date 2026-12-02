@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.InjectedPartitionEnergy
-import SingletonTransfer.Regularity.LossyEnergyStabilization
-import Mathlib.Logic.Equiv.Fin.Basic
+module
+
+public import SingletonTransfer.Regularity.InjectedPartitionEnergy
+public import SingletonTransfer.Regularity.LossyEnergyStabilization
+public import Mathlib.Logic.Equiv.Fin.Basic
 
 /-!
 # Bounded stabilization on one fixed original host
@@ -12,6 +14,8 @@ prove every energy loss, rather than supplying an energy comparison as an
 assumption. Geometric regularity and its one-step constructor remain an
 explicit invariant and specification in the final stopping theorem.
 -/
+
+@[expose] public section
 
 noncomputable section
 

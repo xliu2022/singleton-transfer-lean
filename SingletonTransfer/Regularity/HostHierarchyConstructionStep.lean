@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.HostRankSourceStabilization
-import SingletonTransfer.Regularity.RankBalancedCompletionSchedule
-import SingletonTransfer.Regularity.RankHostSuccessorGeometry
-import SingletonTransfer.Regularity.ColourPackingBounds
+module
+
+public import SingletonTransfer.Regularity.HostRankSourceStabilization
+public import SingletonTransfer.Regularity.RankBalancedCompletionSchedule
+public import SingletonTransfer.Regularity.RankHostSuccessorGeometry
+public import SingletonTransfer.Regularity.ColourPackingBounds
 
 /-!
 # One complete induction step for the actual host hierarchy
@@ -12,6 +14,8 @@ final alphabet. The actual lower-rank source iteration supplies the
 prefix; the terminal extension adds one rank on those same vertices.
 Every conclusion belongs to that single returned hierarchy and source.
 -/
+
+@[expose] public section
 
 noncomputable section
 

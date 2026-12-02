@@ -1,8 +1,12 @@
-import SingletonTransfer.Weighted.LawDistance
-import Mathlib.Algebra.Order.Archimedean.Real.Basic
-import Mathlib.Algebra.Order.Floor.Ring
+module
+
+public import SingletonTransfer.Weighted.LawDistance
+public import Mathlib.Algebra.Order.Archimedean.Real.Basic
+public import Mathlib.Algebra.Order.Floor.Ring
 
 /-! Finite colour codes for actual probability laws with uniform distance control. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedKernel

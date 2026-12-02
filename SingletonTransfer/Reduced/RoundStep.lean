@@ -1,6 +1,8 @@
-import SingletonTransfer.Reduced.ExtensionTests
-import SingletonTransfer.Reduced.RoundProfiles
-import SingletonTransfer.Reduced.SimultaneousSampling
+module
+
+public import SingletonTransfer.Reduced.ExtensionTests
+public import SingletonTransfer.Reduced.RoundProfiles
+public import SingletonTransfer.Reduced.SimultaneousSampling
 
 /-!
 # One simultaneous round preserves all mixed-density bounds
@@ -9,6 +11,8 @@ The profile family tested by concentration is the full finite family of
 round-label vectors. Every admissible new profile has one newly sampled
 coordinate; deleting that coordinate's label gives the preceding invariant.
 -/
+
+@[expose] public section
 
 noncomputable section
 

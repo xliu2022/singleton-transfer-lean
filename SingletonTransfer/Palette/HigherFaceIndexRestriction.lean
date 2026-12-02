@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.HigherFaceIndexMaps
-import SingletonTransfer.Palette.HigherFaceCodegreeFormula
-import SingletonTransfer.Regularity.ProfileSampling
+module
+
+public import SingletonTransfer.Palette.HigherFaceIndexMaps
+public import SingletonTransfer.Palette.HigherFaceCodegreeFormula
+public import SingletonTransfer.Regularity.ProfileSampling
 
 /-!
 # Restricting an actual face palette to an injected index set
@@ -9,6 +11,8 @@ The proper-face alphabets and every allowed local profile are pulled back
 through exact finite equivalences. Uniform profile probabilities therefore
 agree with the original palette on the image of every actual face or set.
 -/
+
+@[expose] public section
 
 noncomputable section
 

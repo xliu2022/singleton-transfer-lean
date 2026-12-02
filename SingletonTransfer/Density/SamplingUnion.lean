@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.SamplingCounting
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Analysis.Complex.Exponential
+module
+
+public import SingletonTransfer.Density.SamplingCounting
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Analysis.Complex.Exponential
 
 /-! The finite union argument converting pair estimates into one injective sample. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.SamplingProbability

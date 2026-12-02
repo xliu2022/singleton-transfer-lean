@@ -1,7 +1,9 @@
-import SingletonTransfer.Cherry.UniformConstituentTensor
-import SingletonTransfer.Cherry.QuantitativeTensorCriterion
-import SingletonTransfer.Reduced.SourceComposition
-import SingletonTransfer.Palette.FaceFamily
+module
+
+public import SingletonTransfer.Cherry.UniformConstituentTensor
+public import SingletonTransfer.Cherry.QuantitativeTensorCriterion
+public import SingletonTransfer.Reduced.SourceComposition
+public import SingletonTransfer.Palette.FaceFamily
 
 /-!
 # A robust cherry reduced criterion
@@ -11,6 +13,8 @@ degree. Filling their lines creates a fully dense tensor; the uniform
 positive count margin dominates its actual error, giving a copy in the
 original reduced graph. The tolerance precedes every constituent alphabet.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry

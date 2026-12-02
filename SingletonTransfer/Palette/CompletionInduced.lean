@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.CompletionDegree
+module
+
+public import SingletonTransfer.Palette.CompletionDegree
 
 /-! Exact finite completion counts in relabelled and induced directed relations. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

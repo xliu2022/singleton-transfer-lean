@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.RootPartitionConcentration
+module
+
+public import SingletonTransfer.Weighted.RootPartitionConcentration
 
 /-! # Root concentration using only the original capacity `q r < 1`
 
@@ -6,6 +8,8 @@ The heavy threshold is `η r`. The light mass is bounded directly by `η`,
 and the excess `q ξ` is retained in the deficit calculation. In particular,
 there is no strengthened capacity assumption involving `r + ξ`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

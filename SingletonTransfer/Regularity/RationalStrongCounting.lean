@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.RationalCountingBudgets
-import SingletonTransfer.Regularity.StrongTopCounting
+module
+
+public import SingletonTransfer.Regularity.RationalCountingBudgets
+public import SingletonTransfer.Regularity.StrongTopCounting
 
 /-! Actual strong counting with executable rational parameter schedules. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.PartiteComplex

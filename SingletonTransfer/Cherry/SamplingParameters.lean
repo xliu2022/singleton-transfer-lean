@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.FaceSamplingBounds
+module
+
+public import SingletonTransfer.Density.FaceSamplingBounds
 
 /-! A fixed host order makes all link rectangles good with probability at least one half. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Cherry
 

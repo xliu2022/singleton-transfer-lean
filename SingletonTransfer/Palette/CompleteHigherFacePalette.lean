@@ -1,10 +1,14 @@
-import SingletonTransfer.Palette.HigherFaceCliqueMarginals
-import SingletonTransfer.Weighted.UniformInjectionSampling
-import SingletonTransfer.Palette.CountsUniformProjection
-import SingletonTransfer.Hypergraph.GeneralCodegree
-import SingletonTransfer.Weighted.SupportedCoupling
+module
+
+public import SingletonTransfer.Palette.HigherFaceCliqueMarginals
+public import SingletonTransfer.Weighted.UniformInjectionSampling
+public import SingletonTransfer.Palette.CountsUniformProjection
+public import SingletonTransfer.Hypergraph.GeneralCodegree
+public import SingletonTransfer.Weighted.SupportedCoupling
 
 /-! # A concrete complete face palette with exact uniform colored-clique marginals -/
+
+@[expose] public section
 
 noncomputable section
 

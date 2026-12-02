@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.BalancedRankApproximation
-import SingletonTransfer.Regularity.FiberRegularSplit
+module
+
+public import SingletonTransfer.Regularity.BalancedRankApproximation
+public import SingletonTransfer.Regularity.FiberRegularSplit
 
 /-!
 # Completing one rank while preserving prescribed faces
@@ -11,6 +13,8 @@ labeling retains the prefix, is regular and approximately equitable everywhere,
 and satisfies the next profile-balance budget. Exact quotient-and-remainder
 sizes are asserted only on the newly constructed faces.
 -/
+
+@[expose] public section
 
 noncomputable section
 

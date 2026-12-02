@@ -1,8 +1,12 @@
-import SingletonTransfer.Weighted.SetSections
-import SingletonTransfer.Weighted.CoordinateCardinality
-import SingletonTransfer.Weighted.BoxMean
+module
+
+public import SingletonTransfer.Weighted.SetSections
+public import SingletonTransfer.Weighted.CoordinateCardinality
+public import SingletonTransfer.Weighted.BoxMean
 
 /-! # Deleting finitely many actual coordinate hyperplanes -/
+
+@[expose] public section
 
 noncomputable section
 

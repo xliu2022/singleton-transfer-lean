@@ -1,9 +1,11 @@
-import SingletonTransfer.Cherry.ObservationCounts
-import SingletonTransfer.Cherry.ReservoirReplacement
-import SingletonTransfer.Hypergraph.FacePaletteCounts
-import SingletonTransfer.Palette.HomDensityRestriction
-import SingletonTransfer.Palette.ProfileCompletion
-import SingletonTransfer.Weighted.ReusedLawReplacement
+module
+
+public import SingletonTransfer.Cherry.ObservationCounts
+public import SingletonTransfer.Cherry.ReservoirReplacement
+public import SingletonTransfer.Hypergraph.FacePaletteCounts
+public import SingletonTransfer.Palette.HomDensityRestriction
+public import SingletonTransfer.Palette.ProfileCompletion
+public import SingletonTransfer.Weighted.ReusedLawReplacement
 
 /-!
 # Total errors in the actual target count and the reused profile seed
@@ -11,6 +13,8 @@ import SingletonTransfer.Weighted.ReusedLawReplacement
 Both errors count actual source pair coordinates. The profile estimate
 retains all isolated pairs and includes the exact normalization factor.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.EvaluationModel

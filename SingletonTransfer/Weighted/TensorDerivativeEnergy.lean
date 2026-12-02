@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.TensorDerivative
-import SingletonTransfer.Weighted.HigherLevels
+module
+
+public import SingletonTransfer.Weighted.TensorDerivative
+public import SingletonTransfer.Weighted.HigherLevels
 
 /-! # Orthogonal decomposition and external contraction of actual derivative energy -/
+
+@[expose] public section
 
 noncomputable section
 

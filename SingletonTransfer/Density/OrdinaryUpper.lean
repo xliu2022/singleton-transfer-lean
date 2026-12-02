@@ -1,6 +1,8 @@
-import SingletonTransfer.Density.OrdinaryLower
-import SingletonTransfer.Theorems.DenseCopies
-import SingletonTransfer.Weighted.DenseBox
+module
+
+public import SingletonTransfer.Density.OrdinaryLower
+public import SingletonTransfer.Theorems.DenseCopies
+public import SingletonTransfer.Weighted.DenseBox
 
 /-!
 # The ordinary density and homomorphism-free capacity interface
@@ -10,6 +12,8 @@ The dense-box theorem turns those copies into a blowup. A forbidden
 homomorphism into the small graph then lifts to a forbidden embedding in
 the original host, with all source vertices retained.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.OrdinaryDensity
 

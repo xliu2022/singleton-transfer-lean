@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.RectangularPiKernel
-import SingletonTransfer.Reduced.SamplingProducts
+module
+
+public import SingletonTransfer.Weighted.RectangularPiKernel
+public import SingletonTransfer.Reduced.SamplingProducts
 
 /-!
 # Tensorization of actual finite head–tail observations
@@ -8,6 +10,8 @@ The hypotheses are exact one-coordinate joint laws. The conclusion is an
 identity under the original independent row experiment, for arbitrary
 functions of all heads and all tails.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.CoreAxisUniversalEmbedding
+module
+
+public import SingletonTransfer.Palette.CoreAxisUniversalEmbedding
 
 /-!
 # Coloured patterns with an independent label on every actual face
@@ -8,6 +10,8 @@ same tuple of types may therefore have different indices. The complete
 profile stored at a face is redundant: a realization reads only the
 component indexed by that face's auxiliary type set.
 -/
+
+@[expose] public section
 
 noncomputable section
 

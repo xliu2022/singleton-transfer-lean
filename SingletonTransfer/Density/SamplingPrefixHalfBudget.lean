@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.SamplingPrefixBounds
+module
+
+public import SingletonTransfer.Density.SamplingPrefixBounds
 
 /-! A uniform positive proportion of samples after the finite-size and host cutoffs. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.SamplingBounds
 

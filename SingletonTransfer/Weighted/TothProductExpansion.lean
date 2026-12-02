@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.TothDecomposition
+module
+
+public import SingletonTransfer.Weighted.TothDecomposition
 
 /-! # The proved binary product invariant behind Tóth's graph tensor theorem -/
+
+@[expose] public section
 
 noncomputable section
 

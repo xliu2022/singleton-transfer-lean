@@ -1,6 +1,8 @@
-import SingletonTransfer.Constructions.TypedPatternLinearity
-import SingletonTransfer.Constructions.LinearFaceAssignments
-import Mathlib.Data.Finset.Preimage
+module
+
+public import SingletonTransfer.Constructions.TypedPatternLinearity
+public import SingletonTransfer.Constructions.LinearFaceAssignments
+public import Mathlib.Data.Finset.Preimage
 
 /-!
 # Consistent higher-face labels on the actual typed-pattern graph
@@ -9,6 +11,8 @@ The alphabets may depend on the image of the types. No compatibility between
 the given pattern profiles is assumed: the tagged supports are linear, so
 every face of size at least two occurs in at most one pattern copy.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Cherry.ReservoirParameters
-import SingletonTransfer.Cherry.ReferenceShape
+module
+
+public import SingletonTransfer.Cherry.ReservoirParameters
+public import SingletonTransfer.Cherry.ReferenceShape
 
 /-!
 # A positive actual count fixed before the evaluation alphabet
@@ -8,6 +10,8 @@ A uniformly bounded ordered graph family with a positive weighted palette
 seed occurs with a positive count in every sufficiently large evaluation
 model. All target orders use the same first-five-index reference palette.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry

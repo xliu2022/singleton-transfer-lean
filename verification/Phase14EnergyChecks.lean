@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.EnergyPartition
+module
+
+public import SingletonTransfer.Regularity.EnergyPartition
 
 /-!
 Kernel checks of the actual real-valued finite conditional averages.
@@ -6,6 +8,8 @@ The two-point computations cover a strict energy increase and zero-weight
 cells, including an unused label. The last checks retain the quantifier
 over initial partitions after the iteration bound has been chosen.
 -/
+
+@[expose] public section
 
 noncomputable section
 

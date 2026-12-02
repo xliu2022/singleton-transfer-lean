@@ -1,5 +1,7 @@
-import SingletonTransfer.Constructions.RootClass
-import Mathlib.Data.Fintype.Perm
+module
+
+public import SingletonTransfer.Constructions.RootClass
+public import Mathlib.Data.Fintype.Perm
 
 /-!
 # Finite searches for palettes and root deletions
@@ -7,6 +9,8 @@ import Mathlib.Data.Fintype.Perm
 The decision procedures enumerate finite relations, color maps and deletion
 sets. They do not compare Lagrangians or use classical proposition decisions.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

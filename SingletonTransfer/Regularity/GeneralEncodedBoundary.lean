@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.CardinalUniformSelectedRankCompletion
-import SingletonTransfer.Regularity.HierarchyFaceEncodingExact
+module
+
+public import SingletonTransfer.Regularity.CardinalUniformSelectedRankCompletion
+public import SingletonTransfer.Regularity.HierarchyFaceEncodingExact
 
 /-!
 # Uniform actual profile volumes for bounded finite index types
@@ -8,6 +10,8 @@ The numerical index bound fixes one positive profile-volume floor before
 the actual index type, vertex classes and balanced hierarchy. Exact
 hierarchy encoding transfers that floor to the actual face-partition cells.
 -/
+
+@[expose] public section
 
 noncomputable section
 

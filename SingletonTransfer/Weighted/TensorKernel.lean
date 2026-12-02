@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.Kernel
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import SingletonTransfer.Weighted.Kernel
+public import Mathlib.Data.Fintype.BigOperators
 
 /-!
 # Products of finite weighted kernels
@@ -9,6 +11,8 @@ its row mean and a row-centered remainder gives an orthogonal squared-norm
 decomposition. One factor uses its mean-zero bound, while the other uses its
 full stochastic contraction. The common bound therefore survives products.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

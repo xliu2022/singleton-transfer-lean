@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankHostSourceProgress
-import SingletonTransfer.Regularity.RankHostGeometryConfiguration
-import SingletonTransfer.Regularity.GeometricRepairSchedule
+module
+
+public import SingletonTransfer.Regularity.RankHostSourceProgress
+public import SingletonTransfer.Regularity.RankHostGeometryConfiguration
+public import SingletonTransfer.Regularity.GeometricRepairSchedule
 
 /-!
 # Finite stopping assembled from bounded actual rank-source steps
@@ -12,6 +14,8 @@ alphabet. A finite forward complexity bound precedes every terminal order
 request; a backwards divisor schedule then guarantees that request even
 when the actual iteration succeeds early.
 -/
+
+@[expose] public section
 
 noncomputable section
 

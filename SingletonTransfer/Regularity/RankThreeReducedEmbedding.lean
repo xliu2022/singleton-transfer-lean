@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankTwoReducedPartition
-import SingletonTransfer.Regularity.ReducedComplexEmbedding
-import SingletonTransfer.Regularity.PolyadClique
+module
+
+public import SingletonTransfer.Regularity.RankTwoReducedPartition
+public import SingletonTransfer.Regularity.ReducedComplexEmbedding
+public import SingletonTransfer.Regularity.PolyadClique
 
 /-!
 # Actual embeddings from the rank-three regular reduced graph
@@ -12,6 +14,8 @@ theorem therefore lifts every reduced embedding into the original host,
 including its isolated vertices. The top tolerance is chosen before the
 pair alphabet and the lower regularity parameters.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.MixedTreeUpper
-import SingletonTransfer.Constructions.MixedTreeObstruction
-import SingletonTransfer.Density.JoinCapacityLower
+module
+
+public import SingletonTransfer.Density.MixedTreeUpper
+public import SingletonTransfer.Constructions.MixedTreeObstruction
+public import SingletonTransfer.Density.JoinCapacityLower
 
 /-! # The full simultaneous one-step density identity for the finite mixed tree family -/
+
+@[expose] public section
 
 namespace SingletonTransfer.MixedTree
 

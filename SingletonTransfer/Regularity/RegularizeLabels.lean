@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.UniformCells
+module
+
+public import SingletonTransfer.Regularity.UniformCells
 
 /-!
 # Recolouring exceptional actual profile cells
@@ -9,6 +11,8 @@ colour cell is then regular at its actual density. The number of changes
 is bounded by the sum of the actual per-colour exceptional assignment
 counts; no equal-volume or prescribed-density assertion is used.
 -/
+
+@[expose] public section
 
 noncomputable section
 

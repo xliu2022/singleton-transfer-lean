@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.SamplingPair
-import SingletonTransfer.Density.SamplingConditional
-import SingletonTransfer.Density.SamplingUnion
+module
+
+public import SingletonTransfer.Density.SamplingPair
+public import SingletonTransfer.Density.SamplingConditional
+public import SingletonTransfer.Density.SamplingUnion
 
 /-! An injective finite sample preserving all prescribed pair neighborhoods. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.SamplingProbability

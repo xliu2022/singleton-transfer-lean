@@ -1,4 +1,6 @@
-import SingletonTransfer.Reduced.SamplingBasic
+module
+
+public import SingletonTransfer.Reduced.SamplingBasic
 
 /-!
 # Sampling lengths and the final density loss
@@ -7,6 +9,8 @@ The sample length depends only on the allowed error, uniformity, and number
 of rounds. The final estimate discards collisions among rounds and uses
 nonnegativity for their contribution.
 -/
+
+@[expose] public section
 
 noncomputable section
 

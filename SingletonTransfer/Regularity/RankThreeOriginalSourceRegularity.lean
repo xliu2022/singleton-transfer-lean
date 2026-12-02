@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.RankThreeSourceSuccess
-import SingletonTransfer.Regularity.WeakRegularityEdits
-import SingletonTransfer.Regularity.DecodedBoundaryRegularity
-import SingletonTransfer.Regularity.EquitableProfileExtraction
+module
+
+public import SingletonTransfer.Regularity.RankThreeSourceSuccess
+public import SingletonTransfer.Regularity.WeakRegularityEdits
+public import SingletonTransfer.Regularity.DecodedBoundaryRegularity
+public import SingletonTransfer.Regularity.EquitableProfileExtraction
 
 /-!
 # Original-source regularity from the actual successful repair
@@ -12,6 +14,8 @@ source, at its own actual densities. All source colours share one heavy-edit
 event. Neither the alphabet size nor the number of colours multiplies the
 edit charge.
 -/
+
+@[expose] public section
 
 noncomputable section
 

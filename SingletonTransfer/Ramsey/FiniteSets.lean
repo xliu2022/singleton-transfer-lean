@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.Faces
-import Mathlib.Combinatorics.Pigeonhole
+module
+
+public import SingletonTransfer.Hypergraph.Faces
+public import Mathlib.Combinatorics.Pigeonhole
 
 /-!
 # Finite Ramsey theorem for faces
@@ -9,6 +11,8 @@ its least vertex. A finite pigeonhole argument then selects a homogeneous
 set of the required size. The final witness is an order embedding, and the
 theorem covers empty faces and target sets smaller than the face size.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Ramsey
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.PinnedCountingSample
-import SingletonTransfer.Regularity.PinnedManuscriptSamplingBudget
+module
+
+public import SingletonTransfer.Regularity.PinnedCountingSample
+public import SingletonTransfer.Regularity.PinnedManuscriptSamplingBudget
 
 /-! # Pinned extraction at every sample order allowed in the manuscript -/
+
+@[expose] public section
 
 noncomputable section
 

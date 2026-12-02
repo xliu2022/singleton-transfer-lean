@@ -1,8 +1,10 @@
-import Mathlib.Data.Finset.Prod
-import Mathlib.Data.Fintype.Fin
-import Mathlib.Data.Nat.Choose.Basic
-import Mathlib.Order.Fin.Basic
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.Data.Finset.Prod
+public import Mathlib.Data.Fintype.Fin
+public import Mathlib.Data.Nat.Choose.Basic
+public import Mathlib.Order.Fin.Basic
+public import Mathlib.Tactic.NormNum
 
 /-!
 # Pairs of collision events
@@ -11,6 +13,8 @@ An unordered pair of positions is represented by its increasing ordering.
 For each such pair, adjacent pairs have one endpoint outside it, whereas
 disjoint pairs are exactly the pairs in its complement.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CollisionPairs
 

@@ -1,9 +1,13 @@
-import SingletonTransfer.Regularity.HierarchyExtension
+module
+
+public import SingletonTransfer.Regularity.HierarchyExtension
 
 /-!
 Kernel checks for a uniform two-rank extension preserving arbitrary initial
 pair labels, and for actual realization of every resulting complete profile.
 -/
+
+@[expose] public section
 
 noncomputable section
 

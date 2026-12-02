@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.BoxMean
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Weighted.BoxMean
+public import SingletonTransfer.Weighted.SetSections
 
 /-! # Large coordinate sections of disjoint root fibers -/
+
+@[expose] public section
 
 noncomputable section
 

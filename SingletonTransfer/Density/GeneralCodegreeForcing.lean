@@ -1,9 +1,13 @@
-import SingletonTransfer.Density.FullBlockCodegreeIdentity
-import SingletonTransfer.Density.TestHomomorphism
-import SingletonTransfer.Density.TestFamilyTransport
+module
+
+public import SingletonTransfer.Density.FullBlockCodegreeIdentity
+public import SingletonTransfer.Density.TestHomomorphism
+public import SingletonTransfer.Density.TestFamilyTransport
 
 /-! Minimum-codegree forcing for finite forbidden families, and the
 homomorphism comparison justified by actual blow-up supersaturation. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.GeneralCodegreeDensity
 

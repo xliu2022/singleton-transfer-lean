@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.DirectedCrossThreshold
-import SingletonTransfer.Palette.DirectedSectionClosure
+module
+
+public import SingletonTransfer.Palette.DirectedCrossThreshold
+public import SingletonTransfer.Palette.DirectedSectionClosure
 
 /-! Sections through arbitrary full vertices, with all complementary coordinates in the guard. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

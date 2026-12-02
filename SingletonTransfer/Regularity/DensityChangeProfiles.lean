@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.FaceEnergyTransfer
+module
+
+public import SingletonTransfer.Regularity.FaceEnergyTransfer
 
 /-!
 # Density-change exceptions are unions of actual fine polyads
@@ -8,6 +10,8 @@ polyad. Thus the actual exceptional assignment set can be used directly as
 a bad-profile set. The union and its cardinality are exact, even when some
 formal profiles have empty fibers.
 -/
+
+@[expose] public section
 
 noncomputable section
 

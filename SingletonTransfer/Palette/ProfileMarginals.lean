@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.ProfileCompletion
-import SingletonTransfer.Weighted.BlockMixtures
-import SingletonTransfer.Reduced.SamplingProducts
+module
+
+public import SingletonTransfer.Palette.ProfileCompletion
+public import SingletonTransfer.Weighted.BlockMixtures
+public import SingletonTransfer.Reduced.SamplingProducts
 
 /-! Independent profile coordinates have the exact expected diagonal relation law. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

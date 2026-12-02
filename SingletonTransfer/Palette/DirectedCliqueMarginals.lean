@@ -1,10 +1,14 @@
-import SingletonTransfer.Palette.DirectedCoordinateDegree
-import SingletonTransfer.Theorems.ExactCliqueMarginals
-import SingletonTransfer.Theorems.SelectorSampling
-import SingletonTransfer.Constructions.DirectedJoinPartition
+module
+
+public import SingletonTransfer.Palette.DirectedCoordinateDegree
+public import SingletonTransfer.Theorems.ExactCliqueMarginals
+public import SingletonTransfer.Theorems.SelectorSampling
+public import SingletonTransfer.Constructions.DirectedJoinPartition
 
 /-! Complete directed subrelations with exact uniform marginals, and the actual
 injectively free data-class bound in their products. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

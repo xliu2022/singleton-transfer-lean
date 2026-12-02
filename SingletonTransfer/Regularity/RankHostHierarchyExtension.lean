@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.RankHostGeometrySourceAlternative
-import SingletonTransfer.Regularity.SuccessorRankAlphabet
-import SingletonTransfer.Regularity.GeneralRankColourApproximation
-import SingletonTransfer.Regularity.RankExtensionRecovery
+module
+
+public import SingletonTransfer.Regularity.RankHostGeometrySourceAlternative
+public import SingletonTransfer.Regularity.SuccessorRankAlphabet
+public import SingletonTransfer.Regularity.GeneralRankColourApproximation
+public import SingletonTransfer.Regularity.RankExtensionRecovery
 
 /-!
 # Completing an actual successful finite-rank host geometry
@@ -11,6 +13,8 @@ actual boundaries. The resulting complete rank-(r+2) hierarchy is regular,
 exactly equitable and balanced, and decodes one total original-host source.
 Its numerical source tolerance and order cutoff precede every actual host.
 -/
+
+@[expose] public section
 
 noncomputable section
 

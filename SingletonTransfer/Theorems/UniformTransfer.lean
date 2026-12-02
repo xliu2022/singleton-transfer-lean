@@ -1,5 +1,7 @@
-import SingletonTransfer.Density.UniformUpper
-import SingletonTransfer.Theorems.UniformPaletteTransfer
+module
+
+public import SingletonTransfer.Density.UniformUpper
+public import SingletonTransfer.Theorems.UniformPaletteTransfer
 
 /-!
 # The full uniform finite-family-to-single-graph transfer
@@ -10,6 +12,8 @@ both capacities with the actual uniform Turán densities. Thus the finite
 input supplies the threshold, the actual output graph, the structural
 dichotomy and the exact density formula, without geometric assumptions.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.UniformPaletteTransfer
 

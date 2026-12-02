@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.RootPatternCounts
-import SingletonTransfer.Constructions.WeightedMixedCSPTestability
+module
+
+public import SingletonTransfer.Palette.RootPatternCounts
+public import SingletonTransfer.Constructions.WeightedMixedCSPTestability
 
 /-!
 # Local root labellings give a global labelling with few invalid images
@@ -9,6 +11,8 @@ of its full induced palette. Mixed-arity testability provides one assignment
 for all these actual constraints, and its weighted error is exactly the total
 probability of injective invalid labelled images.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

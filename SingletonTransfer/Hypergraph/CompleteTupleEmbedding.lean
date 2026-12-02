@@ -1,6 +1,10 @@
-import SingletonTransfer.Hypergraph.MixtureCliqueSampling
+module
+
+public import SingletonTransfer.Hypergraph.MixtureCliqueSampling
 
 /-! # Actual graph embeddings into ordered complete tuples -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

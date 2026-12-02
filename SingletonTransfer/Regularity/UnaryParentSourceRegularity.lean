@@ -1,8 +1,10 @@
-import SingletonTransfer.Regularity.ParentColourSource
-import SingletonTransfer.Regularity.ParentHierarchyRegularity
-import SingletonTransfer.Regularity.UnaryHierarchyBase
-import SingletonTransfer.Regularity.RegularizeLabels
-import SingletonTransfer.Regularity.CommonFaceTestCounts
+module
+
+public import SingletonTransfer.Regularity.ParentColourSource
+public import SingletonTransfer.Regularity.ParentHierarchyRegularity
+public import SingletonTransfer.Regularity.UnaryHierarchyBase
+public import SingletonTransfer.Regularity.RegularizeLabels
+public import SingletonTransfer.Regularity.CommonFaceTestCounts
 
 /-!
 # Source regularity after absorbing actual unary colours into child classes
@@ -12,6 +14,8 @@ relation on every crossing face. Thus old source regularity slices to the
 whole child product and is recentered at its actual new density. The same
 total source uses a constant colour on parent-collision faces.
 -/
+
+@[expose] public section
 
 noncomputable section
 

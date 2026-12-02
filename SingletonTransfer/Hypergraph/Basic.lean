@@ -1,5 +1,7 @@
-import Mathlib.Data.Finset.Card
-import Mathlib.Data.Fintype.Powerset
+module
+
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Data.Fintype.Powerset
 
 /-!
 # Finite three-uniform hypergraphs
@@ -8,6 +10,8 @@ The ambient vertex type is part of the graph, so isolated vertices are retained.
 Edges are unordered three-element finite sets. An embedding is injective and
 edge-preserving; it is not required to preserve nonedges.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

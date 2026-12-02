@@ -1,5 +1,7 @@
-import SingletonTransfer.Transforms.BernsteinCollision
-import SingletonTransfer.Weighted.SelectorParameters
+module
+
+public import SingletonTransfer.Transforms.BernsteinCollision
+public import SingletonTransfer.Weighted.SelectorParameters
 
 /-!
 # The explicit guard gap
@@ -8,6 +10,8 @@ Evaluating the scalar objective at `s = 1 - a0/q` gives the displayed
 manuscript bound. The last three entries in `Q(k,h)` control both errors and
 ensure that this test point belongs to the interval of maximization.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.SelectorParameters
 

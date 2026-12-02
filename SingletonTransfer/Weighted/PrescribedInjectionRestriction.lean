@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.PrescribedInjectionMarginals
-import SingletonTransfer.Weighted.InjectionRestrictionEmbedding
+module
+
+public import SingletonTransfer.Weighted.PrescribedInjectionMarginals
+public import SingletonTransfer.Weighted.InjectionRestrictionEmbedding
 
 /-! Retained free positions of prescribed completions have their exact injection law. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.PrescribedInjection

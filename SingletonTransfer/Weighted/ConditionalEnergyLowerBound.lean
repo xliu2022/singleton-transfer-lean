@@ -1,8 +1,12 @@
-import SingletonTransfer.Weighted.ConditionalEventEnergy
-import SingletonTransfer.Weighted.EventMoments
-import SingletonTransfer.Weighted.HypergraphSectionEnergyNumeric
+module
+
+public import SingletonTransfer.Weighted.ConditionalEventEnergy
+public import SingletonTransfer.Weighted.EventMoments
+public import SingletonTransfer.Weighted.HypergraphSectionEnergyNumeric
 
 /-! # Transferring actual conditional spectral bounds to the original first level -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.Collision
-import SingletonTransfer.Palette.CollisionIntersections
-import SingletonTransfer.Weighted.Bonferroni
+module
+
+public import SingletonTransfer.Palette.Collision
+public import SingletonTransfer.Palette.CollisionIntersections
+public import SingletonTransfer.Weighted.Bonferroni
 
 /-!
 # Collision moments of rainbow palettes
@@ -8,6 +10,8 @@ import SingletonTransfer.Weighted.Bonferroni
 The actual product experiment gives the two-term collision bound with the
 coefficients binomial(k,2), 3 binomial(k,3), and 3 binomial(k,4).
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

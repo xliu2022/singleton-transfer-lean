@@ -1,6 +1,8 @@
-import SingletonTransfer.Hypergraph.Basic
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic.Linarith
+module
+
+public import SingletonTransfer.Hypergraph.Basic
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.Linarith
 
 /-!
 # Codegrees and induced subgraphs
@@ -8,6 +10,8 @@ import Mathlib.Tactic.Linarith
 `HasMinCodegree G d` uses an absolute real lower bound `d`. Thus the normalized
 bound at least `a` is written `G.HasMinCodegree (a * Fintype.card V)`.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ThreeGraph
 

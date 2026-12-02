@@ -1,9 +1,13 @@
-import SingletonTransfer.Constructions.CherrySeedTree
-import SingletonTransfer.Theorems.EffectivePairFaceCompiler
-import SingletonTransfer.Density.CherryCompilerBounds
+module
+
+public import SingletonTransfer.Constructions.CherrySeedTree
+public import SingletonTransfer.Theorems.EffectivePairFaceCompiler
+public import SingletonTransfer.Density.CherryCompilerBounds
 
 /-! A complete executable physical sequence at every root level, with
 exact density expressed in terms of the original K₅³ cherry seed. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CherrySeed
 

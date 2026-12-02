@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.PairHostRankThreeExtension
-import SingletonTransfer.Regularity.HostSourceTransport
+module
+
+public import SingletonTransfer.Regularity.PairHostRankThreeExtension
+public import SingletonTransfer.Regularity.HostSourceTransport
 
 /-!
 # Actual hierarchies transported into a larger original host
@@ -8,6 +10,8 @@ Rehosting keeps every retained class and every hierarchy label. The decoded
 source is extended by the original source away from the smaller host. Its
 true edge edit mass can only decrease, and the two actual vertex losses add.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.FixedSampling
-import SingletonTransfer.Weighted.Sections
+module
+
+public import SingletonTransfer.Weighted.FixedSampling
+public import SingletonTransfer.Weighted.Sections
 
 /-! # A prescribed coordinate as one deterministic product factor -/
+
+@[expose] public section
 
 noncomputable section
 

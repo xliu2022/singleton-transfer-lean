@@ -1,8 +1,12 @@
-import SingletonTransfer.Reduced.Basic
-import SingletonTransfer.Weighted.EmpiricalSampling
-import SingletonTransfer.Regularity.ProductStepDegree
+module
+
+public import SingletonTransfer.Reduced.Basic
+public import SingletonTransfer.Weighted.EmpiricalSampling
+public import SingletonTransfer.Regularity.ProductStepDegree
 
 /-! Every ordered constituent completion line is tested at every actual input. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.ReducedGraph

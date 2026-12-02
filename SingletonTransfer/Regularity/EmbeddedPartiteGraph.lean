@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.HostSourceExtension
-import SingletonTransfer.Regularity.ParentCollisionMass
-import SingletonTransfer.Regularity.PolyadClique
-import SingletonTransfer.Hypergraph.CloneDensity
+module
+
+public import SingletonTransfer.Regularity.HostSourceExtension
+public import SingletonTransfer.Regularity.ParentCollisionMass
+public import SingletonTransfer.Regularity.PolyadClique
+public import SingletonTransfer.Hypergraph.CloneDensity
 
 /-!
 # Actual embedded partite subgraphs and their deletion counts
@@ -11,6 +13,8 @@ embedding. Distinct assignments remain distinct unordered host edges.
 Consequently all deletion counts agree exactly with the sums of the
 local relation deletions.
 -/
+
+@[expose] public section
 
 noncomputable section
 

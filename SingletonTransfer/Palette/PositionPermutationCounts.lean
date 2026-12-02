@@ -1,9 +1,13 @@
-import SingletonTransfer.Palette.PositionPermutation
-import SingletonTransfer.Palette.CopyCounts
-import SingletonTransfer.Palette.ShadowFaceFamily
+module
+
+public import SingletonTransfer.Palette.PositionPermutation
+public import SingletonTransfer.Palette.CopyCounts
+public import SingletonTransfer.Palette.ShadowFaceFamily
 
 /-! Exact completion weights, homomorphism counts, and actual supports are
 unchanged by a common permutation of the named tuple positions. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.HigherFaceIndexRestriction
-import SingletonTransfer.Palette.FaceRealization
+module
+
+public import SingletonTransfer.Palette.HigherFaceIndexRestriction
+public import SingletonTransfer.Palette.FaceRealization
 
 /-!
 # Every restricted-index realization is an actual original realization
@@ -9,6 +11,8 @@ proper-face label is extended once along that injection, so all shared
 actual faces retain exactly the same labels. The identity vertex map then
 embeds the entire finite realization into the original palette realization.
 -/
+
+@[expose] public section
 
 noncomputable section
 

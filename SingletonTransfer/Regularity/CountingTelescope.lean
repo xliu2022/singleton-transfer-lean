@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.Relative
+module
+
+public import SingletonTransfer.Regularity.Relative
 
 /-!
 # Counting simultaneous finite constraints
@@ -8,6 +10,8 @@ of the remaining constraints, controls the total count by the product
 of the densities. The proof replaces one actual constraint at a time;
 densities in `[0,1]` do not amplify the errors already accumulated.
 -/
+
+@[expose] public section
 
 noncomputable section
 

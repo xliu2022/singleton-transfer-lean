@@ -1,5 +1,7 @@
-import SingletonTransfer.Transforms.TernaryDegreeBalance
-import SingletonTransfer.Transforms.PhiMaximizer
+module
+
+public import SingletonTransfer.Transforms.TernaryDegreeBalance
+public import SingletonTransfer.Transforms.PhiMaximizer
 
 /-!
 # Uniqueness of the actual optimal root-mass vector
@@ -8,6 +10,8 @@ The root and data inequalities force the total mass to be the unique
 maximizer. The retained square-sum inequality then forces equality in
 Cauchy--Schwarz, hence every individual root has the same mass.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

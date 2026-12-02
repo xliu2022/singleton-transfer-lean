@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.EffectiveRootRepairParameters
-import SingletonTransfer.Palette.WeightedLabelledFamilyRemoval
+module
+
+public import SingletonTransfer.Palette.EffectiveRootRepairParameters
+public import SingletonTransfer.Palette.WeightedLabelledFamilyRemoval
 
 /-! The displayed rational threshold removes every bounded invalid labelled
 root pattern by actual tuple deletions, for all real probability weights. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

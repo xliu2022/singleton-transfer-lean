@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.EmpiricalWeights
+module
+
+public import SingletonTransfer.Palette.EmpiricalWeights
 
 /-!
 # A small dense induced palette with an integer-count weighting
@@ -7,6 +9,8 @@ The selected support comes from an actual finite sample. Its weighting uses
 integer multiplicities summing to the prescribed sample size, so the witness
 belongs to the finite catalogue of weightings with that denominator.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

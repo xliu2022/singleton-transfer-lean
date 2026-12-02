@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankColourApproximation
-import SingletonTransfer.Regularity.ParentFaceAssignments
-import SingletonTransfer.Regularity.TypeMapTests
+module
+
+public import SingletonTransfer.Regularity.RankColourApproximation
+public import SingletonTransfer.Regularity.ParentFaceAssignments
+public import SingletonTransfer.Regularity.TypeMapTests
 
 /-!
 # Reading actual pair labels from a local hierarchy profile
@@ -9,6 +11,8 @@ Every ambient pair contained in an index set is a genuine local pair on
 that set. Reading its label from the restricted rank-two profile recovers
 the same actual top label on the restricted vertex assignment.
 -/
+
+@[expose] public section
 
 noncomputable section
 

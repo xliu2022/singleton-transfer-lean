@@ -1,6 +1,10 @@
-import SingletonTransfer.Reduced.SamplingProducts
+module
+
+public import SingletonTransfer.Reduced.SamplingProducts
 
 /-! # Uniform finite sampling under equivalences and constant-size fibers -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

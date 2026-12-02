@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ComplexDomains
-import SingletonTransfer.Regularity.FiberFaceTests
+module
+
+public import SingletonTransfer.Regularity.ComplexDomains
+public import SingletonTransfer.Regularity.FiberFaceTests
 
 /-!
 # A genuine one-face counting step
@@ -9,6 +11,8 @@ into an actual face-intersection test. The local discrepancy estimate can
 therefore be summed over all outside assignments. No test-representability
 or sampling assumption remains in this finite counting step.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Constructions.LinearHitterBoxes
+module
+
+public import SingletonTransfer.Constructions.LinearHitterBoxes
 
 /-!
 # A finite linear relation meeting every large box
@@ -7,6 +9,8 @@ The order is explicit. Independent uniform tuples supply many hits in every
 large box. Deleting every index involved in a double-coordinate collision
 leaves a linear relation and preserves at least one hit in each box.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.LinearBoxHitter

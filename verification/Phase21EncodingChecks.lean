@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.HierarchyFaceAbsorption
+module
+
+public import SingletonTransfer.Regularity.HierarchyFaceAbsorption
 
 /-! Kernel checks for actual hierarchy encoding, refinement, and absorption. -/
+
+@[expose] public section
 
 noncomputable section
 

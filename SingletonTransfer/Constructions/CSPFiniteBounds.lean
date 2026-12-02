@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.CSPClauseSupports
-import SingletonTransfer.Constructions.CSPLinearSatisfiability
+module
+
+public import SingletonTransfer.Constructions.CSPClauseSupports
+public import SingletonTransfer.Constructions.CSPLinearSatisfiability
 
 /-! Exact finite clause bounds and zero-violation assignments. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP

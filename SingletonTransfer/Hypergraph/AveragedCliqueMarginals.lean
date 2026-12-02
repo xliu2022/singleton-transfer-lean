@@ -1,8 +1,12 @@
-import SingletonTransfer.Hypergraph.AveragedCodegreeSampling
-import SingletonTransfer.Hypergraph.MixtureCliqueSampling
-import SingletonTransfer.Palette.CoordinateDeletion
+module
+
+public import SingletonTransfer.Hypergraph.AveragedCodegreeSampling
+public import SingletonTransfer.Hypergraph.MixtureCliqueSampling
+public import SingletonTransfer.Palette.CoordinateDeletion
 
 /-! # Exact clique marginals from actual averaged minimum codegree -/
+
+@[expose] public section
 
 noncomputable section
 

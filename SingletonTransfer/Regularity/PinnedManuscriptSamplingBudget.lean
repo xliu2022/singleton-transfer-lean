@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.PinnedPaletteNumerics
-import SingletonTransfer.Density.SamplingPrefixParameters
+module
+
+public import SingletonTransfer.Regularity.PinnedPaletteNumerics
+public import SingletonTransfer.Density.SamplingPrefixParameters
 
 /-!
 # The manuscript sample-size conditions imply the pinned sampling budget
@@ -8,6 +10,8 @@ A larger deviation allowance uses the available density margin. Squaring
 the manuscript tail bound absorbs the repeated neighborhood events in the
 existing sampler, so no additional lower bound on the sample order is used.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

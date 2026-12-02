@@ -1,9 +1,11 @@
-import SingletonTransfer.Constructions.MixedTreeEmbedding
-import SingletonTransfer.Constructions.MixedTreeRootBound
-import SingletonTransfer.Density.HypergraphSupersaturation
-import SingletonTransfer.Density.GoodTupleCoordinates
-import SingletonTransfer.Density.OneFreeLargeSubsets
-import SingletonTransfer.Transforms.PsiOneStepMargins
+module
+
+public import SingletonTransfer.Constructions.MixedTreeEmbedding
+public import SingletonTransfer.Constructions.MixedTreeRootBound
+public import SingletonTransfer.Density.HypergraphSupersaturation
+public import SingletonTransfer.Density.GoodTupleCoordinates
+public import SingletonTransfer.Density.OneFreeLargeSubsets
+public import SingletonTransfer.Transforms.PsiOneStepMargins
 
 /-!
 # Every density above the one-step rational value forces an actual mixed tree
@@ -12,6 +14,8 @@ Unconditional supersaturation supplies root copies. Actual rectangle counts
 and the finite linear hitter give injective roots. One-free-coordinate
 restriction then supplies disjoint children and all their genuine spokes.
 -/
+
+@[expose] public section
 
 noncomputable section
 

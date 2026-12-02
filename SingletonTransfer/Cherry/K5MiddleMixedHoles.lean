@@ -1,8 +1,12 @@
-import SingletonTransfer.Cherry.K5MixedNeighbourhoods
-import SingletonTransfer.Cherry.K5MiddleLinkConfigurations
-import SingletonTransfer.Cherry.K5CommonTransversalSets
+module
+
+public import SingletonTransfer.Cherry.K5MixedNeighbourhoods
+public import SingletonTransfer.Cherry.K5MiddleLinkConfigurations
+public import SingletonTransfer.Cherry.K5CommonTransversalSets
 
 /-! Lemma 4.16: mixed middle neighbourhoods of actual transversals are sparse. -/
+
+@[expose] public section
 
 noncomputable section
 

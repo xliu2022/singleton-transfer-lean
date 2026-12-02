@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.HierarchyFaceAbsorption
-import SingletonTransfer.Regularity.HierarchyFaceRegularity
-import SingletonTransfer.Regularity.ActualCellTransport
+module
+
+public import SingletonTransfer.Regularity.HierarchyFaceAbsorption
+public import SingletonTransfer.Regularity.HierarchyFaceRegularity
+public import SingletonTransfer.Regularity.ActualCellTransport
 
 /-!
 # Actual hierarchical outputs for host regularization
@@ -10,6 +12,8 @@ all original smaller-rank labels. Its actual top profile cells are exactly
 the regularization polyads, so exceptional counts and density changes transfer
 without loss. The newly refined codimension-one layer is not yet equitable.
 -/
+
+@[expose] public section
 
 noncomputable section
 

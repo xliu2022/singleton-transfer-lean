@@ -1,6 +1,10 @@
-import SingletonTransfer.Constructions.RectangleReindex
+module
+
+public import SingletonTransfer.Constructions.RectangleReindex
 
 /-! # Rectangle counts under an arbitrary equivalence of coordinate positions -/
+
+@[expose] public section
 
 noncomputable section
 

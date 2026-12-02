@@ -1,7 +1,11 @@
-import Mathlib.Data.Finset.Card
-import Mathlib.Data.Fintype.Pi
+module
+
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Data.Fintype.Pi
 
 /-! # Retaining exactly the symbols used by finitely many local witnesses -/
+
+@[expose] public section
 
 noncomputable section
 

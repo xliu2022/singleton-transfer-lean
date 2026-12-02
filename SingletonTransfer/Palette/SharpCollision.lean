@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.Collision
-import Mathlib.Data.Finset.Prod
+module
+
+public import SingletonTransfer.Palette.Collision
+public import Mathlib.Data.Finset.Prod
 
 /-!
 # The binomial collision bound
@@ -7,6 +9,8 @@ import Mathlib.Data.Finset.Prod
 Each collision is charged to a strictly ordered pair of positions. There are
 exactly `k.choose 2` such pairs, giving the manuscript's coefficient.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

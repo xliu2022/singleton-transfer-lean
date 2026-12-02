@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.TensorHeadCoordinates
+module
+
+public import SingletonTransfer.Weighted.TensorHeadCoordinates
 
 /-!
 # Dimension-free bounds for the actual finite tensor derivative
@@ -8,6 +10,8 @@ the input has zero coordinate averages, it is at most twice the squared
 channel contraction times the input squared norm. All energies are finite
 sums of the concrete recursively defined derivative.
 -/
+
+@[expose] public section
 
 noncomputable section
 

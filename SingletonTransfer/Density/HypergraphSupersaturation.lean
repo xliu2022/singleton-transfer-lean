@@ -1,5 +1,7 @@
-import SingletonTransfer.Density.HypergraphRemoval
-import SingletonTransfer.Density.TestSupersaturation
+module
+
+public import SingletonTransfer.Density.HypergraphRemoval
+public import SingletonTransfer.Density.TestSupersaturation
 
 /-!
 # Unconditional finite-family removal and coordinate-test supersaturation
@@ -7,6 +9,8 @@ import SingletonTransfer.Density.TestSupersaturation
 The actual all-rank removal theorem discharges every removal premise.
 The output counts are injective copies on the entire source vertex types.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

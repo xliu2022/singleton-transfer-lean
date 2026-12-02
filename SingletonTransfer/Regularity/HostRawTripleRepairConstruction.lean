@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RawPairHierarchyRepair
-import SingletonTransfer.Regularity.HostRawTripleRepairStep
+module
+
+public import SingletonTransfer.Regularity.RawPairHierarchyRepair
+public import SingletonTransfer.Regularity.HostRawTripleRepairStep
 
 /-!
 # Constructing actual raw-triple repair with fixed-host energy control
@@ -11,6 +13,8 @@ unchanged triple source. Its concrete profile decoder supplies the stated
 energy loss and a valid numerical fixed-host Step whenever the raw
 partition captures the old pair hierarchy.
 -/
+
+@[expose] public section
 
 noncomputable section
 

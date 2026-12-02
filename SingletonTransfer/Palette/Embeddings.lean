@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.Induced
+module
+
+public import SingletonTransfer.Palette.Induced
 
 /-! Actual injective, position-preserving copies of finite directed relations. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

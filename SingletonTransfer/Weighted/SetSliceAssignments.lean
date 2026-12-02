@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.SliceAssignments
+module
+
+public import SingletonTransfer.Weighted.SliceAssignments
 
 /-!
 # Coverage by assigned sets in coordinate slices
@@ -7,6 +9,8 @@ A root fiber may be concentrated on a whole independent set of colors in
 one coordinate. These literal set cylinders replace singleton slices;
 all discarded mass is charged to unassigned fibers or their actual leaks.
 -/
+
+@[expose] public section
 
 noncomputable section
 

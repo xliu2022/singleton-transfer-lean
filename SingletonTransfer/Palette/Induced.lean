@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.Clone
+module
+
+public import SingletonTransfer.Palette.Clone
 
 /-!
 # Induced palettes
@@ -7,6 +9,8 @@ Restriction keeps the actual ambient colors in the chosen finite set, including
 isolated colors. Homomorphisms can be restricted whenever their color images lie
 in the chosen set.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

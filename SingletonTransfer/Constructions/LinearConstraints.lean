@@ -1,4 +1,6 @@
-import SingletonTransfer.Constructions.LinearConstraintCounts
+module
+
+public import SingletonTransfer.Constructions.LinearConstraintCounts
 
 /-!
 # Positive counts after finitely many linear constraints
@@ -7,6 +9,8 @@ Each relation is imposed on its actual support.  Pairwise linearity makes
 every replacement a rectangular section, and finite induction accumulates
 at most one ambient-normalized error per imposed constraint.
 -/
+
+@[expose] public section
 
 noncomputable section
 

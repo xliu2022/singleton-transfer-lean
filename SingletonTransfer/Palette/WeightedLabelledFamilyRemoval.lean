@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.WeightedLabelledRemoval
-import SingletonTransfer.Regularity.LowerErrorBudget
+module
+
+public import SingletonTransfer.Palette.WeightedLabelledRemoval
+public import SingletonTransfer.Regularity.LowerErrorBudget
 
 /-! Simultaneous actual weighted removal of a finite labelled pattern family. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

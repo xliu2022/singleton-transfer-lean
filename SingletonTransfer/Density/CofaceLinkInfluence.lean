@@ -1,5 +1,7 @@
-import SingletonTransfer.Density.CofaceLinkSampling
-import SingletonTransfer.Density.FaceInfluence
+module
+
+public import SingletonTransfer.Density.CofaceLinkSampling
+public import SingletonTransfer.Density.FaceInfluence
 
 /-!
 # Only linearly many face colors affect a prescribed link
@@ -10,6 +12,8 @@ other faces of a one-vertex extension. Their number is at most
 `(k-1) * |V|`, giving the concentration scale needed for vertex–pair
 density rather than the much larger ambient face count.
 -/
+
+@[expose] public section
 
 noncomputable section
 

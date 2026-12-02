@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ComplexCliqueDomains
-import SingletonTransfer.Regularity.PolyadClique
+module
+
+public import SingletonTransfer.Regularity.ComplexCliqueDomains
+public import SingletonTransfer.Regularity.PolyadClique
 
 /-!
 # Actual clique-union regularity on coherent lower complexes
@@ -9,6 +11,8 @@ trimmed face by face to that lower relation system without changing the
 test. Thus the face tests in the complex counting proof agree with the
 usual lower-subgraph clique-union tests at identical parameters.
 -/
+
+@[expose] public section
 
 noncomputable section
 

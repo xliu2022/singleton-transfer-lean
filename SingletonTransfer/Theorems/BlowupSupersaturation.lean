@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.DenseGridCounts
-import SingletonTransfer.Theorems.DenseCopies
+module
+
+public import SingletonTransfer.Weighted.DenseGridCounts
+public import SingletonTransfer.Theorems.DenseCopies
 
 /-! # Positive actual copy density survives every fixed complete blowup -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

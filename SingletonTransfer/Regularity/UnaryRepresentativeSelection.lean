@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.UnarySamplingErrors
+module
+
+public import SingletonTransfer.Regularity.UnarySamplingErrors
 
 /-!
 # Simultaneous selection of actual fine vertex cells
@@ -8,6 +10,8 @@ avoid all irregular active profiles and all tiny selected cells. The
 weighted total coarse/fine density error stays small. The probability
 estimate uses ambient errors, not the number of product profiles.
 -/
+
+@[expose] public section
 
 noncomputable section
 

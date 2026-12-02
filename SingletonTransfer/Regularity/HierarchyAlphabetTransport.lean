@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.BalancedProfileEdits
-import SingletonTransfer.Regularity.ApproxEquitableCells
-import SingletonTransfer.Regularity.RankEquitability
-import SingletonTransfer.Regularity.RankColourApproximation
+module
+
+public import SingletonTransfer.Regularity.BalancedProfileEdits
+public import SingletonTransfer.Regularity.ApproxEquitableCells
+public import SingletonTransfer.Regularity.RankEquitability
+public import SingletonTransfer.Regularity.RankColourApproximation
 
 /-!
 # Changing unused future alphabet entries
@@ -12,6 +14,8 @@ every label value, all actual relations and boundaries, regularity, exact
 and approximate equitability, and global profile balance. No positivity or
 realizability assumption is needed for this exact transport.
 -/
+
+@[expose] public section
 
 noncomputable section
 
@@ -26,7 +30,7 @@ attribute [local instance] Classical.propDecidable
 variable {I : Type u} [Fintype I] {V : I → Type v}
   {r s : ℕ} {a b : ℕ → ℕ}
 
-private theorem alphabet_face_eq
+theorem alphabet_face_eq
     (h : ∀ j ∈ Finset.Icc 1 s, a j = b j)
     (X : ↥(completeFaces (I := I) s)) : a X.val.card = b X.val.card :=
   h X.val.card (Finset.mem_Icc.mpr ((mem_completeFaces s X.val).mp X.property))

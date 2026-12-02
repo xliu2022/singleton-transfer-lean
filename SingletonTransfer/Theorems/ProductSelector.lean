@@ -1,7 +1,9 @@
-import SingletonTransfer.Theorems.CompatibilityKernel
-import SingletonTransfer.Theorems.ExactCliqueMarginals
-import SingletonTransfer.Weighted.SelectorParameters
-import SingletonTransfer.Theorems.WeightedSelector
+module
+
+public import SingletonTransfer.Theorems.CompatibilityKernel
+public import SingletonTransfer.Theorems.ExactCliqueMarginals
+public import SingletonTransfer.Weighted.SelectorParameters
+public import SingletonTransfer.Theorems.WeightedSelector
 
 /-!
 # From a homomorphism of product palettes to a root-class factor
@@ -11,6 +13,8 @@ weights supply both the actual compatibility kernels and the exact clique
 marginals on their positive supports; the weighted selector then concludes
 on the complete color set of one source factor.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

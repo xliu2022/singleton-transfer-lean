@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankOriginalHostExtraction
-import SingletonTransfer.Regularity.RankFinalParameters
-import SingletonTransfer.Regularity.RankHostGeometrySourceAlternative
+module
+
+public import SingletonTransfer.Regularity.RankOriginalHostExtraction
+public import SingletonTransfer.Regularity.RankFinalParameters
+public import SingletonTransfer.Regularity.RankHostGeometrySourceAlternative
 
 /-!
 # Actual successful all-rank geometry reduces the original host
@@ -11,6 +13,8 @@ embedding hypotheses. Its successful source is literally the binary edge
 source of the supplied original host, so the resulting reduced exclusion
 and density apply to that same host.
 -/
+
+@[expose] public section
 
 noncomputable section
 

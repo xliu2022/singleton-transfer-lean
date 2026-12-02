@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.EnergyTransfer
-import SingletonTransfer.Regularity.SimultaneousFaceRegularity
+module
+
+public import SingletonTransfer.Regularity.EnergyTransfer
+public import SingletonTransfer.Regularity.SimultaneousFaceRegularity
 
 /-!
 # Actual polyad density transfer under a small energy gap
@@ -9,6 +11,8 @@ coarse and fine polyad edge densities differ. Their normalized cardinalities
 are bounded first on each constituent and then simultaneously by the summed
 profile-energy gap. Empty polyad cells require no separate assumptions.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Theorems.HigherFaceProductSelector
+module
+
+public import SingletonTransfer.Theorems.HigherFaceProductSelector
 
 /-!
 # The selector on the exact zero/one-core axis space
@@ -7,6 +9,8 @@ The type predicate permits at most one core coordinate, exactly as in the
 manuscript. All selector estimates are replayed on this restricted domain;
 no extension of its coloring to multi-core points is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

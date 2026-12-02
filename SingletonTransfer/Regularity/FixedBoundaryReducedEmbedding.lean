@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FixedBoundaryEmbeddingRelations
-import SingletonTransfer.Regularity.TopFacePartition
+module
+
+public import SingletonTransfer.Regularity.FixedBoundaryEmbeddingRelations
+public import SingletonTransfer.Regularity.TopFacePartition
 
 /-!
 # Actual reduced embeddings above a fixed lower hierarchy profile
@@ -11,6 +13,8 @@ inside exactly its source-rank boundary. Strong typed embedding therefore
 lifts every such reduced embedding, with its original index map and all
 isolated vertices, into the original host graph.
 -/
+
+@[expose] public section
 
 noncomputable section
 

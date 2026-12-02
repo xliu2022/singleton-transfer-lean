@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.HigherFaceMaps
-import SingletonTransfer.Palette.CoreFaceRealization
+module
+
+public import SingletonTransfer.Palette.HigherFaceMaps
+public import SingletonTransfer.Palette.CoreFaceRealization
 
 /-! # Symbol decoding preserves full realizations and fixes the prescribed core -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,10 +1,15 @@
-import SingletonTransfer.Theorems.DenseCopies
+module
+
+public import SingletonTransfer.Theorems.DenseCopies
+public meta import SingletonTransfer.Theorems.DenseCopies
 
 /-!
 Small executable checks of actual graph clones, copy functions and isolated
 vertices. The evaluations are not used as proofs. The normalization examples
 below are separate kernel-checked equalities.
 -/
+
+@[expose] public section
 
 open SingletonTransfer
 

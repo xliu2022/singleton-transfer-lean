@@ -1,4 +1,6 @@
-import SingletonTransfer.Reduced.RoundStep
+module
+
+public import SingletonTransfer.Reduced.RoundStep
 
 /-!
 # Iterating simultaneous sampling on nested index sets
@@ -7,6 +9,8 @@ The sample length and number of rounds are fixed before the final index-set
 size. The induction chooses only larger intermediate index thresholds. At
 each step the previous mixed-density invariant survives on the new subset.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ReducedGraph
 

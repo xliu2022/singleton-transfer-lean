@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.RandomCellSplitSets
+module
+
+public import SingletonTransfer.Regularity.RandomCellSplitSets
 
 /-!
 # Random splitting with prescribed colour probabilities
@@ -7,6 +9,8 @@ The concentration bound is independent of the colour probabilities. In
 particular, a probability may be zero and may be chosen from the actual
 source sizes after the uniform class-order threshold has been fixed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

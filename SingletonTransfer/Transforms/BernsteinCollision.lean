@@ -1,6 +1,8 @@
-import SingletonTransfer.Constructions.RootCapacity
-import SingletonTransfer.Palette.SharpCollision
-import SingletonTransfer.Weighted.FixedSampling
+module
+
+public import SingletonTransfer.Constructions.RootCapacity
+public import SingletonTransfer.Palette.SharpCollision
+public import SingletonTransfer.Weighted.FixedSampling
 
 /-!
 # The sharp collision lower bound for the Bernstein polynomial
@@ -9,6 +11,8 @@ The polynomial is the probability that equal root weights produce no repeated
 root. Each unordered pair of positions repeats a root with probability `s²/q`.
 The finite union bound therefore has the exact coefficient `choose(k,2)`.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

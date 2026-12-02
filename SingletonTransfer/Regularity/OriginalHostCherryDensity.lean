@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.CherryProfileCoordinateTests
-import SingletonTransfer.Regularity.OriginalHostTripleDensity
+module
+
+public import SingletonTransfer.Regularity.CherryProfileCoordinateTests
+public import SingletonTransfer.Regularity.OriginalHostTripleDensity
 
 /-! Original cherry density on two actual pair-label cells, with the original absolute error. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.LocalVertices

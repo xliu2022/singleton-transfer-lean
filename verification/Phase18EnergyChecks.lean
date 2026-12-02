@@ -1,9 +1,13 @@
-import SingletonTransfer.Regularity.FamilyEnergyTransfer
-import SingletonTransfer.Regularity.DensityChangeProfiles
-import SingletonTransfer.Regularity.TrivialPartition
+module
+
+public import SingletonTransfer.Regularity.FamilyEnergyTransfer
+public import SingletonTransfer.Regularity.DensityChangeProfiles
+public import SingletonTransfer.Regularity.TrivialPartition
 
 /-! Kernel examples for actual energy-gap transfer, including sharp and
 zero-mass cases. No evaluator or native decision procedure is used. -/
+
+@[expose] public section
 
 open scoped BigOperators
 open SingletonTransfer SingletonTransfer.Regularity SingletonTransfer.WeightedKernel

@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.CoreAxisRegularCoordinate
-import SingletonTransfer.Palette.CoreAxisSamplingBudget
-import SingletonTransfer.Hypergraph.ProductRootConcentration
+module
+
+public import SingletonTransfer.Palette.CoreAxisRegularCoordinate
+public import SingletonTransfer.Palette.CoreAxisSamplingBudget
+public import SingletonTransfer.Hypergraph.ProductRootConcentration
 
 /-! # The actual arbitrary-uniformity product selector for face palettes
 
@@ -9,6 +11,8 @@ alphabets, their prescribed cores, and the coloring of the actual type space.
 The only palette hypotheses are its support degrees, literal prescribed
 neighborhoods, and an actual exact-marginal distribution on colored cliques.
 -/
+
+@[expose] public section
 
 noncomputable section
 

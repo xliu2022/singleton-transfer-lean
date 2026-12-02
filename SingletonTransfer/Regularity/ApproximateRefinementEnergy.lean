@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ChangedSourceEnergy
-import SingletonTransfer.Regularity.HierarchyDecoding
+module
+
+public import SingletonTransfer.Regularity.ChangedSourceEnergy
+public import SingletonTransfer.Regularity.HierarchyDecoding
 
 /-!
 # Energy under approximate refinement with an actual decoder
@@ -11,6 +13,8 @@ monotonicity, up to twice the actual decoding-error mass. Compatible local
 hierarchy decoders therefore suffice without pretending they give exact
 refinement or requiring any cell-volume floor.
 -/
+
+@[expose] public section
 
 noncomputable section
 

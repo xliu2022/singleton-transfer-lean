@@ -1,10 +1,14 @@
-import SingletonTransfer.Density.DirectedSupersaturation
-import SingletonTransfer.Palette.HomDensityWeights
-import SingletonTransfer.Palette.CompletionRainbow
-import SingletonTransfer.Palette.CompletionRationalApproximation
-import SingletonTransfer.Palette.CountsUniformProjection
+module
+
+public import SingletonTransfer.Density.DirectedSupersaturation
+public import SingletonTransfer.Palette.HomDensityWeights
+public import SingletonTransfer.Palette.CompletionRainbow
+public import SingletonTransfer.Palette.CompletionRationalApproximation
+public import SingletonTransfer.Palette.CountsUniformProjection
 
 /-! A palette-size-independent positive homomorphism count at every directed density surplus. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.DirectedDensity

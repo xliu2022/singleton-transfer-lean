@@ -1,5 +1,7 @@
-import SingletonTransfer.Density.VertexPairLinkGeometry
-import SingletonTransfer.Density.CofaceLinkConcentration
+module
+
+public import SingletonTransfer.Density.VertexPairLinkGeometry
+public import SingletonTransfer.Density.CofaceLinkConcentration
 
 /-!
 # Expected vertex–pair deficit and its bounded differences
@@ -9,6 +11,8 @@ Each injective pair uses the proved conditional link estimate. Exactly
 deficit is the largest rectangle shortfall, so changing one face color
 changes it by no more than the usual ordered-edge influence bound.
 -/
+
+@[expose] public section
 
 noncomputable section
 

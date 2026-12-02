@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RankRegularity
-import SingletonTransfer.Regularity.RankEquitability
+module
+
+public import SingletonTransfer.Regularity.RankRegularity
+public import SingletonTransfer.Regularity.RankEquitability
 
 /-!
 Kernel checks for rank addition, dependent face labels, unchanged lower

@@ -1,4 +1,6 @@
-import SingletonTransfer.Reduced.CoordinateRoundConclusion
+module
+
+public import SingletonTransfer.Reduced.CoordinateRoundConclusion
 
 /-!
 # Minimum-coordinate-degree contraction of ternary reduced graphs
@@ -8,6 +10,8 @@ number of surviving indices. Actual repeated sample occurrences preserve
 all constituent coordinate degrees, and projection preserves forbidden
 reduced embeddings.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ReducedGraph
 

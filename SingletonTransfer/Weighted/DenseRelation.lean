@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.Kernel
+module
+
+public import SingletonTransfer.Weighted.Kernel
 
 /-!
 # Deficits and weighted Hall inequalities for dense relations
@@ -7,6 +9,8 @@ The manuscript's dense row and column hypotheses imply the complete weighted
 Hall criterion for the required deficit transport. This file proves that
 criterion; it does not assume or assert transport existence from the criterion.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

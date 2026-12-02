@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.DirectedSupersaturation
-import SingletonTransfer.Density.DirectedMonotonicity
-import SingletonTransfer.Palette.BlowupCopyCounts
+module
+
+public import SingletonTransfer.Density.DirectedSupersaturation
+public import SingletonTransfer.Density.DirectedMonotonicity
+public import SingletonTransfer.Palette.BlowupCopyCounts
 
 /-! Legal directed homomorphisms force actual injective copies above the threshold. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.DirectedDensity

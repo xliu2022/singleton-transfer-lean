@@ -1,6 +1,8 @@
-import SingletonTransfer.Transforms.BernsteinDifferences
-import Mathlib.Analysis.Calculus.Deriv.Polynomial
-import Mathlib.Analysis.Convex.Deriv
+module
+
+public import SingletonTransfer.Transforms.BernsteinDifferences
+public import Mathlib.Analysis.Calculus.Deriv.Polynomial
+public import Mathlib.Analysis.Convex.Deriv
 
 /-!
 # Strict concavity of the actual root Bernstein polynomial
@@ -9,6 +11,8 @@ The rational second-difference identity is evaluated on nonnegative
 Bernstein basis terms. The strict negative constant term already forces
 strict negativity of the second derivative on [0,1).
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.LawDistance
+module
+
+public import SingletonTransfer.Weighted.LawDistance
 
 /-! # Bounding the actual finite law distance by tests in the unit interval -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

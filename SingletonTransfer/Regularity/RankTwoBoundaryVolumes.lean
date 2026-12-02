@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.BalancedProfileMarginals
-import SingletonTransfer.Regularity.UnaryBoundaryRelations
-import SingletonTransfer.Regularity.BoundaryVolumes
-import SingletonTransfer.Regularity.RankTruncation
+module
+
+public import SingletonTransfer.Regularity.BalancedProfileMarginals
+public import SingletonTransfer.Regularity.UnaryBoundaryRelations
+public import SingletonTransfer.Regularity.BoundaryVolumes
+public import SingletonTransfer.Regularity.RankTruncation
 
 /-!
 # Sharp actual boundary volumes above a balanced pair hierarchy
@@ -11,6 +13,8 @@ Marginalizing the actual global profile counts gives local volume
 In particular every triple boundary has volume near `n^3 / (a 2)^3`.
 Neither local realizability nor local volume is an additional hypothesis.
 -/
+
+@[expose] public section
 
 noncomputable section
 

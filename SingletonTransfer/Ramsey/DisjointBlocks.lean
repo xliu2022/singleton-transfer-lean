@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.Faces
-import Mathlib.Data.Sigma.Order
+module
+
+public import SingletonTransfer.Hypergraph.Faces
+public import Mathlib.Data.Sigma.Order
 
 /-!
 # Disjoint ordered blocks of partially coloured faces
@@ -8,6 +10,8 @@ Positive-dimensional faces in different blocks are disjoint as objects.
 The lexicographically ordered disjoint vertex union therefore extends all
 block colourings consistently, assigning `none` to every crossing face.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Ramsey
 

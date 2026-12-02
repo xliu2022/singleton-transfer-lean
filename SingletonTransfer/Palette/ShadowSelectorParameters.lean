@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.AverageCoordinateDegree
+module
+
+public import SingletonTransfer.Palette.AverageCoordinateDegree
 
 /-!
 # Numerical parameters for the weighted shadow selector
@@ -8,6 +10,8 @@ kernels, samples, sections, labels, and homomorphisms from these numbers.
 An explicit constructor is supplied separately, so no regularity or
 combinatorial existence assertion is hidden in this interface.
 -/
+
+@[expose] public section
 
 noncomputable section
 

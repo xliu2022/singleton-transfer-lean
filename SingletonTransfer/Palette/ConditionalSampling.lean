@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.SamplingRestriction
-import SingletonTransfer.Palette.Stationarity
+module
+
+public import SingletonTransfer.Weighted.SamplingRestriction
+public import SingletonTransfer.Palette.Stationarity
 
 /-!
 # Failure probabilities after fixing one sampled color
@@ -8,6 +10,8 @@ For an injective selection of positions, the failure probability is either
 one minus a conditional degree or one minus the palette polynomial. Summing
 over the possible fixed positions uses each conditional degree exactly once.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

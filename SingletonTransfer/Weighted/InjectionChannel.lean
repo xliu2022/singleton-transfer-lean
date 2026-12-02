@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.UniformInjectionSampling
-import SingletonTransfer.Weighted.RectangularKernel
+module
+
+public import SingletonTransfer.Weighted.UniformInjectionSampling
+public import SingletonTransfer.Weighted.RectangularKernel
 
 /-!
 # The actual channel that averages outside a uniformly sampled injection
@@ -8,6 +10,8 @@ The output space is the type of ordered injections, and the remaining
 vertices are the actual complement of their image. The two marginal
 identities are proved directly from the uniform injection marginals.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.ExplicitSelectedCoarseRebalance
-import SingletonTransfer.Regularity.VolumeFreeFaceRebalance
+module
+
+public import SingletonTransfer.Regularity.ExplicitSelectedCoarseRebalance
+public import SingletonTransfer.Regularity.VolumeFreeFaceRebalance
 
 /-! The volume-free recolouring tolerance is fixed by a displayed formula. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

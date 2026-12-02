@@ -1,6 +1,10 @@
-import SingletonTransfer.Transforms.TernaryDegreeBalance
+module
+
+public import SingletonTransfer.Transforms.TernaryDegreeBalance
 
 /-! Computable rational stationary points for arbitrarily large ternary parameters. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

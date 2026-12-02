@@ -1,8 +1,12 @@
-import SingletonTransfer.Regularity.UnaryRepresentativeWeights
-import SingletonTransfer.Regularity.PrescribedLabels
-import SingletonTransfer.Palette.CoordinateDegreeRationalApproximation
+module
+
+public import SingletonTransfer.Regularity.UnaryRepresentativeWeights
+public import SingletonTransfer.Regularity.PrescribedLabels
+public import SingletonTransfer.Palette.CoordinateDegreeRationalApproximation
 
 /-! Every finite probability law is the limit of actual nonempty partition masses. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

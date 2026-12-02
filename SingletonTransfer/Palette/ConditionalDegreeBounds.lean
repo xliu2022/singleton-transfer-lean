@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.Stationarity
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import SingletonTransfer.Palette.Stationarity
+public import Mathlib.Data.Fintype.BigOperators
 
 /-!
 # Conditional-degree bounds for rainbow palettes
@@ -9,6 +11,8 @@ color. Restricting a tuple to those positions is injective, so its total weight
 is bounded by the product of the remaining color mass. This gives the bound
 used in the moment estimates of the product argument.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

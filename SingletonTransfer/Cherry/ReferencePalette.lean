@@ -1,7 +1,9 @@
-import SingletonTransfer.Cherry.ObservationLaws
-import SingletonTransfer.Hypergraph.OrderedPairNaturality
-import SingletonTransfer.Palette.ProfileCompletion
-import SingletonTransfer.Weighted.FiniteProbabilityInstances
+module
+
+public import SingletonTransfer.Cherry.ObservationLaws
+public import SingletonTransfer.Hypergraph.OrderedPairNaturality
+public import SingletonTransfer.Palette.ProfileCompletion
+public import SingletonTransfer.Weighted.FiniteProbabilityInstances
 
 /-!
 # An actual weighted palette extracted from a homogeneous evaluation model
@@ -10,6 +12,8 @@ The finite retained profile set has positive mass, and every pair of its
 colors has the required completion degree. Small marginal letters and
 the reference-law approximation account for the entire degree loss.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.EvaluationModel

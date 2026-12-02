@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.GuardEmpiricalDegree
-import SingletonTransfer.Palette.AverageCoordinateDegree
+module
+
+public import SingletonTransfer.Palette.GuardEmpiricalDegree
+public import SingletonTransfer.Palette.AverageCoordinateDegree
 
 /-! Empirical guards approximate each color's own coordinate degrees.
 This permits hypotheses only on the average of the three coordinates. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

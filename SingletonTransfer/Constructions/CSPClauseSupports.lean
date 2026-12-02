@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.FiniteCSP
-import SingletonTransfer.Constructions.WeightedLinearConstraints
+module
+
+public import SingletonTransfer.Constructions.FiniteCSP
+public import SingletonTransfer.Constructions.WeightedLinearConstraints
 
 /-! Actual finite clause indices and their exact ordered support equivalences. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP

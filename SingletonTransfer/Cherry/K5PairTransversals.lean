@@ -1,4 +1,6 @@
-import SingletonTransfer.Cherry.K5OrderedCoordinates
+module
+
+public import SingletonTransfer.Cherry.K5OrderedCoordinates
 
 /-!
 # Inhabited transversals avoiding every prescribed rare cherry
@@ -8,6 +10,8 @@ translates it to the ordered ij, ik, jk convention and produces actual
 symmetric pair functions. Avoidance holds for all three centres of each
 triple and for every combination of the three transversals.
 -/
+
+@[expose] public section
 
 noncomputable section
 

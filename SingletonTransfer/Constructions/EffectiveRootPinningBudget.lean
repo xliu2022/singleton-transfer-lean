@@ -1,4 +1,6 @@
-import SingletonTransfer.Constructions.RootPinningSampleSize
+module
+
+public import SingletonTransfer.Constructions.RootPinningSampleSize
 
 /-!
 # Executable root-pinning parameters
@@ -8,6 +10,8 @@ rational pair tolerance. No real-valued search or choice occurs in either
 definition. The estimates control the same actual sampling event used by
 the bounded root-forcing construction.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

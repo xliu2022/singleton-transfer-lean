@@ -1,5 +1,7 @@
-import Mathlib.Data.Finset.Card
-import Mathlib.Data.Fintype.Pi
+module
+
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Data.Fintype.Pi
 
 /-!
 # Finite palettes and their homomorphisms
@@ -7,6 +9,8 @@ import Mathlib.Data.Fintype.Pi
 A palette is an actual finite relation on an explicit color type. Colors which
 occur in no tuple are retained. A homomorphism need not be injective.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

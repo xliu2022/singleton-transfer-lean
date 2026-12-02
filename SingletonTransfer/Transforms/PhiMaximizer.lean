@@ -1,5 +1,7 @@
-import SingletonTransfer.Transforms.BernsteinConcavity
-import Mathlib.Topology.Order.IntermediateValue
+module
+
+public import SingletonTransfer.Transforms.BernsteinConcavity
+public import Mathlib.Topology.Order.IntermediateValue
 
 /-!
 # The unique interior maximizer and strict monotonicity of Phi
@@ -9,6 +11,8 @@ one zero in (0,1), and the derivative signs on either side make that zero
 the global maximum of the original objective. This supplies the precise
 stationarity equation without any unproved maximizer assumption.
 -/
+
+@[expose] public section
 
 noncomputable section
 

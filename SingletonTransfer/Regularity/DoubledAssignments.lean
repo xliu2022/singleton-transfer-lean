@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.DoubledComplex
+module
+
+public import SingletonTransfer.Regularity.DoubledComplex
 
 /-!
 # Assignment pairs sharing their selected coordinates
@@ -7,6 +9,8 @@ Assignments on doubled indices are pairs of original assignments that
 agree on the shared face. The exact count is the sum of the intersection
 sizes of all pairs of outside fibers, including equal outside choices.
 -/
+
+@[expose] public section
 
 noncomputable section
 

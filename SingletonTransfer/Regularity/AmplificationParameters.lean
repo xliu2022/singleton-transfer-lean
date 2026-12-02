@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.TwoScaleFaceRegularity
+module
+
+public import SingletonTransfer.Regularity.TwoScaleFaceRegularity
 
 /-!
 # Top-error choices independent of a later positive density
@@ -6,6 +8,8 @@ import SingletonTransfer.Regularity.TwoScaleFaceRegularity
 A union test count chosen after the lower density balances the discrepancy
 term against the overlap term. The top error itself is chosen beforehand.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,8 +1,10 @@
-import SingletonTransfer.Hypergraph.ProductLinkEnergy
-import SingletonTransfer.Weighted.ConditionalEnergyLowerBound
-import SingletonTransfer.Weighted.InjectionChannelDomination
-import SingletonTransfer.Weighted.InjectionAnchorEvents
-import SingletonTransfer.Theorems.HeavySectionFromEnergy
+module
+
+public import SingletonTransfer.Hypergraph.ProductLinkEnergy
+public import SingletonTransfer.Weighted.ConditionalEnergyLowerBound
+public import SingletonTransfer.Weighted.InjectionChannelDomination
+public import SingletonTransfer.Weighted.InjectionAnchorEvents
+public import SingletonTransfer.Theorems.HeavySectionFromEnergy
 
 /-!
 # Actual global heavy sections in dense hypergraph products
@@ -12,6 +14,8 @@ explicit scalar sampling bounds. The conditional spectral estimates, the
 event probability, and all first-level error bounds are proved from actual
 finite injections. The number of factors does not enter the constants.
 -/
+
+@[expose] public section
 
 noncomputable section
 

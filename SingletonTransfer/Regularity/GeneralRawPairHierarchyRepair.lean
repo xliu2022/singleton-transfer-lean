@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RawPairHierarchyRepair
-import SingletonTransfer.Regularity.OrdinalHostCoordinates
+module
+
+public import SingletonTransfer.Regularity.RawPairHierarchyRepair
+public import SingletonTransfer.Regularity.OrdinalHostCoordinates
 
 /-!
 # Actual raw pair repair over any finite parent index type
@@ -10,6 +12,8 @@ on Fin m. The raw partition stays on its original indices, while the same
 constructed child hierarchy, decoder and actual embeddings are returned on
 the original host. Reindexing preserves the whole-host source edit count.
 -/
+
+@[expose] public section
 
 noncomputable section
 

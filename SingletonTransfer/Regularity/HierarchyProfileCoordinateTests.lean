@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ComplexPartition
-import SingletonTransfer.Hypergraph.TestSystem
+module
+
+public import SingletonTransfer.Regularity.ComplexPartition
+public import SingletonTransfer.Hypergraph.TestSystem
 
 /-!
 # Complete hierarchy profiles are actual coordinate-test domains
@@ -10,6 +12,8 @@ projection of that profile's fibre. Every lower face is covered by such
 a position set, so satisfying all projections reconstructs the complete
 profile. Empty fibres and all lower labels are included in the identity.
 -/
+
+@[expose] public section
 
 noncomputable section
 

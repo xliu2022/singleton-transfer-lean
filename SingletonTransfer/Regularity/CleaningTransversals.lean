@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.Cleaning
-import SingletonTransfer.Weighted.PiKernel
+module
+
+public import SingletonTransfer.Regularity.Cleaning
+public import SingletonTransfer.Weighted.PiKernel
 
 /-!
 # A single transversal with simultaneous constituent bounds
@@ -8,6 +10,8 @@ An expected total bad mass first gives one actual outcome of positive
 probability. Exact subset averaging then selects the retained indices. For
 product weights, that outcome is an actual choice of one vertex per cluster.
 -/
+
+@[expose] public section
 
 noncomputable section
 

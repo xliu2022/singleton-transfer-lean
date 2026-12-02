@@ -1,4 +1,6 @@
-import SingletonTransfer.Reduced.Basic
+module
+
+public import SingletonTransfer.Reduced.Basic
 
 /-!
 # Restriction to an increasing subset of reduced indices
@@ -7,6 +9,8 @@ Restriction retains the face classes and constituents indexed by the chosen
 indices. A reduced embedding into a restriction extends to the original
 system, including all source vertices and all choices on the embedded faces.
 -/
+
+@[expose] public section
 
 noncomputable section
 

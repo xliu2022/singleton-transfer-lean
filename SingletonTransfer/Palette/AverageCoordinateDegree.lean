@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.ShadowAvoidanceDegree
-import SingletonTransfer.Palette.CompatibilityMass
-import SingletonTransfer.Weighted.MixingKernel
-import SingletonTransfer.Theorems.ExactCliqueMarginals
+module
+
+public import SingletonTransfer.Palette.ShadowAvoidanceDegree
+public import SingletonTransfer.Palette.CompatibilityMass
+public import SingletonTransfer.Weighted.MixingKernel
+public import SingletonTransfer.Theorems.ExactCliqueMarginals
 
 /-!
 # Positive weighted average coordinate degrees
@@ -10,6 +12,8 @@ The average condition supplies the actual dense shadow, compatibility
 kernel, and exact clique marginals used by the vertex-pair selector.
 No optimality or stationarity of the given weight is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

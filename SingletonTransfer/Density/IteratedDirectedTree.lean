@@ -1,8 +1,12 @@
-import SingletonTransfer.Constructions.EffectiveDirectedTree
-import SingletonTransfer.Density.DirectedTreeDensity
-import SingletonTransfer.Density.DirectedFamilyTransport
+module
+
+public import SingletonTransfer.Constructions.EffectiveDirectedTree
+public import SingletonTransfer.Density.DirectedTreeDensity
+public import SingletonTransfer.Density.DirectedFamilyTransport
 
 /-! A computable finite directed family with the exact iterated rational density. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.DirectedTree
 

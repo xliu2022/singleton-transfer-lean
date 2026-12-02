@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.PiKernel
-import SingletonTransfer.Weighted.IndependentSets
+module
+
+public import SingletonTransfer.Weighted.PiKernel
+public import SingletonTransfer.Weighted.IndependentSets
 
 /-!
 # Fourth moments of independent coordinate functions
@@ -10,6 +12,8 @@ with a first power vanish because every coordinate function is centered.
 The final indicator estimate is a polynomial form of Hölder, proved using
 two applications of weighted Cauchy--Schwarz.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Density.OrdinaryUpper
-import SingletonTransfer.Density.OrdinaryExtremal
-import SingletonTransfer.Theorems.OrdinaryObstructionCapacity
+module
+
+public import SingletonTransfer.Density.OrdinaryUpper
+public import SingletonTransfer.Density.OrdinaryExtremal
+public import SingletonTransfer.Theorems.OrdinaryObstructionCapacity
 
 /-!
 # The ordinary polynomial transfer theorem
@@ -10,6 +12,8 @@ ordinary density interface identifies its forbidden-homomorphism capacity
 with its usual Turán density, completing the ordinary branch of the paper's
 polynomial transformation with the original parameter bound `Q k h`.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.OrdinaryTransfer
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.FacePrefixAveraging
-import SingletonTransfer.Density.SamplingWeightedPrefixExistence
+module
+
+public import SingletonTransfer.Density.FacePrefixAveraging
+public import SingletonTransfer.Density.SamplingWeightedPrefixExistence
 
 /-! # Bounded sampling weights for one coface system and a finite set family -/
+
+@[expose] public section
 
 noncomputable section
 

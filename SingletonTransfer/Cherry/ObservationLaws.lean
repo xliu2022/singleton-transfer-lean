@@ -1,8 +1,10 @@
-import SingletonTransfer.Cherry.ObservationRamsey
-import SingletonTransfer.Hypergraph.OrderedGapConfigurations
-import SingletonTransfer.Weighted.BlockMixtures
-import SingletonTransfer.Weighted.ProfileTrimming
-import SingletonTransfer.Palette.CountsUniformProjection
+module
+
+public import SingletonTransfer.Cherry.ObservationRamsey
+public import SingletonTransfer.Hypergraph.OrderedGapConfigurations
+public import SingletonTransfer.Weighted.BlockMixtures
+public import SingletonTransfer.Weighted.ProfileTrimming
+public import SingletonTransfer.Palette.CountsUniformProjection
 
 /-!
 # Actual single-slot, diagonal two-slot, and three-gap laws
@@ -11,6 +13,8 @@ The ordered configuration identities identify every finite Ramsey color
 with the required evaluation events. Diagonal two-slot events are invariant
 under reversal, so the variance estimate needs no exchangeability premise.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.EvaluationModel

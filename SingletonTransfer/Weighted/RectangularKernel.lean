@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.Sections
+module
+
+public import SingletonTransfer.Weighted.Sections
 
 /-!
 # Finite channels between different probability spaces
@@ -8,6 +10,8 @@ identities give preservation of constants and means and full L² contraction.
 This allows the actual injection space and the original vertex space to have
 different types and different cardinalities.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedChannel
 

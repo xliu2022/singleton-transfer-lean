@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.VertexClassLabeling
-import SingletonTransfer.Regularity.FiberFaceTests
+module
+
+public import SingletonTransfer.Regularity.VertexClassLabeling
+public import SingletonTransfer.Regularity.FiberFaceTests
 
 /-! Kernel checks for actual vertex-class restriction and its rank condition. -/
+
+@[expose] public section
 
 noncomputable section
 

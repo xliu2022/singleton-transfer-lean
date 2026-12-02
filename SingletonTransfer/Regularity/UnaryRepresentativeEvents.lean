@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.UnaryRepresentativeWeights
+module
+
+public import SingletonTransfer.Regularity.UnaryRepresentativeWeights
 
 /-! Exact relation-event probabilities under independent fibre representatives. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.UnaryPartition

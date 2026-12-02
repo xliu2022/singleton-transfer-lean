@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ParentFaceAssignments
-import SingletonTransfer.Regularity.TypeMapTests
+module
+
+public import SingletonTransfer.Regularity.ParentFaceAssignments
+public import SingletonTransfer.Regularity.TypeMapTests
 
 /-!
 # A total source colour family on actual child classes
@@ -10,6 +12,8 @@ default colour. No injectivity of the parent map on the whole child index
 set is required. The same total family can therefore be used in both the
 regularity construction and its actual assignment edit count.
 -/
+
+@[expose] public section
 
 noncomputable section
 

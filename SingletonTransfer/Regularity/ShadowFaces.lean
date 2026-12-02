@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.CompleteComplexFaces
+module
+
+public import SingletonTransfer.Regularity.CompleteComplexFaces
 
 /-!
 # The actual lower shadow of a finite uniform hypergraph
@@ -8,6 +10,8 @@ is unchanged, so isolated vertices remain unrestricted counting factors.
 Grouping the lower faces by size gives the shadow exponents in the
 manuscript's strong counting formula.
 -/
+
+@[expose] public section
 
 noncomputable section
 

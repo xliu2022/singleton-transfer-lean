@@ -1,8 +1,10 @@
-import SingletonTransfer.Palette.Weight
-import Mathlib.Probability.ProbabilityMassFunction.Constructions
-import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
-import Mathlib.MeasureTheory.Constructions.Pi
-import Mathlib.MeasureTheory.Measure.Real
+module
+
+public import SingletonTransfer.Palette.Weight
+public import Mathlib.Probability.ProbabilityMassFunction.Constructions
+public import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Mathlib.MeasureTheory.Measure.Real
 
 /-!
 # Finite probability weights as product measures
@@ -10,6 +12,8 @@ import Mathlib.MeasureTheory.Measure.Real
 This bridge identifies the measure-theoretic expectation used by concentration
 inequalities with the finite sums used by the palette polynomial.
 -/
+
+@[expose] public section
 
 noncomputable section
 

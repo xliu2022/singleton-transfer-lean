@@ -1,10 +1,14 @@
-import SingletonTransfer.Palette.DirectedGuards
-import SingletonTransfer.Palette.DirectedSelectorScalars
-import SingletonTransfer.Palette.FiniteSearch
-import SingletonTransfer.Palette.EncodedCatalogue
-import SingletonTransfer.Constructions.EffectiveDirectedTree
+module
+
+public import SingletonTransfer.Palette.DirectedGuards
+public import SingletonTransfer.Palette.DirectedSelectorScalars
+public import SingletonTransfer.Palette.FiniteSearch
+public import SingletonTransfer.Palette.EncodedCatalogue
+public import SingletonTransfer.Constructions.EffectiveDirectedTree
 
 /-! The finite directed guard catalogue uses only finite relations and rational inequalities. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette.DirectedGuardCatalogue
 

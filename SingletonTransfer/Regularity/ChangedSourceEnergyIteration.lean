@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ChangedSourceFamilyEnergy
+module
+
+public import SingletonTransfer.Regularity.ChangedSourceFamilyEnergy
 
 /-!
 # A telescoping energy ledger for changing actual colour sources
@@ -10,6 +12,8 @@ This yields a finite stable-step criterion even when sources change at every
 step. The sequence itself is supplied; no compatible hierarchy iteration is
 asserted by these bookkeeping theorems.
 -/
+
+@[expose] public section
 
 noncomputable section
 

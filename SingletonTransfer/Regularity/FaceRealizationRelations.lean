@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HierarchyFacePalette
-import SingletonTransfer.Regularity.ReducedComplexEmbedding
+module
+
+public import SingletonTransfer.Regularity.HierarchyFacePalette
+public import SingletonTransfer.Regularity.ReducedComplexEmbedding
 
 /-!
 # Coherent original relations for arbitrary finite face realizations
@@ -9,6 +11,8 @@ type map on that edge and one complete profile. Shared actual subfaces read
 their own stored labels, so the resulting relations agree exactly with that
 profile throughout the edge and its entire boundary.
 -/
+
+@[expose] public section
 
 noncomputable section
 

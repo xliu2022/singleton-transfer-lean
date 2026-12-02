@@ -1,11 +1,15 @@
-import SingletonTransfer.Theorems.ArbitraryDirectedPhysicalCompiler
-import SingletonTransfer.Palette.ManuscriptIncidenceFamily
-import SingletonTransfer.Hypergraph.PairRootWeakTransport
-import SingletonTransfer.Density.TestFamilyTransport
+module
+
+public import SingletonTransfer.Theorems.ArbitraryDirectedPhysicalCompiler
+public import SingletonTransfer.Palette.ManuscriptIncidenceFamily
+public import SingletonTransfer.Hypergraph.PairRootWeakTransport
+public import SingletonTransfer.Density.TestFamilyTransport
 
 /-! Physical realization with the literal manuscript incidence order.
 The returned graph is effectively relabelled in reverse vertex order;
 its actual (ij,ik,jk) shadow relation maps to the given directed relation. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CherryDensity
 

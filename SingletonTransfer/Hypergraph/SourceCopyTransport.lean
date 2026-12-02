@@ -1,7 +1,11 @@
-import SingletonTransfer.Theorems.DenseCopies
-import SingletonTransfer.Hypergraph.Relabel
+module
+
+public import SingletonTransfer.Theorems.DenseCopies
+public import SingletonTransfer.Hypergraph.Relabel
 
 /-! # Actual labelled copy counts under source relabelling -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

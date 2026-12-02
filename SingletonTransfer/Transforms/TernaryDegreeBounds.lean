@@ -1,4 +1,6 @@
-import SingletonTransfer.Transforms.TernaryDegreeBalance
+module
+
+public import SingletonTransfer.Transforms.TernaryDegreeBalance
 
 /-!
 # Bounds for unequal root masses
@@ -8,6 +10,8 @@ Its exact coordinate degree is at most the degree after balancing the
 roots. The proof separately handles a root heavier than one half, where
 the available remaining mass already gives a stronger bound.
 -/
+
+@[expose] public section
 
 noncomputable section
 

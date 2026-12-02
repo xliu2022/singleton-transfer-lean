@@ -1,9 +1,13 @@
-import SingletonTransfer.Theorems.HigherFaceProductSelector
-import SingletonTransfer.Palette.HigherFaceSelectorScalars
-import SingletonTransfer.Palette.CoreAxisUniversalCompiler
-import SingletonTransfer.Palette.FaceUniversalOrdinal
+module
+
+public import SingletonTransfer.Theorems.HigherFaceProductSelector
+public import SingletonTransfer.Palette.HigherFaceSelectorScalars
+public import SingletonTransfer.Palette.CoreAxisUniversalCompiler
+public import SingletonTransfer.Palette.FaceUniversalOrdinal
 
 /-! # One actual finite universal product lies outside the prescribed join class -/
+
+@[expose] public section
 
 noncomputable section
 

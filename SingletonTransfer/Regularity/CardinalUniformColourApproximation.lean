@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.CardinalUniformFaceSplit
-import SingletonTransfer.Regularity.UniformColourApproximation
+module
+
+public import SingletonTransfer.Regularity.CardinalUniformFaceSplit
+public import SingletonTransfer.Regularity.UniformColourApproximation
 
 /-!
 # Colour approximation before the actual index type
@@ -8,6 +10,8 @@ The source tolerance is chosen from the colour counts and requested output
 error. A later numerical index-cardinality bound, rank, test count, and volume
 floor determine one cutoff for every actual index type satisfying that bound.
 -/
+
+@[expose] public section
 
 noncomputable section
 

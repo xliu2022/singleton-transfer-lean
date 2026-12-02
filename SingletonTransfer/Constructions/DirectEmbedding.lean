@@ -1,5 +1,7 @@
-import SingletonTransfer.Constructions.Direct
-import SingletonTransfer.Hypergraph.Greedy
+module
+
+public import SingletonTransfer.Constructions.Direct
+public import SingletonTransfer.Hypergraph.Greedy
 
 /-!
 # The finite embedding step for the direct construction
@@ -8,6 +10,8 @@ All choices in the greedy embedding argument are made explicitly.  A root
 extension avoids previously used vertices, and a child extension lies in a
 specified pair-neighborhood and avoids all roots and earlier children.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Direct
 

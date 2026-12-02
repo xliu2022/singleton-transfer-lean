@@ -1,6 +1,10 @@
-import SingletonTransfer.Constructions.DirectedTree
+module
+
+public import SingletonTransfer.Constructions.DirectedTree
 
 /-! Every directed tree raises the actual join-partition obstruction by one class. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.DirectedTree
 

@@ -1,0 +1,84 @@
+version: "v0.4"
+
+project:
+  name: "From forbidden families to single forbidden hypergraphs"
+  description: >-
+    Given a nonempty finite family of finite k-uniform hypergraphs, each with
+    an edge, the constructions return single forbidden hypergraphs whose
+    Turán densities are explicit invertible transforms of the family densities.
+    For k at least three, one polynomial transform treats ordinary density
+    and the complete (k−2)-layer. One common output realizes a rational transform
+    simultaneously for every coordinate test missing exactly one coordinate
+    and for minimum codegree. In rank three the polynomial and rational
+    transforms also apply to vertex–pair and cherry density respectively.
+    The integer threshold and all five finite constructions use only finite input.
+  authors: ["Xizhi Liu"]
+  responsible_maintainers: ["Xizhi Liu"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C65", "05C35"]
+
+sources:
+  - title: "From forbidden families to single forbidden hypergraphs"
+    authors: ["Heng Li", "Xizhi Liu"]
+    type: manuscript
+    relationship: formalizes
+    location: "docs/forbidden_families-original.tex"
+    note: >-
+      Theorems 1.1 and 1.2. The manuscript in this repository has SHA-256
+      0e0c1c5adbb9f126451e52273f1c04539ae296c0dedd9851fefa3c3263d024a4.
+
+related_formalizations:
+  - id: "https://github.com/Lean-MoDS/StatsMLlib/tree/edcd3104f1eaf6b2eba9d2fc7ecb0f09aa7f606f"
+    relationship: adapts
+    note: >-
+      The two McDiarmid modules adapt the bounded-differences development of
+      StatsMLlib. Source paths, authors' notices and the upstream Apache-2.0
+      licence are preserved in SingletonTransfer/Probability/.
+
+status:
+  scope: >-
+    The five compared theorems cover all branches of manuscript Theorems 1.1
+    and 1.2. The configuration also compares the threshold and five
+    construction definitions. The larger library contains the three-coordinate
+    classification in Corollary 1.3, other numbered results and numerical
+    examples. These additional results have their own project audit.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: other
+      models: ["OpenAI GPT"]
+      tool_setup: >-
+        Xizhi Liu reports using GPT for the original Lean proof development.
+        The exact model version and a per-lemma breakdown are unrecorded.
+    - method: agent
+      models: ["OpenAI GPT-6"]
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        Ported the existing development to public Lean modules, wrote the
+        independent mathematical statement and its bridges to the proofs,
+        and prepared the registration sources and mechanical checks.
+
+fidelity:
+  divergences: >-
+    The finite inputs use labelled ordinals. A common computable upper bound
+    depending only on the rank and input orders supplies all branch-specific
+    sufficient thresholds. The empty coordinate test represents ordinary density,
+    with its equivalence to the ordinary extremal parameter proved in the library.
+    Finite output algorithms are checked symbolically; general outputs can be
+    extremely large. The original wording of auxiliary Lemma 6.11 omits an order
+    condition. The project gives a finite counterexample and proves a corrected
+    version; the applications in the main theorems satisfy the corrected hypotheses.
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    The mathematical statements were compared to the supplied manuscript, including
+    input nonemptiness, density normalizations and the common output in Theorem 1.2.
+    The source audit and the Lemma 6.11 correction are documented in docs/.
+    No independent human review of the registration interface is recorded.

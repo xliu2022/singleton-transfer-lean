@@ -1,11 +1,15 @@
-import SingletonTransfer.Palette.ExactRootExtension
-import SingletonTransfer.Palette.VertexPairBoundedObstruction
-import SingletonTransfer.Constructions.ManuscriptRootPinningBudget
-import SingletonTransfer.Transforms.ManuscriptRootTolerances
-import SingletonTransfer.Transforms.ManuscriptTernaryStability
+module
+
+public import SingletonTransfer.Palette.ExactRootExtension
+public import SingletonTransfer.Palette.VertexPairBoundedObstruction
+public import SingletonTransfer.Constructions.ManuscriptRootPinningBudget
+public import SingletonTransfer.Transforms.ManuscriptRootTolerances
+public import SingletonTransfer.Transforms.ManuscriptTernaryStability
 
 /-! The manuscript extension lemma with its literal sample size, three
 tolerances, and bound `S + H * J + 3 * K + 3`. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

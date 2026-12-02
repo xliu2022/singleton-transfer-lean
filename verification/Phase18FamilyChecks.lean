@@ -1,11 +1,15 @@
-import SingletonTransfer.Regularity.FamilyFaceRegularityCounts
-import SingletonTransfer.Regularity.TrivialPartition
+module
+
+public import SingletonTransfer.Regularity.FamilyFaceRegularityCounts
+public import SingletonTransfer.Regularity.TrivialPartition
 
 /-!
 Kernel checks for common family regularity. They include an empty family,
 an empty constituent space, overlapping colours, and a two-colour actual
 edge/nonedge family with a nonmonotone output test schedule.
 -/
+
+@[expose] public section
 
 noncomputable section
 

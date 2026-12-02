@@ -1,8 +1,12 @@
-import SingletonTransfer.Reduced.BlockProductSampling
-import SingletonTransfer.Cherry.K5Averaging
+module
+
+public import SingletonTransfer.Reduced.BlockProductSampling
+public import SingletonTransfer.Cherry.K5Averaging
 
 /-! A weighted lower tail for a sampled three-part constituent, and
 exact pair marginals for all forbidden-cherry tests. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.K5Sampling

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.StrongTopCounting
-import SingletonTransfer.Regularity.TypedAssignmentCounts
+module
+
+public import SingletonTransfer.Regularity.StrongTopCounting
+public import SingletonTransfer.Regularity.TypedAssignmentCounts
 
 /-!
 # Proportional counts of actual embeddings with repeated types
@@ -8,6 +10,8 @@ The same density-independent top tolerance supplies a positive proportion
 of globally injective satisfying assignments. Their associated labelled
 embeddings are all distinct, and retain every prescribed type projection.
 -/
+
+@[expose] public section
 
 noncomputable section
 

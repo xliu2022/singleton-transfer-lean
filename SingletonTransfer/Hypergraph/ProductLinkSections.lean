@@ -1,8 +1,12 @@
-import SingletonTransfer.Hypergraph.AnchoredLinks
-import SingletonTransfer.Hypergraph.CategoricalProduct
-import SingletonTransfer.Weighted.InjectionAnchorEvents
+module
+
+public import SingletonTransfer.Hypergraph.AnchoredLinks
+public import SingletonTransfer.Hypergraph.CategoricalProduct
+public import SingletonTransfer.Weighted.InjectionAnchorEvents
 
 /-! # Actual punctured product sections and their completed hyperedges -/
+
+@[expose] public section
 
 noncomputable section
 

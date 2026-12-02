@@ -1,8 +1,12 @@
-import SingletonTransfer.Theorems.F32CodegreeDensity
-import SingletonTransfer.Theorems.Examples
+module
+
+public import SingletonTransfer.Theorems.F32CodegreeDensity
+public import SingletonTransfer.Theorems.Examples
 
 /-! The manuscript's F₃,₂ examples, with their numerical seed now proved
 inside the project rather than supplied as a premise. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Direct
 

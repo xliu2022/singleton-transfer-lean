@@ -1,8 +1,12 @@
-import SingletonTransfer.Hypergraph.F32IndependentNeighborhoods
-import Mathlib.Data.Finset.Powerset
+module
+
+public import SingletonTransfer.Hypergraph.F32IndependentNeighborhoods
+public import Mathlib.Data.Finset.Powerset
 
 /-! The four-clique and its six-vertex two-pair blow-up. The twenty
 three-pair extension certificates are checked by the Lean kernel. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.F32
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RetainedPairEditBudget
-import Mathlib.Data.Nat.Choose.Cast
+module
+
+public import SingletonTransfer.Regularity.RetainedPairEditBudget
+public import Mathlib.Data.Nat.Choose.Cast
 
 /-!
 # Uniform original-host mass of retained crossing triples
@@ -10,6 +12,8 @@ The constant is sharp when there are exactly three child classes. An
 average family-energy increment therefore gives a fixed-host increment
 which does not decay with the number of child classes.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

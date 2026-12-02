@@ -1,8 +1,12 @@
-import SingletonTransfer.Constructions.DirectedJoinSupportedData
-import SingletonTransfer.Hypergraph.PairRootWeakTransport
-import SingletonTransfer.Hypergraph.FaceEmbeddings
+module
+
+public import SingletonTransfer.Constructions.DirectedJoinSupportedData
+public import SingletonTransfer.Hypergraph.PairRootWeakTransport
+public import SingletonTransfer.Hypergraph.FaceEmbeddings
 
 /-! Large actual join data parts avoid every graph outside the original pair-label class. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.DirectedJoin

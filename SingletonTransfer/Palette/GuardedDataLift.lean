@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.GuardedJoinSections
-import SingletonTransfer.Theorems.SelectorSampling
+module
+
+public import SingletonTransfer.Palette.GuardedJoinSections
+public import SingletonTransfer.Theorems.SelectorSampling
 
 /-! An actual forbidden copy in one coordinate lifts into the data class when every root sum is small. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

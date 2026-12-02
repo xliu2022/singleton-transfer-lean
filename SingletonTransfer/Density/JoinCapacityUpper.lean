@@ -1,6 +1,8 @@
-import SingletonTransfer.Density.JoinDataSize
-import SingletonTransfer.Density.TestTransport
-import SingletonTransfer.Transforms.Psi
+module
+
+public import SingletonTransfer.Density.JoinDataSize
+public import SingletonTransfer.Density.TestTransport
+public import SingletonTransfer.Transforms.Psi
 
 /-!
 # The upper bound for one-free-coordinate join capacity
@@ -8,6 +10,8 @@ import SingletonTransfer.Transforms.Psi
 The proof is quantitative.  Independent parts force a positive lower bound
 for the data part, and actual induced restriction then forces a forbidden copy.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.JoinDensity
 

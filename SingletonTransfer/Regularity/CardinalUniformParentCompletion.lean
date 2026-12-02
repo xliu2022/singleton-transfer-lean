@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ParentHierarchyCompletionInputs
-import SingletonTransfer.Regularity.CardinalUniformSelectedHierarchyCompletion
+module
+
+public import SingletonTransfer.Regularity.ParentHierarchyCompletionInputs
+public import SingletonTransfer.Regularity.CardinalUniformSelectedHierarchyCompletion
 
 /-!
 # Parent hierarchy completion before the child index type
@@ -14,6 +16,8 @@ defaults. The old crossing labels are retained pointwise.
 The boundary-volume ratios and the stronger old-hierarchy regularity are
 explicit hypotheses. They are not consequences of arbitrary vertex splitting.
 -/
+
+@[expose] public section
 
 noncomputable section
 

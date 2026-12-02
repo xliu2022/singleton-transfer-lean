@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.Embeddings
-import SingletonTransfer.Hypergraph.GreedyFamily
+module
+
+public import SingletonTransfer.Palette.Embeddings
+public import SingletonTransfer.Hypergraph.GreedyFamily
 
 /-! Actual mutually disjoint directed copies with independently varying source types. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

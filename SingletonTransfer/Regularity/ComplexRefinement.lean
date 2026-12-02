@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ComplexProfileRestriction
-import Mathlib.Data.Set.Function
+module
+
+public import SingletonTransfer.Regularity.ComplexProfileRestriction
+public import Mathlib.Data.Set.Function
 
 /-!
 # Refinement of actual multilayer labels
@@ -9,6 +11,8 @@ labels attained by actual local assignments, so unused or empty alphabets
 require no artificial projection. On realized complete profiles the old
 profile is uniquely determined, and all actual cells and boundaries refine.
 -/
+
+@[expose] public section
 
 noncomputable section
 

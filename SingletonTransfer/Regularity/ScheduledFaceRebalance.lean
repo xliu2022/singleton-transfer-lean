@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.FixedEnergyFaceRebalance
-import SingletonTransfer.Regularity.ScheduledFaceBound
-import SingletonTransfer.Regularity.ActualCellTransport
+module
+
+public import SingletonTransfer.Regularity.FixedEnergyFaceRebalance
+public import SingletonTransfer.Regularity.ScheduledFaceBound
+public import SingletonTransfer.Regularity.ActualCellTransport
 
 /-!
 # Rebalancing with arbitrary coarse/fine complexity schedules
@@ -13,6 +15,8 @@ required.  Actual face-partition refinement constructs the parent map used
 by the recolouring theorem, and actual coarse volume remains an explicit
 input rather than a consequence of a label-count bound.
 -/
+
+@[expose] public section
 
 noncomputable section
 

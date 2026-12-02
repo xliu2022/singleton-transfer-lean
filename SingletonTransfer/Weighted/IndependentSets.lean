@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.Kernel
+module
+
+public import SingletonTransfer.Weighted.Kernel
 
 /-!
 # Independent and cross-independent sets for a finite weighted kernel
@@ -7,6 +9,8 @@ Centering the two indicator functions gives the covariance identity. The
 mean-zero operator bound and weighted Cauchy--Schwarz then give the manuscript's
 single-kernel measure bounds. Tensor-product preservation is a separate step.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

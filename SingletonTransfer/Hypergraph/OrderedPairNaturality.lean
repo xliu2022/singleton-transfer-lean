@@ -1,6 +1,10 @@
-import SingletonTransfer.Hypergraph.OrderedPair
+module
+
+public import SingletonTransfer.Hypergraph.OrderedPair
 
 /-! Ordered pair coordinates and gaps commute with increasing embeddings. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Face

@@ -1,7 +1,9 @@
-import SingletonTransfer.Reduced.CoordinateContraction
-import SingletonTransfer.Reduced.FixedCapacity
-import SingletonTransfer.Palette.CoordinateClassCapacity
-import SingletonTransfer.Palette.CoordinateDegreeWeights
+module
+
+public import SingletonTransfer.Reduced.CoordinateContraction
+public import SingletonTransfer.Reduced.FixedCapacity
+public import SingletonTransfer.Palette.CoordinateClassCapacity
+public import SingletonTransfer.Palette.CoordinateDegreeWeights
 
 /-!
 # The coordinate-capacity bound for arbitrary reduced class sizes
@@ -10,6 +12,8 @@ The degree-preserving contraction fixes the common class size before Ramsey
 homogenization. The resulting palette is deficient in every vertex order
 and retains the required uniform coordinate degree.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ReducedGraph
 

@@ -1,8 +1,12 @@
-import SingletonTransfer.Constructions.F32Stars
-import SingletonTransfer.Hypergraph.F32WeightedExtension
+module
+
+public import SingletonTransfer.Constructions.F32Stars
+public import SingletonTransfer.Hypergraph.F32WeightedExtension
 
 /-! The base of the double-star induction: three edges on four vertices
 already force minimum-codegree threshold at most one third. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.F32
 

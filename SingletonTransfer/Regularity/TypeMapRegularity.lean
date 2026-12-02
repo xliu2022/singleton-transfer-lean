@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.TypeMapTests
+module
+
+public import SingletonTransfer.Regularity.TypeMapTests
 
 /-!
 # Exact regularity transport along locally injective type maps
@@ -7,6 +9,8 @@ Actual relation sizes, lower-domain sizes and every permitted union test
 are preserved by the assignment bijection. Consequently relative regularity
 pulls back without changing densities, errors or test counts.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.ManuscriptIncidenceFamily
-import SingletonTransfer.Palette.HomDensitySupport
+module
+
+public import SingletonTransfer.Palette.ManuscriptIncidenceFamily
+public import SingletonTransfer.Palette.HomDensitySupport
 
 /-! Exact weighted homomorphism counts on the original manuscript shadow
 relation, including its literal (ij,ik,jk) position convention. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

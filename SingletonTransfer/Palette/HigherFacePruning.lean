@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.HigherFaceWitnesses
-import SingletonTransfer.Hypergraph.FaceSupersets
+module
+
+public import SingletonTransfer.Palette.HigherFaceWitnesses
+public import SingletonTransfer.Hypergraph.FaceSupersets
 
 /-!
 # The exact bounded-alphabet theorem for finite face palettes
@@ -9,6 +11,8 @@ A fixed proper face occurs in precisely the two stated binomial numbers
 of potential witnesses. The actual restricted palette preserves both
 support and all admissible `T`-sets.
 -/
+
+@[expose] public section
 
 noncomputable section
 

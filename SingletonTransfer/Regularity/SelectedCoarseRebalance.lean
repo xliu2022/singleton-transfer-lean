@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ExceptionalEnergyRebalance
+module
+
+public import SingletonTransfer.Regularity.ExceptionalEnergyRebalance
 
 /-!
 # Energy-controlled recolouring on selected coarse cells
@@ -8,6 +10,8 @@ coarse count discrepancy to regularity is restricted to selected cells.
 This permits small coarse cells to be handled separately by constant
 recolouring while keeping the global energy edit budget.
 -/
+
+@[expose] public section
 
 noncomputable section
 

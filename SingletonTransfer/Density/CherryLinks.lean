@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.Cherry
-import SingletonTransfer.Hypergraph.TripleSlices
-import SingletonTransfer.Weighted.AlignedSampling
+module
+
+public import SingletonTransfer.Density.Cherry
+public import SingletonTransfer.Hypergraph.TripleSlices
+public import SingletonTransfer.Weighted.AlignedSampling
 
 /-! Cherry tests are sums of actual ordered link rectangles at their common centre. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer

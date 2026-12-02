@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.HostPairRepairBudget
+module
+
+public import SingletonTransfer.Regularity.HostPairRepairBudget
 
 /-!
 # One fixed positive gain and a finite geometric repair budget
@@ -9,6 +11,8 @@ alphabet.  The number of possible high steps is finite, and the per-step
 discard budget keeps more than half of the original vertices through that
 many steps.
 -/
+
+@[expose] public section
 
 noncomputable section
 

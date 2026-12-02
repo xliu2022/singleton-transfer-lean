@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.Faces
-import Mathlib.Data.Prod.Lex
+module
+
+public import SingletonTransfer.Hypergraph.Faces
+public import Mathlib.Data.Prod.Lex
 
 /-!
 # Interpolating a prescribed set of positions
@@ -8,6 +10,8 @@ The lexicographic host has `k` blocks of size `2*m+1`.  The last point
 of each of the first `k-1` blocks is an anchor.  Fewer than `m` excluded
 points leave enough room to place every other position in its proper block.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.BadSets
 

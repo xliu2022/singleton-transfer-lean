@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.ScheduledHostRegularity
+module
+
+public import SingletonTransfer.Regularity.ScheduledHostRegularity
 
 /-!
 Kernel examples distinguish the actual output schedule from its bounding
 envelope. A nonmonotone schedule is covered, as are an empty index space,
 constant schedules, and a rapidly growing request on the full output vector.
 -/
+
+@[expose] public section
 
 noncomputable section
 

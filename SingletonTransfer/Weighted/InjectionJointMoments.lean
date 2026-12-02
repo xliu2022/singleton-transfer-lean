@@ -1,7 +1,9 @@
-import SingletonTransfer.Weighted.UniformInjectionProduct
-import SingletonTransfer.Weighted.InjectionChannelContraction
-import SingletonTransfer.Weighted.ChannelCorrelation
-import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
+module
+
+public import SingletonTransfer.Weighted.UniformInjectionProduct
+public import SingletonTransfer.Weighted.InjectionChannelContraction
+public import SingletonTransfer.Weighted.ChannelCorrelation
+public import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 
 /-!
 # Joint membership under coordinatewise sampling without replacement
@@ -10,6 +12,8 @@ The proof peels off one actual injection position, uses its proved channel
 correlation bound, and repeats. The error is independent of the number of
 product factors.
 -/
+
+@[expose] public section
 
 noncomputable section
 

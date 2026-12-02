@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.UniformInjectionExtension
-import SingletonTransfer.Weighted.InjectionChannelContraction
+module
+
+public import SingletonTransfer.Weighted.UniformInjectionExtension
+public import SingletonTransfer.Weighted.InjectionChannelContraction
 
 /-! Uniform completions of arbitrarily prescribed distinct positions and values. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.PrescribedInjection

@@ -1,5 +1,7 @@
-import SingletonTransfer.Constructions.MixedTree
-import SingletonTransfer.Constructions.FamilyJoinColors
+module
+
+public import SingletonTransfer.Constructions.MixedTree
+public import SingletonTransfer.Constructions.FamilyJoinColors
 
 /-!
 # Every mixed tree is an actual join obstruction
@@ -8,6 +10,8 @@ The proof uses one vertex of a specified independent color in each root
 block.  A large-box hit makes a monochromatic transversal, and its spokes
 exclude that color from the entire child copy.
 -/
+
+@[expose] public section
 
 noncomputable section
 

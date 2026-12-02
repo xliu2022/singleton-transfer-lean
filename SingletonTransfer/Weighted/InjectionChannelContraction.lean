@@ -1,6 +1,8 @@
-import SingletonTransfer.Weighted.InjectionChannel
-import SingletonTransfer.Weighted.RectangularPiKernel
-import SingletonTransfer.Weighted.BoxMean
+module
+
+public import SingletonTransfer.Weighted.InjectionChannel
+public import SingletonTransfer.Weighted.RectangularPiKernel
+public import SingletonTransfer.Weighted.BoxMean
 
 /-!
 # A sufficient dimension-free bound for punctured injection averages
@@ -10,6 +12,8 @@ Cauchy--Schwarz and the exact one-position marginal give the bound
 the error used in the selector's parameter schedule. The estimate therefore
 avoids any assumed sampling variance or spectral formula.
 -/
+
+@[expose] public section
 
 noncomputable section
 

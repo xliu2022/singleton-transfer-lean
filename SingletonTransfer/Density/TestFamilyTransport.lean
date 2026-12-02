@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.Test
+module
+
+public import SingletonTransfer.Density.Test
 
 /-! # Exact forbidden-family reindexing and source relabelling -/
+
+@[expose] public section
 
 namespace SingletonTransfer.TestDensity
 

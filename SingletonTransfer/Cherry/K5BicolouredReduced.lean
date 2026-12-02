@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.K5BicolouredFinite
-import SingletonTransfer.Cherry.K5PairColouring
+module
+
+public import SingletonTransfer.Cherry.K5BicolouredFinite
+public import SingletonTransfer.Cherry.K5PairColouring
 
 /-! An actual reduced five-clique in every sufficiently large bicoloured reduced graph. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Cherry
 

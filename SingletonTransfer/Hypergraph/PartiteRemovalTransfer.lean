@@ -1,4 +1,6 @@
-import SingletonTransfer.Hypergraph.PartiteCopies
+module
+
+public import SingletonTransfer.Hypergraph.PartiteCopies
 
 /-!
 # Pulling actual partite deletions back to the original graph
@@ -8,6 +10,8 @@ removed. Its deleted set is an image of the actual partite deleted set,
 so no additional edge-count factor is needed. Every surviving original
 embedding would give a surviving copy in the prescribed parts.
 -/
+
+@[expose] public section
 
 noncomputable section
 

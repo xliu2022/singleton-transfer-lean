@@ -1,7 +1,12 @@
-import SingletonTransfer.Palette.GuardedCatalogue
+module
+
+public import SingletonTransfer.Palette.GuardedCatalogue
+public meta import SingletonTransfer.Palette.GuardedCatalogue
 
 /-! Small executable checks of the finite searches and guard constructions.
 These evaluations are not used as proofs. -/
+
+@[expose] public section
 
 open SingletonTransfer SingletonTransfer.Palette
 

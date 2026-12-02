@@ -1,6 +1,10 @@
-import SingletonTransfer.Constructions.DirectedJoinPartition
+module
+
+public import SingletonTransfer.Constructions.DirectedJoinPartition
 
 /-! Failure of a literal join partition gives an actual monochromatic tuple or an all-data input embedding. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

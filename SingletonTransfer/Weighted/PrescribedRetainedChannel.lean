@@ -1,7 +1,9 @@
-import SingletonTransfer.Weighted.PrescribedRetainedPositions
-import SingletonTransfer.Weighted.PrescribedMarginalDistance
-import SingletonTransfer.Weighted.PrescribedInjectionChannel
-import SingletonTransfer.Weighted.ChannelSourceEmbedding
+module
+
+public import SingletonTransfer.Weighted.PrescribedRetainedPositions
+public import SingletonTransfer.Weighted.PrescribedMarginalDistance
+public import SingletonTransfer.Weighted.PrescribedInjectionChannel
+public import SingletonTransfer.Weighted.ChannelSourceEmbedding
 
 /-!
 # The actual channel from one prescribed-injection position to any retained list
@@ -10,6 +12,8 @@ Fixed observations use the constant channel; free observations use the
 proved injection channel on unused values, embedded back into the original
 vertex type. This retains the actual zero-mass pinned values correctly.
 -/
+
+@[expose] public section
 
 noncomputable section
 

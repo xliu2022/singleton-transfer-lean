@@ -1,6 +1,8 @@
-import SingletonTransfer.Density.Ordinary
-import SingletonTransfer.Hypergraph.CloneDensity
-import SingletonTransfer.Palette.ClassCapacity
+module
+
+public import SingletonTransfer.Density.Ordinary
+public import SingletonTransfer.Hypergraph.CloneDensity
+public import SingletonTransfer.Palette.ClassCapacity
 
 /-!
 # Lagrangian lower bounds for ordinary Turán density
@@ -9,6 +11,8 @@ Actual finite clones of a homomorphism-free graph remain free of every
 forbidden embedding. Independent sampling realizes every smaller weighted
 density on arbitrarily many vertices, with the usual binomial normalization.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

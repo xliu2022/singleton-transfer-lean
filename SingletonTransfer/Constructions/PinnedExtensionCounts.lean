@@ -1,7 +1,11 @@
-import SingletonTransfer.Theorems.DenseCopies
-import Mathlib.Data.Fintype.Card
+module
+
+public import SingletonTransfer.Theorems.DenseCopies
+public import Mathlib.Data.Fintype.Card
 
 /-! # Summing distinct fixed-core extensions and choosing one actual realization -/
+
+@[expose] public section
 
 noncomputable section
 

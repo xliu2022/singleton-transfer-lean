@@ -1,6 +1,8 @@
-import SingletonTransfer.Density.CofaceLinkInfluence
-import SingletonTransfer.Probability.FixedWeightMeans
-import SingletonTransfer.Probability.FiniteBoundedDifferences
+module
+
+public import SingletonTransfer.Density.CofaceLinkInfluence
+public import SingletonTransfer.Probability.FixedWeightMeans
+public import SingletonTransfer.Probability.FiniteBoundedDifferences
 
 /-!
 # Conditional link concentration for ternary palettes
@@ -11,6 +13,8 @@ tail and the exact degree lower bound control the expected positive link
 deficit. Mixing the prescribed pair color gives the same bound for the
 original independent coloring, including zero-weight colors.
 -/
+
+@[expose] public section
 
 noncomputable section
 

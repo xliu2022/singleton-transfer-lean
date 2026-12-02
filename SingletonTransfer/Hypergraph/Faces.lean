@@ -1,6 +1,8 @@
-import SingletonTransfer.Hypergraph.Uniform
-import Mathlib.Data.Finset.Sort
-import Mathlib.Data.Fintype.Powerset
+module
+
+public import SingletonTransfer.Hypergraph.Uniform
+public import Mathlib.Data.Finset.Sort
+public import Mathlib.Data.Fintype.Powerset
 
 /-!
 # Finite faces and vertex-deletion tuples
@@ -9,6 +11,8 @@ import Mathlib.Data.Fintype.Powerset
 On an ordered `k`-set, the `i`th face deletes its `i`th smallest vertex.
 Order embeddings preserve this tuple exactly, including its coordinates.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ComplexLabelEdits
-import SingletonTransfer.Regularity.EquitableProfileExtraction
+module
+
+public import SingletonTransfer.Regularity.ComplexLabelEdits
+public import SingletonTransfer.Regularity.EquitableProfileExtraction
 
 /-!
 # Balanced complete profiles after actual label edits
@@ -9,6 +11,8 @@ actual edited assignments. It need not be proved again from the output
 regularity error. The same balance gives nonempty boundary cells and the
 actual mass-to-profile estimates used in reduced extraction.
 -/
+
+@[expose] public section
 
 noncomputable section
 

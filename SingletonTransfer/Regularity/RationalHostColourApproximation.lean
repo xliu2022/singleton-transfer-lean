@@ -1,9 +1,13 @@
-import SingletonTransfer.Regularity.RationalRankTwoSchedules
-import SingletonTransfer.Regularity.RationalFaceRegularityBounds
-import SingletonTransfer.Regularity.JointHostColourApproximation
+module
+
+public import SingletonTransfer.Regularity.RationalRankTwoSchedules
+public import SingletonTransfer.Regularity.RationalFaceRegularityBounds
+public import SingletonTransfer.Regularity.JointHostColourApproximation
 
 /-! Actual host-color approximation at an executable rational forward
 complexity. The final order threshold remains after the complexity bound. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.ComplexPartition
 open scoped BigOperators

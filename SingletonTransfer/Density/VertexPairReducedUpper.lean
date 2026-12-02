@@ -1,5 +1,7 @@
-import SingletonTransfer.Density.VertexPairPaletteLower
-import SingletonTransfer.Reduced.CoordinateCapacity
+module
+
+public import SingletonTransfer.Density.VertexPairPaletteLower
+public import SingletonTransfer.Reduced.CoordinateCapacity
 
 /-!
 # The actual reduced approximation interface for vertex–pair density
@@ -8,6 +10,8 @@ The finite reduced coordinate-capacity theorem turns an actual
 minimum-degree reduced approximation into the upper half of the palette
 characterization. The host construction is discharged separately.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.VertexPairDensity
 

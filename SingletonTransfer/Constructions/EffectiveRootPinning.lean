@@ -1,6 +1,8 @@
-import SingletonTransfer.Constructions.BoundedRootPinning
-import SingletonTransfer.Constructions.EffectiveRootPinningBudget
-import Mathlib.Data.Rat.Floor
+module
+
+public import SingletonTransfer.Constructions.BoundedRootPinning
+public import SingletonTransfer.Constructions.EffectiveRootPinningBudget
+public import Mathlib.Data.Rat.Floor
 
 /-!
 # Executable bounds for genuine root-pinning witnesses
@@ -9,6 +11,8 @@ The rational gap supplies a computable denominator, sample size and pair
 allowance. Their correctness yields the same actual finite forced-root
 configuration, with the bound fixed before every palette and weight.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

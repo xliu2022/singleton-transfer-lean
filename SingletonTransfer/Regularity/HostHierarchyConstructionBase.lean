@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.HostHierarchyConstruction
-import SingletonTransfer.Regularity.HostRankTwoFullDomain
-import SingletonTransfer.Regularity.EqualHostSubdivision
-import SingletonTransfer.Regularity.ParentEmbeddingFactorization
+module
+
+public import SingletonTransfer.Regularity.HostHierarchyConstruction
+public import SingletonTransfer.Regularity.HostRankTwoFullDomain
+public import SingletonTransfer.Regularity.EqualHostSubdivision
+public import SingletonTransfer.Regularity.ParentEmbeddingFactorization
 
 /-!
 # The actual rank-two base of the full host-hierarchy induction
@@ -12,6 +14,8 @@ rank-two hierarchy then gives an actual whole-profile decoder on the
 original host. Complexity precedes every terminal-order request and
 divisor, and all original-parent embeddings and vertex losses are genuine.
 -/
+
+@[expose] public section
 
 noncomputable section
 

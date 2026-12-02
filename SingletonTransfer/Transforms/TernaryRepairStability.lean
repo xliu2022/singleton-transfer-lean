@@ -1,5 +1,7 @@
-import SingletonTransfer.Transforms.TernaryRepairConditions
-import SingletonTransfer.Transforms.TernaryMassStability
+module
+
+public import SingletonTransfer.Transforms.TernaryRepairConditions
+public import SingletonTransfer.Transforms.TernaryMassStability
 
 /-!
 # A uniform tolerance for all numerical root-extension conditions
@@ -8,6 +10,8 @@ The data density remains a variable in the compact domain. Every required
 condition has been proved strict at the unique optimum, so the tolerance
 is chosen before that density and before any weighted palette.
 -/
+
+@[expose] public section
 
 noncomputable section
 

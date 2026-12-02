@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.EquitableProfileCleaning
-import SingletonTransfer.Regularity.ComplexProfileRestriction
+module
+
+public import SingletonTransfer.Regularity.EquitableProfileCleaning
+public import SingletonTransfer.Regularity.ComplexProfileRestriction
 
 /-!
 One completely bad constituent and two clean ones satisfy the total
@@ -7,6 +9,8 @@ bad-volume budget. The checks select two actual indices avoiding the bad
 face through both cleaning interfaces, and apply the retained-density
 loss theorem to the full local relation with no exceptional profiles.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.BoundedFaceRealizationCounting
-import SingletonTransfer.Regularity.RankFinalParameters
+module
+
+public import SingletonTransfer.Regularity.BoundedFaceRealizationCounting
+public import SingletonTransfer.Regularity.RankFinalParameters
 
 /-!
 # Scheduled hierarchy parameters for all bounded face realizations
@@ -9,6 +11,8 @@ schedules are defined on arbitrary numerical alphabets. On an actual host
 geometry they supply sharp profile balance and proportional counts of
 genuine original-host embeddings with all prescribed retained classes.
 -/
+
+@[expose] public section
 
 noncomputable section
 

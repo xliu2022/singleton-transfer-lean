@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.DecodedRankExtension
+module
+
+public import SingletonTransfer.Regularity.DecodedRankExtension
 
 /-!
 # Extending a decoded prefix using the actual host-colour repair
@@ -15,6 +17,8 @@ decoding error. This theorem does not construct that prefix or a
 self-consistent choice of its alphabet and the earlier host-regularization
 complexity.
 -/
+
+@[expose] public section
 
 noncomputable section
 

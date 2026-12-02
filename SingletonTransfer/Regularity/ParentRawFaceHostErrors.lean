@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.ParentRawFaceDecoder
-import SingletonTransfer.Regularity.HostPartitionEnergy
-import SingletonTransfer.Regularity.HostFaceProfileEdits
+module
+
+public import SingletonTransfer.Regularity.ParentRawFaceDecoder
+public import SingletonTransfer.Regularity.HostPartitionEnergy
+public import SingletonTransfer.Regularity.HostFaceProfileEdits
 
 /-!
 # Actual full-host errors of the child-to-parent upper-face-profile decoder
@@ -12,6 +14,8 @@ and repaired lower-face sources on its actual lower-faces recovers its old raw l
 Thus every genuine profile error belongs to the lower-face-error coface union
 or to the explicit parent-collision graph, without a discard-domain term.
 -/
+
+@[expose] public section
 
 noncomputable section
 

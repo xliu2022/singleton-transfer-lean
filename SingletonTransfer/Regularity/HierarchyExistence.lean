@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HierarchyBudgets
-import SingletonTransfer.Regularity.RankExtensionExistence
+module
+
+public import SingletonTransfer.Regularity.HierarchyBudgets
+public import SingletonTransfer.Regularity.RankExtensionExistence
 
 /-!
 # Actual equitable hierarchies with prescribed finite parameters
@@ -13,6 +15,8 @@ This construction prescribes the lower hierarchy. Regularizing a separate
 host edge relation while retaining an arbitrary initial hierarchy is a
 further requirement of the strengthened regularity theorem.
 -/
+
+@[expose] public section
 
 noncomputable section
 

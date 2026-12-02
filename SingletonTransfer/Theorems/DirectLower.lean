@@ -1,5 +1,7 @@
-import SingletonTransfer.Density.Codegree
-import SingletonTransfer.Constructions.CodegreeJoinFree
+module
+
+public import SingletonTransfer.Density.Codegree
+public import SingletonTransfer.Constructions.CodegreeJoinFree
 
 /-!
 # The lower bound for the direct codegree transformation
@@ -7,6 +9,8 @@ import SingletonTransfer.Constructions.CodegreeJoinFree
 The proof uses the actual rounded finite join and the actual recursive
 obstruction. The absolute error of two disappears in arbitrarily large hosts.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

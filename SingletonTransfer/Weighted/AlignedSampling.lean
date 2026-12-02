@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.Sections
+module
+
+public import SingletonTransfer.Weighted.Sections
 
 /-!
 # Aligned positions in independent finite tuple samples
@@ -8,6 +10,8 @@ marginals give the product marginal at every aligned position, including when
 the coordinate family is empty. The counting bounds below use the actual
 finite product distribution.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

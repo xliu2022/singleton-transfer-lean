@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.OrderedConfigurations
-import Mathlib.Tactic.Linarith
+module
+
+public import SingletonTransfer.Hypergraph.OrderedConfigurations
+public import Mathlib.Tactic.Linarith
 
 /-!
 # Explicit ordered reservoirs around every target index
@@ -9,6 +11,8 @@ indices. Replacing any non-anchor target by a point in its preceding block
 preserves the complete ordered shape. This also permits a different block
 for every incidence without assumptions about its observation laws.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.OrderedReservoir

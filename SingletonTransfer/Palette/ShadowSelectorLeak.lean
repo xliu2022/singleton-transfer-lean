@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.ShadowSelectorFibers
-import SingletonTransfer.Weighted.FilteredSetSections
+module
+
+public import SingletonTransfer.Palette.ShadowSelectorFibers
+public import SingletonTransfer.Weighted.FilteredSetSections
 
 /-!
 # Root-fiber leakage outside a whole shadow slice
@@ -9,6 +11,8 @@ nonneighbors, the chosen section threshold bounds the remaining mass.
 This argument works at every nonnegative threshold, including the second
 threshold used to control star colors uniformly.
 -/
+
+@[expose] public section
 
 noncomputable section
 

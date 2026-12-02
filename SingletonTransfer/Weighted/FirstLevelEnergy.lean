@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.IndependentMoments
-import SingletonTransfer.Weighted.ChannelCenteredNorm
+module
+
+public import SingletonTransfer.Weighted.IndependentMoments
+public import SingletonTransfer.Weighted.ChannelCenteredNorm
 
 /-! # The actual sum of coordinate variances -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

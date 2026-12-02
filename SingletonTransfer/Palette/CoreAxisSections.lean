@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.CoreAxisAuxiliary
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Palette.CoreAxisAuxiliary
+public import SingletonTransfer.Weighted.SetSections
 
 /-! # Literal root sections through core and auxiliary type vertices -/
+
+@[expose] public section
 
 noncomputable section
 

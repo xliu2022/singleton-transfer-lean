@@ -1,11 +1,15 @@
-import SingletonTransfer.Theorems.HigherFaceUniversalProduct
-import SingletonTransfer.Palette.HigherFaceCloneCatalogue
-import SingletonTransfer.Palette.HigherFaceCatalogueScalars
-import SingletonTransfer.Density.FaceCatalogueUpper
-import SingletonTransfer.Density.TestProductUpper
-import SingletonTransfer.Density.JoinCapacityLower
+module
+
+public import SingletonTransfer.Theorems.HigherFaceUniversalProduct
+public import SingletonTransfer.Palette.HigherFaceCloneCatalogue
+public import SingletonTransfer.Palette.HigherFaceCatalogueScalars
+public import SingletonTransfer.Density.FaceCatalogueUpper
+public import SingletonTransfer.Density.TestProductUpper
+public import SingletonTransfer.Density.JoinCapacityLower
 
 /-! # One fixed finite product realizes every one-free-coordinate rational density -/
+
+@[expose] public section
 
 noncomputable section
 

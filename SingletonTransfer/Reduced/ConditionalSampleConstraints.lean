@@ -1,4 +1,6 @@
-import SingletonTransfer.Reduced.ConditionalSamplingBounds
+module
+
+public import SingletonTransfer.Reduced.ConditionalSamplingBounds
 
 /-!
 # Three finite families of constraints on one new sample
@@ -8,6 +10,8 @@ of newly bad original colors, and keep every new occurrence outside the
 previously bad color sets. Their combined failure bound is independent of
 the sizes of the original color classes.
 -/
+
+@[expose] public section
 
 noncomputable section
 

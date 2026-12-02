@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.UnaryProductPartition
-import SingletonTransfer.Regularity.RefinementEnergy
+module
+
+public import SingletonTransfer.Regularity.UnaryProductPartition
+public import SingletonTransfer.Regularity.RefinementEnergy
 
 /-!
 # Actual coordinate partitions of a typed finite product
@@ -8,6 +10,8 @@ Coordinates may have different finite spaces and different probability laws.
 Splitting each coordinate by one side of an actual box doubles its labels
 and makes that whole box measurable in the refined product partition.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

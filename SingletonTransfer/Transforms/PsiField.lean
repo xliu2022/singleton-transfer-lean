@@ -1,5 +1,9 @@
-import SingletonTransfer.Transforms.Psi
-import Mathlib.FieldTheory.AlgebraicClosure
+module
+
+public import SingletonTransfer.Transforms.Psi
+public import Mathlib.FieldTheory.AlgebraicClosure
+
+@[expose] public section
 
 namespace SingletonTransfer
 

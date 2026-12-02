@@ -1,6 +1,8 @@
-import SingletonTransfer.Cherry.ObservationTheorem
-import SingletonTransfer.Cherry.TensorCounting
-import SingletonTransfer.Cherry.StepEvaluation
+module
+
+public import SingletonTransfer.Cherry.ObservationTheorem
+public import SingletonTransfer.Cherry.TensorCounting
+public import SingletonTransfer.Cherry.StepEvaluation
 
 /-!
 # Positive actual tensor counts from weighted palette seeds
@@ -9,6 +11,8 @@ The seed fixes a positive count before the product-cut error, the step
 alphabet, and the required index order. Every constituent is approximated
 separately, and the exact linear-support bound recovers a positive original count.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry

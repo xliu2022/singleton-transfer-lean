@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankThreeReducedDensity
-import SingletonTransfer.Regularity.ProfileSelection
-import SingletonTransfer.Palette.UniformCoordinateSections
+module
+
+public import SingletonTransfer.Regularity.RankThreeReducedDensity
+public import SingletonTransfer.Regularity.ProfileSelection
+public import SingletonTransfer.Palette.UniformCoordinateSections
 
 /-!
 # Few pair labels have low reduced coordinate degree
@@ -9,6 +11,8 @@ The host test is applied to the union of all low-degree pair-label cells.
 Balanced actual polyad sizes then convert its shortfall into a bound for
 the fraction of such labels. The error is independent of the alphabet size.
 -/
+
+@[expose] public section
 
 noncomputable section
 

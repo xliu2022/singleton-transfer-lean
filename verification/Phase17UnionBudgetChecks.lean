@@ -1,5 +1,9 @@
-import SingletonTransfer.Regularity.CliqueRegularityConversion
-import SingletonTransfer.Regularity.LowerErrorBudget
+module
+
+public import SingletonTransfer.Regularity.CliqueRegularityConversion
+public import SingletonTransfer.Regularity.LowerErrorBudget
+
+@[expose] public section
 
 namespace Phase17UnionBudgetChecks
 

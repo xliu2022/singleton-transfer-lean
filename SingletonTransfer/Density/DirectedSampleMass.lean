@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.DirectedSampling
-import SingletonTransfer.Density.SamplingPrefixMass
+module
+
+public import SingletonTransfer.Density.DirectedSampling
+public import SingletonTransfer.Density.SamplingPrefixMass
 
 /-! A positive uniform mass of actual injective directed samples. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

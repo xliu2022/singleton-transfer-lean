@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.UnionAmplification
-import SingletonTransfer.Regularity.AmplificationParameters
+module
+
+public import SingletonTransfer.Regularity.UnionAmplification
+public import SingletonTransfer.Regularity.AmplificationParameters
 
 /-!
 # Density-independent top tolerance from union amplification
@@ -8,6 +10,8 @@ An overlap second-moment bound lets the number of union tests absorb an
 arbitrarily small later density. The tolerance is chosen first. The overlap
 bound is explicit; its verification for doubled lower complexes is separate.
 -/
+
+@[expose] public section
 
 noncomputable section
 

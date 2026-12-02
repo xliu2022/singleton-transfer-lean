@@ -1,6 +1,8 @@
-import SingletonTransfer.Constructions.TypedFaceGluing
-import SingletonTransfer.Constructions.TypedPatternPartitions
-import SingletonTransfer.Palette.TypedFaceRules
+module
+
+public import SingletonTransfer.Constructions.TypedFaceGluing
+public import SingletonTransfer.Constructions.TypedPatternPartitions
+public import SingletonTransfer.Palette.TypedFaceRules
 
 /-!
 # A finite compiler for arbitrary complete higher-face rules
@@ -9,6 +11,8 @@ The actual graph consists entirely of rule-admitted edges, while containing
 the linear forcing graph. Consequently each of its join partitions induces
 one common admissible coloring of all prescribed typed patterns.
 -/
+
+@[expose] public section
 
 noncomputable section
 

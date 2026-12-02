@@ -1,8 +1,12 @@
-import SingletonTransfer.Theorems.DirectedCatalogueObstruction
-import SingletonTransfer.Density.DirectedCatalogueUpper
-import SingletonTransfer.Density.DirectedCatalogueBounds
+module
+
+public import SingletonTransfer.Theorems.DirectedCatalogueObstruction
+public import SingletonTransfer.Density.DirectedCatalogueUpper
+public import SingletonTransfer.Density.DirectedCatalogueBounds
 
 /-! Exact density of the actual finite directed guard product. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette.DirectedGuardCatalogue

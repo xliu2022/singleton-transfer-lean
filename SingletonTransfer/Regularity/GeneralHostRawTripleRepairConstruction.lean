@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.GeneralRawPairHierarchyRepair
-import SingletonTransfer.Regularity.HostRawTripleRepairStep
+module
+
+public import SingletonTransfer.Regularity.GeneralRawPairHierarchyRepair
+public import SingletonTransfer.Regularity.HostRawTripleRepairStep
 
 /-!
 # Uniform actual geometric triple repair for arbitrary finite parent types
@@ -11,6 +13,8 @@ valid numerical Steps for every original embedding and unchanged source.
 No reindexing of the original raw partition or of the output hierarchy
 is required by the caller.
 -/
+
+@[expose] public section
 
 noncomputable section
 

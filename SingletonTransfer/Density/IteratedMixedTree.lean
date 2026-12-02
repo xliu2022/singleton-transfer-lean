@@ -1,6 +1,8 @@
-import SingletonTransfer.Constructions.EffectiveMixedTree
-import SingletonTransfer.Density.MixedTreeDensity
-import SingletonTransfer.Density.TestFamilyTransport
+module
+
+public import SingletonTransfer.Constructions.EffectiveMixedTree
+public import SingletonTransfer.Density.MixedTreeDensity
+public import SingletonTransfer.Density.TestFamilyTransport
 
 /-!
 # Effective simultaneous rational transformation by a finite forbidden family
@@ -9,6 +11,8 @@ The same recursively constructed finite family works for every admissible
 coordinate-test system. Its genuine join obstruction iterates at the same
 time, retaining every mixed choice of child and root types.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.MixedTree
 

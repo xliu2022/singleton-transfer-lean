@@ -1,4 +1,6 @@
-import SingletonTransfer.Constructions.FiniteCSP
+module
+
+public import SingletonTransfer.Constructions.FiniteCSP
 
 /-!
 # Actual local satisfiability and embeddings
@@ -7,6 +9,8 @@ A local satisfying assignment is an ordinary labelling of the ambient
 vertices, required to satisfy all clauses whose variables lie in the
 specified finite set. The labels outside that set impose no condition.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP.System

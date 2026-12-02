@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankThreeReducedDensity
-import SingletonTransfer.Regularity.ProfileSelection
-import SingletonTransfer.Palette.UniformCompletionSections
+module
+
+public import SingletonTransfer.Regularity.RankThreeReducedDensity
+public import SingletonTransfer.Regularity.ProfileSelection
+public import SingletonTransfer.Palette.UniformCompletionSections
 
 /-!
 # Few input pairs have low reduced completion degree
@@ -9,6 +11,8 @@ The summed original-host cherry tests apply to the union of all low-degree
 completion lines. Balanced actual polyad sizes convert the shortfall into
 a bound for the fraction of bad input pairs.
 -/
+
+@[expose] public section
 
 noncomputable section
 

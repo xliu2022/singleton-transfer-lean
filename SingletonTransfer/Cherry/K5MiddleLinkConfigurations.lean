@@ -1,8 +1,12 @@
-import SingletonTransfer.Cherry.K5MixedLinkConfigurations
-import SingletonTransfer.Cherry.K5HoleClasses
-import SingletonTransfer.Cherry.K5TwoHoles
+module
+
+public import SingletonTransfer.Cherry.K5MixedLinkConfigurations
+public import SingletonTransfer.Cherry.K5HoleClasses
+public import SingletonTransfer.Cherry.K5TwoHoles
 
 /-! The five-block contradiction behind the mixed middle-link lemma. -/
+
+@[expose] public section
 
 noncomputable section
 

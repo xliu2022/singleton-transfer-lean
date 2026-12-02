@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.DirectedTreeUpper
-import SingletonTransfer.Density.DirectedJoinLower
-import SingletonTransfer.Constructions.DirectedTreeObstruction
+module
+
+public import SingletonTransfer.Density.DirectedTreeUpper
+public import SingletonTransfer.Density.DirectedJoinLower
+public import SingletonTransfer.Constructions.DirectedTreeObstruction
 
 /-! The exact one-step rational density identity for the actual directed tree family. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.DirectedTree
 

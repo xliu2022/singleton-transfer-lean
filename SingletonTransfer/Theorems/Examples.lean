@@ -1,8 +1,12 @@
-import SingletonTransfer.Theorems.DirectCodegree
-import SingletonTransfer.Theorems.SingleEdge
-import SingletonTransfer.Transforms.PsiField
+module
+
+public import SingletonTransfer.Theorems.DirectCodegree
+public import SingletonTransfer.Theorems.SingleEdge
+public import SingletonTransfer.Transforms.PsiField
 
 /-! Exact consequences of the direct transfer theorem. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Direct
 

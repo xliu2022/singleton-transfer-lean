@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.ConditionalDegreeBounds
-import SingletonTransfer.Weighted.MomentNumeric
+module
+
+public import SingletonTransfer.Palette.ConditionalDegreeBounds
+public import SingletonTransfer.Weighted.MomentNumeric
 
 /-!
 # Maximum color weight above the product threshold
@@ -7,6 +9,8 @@ import SingletonTransfer.Weighted.MomentNumeric
 The rainbow conditional-degree bound and optimality give the first conclusion
 of the manuscript's moment lemma, including colors of zero weight.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

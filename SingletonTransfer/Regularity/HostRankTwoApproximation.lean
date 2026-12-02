@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.RankTwoHostSourceConstruction
-import SingletonTransfer.Regularity.ScheduledRankTwoApproximation
-import SingletonTransfer.Regularity.MonochromaticUnaryCapture
-import SingletonTransfer.Regularity.ParentSourceEditCounts
+module
+
+public import SingletonTransfer.Regularity.RankTwoHostSourceConstruction
+public import SingletonTransfer.Regularity.ScheduledRankTwoApproximation
+public import SingletonTransfer.Regularity.MonochromaticUnaryCapture
+public import SingletonTransfer.Regularity.ParentSourceEditCounts
 
 /-!
 # An actual host-compatible regular equitable pair hierarchy
@@ -13,6 +15,8 @@ hierarchy and decoder. The final regularity, equitability, profile balance,
 initial capture, retained vertex identities, and both actual edit counts
 refer to that single construction.
 -/
+
+@[expose] public section
 
 noncomputable section
 

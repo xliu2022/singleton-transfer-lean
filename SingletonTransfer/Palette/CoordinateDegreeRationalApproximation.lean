@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.CoordinateDegreeCloning
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import SingletonTransfer.Palette.CoordinateDegreeCloning
+public import Mathlib.Analysis.SpecificLimits.Basic
 
 /-!
 # Rational approximation on the actual positive support
@@ -9,6 +11,8 @@ Zero-weight colors retain zero multiplicity. Since each individual degree
 is a polynomial, all coordinate degrees converge simultaneously. Thus a
 uniform full clone approximates every supported degree lower bound.
 -/
+
+@[expose] public section
 
 noncomputable section
 

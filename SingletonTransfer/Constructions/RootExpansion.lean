@@ -1,9 +1,11 @@
-import SingletonTransfer.Constructions.RootPalette
-import SingletonTransfer.Constructions.RootDistinctMass
-import Mathlib.Data.Fintype.CardEmbedding
-import Mathlib.Data.Fintype.Powerset
-import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+module
+
+public import SingletonTransfer.Constructions.RootPalette
+public import SingletonTransfer.Constructions.RootDistinctMass
+public import Mathlib.Data.Fintype.CardEmbedding
+public import Mathlib.Data.Fintype.Powerset
+public import Mathlib.Algebra.BigOperators.Group.Finset.Powerset
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 
 /-!
 # Expansion of the actual root polynomial
@@ -12,6 +14,8 @@ An allowed tuple is specified by its set of root positions and an injection from
 those positions to the distinguished roots. This counts each tuple once and
 keeps every possible repetition of the data color.
 -/
+
+@[expose] public section
 
 noncomputable section
 

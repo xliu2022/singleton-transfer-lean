@@ -1,8 +1,10 @@
-import SingletonTransfer.Regularity.UnarySelectedProfiles
-import SingletonTransfer.Regularity.UnaryCellAtomBounds
-import SingletonTransfer.Constructions.CSPLocalSatisfiability
-import SingletonTransfer.Constructions.CSPLinearSatisfiability
-import SingletonTransfer.Constructions.CSPOrderedEmbedding
+module
+
+public import SingletonTransfer.Regularity.UnarySelectedProfiles
+public import SingletonTransfer.Regularity.UnaryCellAtomBounds
+public import SingletonTransfer.Constructions.CSPLocalSatisfiability
+public import SingletonTransfer.Constructions.CSPLinearSatisfiability
+public import SingletonTransfer.Constructions.CSPOrderedEmbedding
 
 /-!
 # The actual coarse support constraint system
@@ -13,6 +15,8 @@ Its genuine linear lift embeds into the host by relative rectangle
 regularity. Local satisfiability of that host therefore makes the support
 template satisfiable.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP

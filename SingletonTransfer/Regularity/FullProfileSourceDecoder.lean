@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.LocalTopProfileRead
-import SingletonTransfer.Regularity.RankTruncation
+module
+
+public import SingletonTransfer.Regularity.LocalTopProfileRead
+public import SingletonTransfer.Regularity.RankTruncation
 
 /-!
 # One coherent profile contains the boundary and the top source label
@@ -8,6 +10,8 @@ A terminal rank extension decodes a source from its lower boundary and
 its new label. Both pieces are read from the same full local profile,
 so this also provides the decoder used by the next rank's actual repair.
 -/
+
+@[expose] public section
 
 noncomputable section
 

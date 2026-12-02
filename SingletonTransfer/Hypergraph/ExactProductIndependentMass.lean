@@ -1,8 +1,10 @@
-import SingletonTransfer.Hypergraph.ProductLinkBounds
-import SingletonTransfer.Weighted.ChannelObstruction
-import SingletonTransfer.Weighted.HypergraphIndependentNumeric
-import SingletonTransfer.Weighted.ExactInjectionJointMoments
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import SingletonTransfer.Hypergraph.ProductLinkBounds
+public import SingletonTransfer.Weighted.ChannelObstruction
+public import SingletonTransfer.Weighted.HypergraphIndependentNumeric
+public import SingletonTransfer.Weighted.ExactInjectionJointMoments
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # The actual independent-set measure bound for dense hypergraph products
@@ -12,6 +14,8 @@ orders. Uniform injection anchors give a positive event on which the section
 is independent in the genuine ordinary links. Tóth's proved finite product
 bound and the proved channel variance estimate then give the exact square-root bound in the manuscript. No independent-set or conditioning oracle remains.
 -/
+
+@[expose] public section
 
 noncomputable section
 

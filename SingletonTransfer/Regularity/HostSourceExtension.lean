@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.InjectiveSourceExtension
-import SingletonTransfer.Regularity.ParentHostSourceEdits
+module
+
+public import SingletonTransfer.Regularity.InjectiveSourceExtension
+public import SingletonTransfer.Regularity.ParentHostSourceEdits
 
 /-!
 # Extending actual child sources to the original host
@@ -10,6 +12,8 @@ when parent types collide. Extending the child source retains the original
 host everywhere else, including discarded vertices and same-child sets.
 Its full-domain edit count is exactly the sum of the child-face edit counts.
 -/
+
+@[expose] public section
 
 noncomputable section
 

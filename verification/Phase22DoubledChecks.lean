@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.DoubledDomains
-import SingletonTransfer.Regularity.DoubledProducts
+module
+
+public import SingletonTransfer.Regularity.DoubledDomains
+public import SingletonTransfer.Regularity.DoubledProducts
 
 /-! Kernel checks for shared faces, duplicated outside factors, and exact counts. -/
+
+@[expose] public section
 
 noncomputable section
 

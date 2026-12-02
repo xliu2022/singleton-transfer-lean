@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.ColourApproximationRegularity
-import SingletonTransfer.Regularity.ColourPackingBounds
-import SingletonTransfer.Regularity.EquitableFaceSplit
+module
+
+public import SingletonTransfer.Regularity.ColourApproximationRegularity
+public import SingletonTransfer.Regularity.ColourPackingBounds
+public import SingletonTransfer.Regularity.EquitableFaceSplit
 
 /-!
 # Uniform regular approximation by equitable colours
@@ -11,6 +13,8 @@ boundary and every regular old colouring. A decoding map changes at most
 `2*c/M` of the actual assignments. The number of new colours can in turn
 be chosen before the requested output regularity error.
 -/
+
+@[expose] public section
 
 noncomputable section
 

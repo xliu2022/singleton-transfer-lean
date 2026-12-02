@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.LabelledPatternDeletion
+module
+
+public import SingletonTransfer.Palette.LabelledPatternDeletion
 
 /-! Genuine weighted deletion of any fixed labelled full-support rainbow pattern. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Weighted.SetSections
 
 /-! # Actual total, light-root, and exceptional-root mass budgets -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.UniformCells
-import Mathlib.Data.Fintype.EquivFin
+module
+
+public import SingletonTransfer.Regularity.UniformCells
+public import Mathlib.Data.Fintype.EquivFin
 
 /-!
 # Actual finite labels with prescribed fibre sizes
@@ -7,6 +9,8 @@ import Mathlib.Data.Fintype.EquivFin
 A finite set is identified with the disjoint union of its requested colour
 slots. This includes empty colours and an empty underlying space.
 -/
+
+@[expose] public section
 
 noncomputable section
 

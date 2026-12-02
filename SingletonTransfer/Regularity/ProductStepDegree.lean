@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.TypedResampledTensor
+module
+
+public import SingletonTransfer.Regularity.TypedResampledTensor
 
 /-!
 # Product-cell averaging preserves every completion degree
@@ -8,6 +10,8 @@ coordinate over its original law cancels its conditional resampling exactly.
 The other coordinates remain probability averages of genuine original
 completion lines. Thresholding then loses at most the threshold value.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

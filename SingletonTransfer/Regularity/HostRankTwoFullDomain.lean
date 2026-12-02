@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.HostRankTwoDecodedApproximation
-import SingletonTransfer.Regularity.HostSourceExtension
-import SingletonTransfer.Regularity.RetainedRankEditBudget
+module
+
+public import SingletonTransfer.Regularity.HostRankTwoDecodedApproximation
+public import SingletonTransfer.Regularity.HostSourceExtension
+public import SingletonTransfer.Regularity.RetainedRankEditBudget
 
 /-!
 # Actual rank-two decoding on the full original host domain
@@ -11,6 +13,8 @@ the original host is preserved exactly. The global edit bound uses the
 original host order and improves the collision term from n/R to 1/m.
 This does not claim regularity on the preserved exceptional sets.
 -/
+
+@[expose] public section
 
 noncomputable section
 

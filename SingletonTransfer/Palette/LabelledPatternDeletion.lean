@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.LabelledPatternNetwork
-import SingletonTransfer.Density.WeightedPartiteRemoval
+module
+
+public import SingletonTransfer.Palette.LabelledPatternNetwork
+public import SingletonTransfer.Density.WeightedPartiteRemoval
 
 /-!
 # Pulling actual partite deletions back to ordered palette tuples
@@ -10,6 +12,8 @@ The finite union costs at most the number of source tuples times the total
 network deletion, and every surviving labelled homomorphism would be an
 actual surviving full partite copy.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

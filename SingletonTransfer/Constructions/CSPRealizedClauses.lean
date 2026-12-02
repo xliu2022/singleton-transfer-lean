@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.FiniteCSP
-import SingletonTransfer.Density.SamplingPrefixExistence
+module
+
+public import SingletonTransfer.Constructions.FiniteCSP
+public import SingletonTransfer.Density.SamplingPrefixExistence
 
 /-! Each ordered variable tuple realizes at most one forbidden label tuple. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP.System

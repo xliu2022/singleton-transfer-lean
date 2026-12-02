@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.CoordinateJoinFinite
-import SingletonTransfer.Regularity.TypeMapCollisions
+module
+
+public import SingletonTransfer.Density.CoordinateJoinFinite
+public import SingletonTransfer.Regularity.TypeMapCollisions
 
 /-! # The actual birthday loss for coordinate joins -/
+
+@[expose] public section
 
 noncomputable section
 

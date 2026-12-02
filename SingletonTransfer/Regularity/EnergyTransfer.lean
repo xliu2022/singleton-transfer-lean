@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RefinementEnergy
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Regularity.RefinementEnergy
+public import SingletonTransfer.Weighted.SetSections
 
 /-!
 # Transfer through a small refinement-energy gap
@@ -9,6 +11,8 @@ averages differ. The identities and bounds retain zero-mass cells. Under a
 probability weight the mean absolute change is controlled by the square root
 of the energy gap, stated without introducing square roots.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.FaceFamily
-import SingletonTransfer.Palette.RandomHom
-import SingletonTransfer.Hypergraph.TestSystem
-import SingletonTransfer.Weighted.EmpiricalSampling
+module
+
+public import SingletonTransfer.Palette.FaceFamily
+public import SingletonTransfer.Palette.RandomHom
+public import SingletonTransfer.Hypergraph.TestSystem
+public import SingletonTransfer.Weighted.EmpiricalSampling
 
 /-!
 # Random face colours: avoidance and exact expectation
@@ -11,6 +13,8 @@ The generated graph is an actual hypergraph. Its ordered test-edge count has
 expectation equal to the palette polynomial times the number of injective
 tuples in the test domain.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

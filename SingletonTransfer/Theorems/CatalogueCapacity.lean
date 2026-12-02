@@ -1,4 +1,6 @@
-import SingletonTransfer.Theorems.CatalogueGap
+module
+
+public import SingletonTransfer.Theorems.CatalogueGap
 
 /-!
 # A common capacity interface for guarded catalogues
@@ -7,6 +9,8 @@ The Boolean catalogue flag selects the full palette capacity or the ordinary
 symmetric rainbow capacity. The common interface keeps the product argument
 independent of this choice while retaining explicit formulas in both cases.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette.GuardedCatalogue
 

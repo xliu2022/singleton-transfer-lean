@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.SigmaPartitionEnergy
-import SingletonTransfer.Regularity.HostPartitionEnergy
-import SingletonTransfer.Regularity.FamilyFaceEnergy
-import SingletonTransfer.Regularity.FaceTestCount
+module
+
+public import SingletonTransfer.Regularity.SigmaPartitionEnergy
+public import SingletonTransfer.Regularity.HostPartitionEnergy
+public import SingletonTransfer.Regularity.FamilyFaceEnergy
+public import SingletonTransfer.Regularity.FaceTestCount
 
 /-!
 # Exact raw energy increments in the fixed original host
@@ -16,6 +18,8 @@ actual original-host source. Their outside energies cancel exactly. No
 decoding, refinement, small-error, or energy-comparison assumption is used
 to obtain this identity.
 -/
+
+@[expose] public section
 
 noncomputable section
 

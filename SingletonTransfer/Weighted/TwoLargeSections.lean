@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.ChannelDeviation
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Weighted.ChannelDeviation
+public import SingletonTransfer.Weighted.SetSections
 
 /-! Two large conditional means leave only a small event on which their product is suppressed. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedChannel

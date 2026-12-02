@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.RectangularTensorKernel
+module
+
+public import SingletonTransfer.Weighted.RectangularTensorKernel
 
 /-! # Dimension-free contraction for finite dependent products of channels -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedChannel
 

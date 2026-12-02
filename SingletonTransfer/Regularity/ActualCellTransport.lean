@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FaceRegularity
-import SingletonTransfer.Regularity.FaceEnergyTransfer
+module
+
+public import SingletonTransfer.Regularity.FaceRegularity
+public import SingletonTransfer.Regularity.FaceEnergyTransfer
 
 /-!
 # Transport through exact actual partition cells
@@ -9,6 +11,8 @@ The cell containing each point, its host density, and its regularity then
 agree exactly. The bad-assignment and density-change sets below provide a
 common interface for face partitions and complete hierarchical profiles.
 -/
+
+@[expose] public section
 
 noncomputable section
 

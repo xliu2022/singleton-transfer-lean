@@ -1,8 +1,12 @@
-import SingletonTransfer.Regularity.GeneralEncodedBoundary
-import SingletonTransfer.Regularity.RationalRebalanceTolerance
-import SingletonTransfer.Regularity.RationalCardinalRefinement
+module
+
+public import SingletonTransfer.Regularity.GeneralEncodedBoundary
+public import SingletonTransfer.Regularity.RationalRebalanceTolerance
+public import SingletonTransfer.Regularity.RationalCardinalRefinement
 
 /-! The exact rational profile-volume floor and source refinement cutoff. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.ComplexPartition
 

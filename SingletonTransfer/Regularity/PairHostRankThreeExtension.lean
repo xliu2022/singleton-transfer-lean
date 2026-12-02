@@ -1,8 +1,10 @@
-import SingletonTransfer.Regularity.PairHostSourceProgress
-import SingletonTransfer.Regularity.HostRankThreeSourceSuccess
-import SingletonTransfer.Regularity.RankThreeColourApproximation
-import SingletonTransfer.Regularity.RankTwoFutureAlphabet
-import SingletonTransfer.Regularity.RankExtensionRecovery
+module
+
+public import SingletonTransfer.Regularity.PairHostSourceProgress
+public import SingletonTransfer.Regularity.HostRankThreeSourceSuccess
+public import SingletonTransfer.Regularity.RankThreeColourApproximation
+public import SingletonTransfer.Regularity.RankTwoFutureAlphabet
+public import SingletonTransfer.Regularity.RankExtensionRecovery
 
 /-!
 # Completing an actual successful pair geometry to rank three
@@ -13,6 +15,8 @@ hierarchy and a total original-host decoded source. The source tolerance
 and terminal class-order cutoff are numerical choices, so an adaptive
 geometric stopping construction can request them before any actual host.
 -/
+
+@[expose] public section
 
 noncomputable section
 

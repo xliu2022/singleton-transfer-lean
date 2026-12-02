@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.ExplicitVolumeFreeFaceRebalance
-import SingletonTransfer.Regularity.VolumeFreeScheduledFaceRebalance
+module
+
+public import SingletonTransfer.Regularity.ExplicitVolumeFreeFaceRebalance
+public import SingletonTransfer.Regularity.VolumeFreeScheduledFaceRebalance
 
 /-! Displayed source tolerances for the actual scheduled volume-free repair. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.FacePartition

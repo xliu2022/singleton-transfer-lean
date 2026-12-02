@@ -1,10 +1,14 @@
-import SingletonTransfer.Palette.RainbowCloning
-import SingletonTransfer.Palette.RainbowDegreeSampling
-import SingletonTransfer.Palette.CoordinateDegreeCloning
-import SingletonTransfer.Palette.AverageCoordinateDegree
+module
+
+public import SingletonTransfer.Palette.RainbowCloning
+public import SingletonTransfer.Palette.RainbowDegreeSampling
+public import SingletonTransfer.Palette.CoordinateDegreeCloning
+public import SingletonTransfer.Palette.AverageCoordinateDegree
 
 /-! Coordinate and average degrees survive rainbow cloning with loss `3/L`.
 No injectivity or symmetry is assumed of the original palette. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

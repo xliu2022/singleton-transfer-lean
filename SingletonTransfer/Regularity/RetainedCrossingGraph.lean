@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.EmbeddedPartiteGraph
-import SingletonTransfer.Regularity.NestedHostRetention
+module
+
+public import SingletonTransfer.Regularity.EmbeddedPartiteGraph
+public import SingletonTransfer.Regularity.NestedHostRetention
 
 /-!
 # Original crossing edges outside the retained partite graph
@@ -10,6 +12,8 @@ classes. Thus its failure to occur in the actual retained graph is charged
 to an actual discarded vertex. Adding local cleaning costs counts every
 deleted original edge without any hidden representation loss.
 -/
+
+@[expose] public section
 
 noncomputable section
 

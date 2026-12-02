@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.PrescribedLabels
+module
+
+public import SingletonTransfer.Regularity.PrescribedLabels
 
 /-!
 # Exact rebalancing of finite labels
@@ -7,6 +9,8 @@ Keep as many points as possible in each old fibre, then allocate the remaining
 points to the deficient fibres. The number of changed labels is at most the
 total excess above the prescribed target sizes.
 -/
+
+@[expose] public section
 
 noncomputable section
 

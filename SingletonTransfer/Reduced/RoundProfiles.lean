@@ -1,4 +1,6 @@
-import SingletonTransfer.Hypergraph.Faces
+module
+
+public import SingletonTransfer.Hypergraph.Faces
 
 /-!
 # Profiles for successive sampling rounds
@@ -6,6 +8,8 @@ import SingletonTransfer.Hypergraph.Faces
 Zero denotes an unsampled class.  Positive labels denote sampling rounds
 and may occur only once in an admissible profile.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Reduced.Rounds
 

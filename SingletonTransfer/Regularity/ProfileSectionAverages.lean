@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ProfileSampling
+module
+
+public import SingletonTransfer.Regularity.ProfileSampling
 
 /-!
 # Exact bad-profile fractions after fixing a lower profile
@@ -7,6 +9,8 @@ Any actual product decomposition of complete profiles splits the uniform
 bad-profile fraction into the average of the conditional top-section
 fractions. This is an exact finite identity, with no alphabet factor.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ComplexCountingTests
-import SingletonTransfer.Regularity.AmplificationParameters
+module
+
+public import SingletonTransfer.Regularity.ComplexCountingTests
+public import SingletonTransfer.Regularity.AmplificationParameters
 
 /-!
 # Common finite test counts
@@ -8,6 +10,8 @@ Repeating the first witness pads any positive face-test count. Individual
 amplification budgets retain their individual counts; one larger regularity
 count supplies all of those tests simultaneously.
 -/
+
+@[expose] public section
 
 noncomputable section
 

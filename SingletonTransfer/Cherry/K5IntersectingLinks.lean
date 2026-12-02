@@ -1,5 +1,7 @@
-import SingletonTransfer.Cherry.K5FiniteAveraging
-import SingletonTransfer.Cherry.K5FiveIndices
+module
+
+public import SingletonTransfer.Cherry.K5FiniteAveraging
+public import SingletonTransfer.Cherry.K5FiveIndices
 
 /-!
 # Two intersecting pairs of inhabited links force all ten edges
@@ -9,6 +11,8 @@ ordered pair of row indices, and then finds a double occurrence in the
 remaining pair class.  Every edge of the resulting five-index witness is
 spelled out below.
 -/
+
+@[expose] public section
 
 noncomputable section
 

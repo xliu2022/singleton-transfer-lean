@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.ChannelDeviation
+module
+
+public import SingletonTransfer.Weighted.ChannelDeviation
 
 /-! # Centered and uncentered squared norms of actual finite channels -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedChannel
 

@@ -1,8 +1,12 @@
-import SingletonTransfer.Cherry.ReducedCriterion
-import SingletonTransfer.Density.DirectedWeightedSeeds
-import SingletonTransfer.Density.DirectedBlowup
+module
+
+public import SingletonTransfer.Cherry.ReducedCriterion
+public import SingletonTransfer.Density.DirectedWeightedSeeds
+public import SingletonTransfer.Density.DirectedBlowup
 
 /-! Directed weighted seeds force genuine reduced copies through the proved cherry count. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry

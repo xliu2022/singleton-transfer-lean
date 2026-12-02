@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ComplexProfileRestriction
+module
+
+public import SingletonTransfer.Regularity.ComplexProfileRestriction
 
 /-!
 # Reading an entire local subprofile from a larger actual profile
@@ -7,6 +9,8 @@ A repaired source may decode from both its lower boundary and its own
 top label. Reading the complete subprofile retains both pieces on the
 same actual subface, with no independent or inconsistent label choices.
 -/
+
+@[expose] public section
 
 noncomputable section
 

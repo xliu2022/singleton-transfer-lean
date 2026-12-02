@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.SelectorGeometry
-import SingletonTransfer.Weighted.SetSections
-import SingletonTransfer.Weighted.ProductIndependentSets
+module
+
+public import SingletonTransfer.Palette.SelectorGeometry
+public import SingletonTransfer.Weighted.SetSections
+public import SingletonTransfer.Weighted.ProductIndependentSets
 
 /-!
 # Root fibers and bad lines in the selector
@@ -10,6 +12,8 @@ all source colors `V i`. Keeping these types separate retains colors of weight
 zero in the bad-line argument. Tuple completion turns repeated target roots
 into zero entries of the relevant product kernel.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

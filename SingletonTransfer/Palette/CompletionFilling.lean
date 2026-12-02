@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.UniformCompletionSections
-import SingletonTransfer.Regularity.ProductCutMeanAbsolute
-import SingletonTransfer.Regularity.TypeMapCollisions
+module
+
+public import SingletonTransfer.Palette.UniformCompletionSections
+public import SingletonTransfer.Regularity.ProductCutMeanAbsolute
+public import SingletonTransfer.Regularity.TypeMapCollisions
 
 /-!
 # Filling the exceptional completion lines
@@ -9,6 +11,8 @@ Filling every low-degree line gives full completion degree. If only an
 alpha fraction of input pairs are exceptional in each position, the
 actual uniform absolute error is at most three alpha.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

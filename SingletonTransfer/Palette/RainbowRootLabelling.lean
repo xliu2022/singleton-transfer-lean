@@ -1,9 +1,13 @@
-import SingletonTransfer.Palette.RainbowCloning
-import SingletonTransfer.Palette.RootLabellingPullback
-import Mathlib.Combinatorics.Pigeonhole
+module
+
+public import SingletonTransfer.Palette.RainbowCloning
+public import SingletonTransfer.Palette.RootLabellingPullback
+public import Mathlib.Combinatorics.Pigeonhole
 
 /-! Sufficiently many rainbow clones reflect maps into the root class.
 The threshold is the manuscript's `(q+1)*(h-1)+1`. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

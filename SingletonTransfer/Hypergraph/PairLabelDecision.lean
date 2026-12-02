@@ -1,7 +1,11 @@
-import SingletonTransfer.Hypergraph.PairRootLabels
-import Mathlib.Data.Nat.Find
+module
+
+public import SingletonTransfer.Hypergraph.PairRootLabels
+public import Mathlib.Data.Nat.Find
 
 /-! Finite decisions and a terminating size search for the stronger pair-label compiler. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

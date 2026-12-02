@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.RankHostGeometrySourceAlternative
+module
+
+public import SingletonTransfer.Regularity.RankHostGeometrySourceAlternative
 
 /-!
 # Actual source progress and retained-host invariants at every rank
@@ -8,6 +10,8 @@ the fixed original source, genuinely nested retained vertices, and its
 uniform strict gain. The invariant allows tests and every rank error to
 depend on the full final alphabet and actual number of retained classes.
 -/
+
+@[expose] public section
 
 noncomputable section
 

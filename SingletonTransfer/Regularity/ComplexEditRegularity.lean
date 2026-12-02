@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ComplexLabelEdits
-import SingletonTransfer.Regularity.FaceTestAmbientEdits
+module
+
+public import SingletonTransfer.Regularity.ComplexLabelEdits
+public import SingletonTransfer.Regularity.FaceTestAmbientEdits
 
 /-!
 # Regular hierarchies after actual label changes
@@ -9,6 +11,8 @@ does not need to be assumed separately. Combining that bound with actual
 own-label edits preserves regularity on every face. For a regular initial
 hierarchy, the existing counting theorem supplies all initial volumes.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Density.HypergraphSupersaturation
-import SingletonTransfer.Theorems.BlowupSupersaturation
+module
+
+public import SingletonTransfer.Density.HypergraphSupersaturation
+public import SingletonTransfer.Theorems.BlowupSupersaturation
 
 /-!
 # Homomorphisms give actual injective density forcing
@@ -7,6 +9,8 @@ import SingletonTransfer.Theorems.BlowupSupersaturation
 Supersaturation and the complete-grid count replace every homomorphism
 with an injective copy inside a sufficiently large actual blowup.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.TestDensity
 

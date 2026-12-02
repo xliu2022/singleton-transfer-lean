@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.JointHostColourApproximation
-import SingletonTransfer.Regularity.AbsorbedColourRegularity
-import SingletonTransfer.Regularity.DecodedRankExtension
+module
+
+public import SingletonTransfer.Regularity.JointHostColourApproximation
+public import SingletonTransfer.Regularity.AbsorbedColourRegularity
+public import SingletonTransfer.Regularity.DecodedRankExtension
 
 /-!
 # Joint host approximation with an output-dependent next-rank continuation
@@ -20,6 +22,8 @@ closeness, polyad volumes, and the coarse/fine partitions are not inputs.
 The balanced decoded prefix is still a premise of the continuation. This is
 not a construction of that prefix or a full multirank regularity theorem.
 -/
+
+@[expose] public section
 
 noncomputable section
 

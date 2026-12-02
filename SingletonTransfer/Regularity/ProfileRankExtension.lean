@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankExtension
-import SingletonTransfer.Regularity.ComplexProfileSampling
-import SingletonTransfer.Regularity.LocalTopProfileRead
+module
+
+public import SingletonTransfer.Regularity.RankExtension
+public import SingletonTransfer.Regularity.ComplexProfileSampling
+public import SingletonTransfer.Regularity.LocalTopProfileRead
 
 /-!
 # Exact independent coordinates of one hierarchy rank
@@ -9,6 +11,8 @@ A full profile is exactly a lower profile together with one independent
 label on each new top face. This actual equivalence is used both for
 common lower-profile cleaning and for coherent reduced constituents.
 -/
+
+@[expose] public section
 
 noncomputable section
 

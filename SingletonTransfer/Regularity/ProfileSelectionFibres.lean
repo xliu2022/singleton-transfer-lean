@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.ProfileSelection
+module
+
+public import SingletonTransfer.Regularity.ProfileSelection
 
 /-! Disjoint profile fibres may be summed without any alphabet multiplicity in their mass. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.FacePartition

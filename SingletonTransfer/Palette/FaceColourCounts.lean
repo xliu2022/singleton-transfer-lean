@@ -1,9 +1,13 @@
-import SingletonTransfer.Palette.CopyCounts
-import SingletonTransfer.Palette.FaceColouring
-import SingletonTransfer.Weighted.SetSections
-import SingletonTransfer.Weighted.FiniteMeanInstances
+module
+
+public import SingletonTransfer.Palette.CopyCounts
+public import SingletonTransfer.Palette.FaceColouring
+public import SingletonTransfer.Weighted.SetSections
+public import SingletonTransfer.Weighted.FiniteMeanInstances
 
 /-! The probability of a specified ordered graph copy is its full face-palette homomorphism density. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

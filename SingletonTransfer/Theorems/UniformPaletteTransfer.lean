@@ -1,6 +1,8 @@
-import SingletonTransfer.Theorems.UniformObstruction
-import SingletonTransfer.Theorems.RootClassCapacity
-import SingletonTransfer.Weighted.SelectorParametersComputable
+module
+
+public import SingletonTransfer.Theorems.UniformObstruction
+public import SingletonTransfer.Theorems.RootClassCapacity
+public import SingletonTransfer.Weighted.SelectorParametersComputable
 
 /-!
 # The polynomial identity for face-palette capacities
@@ -11,6 +13,8 @@ the polynomial transformation of the input face-palette capacity. This is
 an unconditional capacity statement. Identifying these capacities with the
 standard uniform Turán densities is a separate interface theorem.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.UniformPaletteTransfer
 
@@ -113,7 +117,7 @@ theorem computedThreshold_eq_original (F : ∀ i, KGraph k (V i))
 /-- The output order with its face-colour bound computed from the input. -/
 def effectiveOrder (F : ∀ i, KGraph k (V i)) (hF : ∀ i, (F i).edges.Nonempty)
     (hk : 3 ≤ k) (q : ℕ) (hq : computedThreshold k V ≤ q) : ℕ :=
-  order F hF
+  order (q := q) F hF
     (fun i => (Finset.le_sup (f := fun i => (Fintype.card (V i)).choose (k - 1))
       (Finset.mem_univ i)).trans (le_max_right k _))
     hk (by simpa only [computedThreshold_eq, colourBound] using hq)
@@ -122,7 +126,7 @@ def effectiveOrder (F : ∀ i, KGraph k (V i)) (hF : ∀ i, (F i).edges.Nonempty
 def effectiveGraph (F : ∀ i, KGraph k (V i)) (hF : ∀ i, (F i).edges.Nonempty)
     (hk : 3 ≤ k) (q : ℕ) (hq : computedThreshold k V ≤ q) :
     KGraph k (Fin (effectiveOrder F hF hk q hq)) :=
-  graph F hF
+  graph (q := q) F hF
     (fun i => (Finset.le_sup (f := fun i => (Fintype.card (V i)).choose (k - 1))
       (Finset.mem_univ i)).trans (le_max_right k _))
     hk (by simpa only [computedThreshold_eq, colourBound] using hq)

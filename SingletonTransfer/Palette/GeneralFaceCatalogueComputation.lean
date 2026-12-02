@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.GeneralFiniteRealization
-import SingletonTransfer.Palette.HigherFaceCloneCatalogue
-import SingletonTransfer.Constructions.EffectiveMixedTree
+module
+
+public import SingletonTransfer.Palette.GeneralFiniteRealization
+public import SingletonTransfer.Palette.HigherFaceCloneCatalogue
+public import SingletonTransfer.Constructions.EffectiveMixedTree
 
 /-!
 # The exact bounded face catalogue and its products as executable data
@@ -9,6 +11,8 @@ Membership is decided by the rational marginal solver. The finite list is
 duplicated and sorted by natural-number encodings, so its ordinal index
 does not use a choice of an enumeration.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FaceCatalogue
 

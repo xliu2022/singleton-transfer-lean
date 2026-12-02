@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.PartiteBasic
-import SingletonTransfer.Hypergraph.CliqueTests
-import SingletonTransfer.Regularity.Relative
+module
+
+public import SingletonTransfer.Regularity.PartiteBasic
+public import SingletonTransfer.Hypergraph.CliqueTests
+public import SingletonTransfer.Regularity.Relative
 
 /-!
 # Partite relations and actual clique counts
@@ -10,6 +12,8 @@ union of all clusters. Crossing clique assignments correspond exactly to
 its unordered cliques with the prescribed cluster support. All cardinality
 and relative-density comparisons below use this explicit correspondence.
 -/
+
+@[expose] public section
 
 noncomputable section
 

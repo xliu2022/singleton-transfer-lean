@@ -1,6 +1,8 @@
-import SingletonTransfer.Reduced.ConditionalSamplingBounds
-import SingletonTransfer.Palette.RainbowDegreeSampling
-import SingletonTransfer.Density.SamplingPair
+module
+
+public import SingletonTransfer.Reduced.ConditionalSamplingBounds
+public import SingletonTransfer.Palette.RainbowDegreeSampling
+public import SingletonTransfer.Density.SamplingPair
 
 /-!
 # Round collisions after fixing one occurrence
@@ -9,6 +11,8 @@ In a ternary constituent, fixing one round leaves three possible pair
 collisions. Each has probability `1/r`, so their total contribution is
 at most `3/r` for every prescribed round.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.DirectedCatalogueUpper
-import SingletonTransfer.Density.EffectiveDirectedPinnedSampling
+module
+
+public import SingletonTransfer.Density.DirectedCatalogueUpper
+public import SingletonTransfer.Density.EffectiveDirectedPinnedSampling
 
 /-! A computable rational guard order gives the actual catalogue density upper bound. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette.DirectedGuardCatalogue
 

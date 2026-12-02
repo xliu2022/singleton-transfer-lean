@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.IndependentMarginals
+module
+
+public import SingletonTransfer.Weighted.IndependentMarginals
 
 /-! A positive constrained mass above the collision budget gives a supported injection. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedKernel

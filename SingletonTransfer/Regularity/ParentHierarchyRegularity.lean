@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.ParentProfileTransport
-import SingletonTransfer.Regularity.TypeMapTests
-import SingletonTransfer.Regularity.VertexClassRegularity
+module
+
+public import SingletonTransfer.Regularity.ParentProfileTransport
+public import SingletonTransfer.Regularity.TypeMapTests
+public import SingletonTransfer.Regularity.VertexClassRegularity
 
 /-!
 # Regularity on the crossing faces of an actual child hierarchy
@@ -12,6 +14,8 @@ loss is exactly the reciprocal of the supplied actual boundary-volume
 ratio. Only parent-crossing faces are asserted regular; collision faces
 are left for the separate hierarchy completion construction.
 -/
+
+@[expose] public section
 
 noncomputable section
 

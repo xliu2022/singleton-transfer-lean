@@ -1,9 +1,11 @@
-import SingletonTransfer.Palette.GuardedCatalogue
-import SingletonTransfer.Theorems.CatalogueCapacity
-import SingletonTransfer.Theorems.DenseObstruction
-import SingletonTransfer.Theorems.ProductSelector
-import SingletonTransfer.Theorems.WeightedPreparation
-import SingletonTransfer.Hypergraph.Uniform
+module
+
+public import SingletonTransfer.Palette.GuardedCatalogue
+public import SingletonTransfer.Theorems.CatalogueCapacity
+public import SingletonTransfer.Theorems.DenseObstruction
+public import SingletonTransfer.Theorems.ProductSelector
+public import SingletonTransfer.Theorems.WeightedPreparation
+public import SingletonTransfer.Hypergraph.Uniform
 
 /-!
 # The finite product obstruction
@@ -14,6 +16,8 @@ root-class capacity receives a guard factor, while the selector prevents
 the product from mapping to any member of the root-deletion class.
 The symmetric version is an actual simple uniform hypergraph.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette.GuardedCatalogue
 

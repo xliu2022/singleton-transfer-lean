@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.HierarchyExistence
+module
+
+public import SingletonTransfer.Regularity.HierarchyExistence
 
 /-!
 Kernel applications of full prescribed-parameter hierarchy existence.
 The requested final errors need not themselves satisfy the counting budget;
 the construction's smaller internal errors supply all profile realizations.
 -/
+
+@[expose] public section
 
 noncomputable section
 

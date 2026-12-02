@@ -1,6 +1,10 @@
-import SingletonTransfer.Cherry.K5BicolouredModel
+module
+
+public import SingletonTransfer.Cherry.K5BicolouredModel
 
 /-! The four first neighbours, with a large common blue 23-neighbourhood. -/
+
+@[expose] public section
 
 noncomputable section
 

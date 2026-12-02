@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.Faces
-import SingletonTransfer.Reduced.Homogeneous
+module
+
+public import SingletonTransfer.Hypergraph.Faces
+public import SingletonTransfer.Reduced.Homogeneous
 
 /-!
 # Finite reduced hypergraphs
@@ -13,6 +15,8 @@ one label in every target face class. Only choices on the embedded graph are
 constrained. Extending the other choices is harmless because classes are
 nonempty. In particular, isolated vertices of the original graph are retained.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

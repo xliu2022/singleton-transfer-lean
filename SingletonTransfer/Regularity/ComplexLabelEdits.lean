@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.AssignmentCylinderCounts
-import SingletonTransfer.Regularity.ComplexProfiles
-import SingletonTransfer.Regularity.LabelEditBounds
+module
+
+public import SingletonTransfer.Regularity.AssignmentCylinderCounts
+public import SingletonTransfer.Regularity.ComplexProfiles
+public import SingletonTransfer.Regularity.LabelEditBounds
 
 /-!
 # Propagating actual multilayer label changes
@@ -11,6 +13,8 @@ so its local relative size is unchanged in a larger assignment space.
 These exact counts control individual profile fibers, coherent relations,
 and the lower domains on which higher-rank regularity is measured.
 -/
+
+@[expose] public section
 
 noncomputable section
 

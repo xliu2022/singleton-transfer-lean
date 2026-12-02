@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ParentCrossingFaces
+module
+
+public import SingletonTransfer.Regularity.ParentCrossingFaces
 
 /-!
 # Actual assignments under a possibly noninjective parent map
@@ -8,6 +10,8 @@ types are distinct, the coordinate embeddings nevertheless give an actual
 embedding into the old image face. These embeddings commute with every
 subface restriction and retain the images of the actual child coordinates.
 -/
+
+@[expose] public section
 
 noncomputable section
 

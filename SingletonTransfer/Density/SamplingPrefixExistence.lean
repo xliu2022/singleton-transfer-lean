@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.SamplingPrefixConditional
+module
+
+public import SingletonTransfer.Density.SamplingPrefixConditional
 
 /-! One actual sample preserves every neighborhood in any finite collection of prefix systems. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.SamplingProbability

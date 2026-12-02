@@ -1,5 +1,7 @@
-import SingletonTransfer.Reduced.Palette
-import SingletonTransfer.Palette.ClassCapacity
+module
+
+public import SingletonTransfer.Reduced.Palette
+public import SingletonTransfer.Palette.ClassCapacity
 
 /-!
 # Capacity bounds with a fixed reduced class size
@@ -9,6 +11,8 @@ fixed class size into one palette. Avoidance of every forbidden graph makes
 that palette deficient in every vertex order, and its Lagrangian bounds the
 original constituent density.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ReducedGraph
 

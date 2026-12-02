@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.RectangularPiKernel
-import SingletonTransfer.Weighted.BoxMean
+module
+
+public import SingletonTransfer.Weighted.RectangularPiKernel
+public import SingletonTransfer.Weighted.BoxMean
 
 /-!
 # Actual open-coordinate derivatives of a finite tensor channel
@@ -8,6 +10,8 @@ The output type records one coordinate left open and the channel outputs in
 all other coordinates. A recursive disjoint sum gives each coordinate once.
 The derivative is an actual linear map between finite function spaces.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check source freshness, export principal proof closures, and recheck from empty."""
 import hashlib,json,os,pathlib,re,shutil,subprocess,time
+from module_artifacts import artifacts_match
 
 root=pathlib.Path(__file__).resolve().parents[1]
 report=root/'verification/kernel-replay.json'
@@ -49,7 +50,7 @@ def check_freshness():
             stop('preflight_failed','Module was not verified without warnings: '+module)
         if not source.is_file() or digest(source)!=row.get('source_sha256'):
             stop('preflight_failed','Source differs from the verified build: '+module)
-        if not compiled.is_file() or digest(compiled)!=row.get('olean_sha256'):
+        if not artifacts_match(row,compiled):
             stop('preflight_failed','Compiled artifact differs from the verified build: '+module)
 
 check_freshness()

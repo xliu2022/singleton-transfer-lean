@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.SamplingCounting
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Tactic.FieldSimp
+module
+
+public import SingletonTransfer.Density.SamplingCounting
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Tactic.FieldSimp
 
 /-! Splitting off two independent sample coordinates and counting collisions. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.SamplingProbability

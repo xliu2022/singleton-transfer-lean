@@ -1,6 +1,8 @@
-import SingletonTransfer.Weighted.BoxMean
-import SingletonTransfer.Weighted.EmpiricalSampling
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import SingletonTransfer.Weighted.BoxMean
+public import SingletonTransfer.Weighted.EmpiricalSampling
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 
 /-!
 # Empirical block averages under homogeneous two-slot laws
@@ -9,6 +11,8 @@ The second moment estimate uses the actual finite averages. Diagonal
 sample positions cost `1/M` in each block; all remaining terms are
 controlled by the specified two-slot expectations.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedKernel

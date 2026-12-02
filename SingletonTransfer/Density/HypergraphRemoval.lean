@@ -1,10 +1,12 @@
-import SingletonTransfer.Density.Removal
-import SingletonTransfer.Hypergraph.PartiteCopyInstances
-import SingletonTransfer.Regularity.HostHierarchyConstructionAllRanks
-import SingletonTransfer.Regularity.RankCleanedCopyContradiction
-import SingletonTransfer.Regularity.FixedBoundaryCopyBudget
-import SingletonTransfer.Regularity.RankOriginalHostErrorBudget
-import SingletonTransfer.Regularity.RankSourceInstanceTransport
+module
+
+public import SingletonTransfer.Density.Removal
+public import SingletonTransfer.Hypergraph.PartiteCopyInstances
+public import SingletonTransfer.Regularity.HostHierarchyConstructionAllRanks
+public import SingletonTransfer.Regularity.RankCleanedCopyContradiction
+public import SingletonTransfer.Regularity.FixedBoundaryCopyBudget
+public import SingletonTransfer.Regularity.RankOriginalHostErrorBudget
+public import SingletonTransfer.Regularity.RankSourceInstanceTransport
 
 /-!
 # Actual quantitative hypergraph removal in every uniformity at least three
@@ -16,6 +18,8 @@ copies by actual strong counting, contradicting the chosen copy cutoff.
 The finite partite-to-ordinary conversion then gives ordinary removal.
 All numerical parameters precede the host, and isolated vertices remain.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.RefinementEnergy
+module
+
+public import SingletonTransfer.Regularity.RefinementEnergy
 
 /-!
 # Energy increments from cellwise witnesses
@@ -9,6 +11,8 @@ square norm equal to their total mass. This gives an energy increment
 proportional to the mass of irregular cells once all witnesses are measurable
 in the refined partition.
 -/
+
+@[expose] public section
 
 noncomputable section
 

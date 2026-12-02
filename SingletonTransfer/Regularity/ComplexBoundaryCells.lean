@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ComplexProfiles
+module
+
+public import SingletonTransfer.Regularity.ComplexProfiles
 
 /-!
 # Actual cells above a fixed lower boundary
@@ -8,6 +10,8 @@ The resulting actual cells partition precisely the original lower domain.
 If complete profiles are realized, every one of these cells is nonempty,
 so their number is exactly the size of the face alphabet.
 -/
+
+@[expose] public section
 
 noncomputable section
 

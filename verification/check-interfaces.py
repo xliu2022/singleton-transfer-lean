@@ -7,9 +7,12 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+import sys
 import time
 
 root = Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(root/'scripts'))
+from module_artifacts import artifacts_match
 lean = Path(os.environ.get('LEAN_BIN') or shutil.which('lean') or '')
 if not lean.is_file():
     raise SystemExit('Activate the pinned Lean toolchain or set LEAN_BIN.')
@@ -25,7 +28,7 @@ if not build.get('axiom_audit_passed'):
 for row in build['modules']:
     source = root.joinpath(*row['module'].split('.')).with_suffix('.lean')
     compiled = (root/'.lake/verification/lib/lean').joinpath(*row['module'].split('.')).with_suffix('.olean')
-    if row['returncode'] or row['warnings'] or digest(source) != row['source_sha256'] or digest(compiled) != row['olean_sha256']:
+    if row['returncode'] or row['warnings'] or digest(source) != row['source_sha256'] or not artifacts_match(row, compiled):
         raise SystemExit('Source or artifact differs from verified build: '+row['module'])
 
 env = os.environ.copy()

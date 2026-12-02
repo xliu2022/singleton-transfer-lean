@@ -1,6 +1,8 @@
-import SingletonTransfer.Reduced.CoordinateDensity
-import SingletonTransfer.Reduced.RoundProfiles
-import SingletonTransfer.Reduced.ConditionalSamplingBounds
+module
+
+public import SingletonTransfer.Reduced.CoordinateDensity
+public import SingletonTransfer.Reduced.RoundProfiles
+public import SingletonTransfer.Reduced.ConditionalSamplingBounds
 
 /-!
 # The two invariants for minimum-degree contraction
@@ -9,6 +11,8 @@ At each admissible mixed-round profile, almost every original color has
 the desired degree, and every already sampled occurrence has that degree.
 The total loss grows only with the fixed number of rounds.
 -/
+
+@[expose] public section
 
 noncomputable section
 

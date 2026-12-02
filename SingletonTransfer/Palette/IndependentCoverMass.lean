@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.RootCollisionMass
-import SingletonTransfer.Palette.RootForcing
+module
+
+public import SingletonTransfer.Palette.RootCollisionMass
+public import SingletonTransfer.Palette.RootForcing
 
 /-!
 # Mass budgets for unions of independent color sets
@@ -9,6 +11,8 @@ classes contained in the given independent sets. The exact collision
 bound and finite Cauchy--Schwarz control its total mass by both the number
 of sets and the square root of that number.
 -/
+
+@[expose] public section
 
 noncomputable section
 

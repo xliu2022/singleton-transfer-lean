@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.TypeMapCollisions
+module
+
+public import SingletonTransfer.Regularity.TypeMapCollisions
 
 /-!
 # Actual hypergraph embeddings along repeated cluster types
@@ -7,6 +9,8 @@ A locally satisfying assignment gives an actual embedding once collisions
 among repeated types are removed. Every source vertex, including isolated
 vertices, is retained and has the prescribed cluster projection.
 -/
+
+@[expose] public section
 
 noncomputable section
 

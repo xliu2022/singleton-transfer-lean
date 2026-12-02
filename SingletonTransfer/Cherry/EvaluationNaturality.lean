@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.ReferencePalette
-import SingletonTransfer.Cherry.ObservationCounts
+module
+
+public import SingletonTransfer.Cherry.ReferencePalette
+public import SingletonTransfer.Cherry.ObservationCounts
 
 /-! Ordered restrictions preserve the actual completion, homogeneity, and count data. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.EvaluationModel

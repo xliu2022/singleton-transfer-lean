@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FaceRegularityBound
-import Mathlib.Data.Finset.Lattice.Fold
+module
+
+public import SingletonTransfer.Regularity.FaceRegularityBound
+public import Mathlib.Data.Finset.Lattice.Fold
 
 /-!
 # Bounds for a test count depending on the output partition
@@ -8,6 +10,8 @@ An arbitrary schedule may depend on the entire vector of face-class sizes.
 Its maximum over the finite box `[0,s]` controls every partition with at most
 `s` classes on each face. This bound imposes no monotonicity on the schedule.
 -/
+
+@[expose] public section
 
 noncomputable section
 

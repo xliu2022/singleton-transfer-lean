@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.UnaryProductRegularityStep
-import SingletonTransfer.Regularity.TwoScaleFaceRegularity
+module
+
+public import SingletonTransfer.Regularity.UnaryProductRegularityStep
+public import SingletonTransfer.Regularity.TwoScaleFaceRegularity
 
 /-!
 # Bounded coarse/fine rectangle regularity on a common vertex partition
@@ -11,6 +13,8 @@ precede the finite vertex set and the relations. This quantifier order
 supports finite-domain satisfiability tests without a circular choice of
 counting error after the template has been bounded.
 -/
+
+@[expose] public section
 
 noncomputable section
 

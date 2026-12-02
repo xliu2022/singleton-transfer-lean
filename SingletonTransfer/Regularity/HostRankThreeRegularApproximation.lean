@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.HostRankThreeSourceStabilization
-import SingletonTransfer.Regularity.PairHostCrossingCoverage
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Regularity.HostRankThreeSourceStabilization
+public import SingletonTransfer.Regularity.PairHostCrossingCoverage
+public import SingletonTransfer.Weighted.SetSections
 
 /-!
 # Actual original-host rank-three regular approximation
@@ -11,6 +13,8 @@ the original host denominator. The existing source approximation supplies
 the same geometry and source together with the combined error bound;
 all numerical choices retain their original quantifier order.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Density.VertexPairDeficit
-import SingletonTransfer.Density.FaceSamplingBounds
+module
+
+public import SingletonTransfer.Density.VertexPairDeficit
+public import SingletonTransfer.Density.FaceSamplingBounds
 
 /-!
 # Simultaneous vertex–pair density of an actual face coloring
@@ -9,6 +11,8 @@ has exponentially small upper tail at scale `n^3`, while its expectation
 is small by the conditional link estimate. A finite union bound therefore
 produces one coloring satisfying every vertex–pair test at once.
 -/
+
+@[expose] public section
 
 noncomputable section
 

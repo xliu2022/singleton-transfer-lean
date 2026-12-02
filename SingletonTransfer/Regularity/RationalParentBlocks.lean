@@ -1,8 +1,12 @@
-import SingletonTransfer.Regularity.UniformParentBlocks
-import Mathlib.Data.Rat.Floor
+module
+
+public import SingletonTransfer.Regularity.UniformParentBlocks
+public import Mathlib.Data.Rat.Floor
 
 /-! Explicit rational monochromatic-block complexity, before every
 terminal class-order and divisibility request. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.ParentBlocks
 

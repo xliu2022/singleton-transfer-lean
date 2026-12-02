@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.UnaryProductRegularity
-import Mathlib.Data.Rat.Floor
+module
+
+public import SingletonTransfer.Regularity.UnaryProductRegularity
+public import Mathlib.Data.Rat.Floor
 
 /-!
 # Executable bounds for common unary product regularity
@@ -8,6 +10,8 @@ Rational input schedules give a wholly integer recurrence. The actual
 partitions remain mathematical witnesses; their uniform complexity bound
 is the value of the executable recurrence defined here.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

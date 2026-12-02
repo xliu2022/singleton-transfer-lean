@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.CherryCountingCriterion
-import SingletonTransfer.Palette.ManuscriptIncidenceCounts
+module
+
+public import SingletonTransfer.Density.CherryCountingCriterion
+public import SingletonTransfer.Palette.ManuscriptIncidenceCounts
 
 /-! The weighted seed sum in the manuscript's literal `(ij,ik,jk)`
 coordinates, on actual edge-shadow colours and all original vertex orders. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

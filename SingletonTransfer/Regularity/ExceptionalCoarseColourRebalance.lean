@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.CoarseColourRebalance
+module
+
+public import SingletonTransfer.Regularity.CoarseColourRebalance
 
 /-!
 # Rebalancing with actual exceptional fine cells
@@ -9,6 +11,8 @@ coarse test pays the good-cell discrepancy and rounding costs, plus the
 actual number of bad points in its coarse cell. No density-shift cost is
 charged on the bad cells.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Hypergraph.PairRootLabels
+module
+
+public import SingletonTransfer.Hypergraph.PairRootLabels
 
 /-! The full face-label dichotomy excludes directed join partitions in every vertex order. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.KGraph

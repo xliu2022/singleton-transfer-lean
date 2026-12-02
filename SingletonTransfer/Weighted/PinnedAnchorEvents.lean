@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.PinnedJointMoments
+module
+
+public import SingletonTransfer.Weighted.PinnedJointMoments
 
 /-! # Actual anchored membership mass in the experiment with prescribed pins -/
+
+@[expose] public section
 
 noncomputable section
 

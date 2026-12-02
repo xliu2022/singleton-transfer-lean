@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FixedEnergyFaceRebalance
-import SingletonTransfer.Regularity.SmallCoarseRepair
+module
+
+public import SingletonTransfer.Regularity.FixedEnergyFaceRebalance
+public import SingletonTransfer.Regularity.SmallCoarseRepair
 
 /-!
 # Face-colour rebalancing without a coarse-volume lower bound
@@ -14,6 +16,8 @@ The source regularity tolerance is chosen before the fine-label bound
 and the face-test count. The explicit energy tolerance depends only on
 the desired edit budget and the number of colours.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,8 +1,10 @@
-import SingletonTransfer.Density.Ordinary
-import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Data.Finset.Lattice.Fold
-import Mathlib.Topology.Order.Basic
-import Mathlib.Topology.Algebra.Ring.Real
+module
+
+public import SingletonTransfer.Density.Ordinary
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Data.Finset.Lattice.Fold
+public import Mathlib.Topology.Order.Basic
+public import Mathlib.Topology.Algebra.Ring.Real
 
 /-!
 # Ordinary extremal edge numbers and their limit
@@ -12,6 +14,8 @@ exact average edge density of induced subgraphs. Thus the normalized extremal
 edge counts decrease once the order is at least the uniformity, and converge
 to the ordinary Turán density defined by arbitrarily large free hosts.
 -/
+
+@[expose] public section
 
 noncomputable section
 

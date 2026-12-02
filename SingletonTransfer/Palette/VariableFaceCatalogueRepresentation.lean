@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.VariableFaceCatalogue
+module
+
+public import SingletonTransfer.Palette.VariableFaceCatalogue
 
 /-! # Exact alphabet-bijection representation and retained-index decoding -/
+
+@[expose] public section
 
 noncomputable section
 

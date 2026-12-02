@@ -1,10 +1,14 @@
-import SingletonTransfer.Hypergraph.PinnedLocalCompletion
-import SingletonTransfer.Hypergraph.CategoricalProduct
-import SingletonTransfer.Weighted.PinnedConditionalProduct
-import SingletonTransfer.Weighted.ProductMeanLoss
-import SingletonTransfer.Weighted.TwoPositionFill
+module
+
+public import SingletonTransfer.Hypergraph.PinnedLocalCompletion
+public import SingletonTransfer.Hypergraph.CategoricalProduct
+public import SingletonTransfer.Weighted.PinnedConditionalProduct
+public import SingletonTransfer.Weighted.ProductMeanLoss
+public import SingletonTransfer.Weighted.TwoPositionFill
 
 /-! # Actual completion laws in a product when the two reserved pins differ in coordinate -/
+
+@[expose] public section
 
 noncomputable section
 

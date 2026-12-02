@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.CardinalUniformSourceRebalance
-import SingletonTransfer.Regularity.ExplicitCoarseRebalance
+module
+
+public import SingletonTransfer.Regularity.CardinalUniformSourceRebalance
+public import SingletonTransfer.Regularity.ExplicitCoarseRebalance
 
 /-!
 # Actual colour rebalancing charged to its individual energy increments
@@ -9,6 +11,8 @@ construction. The remaining edit cost is the sum of chosen square roots
 of the individual colour energy increments. This allows a later sum over
 all constituents without replacing every increment by their total.
 -/
+
+@[expose] public section
 
 noncomputable section
 

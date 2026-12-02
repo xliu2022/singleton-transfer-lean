@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.FaceUniversalOrdinal
-import SingletonTransfer.Constructions.EffectiveMixedTree
+module
+
+public import SingletonTransfer.Palette.FaceUniversalOrdinal
+public import SingletonTransfer.Constructions.EffectiveMixedTree
 
 /-!
 # Ordinary executable universal face assignments
@@ -8,6 +10,8 @@ Every finite pattern receives its own block. A face contained in one block
 reads that block's prescribed label; all remaining faces receive a fixed
 computable default. No search or choice of a witness enters these data.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FacePalette
 

@@ -1,9 +1,11 @@
-import SingletonTransfer.Cherry.K5CleaningSample
-import SingletonTransfer.Cherry.K5SampledConstituents
-import SingletonTransfer.Palette.UniformCompletionSections
-import SingletonTransfer.Reduced.CompletionDegree
-import SingletonTransfer.Reduced.Projection
-import SingletonTransfer.Reduced.SamplingProducts
+module
+
+public import SingletonTransfer.Cherry.K5CleaningSample
+public import SingletonTransfer.Cherry.K5SampledConstituents
+public import SingletonTransfer.Palette.UniformCompletionSections
+public import SingletonTransfer.Reduced.CompletionDegree
+public import SingletonTransfer.Reduced.Projection
+public import SingletonTransfer.Reduced.SamplingProducts
 
 /-!
 # From almost all completion lines to an actual dense sample
@@ -13,6 +15,8 @@ constituent alphabet.  Independent labelled samples in the actual pair
 classes retain every completion line.  Projection preserves every
 forbidden reduced embedding.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,16 +1,20 @@
-import SingletonTransfer.Hypergraph.Faces
-import SingletonTransfer.Palette.CliqueSampling
-import SingletonTransfer.Weighted.BoxMean
-import SingletonTransfer.Weighted.CliqueMarginals
-import SingletonTransfer.Weighted.Sections
-import SingletonTransfer.Weighted.CoordinateSlices
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Hypergraph.Faces
+public import SingletonTransfer.Palette.CliqueSampling
+public import SingletonTransfer.Weighted.BoxMean
+public import SingletonTransfer.Weighted.CliqueMarginals
+public import SingletonTransfer.Weighted.Sections
+public import SingletonTransfer.Weighted.CoordinateSlices
+public import SingletonTransfer.Weighted.SetSections
 
 /-! # Consistent clique sampling from a single random hypergraph
 
 The same graph is used for every face of a sampled tuple. The failure union
 bound counts unordered position faces, so its coefficient is exactly binomial.
 -/
+
+@[expose] public section
 
 noncomputable section
 

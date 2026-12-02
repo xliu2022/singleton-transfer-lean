@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.DirectedGuardCatalogue
+module
+
+public import SingletonTransfer.Palette.DirectedGuardCatalogue
 
 /-! Every actual disjoint core and guard extension is represented in the finite catalogue. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette.DirectedGuardCatalogue

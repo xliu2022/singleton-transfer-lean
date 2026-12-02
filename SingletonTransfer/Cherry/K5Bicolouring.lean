@@ -1,7 +1,11 @@
-import SingletonTransfer.Reduced.CompletionDegree
-import SingletonTransfer.Hypergraph.CliqueFive
+module
+
+public import SingletonTransfer.Reduced.CompletionDegree
+public import SingletonTransfer.Hypergraph.CliqueFive
 
 /-! Two colours on each genuine reduced pair class, with monochromatic cherry degrees. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Cherry
 

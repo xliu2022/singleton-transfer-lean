@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.Relative
-import Mathlib.Data.Finset.Lattice.Fold
+module
+
+public import SingletonTransfer.Regularity.Relative
+public import Mathlib.Data.Finset.Lattice.Fold
 
 /-!
 # Positive lower-error choices for counting and test conversion
@@ -9,6 +11,8 @@ The counting budget uses `1 + sum(weights)`, so it also covers an empty
 family of lower layers. All choices are pointwise in the output parameter
 vector; no monotonicity of the prescribed functions is used.
 -/
+
+@[expose] public section
 
 noncomputable section
 

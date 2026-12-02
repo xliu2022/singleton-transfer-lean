@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.CompatibilityMass
-import SingletonTransfer.Palette.OptimalSupport
-import SingletonTransfer.Weighted.MixingKernel
+module
+
+public import SingletonTransfer.Palette.CompatibilityMass
+public import SingletonTransfer.Palette.OptimalSupport
+public import SingletonTransfer.Weighted.MixingKernel
 
 /-!
 # The compatibility kernel of an optimal palette weight
@@ -10,6 +12,8 @@ positive support. Applying the dense-relation construction then produces a
 symmetric supported kernel with the prescribed stationary measure and the
 `3ε` mean-zero bound.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

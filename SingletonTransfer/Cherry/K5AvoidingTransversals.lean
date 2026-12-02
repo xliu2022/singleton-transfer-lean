@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.K5SampledConstituents
+module
+
+public import SingletonTransfer.Cherry.K5SampledConstituents
 
 /-! The inhabited-transversal selection theorem with simultaneous
 avoidance of arbitrary rare cherries. Parameters precede the alphabet. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.K5Sampling

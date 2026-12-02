@@ -1,9 +1,13 @@
-import SingletonTransfer.Weighted.IndependentMarginals
-import SingletonTransfer.Weighted.FixedProductWeight
-import SingletonTransfer.Reduced.SamplingBasic
-import Mathlib.Data.Finset.Prod
+module
+
+public import SingletonTransfer.Weighted.IndependentMarginals
+public import SingletonTransfer.Weighted.FixedProductWeight
+public import SingletonTransfer.Reduced.SamplingBasic
+public import Mathlib.Data.Finset.Prod
 
 /-! # Sharp collision bounds, including a prescribed uniform coordinate -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.DegreeGuardSampleSize
-import SingletonTransfer.Palette.DegreeGuardWeights
-import SingletonTransfer.Palette.CountsUniformProjection
+module
+
+public import SingletonTransfer.Palette.DegreeGuardSampleSize
+public import SingletonTransfer.Palette.DegreeGuardWeights
+public import SingletonTransfer.Palette.CountsUniformProjection
 
 /-!
 # Bounded uniformly weighted degree guards
@@ -11,6 +13,8 @@ rainbow palette of bounded order. The bound is an explicit integer
 function and every output has genuine maps to and from the required
 original relations.
 -/
+
+@[expose] public section
 
 noncomputable section
 

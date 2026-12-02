@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.CardinalUniformFaceSplit
-import SingletonTransfer.Regularity.FiberRegularSplit
+module
+
+public import SingletonTransfer.Regularity.CardinalUniformFaceSplit
+public import SingletonTransfer.Regularity.FiberRegularSplit
 
 /-!
 # Fibre splitting before the index type
@@ -8,6 +10,8 @@ One numerical bound on the number of vertex classes suffices to choose a
 cutoff for all actual finite index types and all later old-fibre label types.
 The individual fibre splittings are glued into one total assignment label.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,8 +1,10 @@
-import Mathlib.Basic.Real.Basic
-import Mathlib.Topology.Algebra.Ring.Real
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Topology.Algebra.Ring.Real
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
 
 /-!
 # The rational density transformation
@@ -11,6 +13,8 @@ The map `psi q a` is Ψ_q(a) in *From forbidden families to single
 forbidden hypergraphs*.  These results prove the scalar part of
 Proposition 7.1 and the algebra used in Theorem 4.25.
 -/
+
+@[expose] public section
 
 noncomputable section
 

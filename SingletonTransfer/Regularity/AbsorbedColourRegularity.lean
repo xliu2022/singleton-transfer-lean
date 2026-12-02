@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.HostColourRepair
+module
+
+public import SingletonTransfer.Regularity.HostColourRepair
 
 /-!
 # Transporting arbitrary regular source colours to absorbed boundaries
@@ -9,6 +11,8 @@ family on its polyads gives the filtered source regularity required by the
 next-rank approximation. No particular repair operation is assumed.
 Empty profiles are included, and no profile-volume lower bound is needed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.RandomCellSplit
+module
+
+public import SingletonTransfer.Regularity.RandomCellSplit
 
 /-!
 # Actual finite cells from random colours
@@ -7,6 +9,8 @@ The random colour map lives on the subtype of an actual finite source set.
 Its fibres are finite subsets of the original ambient type. Tests are
 intersected with the source before applying the finite concentration bound.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.PairHostGeometry
+module
+
+public import SingletonTransfer.Regularity.PairHostGeometry
 
 /-!
 # Three finite numerical coordinates of an actual geometric state
@@ -7,6 +9,8 @@ The finite scheduling box records the number of retained classes, pair
 alphabet and outside alphabet. Vertex class orders are scheduled separately
 backwards and are not part of this forward complexity vector.
 -/
+
+@[expose] public section
 
 noncomputable section
 

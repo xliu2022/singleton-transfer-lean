@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.MonochromaticUnaryCapture
-import SingletonTransfer.Regularity.HostSourceTransport
+module
+
+public import SingletonTransfer.Regularity.MonochromaticUnaryCapture
+public import SingletonTransfer.Regularity.HostSourceTransport
 
 /-!
 # Actual unary and source coordinates under a finite index equivalence
@@ -9,6 +11,8 @@ the constructed child hierarchy need no reindexing. The unary labels are
 read at their actual vertices, and transporting a repaired total source
 back through the vertex equivalence preserves its exact disagreement count.
 -/
+
+@[expose] public section
 
 noncomputable section
 

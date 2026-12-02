@@ -1,7 +1,11 @@
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Data.Fintype.Card
+module
+
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Data.Fintype.Card
 
 /-! Finite clone selection when each pair of labels occurs at most once. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

@@ -1,8 +1,12 @@
-import SingletonTransfer.Weighted.MixingKernel
-import SingletonTransfer.Weighted.TothDenseProduct
-import SingletonTransfer.Reduced.SamplingBasic
+module
+
+public import SingletonTransfer.Weighted.MixingKernel
+public import SingletonTransfer.Weighted.TothDenseProduct
+public import SingletonTransfer.Reduced.SamplingBasic
 
 /-! # Actual stationary mixing kernels from ordinary minimum degree -/
+
+@[expose] public section
 
 noncomputable section
 

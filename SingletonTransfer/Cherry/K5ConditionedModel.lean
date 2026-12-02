@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.K5PairConditioning
-import SingletonTransfer.Cherry.K5BicolouredModel
+module
+
+public import SingletonTransfer.Cherry.K5PairConditioning
+public import SingletonTransfer.Cherry.K5BicolouredModel
 
 /-! Reading a bicoloured incidence system as ten actual conditioned relations. -/
+
+@[expose] public section
 
 noncomputable section
 

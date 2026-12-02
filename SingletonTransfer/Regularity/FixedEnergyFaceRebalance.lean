@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.ExceptionalEnergyRebalance
-import SingletonTransfer.Regularity.SelectedCoarseRebalance
-import SingletonTransfer.Regularity.CoarseRebalanceParameters
-import SingletonTransfer.Regularity.WeakCellExceptionBudget
+module
+
+public import SingletonTransfer.Regularity.ExceptionalEnergyRebalance
+public import SingletonTransfer.Regularity.SelectedCoarseRebalance
+public import SingletonTransfer.Regularity.CoarseRebalanceParameters
+public import SingletonTransfer.Regularity.WeakCellExceptionBudget
 
 /-!
 # Face-colour rebalancing with a fixed energy tolerance
@@ -17,6 +19,8 @@ existential energy tolerance. Supplying the fixed tolerance to the actual
 exceptional-cell construction yields the same global recolouring and
 preserves all points outside the regular large fine cells.
 -/
+
+@[expose] public section
 
 noncomputable section
 

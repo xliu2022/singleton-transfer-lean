@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.ShadowSelectorParameters
-import Mathlib.Data.Nat.Choose.Bounds
+module
+
+public import SingletonTransfer.Palette.ShadowSelectorParameters
+public import Mathlib.Data.Nat.Choose.Bounds
 
 /-!
 # Explicit rational scalar choices for the shadow selector
@@ -8,6 +10,8 @@ The anchor is slightly smaller than the manuscript's fractional-power
 anchor. This permits rational scalar arithmetic while retaining the
 same sufficient bound `q ≥ 2^100 h^8`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

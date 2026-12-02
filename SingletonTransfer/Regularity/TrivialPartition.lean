@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.FaceRefinement
+module
+
+public import SingletonTransfer.Regularity.FaceRefinement
 
 /-!
 # The initial one-class partition on every face
@@ -7,6 +9,8 @@ Nonempty clusters provide an actual assignment on every face. Giving all
 assignments the same label supplies a genuine initial face partition, from
 which bounded relative-regularity constructions can start.
 -/
+
+@[expose] public section
 
 noncomputable section
 

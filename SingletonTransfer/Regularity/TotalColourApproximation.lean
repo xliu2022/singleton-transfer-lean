@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.CardinalUniformColourApproximation
-import SingletonTransfer.Regularity.RankColourApproximation
+module
+
+public import SingletonTransfer.Regularity.CardinalUniformColourApproximation
+public import SingletonTransfer.Regularity.RankColourApproximation
 
 /-!
 # Actual total colour maps on full crossing faces
@@ -9,6 +11,8 @@ whole assignment set to a total colour map. The cutoff is uniform over
 every index type with the specified numerical cardinality bound, and the
 decoder error counts actual assignments in the original domain.
 -/
+
+@[expose] public section
 
 noncomputable section
 

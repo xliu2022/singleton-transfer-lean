@@ -1,8 +1,12 @@
-import SingletonTransfer.Hypergraph.Basic
-import Aesop
-import Mathlib.Data.Fintype.Prod
+module
+
+public import SingletonTransfer.Hypergraph.Basic
+public import Aesop
+public import Mathlib.Data.Fintype.Prod
 
 /-! A finite, symmetric, irreflexive ternary relation defines an unordered three-graph. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ThreeGraph
 

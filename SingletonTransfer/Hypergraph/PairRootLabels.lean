@@ -1,8 +1,12 @@
-import SingletonTransfer.Hypergraph.FaceLabelWitnesses
-import SingletonTransfer.Palette.FaceFamily
-import SingletonTransfer.Constructions.DirectedJoinPartition
+module
+
+public import SingletonTransfer.Hypergraph.FaceLabelWitnesses
+public import SingletonTransfer.Palette.FaceFamily
+public import SingletonTransfer.Constructions.DirectedJoinPartition
 
 /-! Independent root classes on faces, retaining all non-edge faces and all isolated vertices. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

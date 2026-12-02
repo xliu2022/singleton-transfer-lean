@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.UniformCoordinateCapacity
-import SingletonTransfer.Weighted.AlignedSampling
+module
+
+public import SingletonTransfer.Palette.UniformCoordinateCapacity
+public import SingletonTransfer.Weighted.AlignedSampling
 
 /-! An exact uniform list realizing prescribed rational color multiplicities. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

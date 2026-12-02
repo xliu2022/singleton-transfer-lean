@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ComplexCounting
-import SingletonTransfer.Regularity.ComplexRegularity
+module
+
+public import SingletonTransfer.Regularity.ComplexCounting
+public import SingletonTransfer.Regularity.ComplexRegularity
 
 /-!
 # Using the requested clique tests in complex counting
@@ -8,6 +10,8 @@ A single face-intersection test can be repeated to give any positive
 number of tests. Thus regularity at a requested positive test count
 supplies the one-test estimates used by the counting proof.
 -/
+
+@[expose] public section
 
 noncomputable section
 

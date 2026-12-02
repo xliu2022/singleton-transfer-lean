@@ -1,6 +1,10 @@
-import SingletonTransfer.Constructions.MixedTreeRootEmbedding
+module
+
+public import SingletonTransfer.Constructions.MixedTreeRootEmbedding
 
 /-! # Uniform numerical thresholds for genuine mixed-tree root configurations -/
+
+@[expose] public section
 
 noncomputable section
 

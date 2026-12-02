@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.UnaryProductRegularity
-import SingletonTransfer.Regularity.EquitableLabels
-import SingletonTransfer.Reduced.SamplingProducts
+module
+
+public import SingletonTransfer.Regularity.UnaryProductRegularity
+public import SingletonTransfer.Regularity.EquitableLabels
+public import SingletonTransfer.Reduced.SamplingProducts
 
 /-!
 # Actual conditional vertex laws on unary cells
@@ -10,6 +12,8 @@ finite probability law. Product laws are exactly uniform on the matching
 product cell. Relative rectangular regularity therefore supplies absolute
 probability discrepancy independently of every selected cell size.
 -/
+
+@[expose] public section
 
 noncomputable section
 

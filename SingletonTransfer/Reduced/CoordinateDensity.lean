@@ -1,6 +1,8 @@
-import SingletonTransfer.Reduced.MixedRounds
-import SingletonTransfer.Weighted.CoordinateSampling
-import SingletonTransfer.Palette.CoordinateDegreePushforward
+module
+
+public import SingletonTransfer.Reduced.MixedRounds
+public import SingletonTransfer.Weighted.CoordinateSampling
+public import SingletonTransfer.Palette.CoordinateDegreePushforward
 
 /-!
 # Minimum coordinate degree in actual reduced constituents
@@ -9,6 +11,8 @@ Every color in every constituent has the specified degree against the
 independent uniform choices from the other face classes. Mixed-round
 degrees use the same actual relation and the empirical class weights.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.HierarchyFacePalette
-import SingletonTransfer.Regularity.ComplexProfileSampling
-import SingletonTransfer.Regularity.EquitableProfileExtraction
+module
+
+public import SingletonTransfer.Regularity.HierarchyFacePalette
+public import SingletonTransfer.Regularity.ComplexProfileSampling
+public import SingletonTransfer.Regularity.EquitableProfileExtraction
 
 /-!
 # Exact uniform profile probabilities of the actual hierarchy face palette
@@ -10,6 +12,8 @@ hierarchy profile experiment with its unique unary coordinates removed.
 On each source face its allowed probability is exactly the fraction of
 regular dense local hierarchy profiles, including the genuine cell sizes.
 -/
+
+@[expose] public section
 
 noncomputable section
 

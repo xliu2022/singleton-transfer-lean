@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.RankOriginalHostErrorBudget
+module
+
+public import SingletonTransfer.Regularity.RankOriginalHostErrorBudget
 
 /-! # Numerical loss and source budgets for original-host face extraction -/
+
+@[expose] public section
 
 noncomputable section
 

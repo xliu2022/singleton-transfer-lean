@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.ExplicitShadowSelectorParameters
+module
+
+public import SingletonTransfer.Palette.ExplicitShadowSelectorParameters
 
 /-! The stated polynomial lower bound for q supplies every directed selector scalar. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

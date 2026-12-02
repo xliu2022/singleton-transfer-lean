@@ -1,9 +1,13 @@
-import SingletonTransfer.Regularity.UniformColourApproximation
+module
+
+public import SingletonTransfer.Regularity.UniformColourApproximation
 
 /-!
 Boundary checks for zero-probability colours, empty sources with no colours,
 and an output regularity request depending on the already chosen colour count.
 -/
+
+@[expose] public section
 
 noncomputable section
 

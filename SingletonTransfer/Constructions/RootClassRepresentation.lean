@@ -1,5 +1,7 @@
-import SingletonTransfer.Constructions.RootClass
-import SingletonTransfer.Constructions.RootCapacity
+module
+
+public import SingletonTransfer.Constructions.RootClass
+public import SingletonTransfer.Constructions.RootCapacity
 
 /-!
 # Representing every root-class member inside a full extension
@@ -8,6 +10,8 @@ The original roots are injected into the q labeled roots, while every remaining
 color stays distinct in the data summand.  Thus the representation is an actual
 injective homomorphism and also applies when deleting the roots leaves no color.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

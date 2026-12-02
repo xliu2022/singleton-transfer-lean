@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.PrescribedConditionalLaw
-import SingletonTransfer.Weighted.UniformRestriction
+module
+
+public import SingletonTransfer.Weighted.PrescribedConditionalLaw
+public import SingletonTransfer.Weighted.UniformRestriction
 
 /-! # Restricting an actual punctured law to a dense allowed neighborhood -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.PinnedProductCompletion
-import SingletonTransfer.Weighted.PinnedAnchorSelection
+module
+
+public import SingletonTransfer.Hypergraph.PinnedProductCompletion
+public import SingletonTransfer.Weighted.PinnedAnchorSelection
 
 /-!
 # Actual heavy pins of a product independent set lie in one coordinate
@@ -8,6 +10,8 @@ The two reserved positions are chosen in different coordinates. Each side
 then loses at most one original codegree deficit, and the remaining
 coordinates are coupled by their actual punctured link kernels.
 -/
+
+@[expose] public section
 
 noncomputable section
 

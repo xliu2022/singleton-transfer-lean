@@ -1,9 +1,13 @@
-import SingletonTransfer.Regularity.RationalHostHierarchyOne
-import SingletonTransfer.Regularity.RationalHostSourceStabilization
+module
+
+public import SingletonTransfer.Regularity.RationalHostHierarchyOne
+public import SingletonTransfer.Regularity.RationalHostSourceStabilization
 
 /-! A complete executable forward bound for the original-host rank-one
 source stabilization. Every iteration uses the actual displayed host
 constructor; only the later minimum host order remains existential. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.RankHostGeometry
 

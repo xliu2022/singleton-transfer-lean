@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.RootRepairOutsideTests
-import SingletonTransfer.Palette.RootBlockWitnesses
+module
+
+public import SingletonTransfer.Palette.RootRepairOutsideTests
+public import SingletonTransfer.Palette.RootBlockWitnesses
 
 /-!
 # Extending repaired labels to the whole original palette
@@ -10,6 +12,8 @@ then either adjacent to all root blocks, or avoids exactly one; the
 proved original link tests give bounded witnesses in both cases. One
 bounded invalidity witness therefore glues the labels globally.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Weighted.SetSections
 
 /-!
 # Finite weighted quotient counting
@@ -7,6 +9,8 @@ Factoring a color map through its image removes repeated probability factors,
 so its product weight can only increase. Summing over all bounded quotient
 maps costs at most the explicit finite factor `(H+1)^H`.
 -/
+
+@[expose] public section
 
 noncomputable section
 

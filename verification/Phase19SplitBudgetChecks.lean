@@ -1,11 +1,15 @@
-import SingletonTransfer.Regularity.FaceTestCount
-import SingletonTransfer.Regularity.SplitSizeBounds
-import SingletonTransfer.Regularity.BalancedCellSplit
+module
+
+public import SingletonTransfer.Regularity.FaceTestCount
+public import SingletonTransfer.Regularity.SplitSizeBounds
+public import SingletonTransfer.Regularity.BalancedCellSplit
 
 /-!
 Kernel checks for the actual face-test count, the quantitative size cutoff,
 the ambient/source tail comparison and exact equitable splitting.
 -/
+
+@[expose] public section
 
 noncomputable section
 

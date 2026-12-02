@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.DirectedProductClosure
-import SingletonTransfer.Weighted.ClosureSamplingBudget
+module
+
+public import SingletonTransfer.Palette.DirectedProductClosure
+public import SingletonTransfer.Weighted.ClosureSamplingBudget
 
 /-! The directed closure order is chosen before the number of factors and every input relation. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

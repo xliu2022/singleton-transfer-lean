@@ -1,8 +1,10 @@
-import SingletonTransfer.Regularity.UniformParentBlocks
-import SingletonTransfer.Regularity.ParentHierarchyPullback
-import SingletonTransfer.Regularity.InitialCompleteHierarchy
-import SingletonTransfer.Regularity.BalancedProfileEdits
-import SingletonTransfer.Regularity.ApproxEquitableCells
+module
+
+public import SingletonTransfer.Regularity.UniformParentBlocks
+public import SingletonTransfer.Regularity.ParentHierarchyPullback
+public import SingletonTransfer.Regularity.InitialCompleteHierarchy
+public import SingletonTransfer.Regularity.BalancedProfileEdits
+public import SingletonTransfer.Regularity.ApproxEquitableCells
 
 /-!
 # The actual unary hierarchy after monochromatic vertex refinement
@@ -14,6 +16,8 @@ whole assignment volume; regularity and equitability at rank one impose
 no higher-face conditions. No equality of the old unary alphabet with one
 is assumed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

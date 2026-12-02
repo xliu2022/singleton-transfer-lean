@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.LocalPairProfileRead
-import SingletonTransfer.Regularity.ParentFaceAssignments
-import SingletonTransfer.Regularity.TypeMapTests
+module
+
+public import SingletonTransfer.Regularity.LocalPairProfileRead
+public import SingletonTransfer.Regularity.ParentFaceAssignments
+public import SingletonTransfer.Regularity.TypeMapTests
 
 /-!
 # Reading actual top-face labels from a local hierarchy profile
@@ -9,6 +11,8 @@ Every ambient top-face contained in an index set is a genuine local top-face on
 that set. Reading its label from the restricted positive-rank profile recovers
 the same actual top label on the restricted vertex assignment.
 -/
+
+@[expose] public section
 
 noncomputable section
 

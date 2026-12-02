@@ -1,9 +1,11 @@
-import SingletonTransfer.Density.Cherry
-import SingletonTransfer.Regularity.HostRankThreeScheduledSourceStabilization
-import SingletonTransfer.Regularity.RankThreeOriginalHostExtraction
-import SingletonTransfer.Regularity.RankThreeReducedDensity
-import SingletonTransfer.Regularity.RankThreeFinalParameters
-import SingletonTransfer.Regularity.RankThreeCherryGeometry
+module
+
+public import SingletonTransfer.Density.Cherry
+public import SingletonTransfer.Regularity.HostRankThreeScheduledSourceStabilization
+public import SingletonTransfer.Regularity.RankThreeOriginalHostExtraction
+public import SingletonTransfer.Regularity.RankThreeReducedDensity
+public import SingletonTransfer.Regularity.RankThreeFinalParameters
+public import SingletonTransfer.Regularity.RankThreeCherryGeometry
 
 /-!
 # Actual-host cherry approximation with few exceptional completion pairs
@@ -13,6 +15,8 @@ source hierarchy gives genuine forbidden-free reduced constituents, and
 all but an arbitrarily small fraction of their input pairs have the
 required completion degree.
 -/
+
+@[expose] public section
 
 noncomputable section
 

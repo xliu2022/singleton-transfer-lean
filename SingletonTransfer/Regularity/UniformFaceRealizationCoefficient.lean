@@ -1,8 +1,12 @@
-import SingletonTransfer.Regularity.FaceRealizationParameters
-import SingletonTransfer.Regularity.RankHostGeometryConfiguration
-import SingletonTransfer.Regularity.RankOriginalHostErrorBudget
+module
+
+public import SingletonTransfer.Regularity.FaceRealizationParameters
+public import SingletonTransfer.Regularity.RankHostGeometryConfiguration
+public import SingletonTransfer.Regularity.RankOriginalHostErrorBudget
 
 /-! # Original-host realization coefficients uniform over all bounded geometries -/
+
+@[expose] public section
 
 noncomputable section
 

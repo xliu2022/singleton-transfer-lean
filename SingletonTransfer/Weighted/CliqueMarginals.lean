@@ -1,9 +1,11 @@
-import SingletonTransfer.Weighted.FixedSampling
-import Mathlib.Analysis.Convex.Topology
-import Mathlib.Analysis.Convex.Combination
-import Mathlib.Analysis.LocallyConvex.Separation
-import Mathlib.Algebra.Group.Fin.Basic
-import Mathlib.Algebra.Group.Units.Equiv
+module
+
+public import SingletonTransfer.Weighted.FixedSampling
+public import Mathlib.Analysis.Convex.Topology
+public import Mathlib.Analysis.Convex.Combination
+public import Mathlib.Analysis.LocallyConvex.Separation
+public import Mathlib.Algebra.Group.Fin.Basic
+public import Mathlib.Algebra.Group.Units.Equiv
 
 /-!
 # Exact marginals from frequent fixed-coordinate success
@@ -14,6 +16,8 @@ actual probability distribution with the prescribed marginal in every slot.
 Zero vertex weights are allowed, and no fractional matching or duality
 existence assertion is assumed.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Weighted.FinFirstEnergy
-import SingletonTransfer.Weighted.ConditionalChannelWeights
-import SingletonTransfer.Weighted.TensorDerivativeBounds
+module
+
+public import SingletonTransfer.Weighted.FinFirstEnergy
+public import SingletonTransfer.Weighted.ConditionalChannelWeights
+public import SingletonTransfer.Weighted.TensorDerivativeBounds
 
 /-!
 # Conditional first-level energy is bounded by actual derivative energy
@@ -9,6 +11,8 @@ Each conditional law is the original weight multiplied by a channel row.
 The average first-level energy is controlled without a factor depending on
 the number of coordinates.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,9 +1,13 @@
-import SingletonTransfer.Theorems.EffectiveShadowCherryTransfer
-import SingletonTransfer.Hypergraph.PairRootClass
+module
+
+public import SingletonTransfer.Theorems.EffectiveShadowCherryTransfer
+public import SingletonTransfer.Hypergraph.PairRootClass
 
 /-! Effective physical realization of every finite directed join obstruction
 on actual shadow pairs. No large-q bound or singleton-construction premise
 is imposed on the input relation. Isolated source vertices are retained. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

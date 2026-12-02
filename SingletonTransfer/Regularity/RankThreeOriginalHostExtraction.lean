@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.OriginalHostTripleDensity
-import SingletonTransfer.Regularity.RankThreeReducedDensity
-import SingletonTransfer.Regularity.PairHostGeometry
+module
+
+public import SingletonTransfer.Regularity.OriginalHostTripleDensity
+public import SingletonTransfer.Regularity.RankThreeReducedDensity
+public import SingletonTransfer.Regularity.PairHostGeometry
 
 /-!
 # Final original-host counts and reduced extraction
@@ -11,6 +13,8 @@ absolute-error conversion. The actual source-success theorem then supplies
 a dense restriction of the same regular reduced graph whose forbidden
 copies have already been excluded by actual strong embedding.
 -/
+
+@[expose] public section
 
 noncomputable section
 

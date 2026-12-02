@@ -1,7 +1,9 @@
-import SingletonTransfer.Hypergraph.ProductLinkBounds
-import SingletonTransfer.Weighted.ChannelDeviation
-import SingletonTransfer.Weighted.FiniteEventSelection
-import SingletonTransfer.Weighted.ExactInjectionJointMoments
+module
+
+public import SingletonTransfer.Hypergraph.ProductLinkBounds
+public import SingletonTransfer.Weighted.ChannelDeviation
+public import SingletonTransfer.Weighted.FiniteEventSelection
+public import SingletonTransfer.Weighted.ExactInjectionJointMoments
 
 /-!
 # Completing actual anchored product sections to an edge
@@ -10,6 +12,8 @@ The anchor event is counted under the uniform injection law. The proved
 channel tail estimate removes the two bad conditional-section events; the
 remaining ordinary links are handled by their actual stationary kernels.
 -/
+
+@[expose] public section
 
 noncomputable section
 

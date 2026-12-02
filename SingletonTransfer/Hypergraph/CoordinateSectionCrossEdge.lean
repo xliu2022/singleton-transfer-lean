@@ -1,7 +1,11 @@
-import SingletonTransfer.Hypergraph.AnchoredCrossEdge
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Hypergraph.AnchoredCrossEdge
+public import SingletonTransfer.Weighted.SetSections
 
 /-! # Actual product edges through sections above one prescribed coordinate edge -/
+
+@[expose] public section
 
 noncomputable section
 

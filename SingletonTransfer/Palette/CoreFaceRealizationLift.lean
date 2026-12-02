@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.CoreFaceRealization
+module
+
+public import SingletonTransfer.Palette.CoreFaceRealization
 
 /-! # Reading a consistent coordinate profile as a literal realization edge -/
+
+@[expose] public section
 
 noncomputable section
 

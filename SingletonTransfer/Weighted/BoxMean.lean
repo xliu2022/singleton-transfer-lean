@@ -1,7 +1,9 @@
-import SingletonTransfer.Weighted.Sections
-import Mathlib.Analysis.MeanInequalitiesPow
-import Mathlib.Data.Fin.Tuple.Basic
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import SingletonTransfer.Weighted.Sections
+public import Mathlib.Analysis.MeanInequalitiesPow
+public import Mathlib.Data.Fin.Tuple.Basic
+public import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # Finite weighted box means
@@ -10,6 +12,8 @@ Repeated finite Jensen inequalities give the complete multipartite box
 estimate. All averages are finite sums under actual product probability
 weights; the side length may be zero and the coordinate family may be empty.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

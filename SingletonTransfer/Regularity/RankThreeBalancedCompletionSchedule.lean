@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.PairHostRankThreeExtension
-import SingletonTransfer.Regularity.HierarchyBalanceIteration
+module
+
+public import SingletonTransfer.Regularity.PairHostRankThreeExtension
+public import SingletonTransfer.Regularity.HierarchyBalanceIteration
 
 /-!
 # Full rank-three completion at arbitrary final balance schedules
@@ -11,6 +13,8 @@ iteration can feed a full hierarchy with any prescribed positive final
 balance below one, with all errors and tests depending on the actual
 pair alphabet and index count.
 -/
+
+@[expose] public section
 
 noncomputable section
 

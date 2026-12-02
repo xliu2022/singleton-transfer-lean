@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HostTripleEnergyIncrement
-import SingletonTransfer.Regularity.GeneralHostMassBudget
+module
+
+public import SingletonTransfer.Regularity.HostTripleEnergyIncrement
+public import SingletonTransfer.Regularity.GeneralHostMassBudget
 
 /-!
 # Actual original-host hierarchy energy increments at arbitrary rank
@@ -9,6 +11,8 @@ both sides. The exact original-host transport identity converts an actual
 average hierarchy gap into a positive gain independent of the current
 number of classes and the current alphabet.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Hypergraph.OrderedPair
+module
+
+public import SingletonTransfer.Hypergraph.OrderedPair
 
 /-! Exact two-slot and three-gap configurations around an ordered pair. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Face

@@ -1,5 +1,7 @@
-import SingletonTransfer.Cherry.ManuscriptObservation
-import SingletonTransfer.Hypergraph.ReverseFaceOrder
+module
+
+public import SingletonTransfer.Cherry.ManuscriptObservation
+public import SingletonTransfer.Hypergraph.ReverseFaceOrder
 
 /-!
 # Literal manuscript coordinates in evaluation models
@@ -9,6 +11,8 @@ pair--external-index evaluations remain the same data. The manuscript
 constituent uses `(ij,ik,jk)` and its count is exactly the existing count
 of the reversed-relation model.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Cherry.EvaluationModel
 

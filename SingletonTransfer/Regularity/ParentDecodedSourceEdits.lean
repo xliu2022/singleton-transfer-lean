@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ParentHostSourceEdits
+module
+
+public import SingletonTransfer.Regularity.ParentHostSourceEdits
 
 /-!
 # Decoding the retained source after actual vertex refinement
@@ -10,6 +12,8 @@ charged. At rank two, normalization by the retained vertex count gives the
 old-to-retained volume ratio, one parent-collision term, and the new local
 decoder tolerance.
 -/
+
+@[expose] public section
 
 noncomputable section
 

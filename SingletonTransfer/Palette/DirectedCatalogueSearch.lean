@@ -1,8 +1,12 @@
-import SingletonTransfer.Theorems.DirectedCatalogueObstruction
-import SingletonTransfer.Palette.JoinPartitionDecision
-import Mathlib.Data.Nat.Find
+module
+
+public import SingletonTransfer.Theorems.DirectedCatalogueObstruction
+public import SingletonTransfer.Palette.JoinPartitionDecision
+public import Mathlib.Data.Nat.Find
 
 /-! A terminating, finite decision search for an obstructed actual catalogue product. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette.DirectedGuardCatalogue
 

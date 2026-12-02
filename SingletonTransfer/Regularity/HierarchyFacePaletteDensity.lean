@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HierarchyFacePaletteProbability
-import SingletonTransfer.Regularity.BalancedProfileMarginals
+module
+
+public import SingletonTransfer.Regularity.HierarchyFacePaletteProbability
+public import SingletonTransfer.Regularity.BalancedProfileMarginals
 
 /-!
 # Actual coface density loss for the hierarchy face palette
@@ -8,6 +10,8 @@ Global profile balance gives the same local balance. The original edge
 count and the actual irregular-assignment mass therefore control the
 uniform probability of an allowed complete proper-face profile.
 -/
+
+@[expose] public section
 
 noncomputable section
 

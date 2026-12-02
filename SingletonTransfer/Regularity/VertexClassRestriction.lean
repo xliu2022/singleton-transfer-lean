@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ComplexDomains
+module
+
+public import SingletonTransfer.Regularity.ComplexDomains
 
 /-!
 # Actual assignments on vertex subclasses
@@ -8,6 +10,8 @@ Relations and all their lower conditions pull back exactly. Their images are
 the original relations intersected with the product of the chosen subclasses.
 Empty subclasses and faces are allowed throughout these identities.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FixedHostPatchStabilization
-import SingletonTransfer.Regularity.EnergyPartition
+module
+
+public import SingletonTransfer.Regularity.FixedHostPatchStabilization
+public import SingletonTransfer.Regularity.EnergyPartition
 
 /-!
 # Actual finite partitions as numerical fixed-host states
@@ -9,6 +11,8 @@ genuine raw refinement followed by a concrete decoder-error bound supplies
 the Step used by the fixed-host stopping theorem, with no energy comparison
 introduced as an assumption.
 -/
+
+@[expose] public section
 
 noncomputable section
 

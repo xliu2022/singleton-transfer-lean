@@ -1,5 +1,7 @@
-import SingletonTransfer.Reduced.RoundStep
-import SingletonTransfer.Reduced.Restriction
+module
+
+public import SingletonTransfer.Reduced.RoundStep
+public import SingletonTransfer.Reduced.Restriction
 
 /-!
 # Concatenating the reduced sampling rounds
@@ -9,6 +11,8 @@ The proportion of repeated round labels costs at most the remaining half.
 Concatenation therefore gives one fixed labelled class size on every retained
 constituent, and both sampling and index restriction preserve forbidden copies.
 -/
+
+@[expose] public section
 
 noncomputable section
 

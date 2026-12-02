@@ -1,6 +1,8 @@
-import SingletonTransfer.Cherry.ObservationCounts
-import SingletonTransfer.Hypergraph.FacePaletteCounts
-import SingletonTransfer.Palette.ProfileMarginals
+module
+
+public import SingletonTransfer.Cherry.ObservationCounts
+public import SingletonTransfer.Hypergraph.FacePaletteCounts
+public import SingletonTransfer.Palette.ProfileMarginals
 
 /-!
 # Exact fresh-count and reused-profile experiments for a source graph
@@ -10,6 +12,8 @@ conditional product law therefore factors over the actual graph edges.
 The reference-profile experiment keeps one letter per pair and gap, and
 finite Jensen supplies the power loss in the observation argument.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.ProfileExperiment

@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.CoordinateDegreePushforward
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import SingletonTransfer.Palette.CoordinateDegreePushforward
+public import Mathlib.Algebra.BigOperators.Fin
 
 /-!
 # Exact section sums for coordinate degrees
@@ -9,6 +11,8 @@ its allowed tuples and the remaining coordinate assignments. In arity
 three the conditional degree is therefore an explicit double sum, in
 the original coordinate order and without a symmetry assumption.
 -/
+
+@[expose] public section
 
 noncomputable section
 

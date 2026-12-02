@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.EquitableLabels
-import SingletonTransfer.Regularity.RandomCellSplitEdits
-import SingletonTransfer.Regularity.RandomCellSplitRegularity
+module
+
+public import SingletonTransfer.Regularity.EquitableLabels
+public import SingletonTransfer.Regularity.RandomCellSplitEdits
+public import SingletonTransfer.Regularity.RandomCellSplitRegularity
 
 /-!
 # Equitable splitting with simultaneous test control
@@ -10,6 +12,8 @@ the quotient-and-remainder targets. The number of changed labels bounds
 the additional error on every test. The resulting actual cells are both
 equitable and regular at the divided density.
 -/
+
+@[expose] public section
 
 noncomputable section
 

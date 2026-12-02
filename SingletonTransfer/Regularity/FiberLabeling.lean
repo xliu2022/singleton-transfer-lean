@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RandomCellSplitEdits
-import Mathlib.Data.Set.Function
+module
+
+public import SingletonTransfer.Regularity.RandomCellSplitEdits
+public import Mathlib.Data.Set.Function
 
 /-!
 # Gluing labels defined separately on actual fibres
@@ -8,6 +10,8 @@ A point belongs to its own old label fibre. Labels chosen independently
 on those fibres therefore assemble into one total label function. Every
 resulting filtered fibre is exactly its original mapped finite cell.
 -/
+
+@[expose] public section
 
 noncomputable section
 

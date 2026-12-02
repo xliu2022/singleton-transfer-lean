@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.OriginalHostProfileDensity
-import SingletonTransfer.Regularity.RankReducedDensity
+module
+
+public import SingletonTransfer.Regularity.OriginalHostProfileDensity
+public import SingletonTransfer.Regularity.RankReducedDensity
 
 /-!
 # Actual original-host counts give arbitrary-rank reduced extraction
@@ -9,6 +11,8 @@ source agrees exactly with the original host edges on that boundary. The
 actual source-success cleaning theorem consequently returns a dense
 restriction of the very same reduced graph excluded by strong embedding.
 -/
+
+@[expose] public section
 
 noncomputable section
 

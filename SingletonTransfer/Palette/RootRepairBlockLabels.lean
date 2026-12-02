@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.RootRepairBlocks
+module
+
+public import SingletonTransfer.Palette.RootRepairBlocks
 
 /-!
 # Extending the repaired block names to the original color type
@@ -7,6 +9,8 @@ Only surviving root colors receive a root name at this stage. Original
 masses and normalized data tests are computed exactly; no deleted colors
 or tuples are silently reintroduced into the repaired relation.
 -/
+
+@[expose] public section
 
 noncomputable section
 

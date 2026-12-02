@@ -1,6 +1,10 @@
-import SingletonTransfer.Cherry.K5PairSystem
+module
+
+public import SingletonTransfer.Cherry.K5PairSystem
 
 /-! An explicit injective ordering of five distinct indices. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Cherry
 

@@ -1,4 +1,8 @@
-import SingletonTransfer.Regularity.PartiteSupport
+module
+
+public import SingletonTransfer.Regularity.PartiteSupport
+
+@[expose] public section
 
 open SingletonTransfer SingletonTransfer.Regularity
 

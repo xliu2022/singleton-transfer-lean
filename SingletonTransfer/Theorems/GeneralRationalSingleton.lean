@@ -1,6 +1,8 @@
-import SingletonTransfer.Theorems.GeneralFaceCatalogueProduct
-import SingletonTransfer.Density.RationalFamilyTransformation
-import SingletonTransfer.Density.FullBlockCodegreeIdentity
+module
+
+public import SingletonTransfer.Theorems.GeneralFaceCatalogueProduct
+public import SingletonTransfer.Density.RationalFamilyTransformation
+public import SingletonTransfer.Density.FullBlockCodegreeIdentity
 
 /-!
 # The rational singleton theorem with the manuscript's exact threshold
@@ -9,6 +11,8 @@ The size parameter is the largest input order. The threshold is exactly
 `8 T (T.choose k)` with `T = 2^20 h^2`. One output works simultaneously
 for every test system with one free coordinate and for minimum codegree.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

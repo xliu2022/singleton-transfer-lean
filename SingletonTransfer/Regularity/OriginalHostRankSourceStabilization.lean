@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HostHierarchyConstructionAllRanks
-import SingletonTransfer.Regularity.RankHostGeometryRehost
+module
+
+public import SingletonTransfer.Regularity.HostHierarchyConstructionAllRanks
+public import SingletonTransfer.Regularity.RankHostGeometryRehost
 
 /-!
 # Unconditional successful rank geometries on arbitrary original hosts
@@ -10,6 +12,8 @@ index is then removed by an actual equivalence. The resulting source is
 literally the supplied original-host function, and the complexity bound
 is fixed before every terminal size and divisibility request.
 -/
+
+@[expose] public section
 
 noncomputable section
 

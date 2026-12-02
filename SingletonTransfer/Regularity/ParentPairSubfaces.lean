@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ParentAssignmentCounts
+module
+
+public import SingletonTransfer.Regularity.ParentAssignmentCounts
 
 /-!
 # The unique child subface above a parent subface
@@ -8,6 +10,8 @@ child preimage of the same rank. Its vertex assignment represents exactly
 the restriction of the same parent assignment, also after an arbitrary
 outer embedding into the original host.
 -/
+
+@[expose] public section
 
 noncomputable section
 

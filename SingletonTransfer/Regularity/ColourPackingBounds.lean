@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ColourPacking
+module
+
+public import SingletonTransfer.Regularity.ColourPacking
 
 /-!
 # Uniform budgets for colour packing
@@ -8,6 +10,8 @@ decoding loss before any actual source size or colour distribution is given.
 The same number is also a sufficient ambient-size threshold for the packing
 error alone.
 -/
+
+@[expose] public section
 
 noncomputable section
 

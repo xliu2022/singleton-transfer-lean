@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.DirectedProductLinks
-import SingletonTransfer.Weighted.UnequalTwoSections
-import SingletonTransfer.Weighted.SingleAnchorEvent
+module
+
+public import SingletonTransfer.Palette.DirectedProductLinks
+public import SingletonTransfer.Weighted.UnequalTwoSections
+public import SingletonTransfer.Weighted.SingleAnchorEvent
 
 /-! Two ordered product sections with distinct lower bounds control a cross-independent third section. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

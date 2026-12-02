@@ -1,8 +1,12 @@
-import SingletonTransfer.Weighted.PinnedProductTail
-import SingletonTransfer.Weighted.JointChannelTensor
-import SingletonTransfer.Weighted.ChannelCorrelation
+module
+
+public import SingletonTransfer.Weighted.PinnedProductTail
+public import SingletonTransfer.Weighted.JointChannelTensor
+public import SingletonTransfer.Weighted.ChannelCorrelation
 
 /-! # Actual dimension-free pinned head–anchor correlation and variance -/
+
+@[expose] public section
 
 noncomputable section
 

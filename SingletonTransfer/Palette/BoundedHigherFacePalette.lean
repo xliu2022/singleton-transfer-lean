@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.HigherFaceMaps
+module
+
+public import SingletonTransfer.Palette.HigherFaceMaps
 
 /-! # A fixed finite alphabet envelope after actual witness pruning -/
+
+@[expose] public section
 
 noncomputable section
 

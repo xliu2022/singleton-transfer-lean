@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ScheduledFaceRegularity
-import SingletonTransfer.Regularity.HostFaceRegularity
+module
+
+public import SingletonTransfer.Regularity.ScheduledFaceRegularity
+public import SingletonTransfer.Regularity.HostFaceRegularity
 
 /-!
 # Actual host regularity at the schedule of the output partition
@@ -9,6 +11,8 @@ test count. One common partition satisfies that exact request on every
 constituent. The fixed error and the finite envelope of the schedule choose
 a uniform size bound before the clusters and actual hypergraph host.
 -/
+
+@[expose] public section
 
 noncomputable section
 

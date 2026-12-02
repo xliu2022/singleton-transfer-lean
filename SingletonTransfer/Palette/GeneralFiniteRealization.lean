@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.BoundedFaceCatalogueDecision
-import SingletonTransfer.Palette.CoreFaceRealization
-import SingletonTransfer.Hypergraph.CategoricalProduct
+module
+
+public import SingletonTransfer.Palette.BoundedFaceCatalogueDecision
+public import SingletonTransfer.Palette.CoreFaceRealization
+public import SingletonTransfer.Hypergraph.CategoricalProduct
 
 /-!
 # Executable realizations, products and join-partition certificates
@@ -9,6 +11,8 @@ All searches in this file range over actual finite types. The resulting
 graphs agree with the face realizations and categorical products used in
 the density proof, including all isolated vertices.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

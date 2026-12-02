@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.TypedPatternSlots
-import SingletonTransfer.Constructions.CSPRowMembership
+module
+
+public import SingletonTransfer.Constructions.TypedPatternSlots
+public import SingletonTransfer.Constructions.CSPRowMembership
 
 /-! # Tagged actual row copies of every bounded typed pattern -/
+
+@[expose] public section
 
 noncomputable section
 

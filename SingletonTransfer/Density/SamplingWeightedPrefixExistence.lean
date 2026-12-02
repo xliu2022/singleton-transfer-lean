@@ -1,5 +1,7 @@
-import SingletonTransfer.Density.SamplingWeightedPrefixConditional
-import SingletonTransfer.Density.SamplingPrefixExistence
+module
+
+public import SingletonTransfer.Density.SamplingWeightedPrefixConditional
+public import SingletonTransfer.Density.SamplingPrefixExistence
 
 /-!
 # One actual injection preserving all weighted prefix tests
@@ -9,6 +11,8 @@ The explicit union budget controls every labelled prefix simultaneously;
 fixed neighborhood indicators are included by weights that ignore their
 prefix argument. The original host vertices are sampled injectively.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.SamplingProbability

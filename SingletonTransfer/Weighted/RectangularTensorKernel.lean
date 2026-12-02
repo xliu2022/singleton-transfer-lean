@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.RectangularKernel
+module
+
+public import SingletonTransfer.Weighted.RectangularKernel
 
 /-! # Tensor contraction for finite channels with different input and output types -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedChannel
 

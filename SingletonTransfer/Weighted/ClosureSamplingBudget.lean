@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.HypergraphSectionEnergyNumeric
+module
+
+public import SingletonTransfer.Weighted.HypergraphSectionEnergyNumeric
 
 /-! # A finite positive sampling tolerance for the actual closure-cylinder estimates -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

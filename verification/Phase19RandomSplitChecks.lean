@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.RandomCellSplitRegularity
+module
+
+public import SingletonTransfer.Regularity.RandomCellSplitRegularity
 
 /-!
 Kernel-checked applications of the random splitting theorem. The tests
 cover exact expected counts, sharp single-coordinate influence, actual
 fibres, empty sources, simultaneous nonempty tests and regularity transfer.
 -/
+
+@[expose] public section
 
 noncomputable section
 

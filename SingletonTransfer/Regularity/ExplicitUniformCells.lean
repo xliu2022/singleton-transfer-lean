@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.UnaryProfileMass
+module
+
+public import SingletonTransfer.Regularity.UnaryProfileMass
 
 /-! Exact uniform-cell identities retaining the caller's equality instance. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

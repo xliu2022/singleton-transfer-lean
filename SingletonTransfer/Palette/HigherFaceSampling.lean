@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.HigherFaceCliqueMarginals
-import SingletonTransfer.Hypergraph.AveragedCliqueMarginals
-import SingletonTransfer.Weighted.DependentRestriction
+module
+
+public import SingletonTransfer.Palette.HigherFaceCliqueMarginals
+public import SingletonTransfer.Hypergraph.AveragedCliqueMarginals
+public import SingletonTransfer.Weighted.DependentRestriction
 
 /-! # Independent proper-face labels give actual clique marginals
 
@@ -8,6 +10,8 @@ One full proper-face profile is sampled. Thus all tested top edges read the
 same label on every shared lower face. Local allowed probabilities are the
 actual marginals of this global experiment.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.RootPatternCatalogue
+module
+
+public import SingletonTransfer.Palette.RootPatternCatalogue
 
 /-!
 # Valid root labellings pull back along actual palette maps
@@ -7,6 +9,8 @@ Both the no-repeated-root condition and the deficient data condition are
 preserved by a genuine homomorphism whose root labels agree. Consequently
 an invalid labelled pattern cannot map label-preservingly into a valid one.
 -/
+
+@[expose] public section
 
 noncomputable section
 

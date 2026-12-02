@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.DoubledAssignments
-import SingletonTransfer.Regularity.TypeMapPullback
+module
+
+public import SingletonTransfer.Regularity.DoubledAssignments
+public import SingletonTransfer.Regularity.TypeMapPullback
 
 /-!
 # Doubled relation systems count actual fiber intersections
@@ -8,6 +10,8 @@ Pull the original relations to the two-copy face pattern. Its full domain
 is exactly the pairs of valid original assignments sharing the selected
 face. Thus lower-complex counting directly controls the overlap moment.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.WeightedColourEnergy
-import SingletonTransfer.Regularity.InjectiveSourceExtension
+module
+
+public import SingletonTransfer.Regularity.WeightedColourEnergy
+public import SingletonTransfer.Regularity.InjectiveSourceExtension
 
 /-!
 # Transporting partitions to a common finite host
@@ -10,6 +12,8 @@ costs no discarded-domain error; collapsing that complement instead pays
 its actual weight. In both constructions the source is retained outside
 the injected image and actual source edits are charged only once.
 -/
+
+@[expose] public section
 
 noncomputable section
 

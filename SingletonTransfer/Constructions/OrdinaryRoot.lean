@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.Blowup
-import SingletonTransfer.Palette.Collision
-import SingletonTransfer.Hypergraph.Uniform
-import SingletonTransfer.Constructions.RootCapacity
+module
+
+public import SingletonTransfer.Palette.Blowup
+public import SingletonTransfer.Palette.Collision
+public import SingletonTransfer.Hypergraph.Uniform
+public import SingletonTransfer.Constructions.RootCapacity
 
 /-!
 # Simple root extensions approximate the full root capacity
@@ -11,6 +13,8 @@ fixed. A weighted union bound controls the tuples deleted to obtain a simple
 hypergraph. We use the convenient bound `k^2/L`; its convergence to zero is the
 only estimate needed in the capacity argument.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

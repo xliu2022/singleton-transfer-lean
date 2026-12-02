@@ -1,8 +1,12 @@
-import SingletonTransfer.Constructions.PrescribedRootPinning
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
+module
+
+public import SingletonTransfer.Constructions.PrescribedRootPinning
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 /-! The displayed dyadic sample condition in the manuscript implies the
 actual finite-probability budget for root pinning. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

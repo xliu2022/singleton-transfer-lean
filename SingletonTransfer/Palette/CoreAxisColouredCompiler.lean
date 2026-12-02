@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.CoreAxisColouredPatterns
-import SingletonTransfer.Palette.TypedPatternCatalogue
-import SingletonTransfer.Constructions.TypedFaceGluing
-import SingletonTransfer.Constructions.TypedPatternGraphMembership
+module
+
+public import SingletonTransfer.Palette.CoreAxisColouredPatterns
+public import SingletonTransfer.Palette.TypedPatternCatalogue
+public import SingletonTransfer.Constructions.TypedFaceGluing
+public import SingletonTransfer.Constructions.TypedPatternGraphMembership
 
 /-!
 # The universal compiler for every coloured product pattern
@@ -12,6 +14,8 @@ The type domain is an arbitrary finite family of points retaining an
 auxiliary coordinate; in particular it can be exactly the zero/one-core
 axis space in the manuscript.
 -/
+
+@[expose] public section
 
 noncomputable section
 

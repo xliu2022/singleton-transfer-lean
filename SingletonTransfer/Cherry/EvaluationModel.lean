@@ -1,6 +1,8 @@
-import SingletonTransfer.Hypergraph.OrderedConfigurations
-import SingletonTransfer.Regularity.ProductEvaluationModel
-import SingletonTransfer.Weighted.LawMixture
+module
+
+public import SingletonTransfer.Hypergraph.OrderedConfigurations
+public import SingletonTransfer.Regularity.ProductEvaluationModel
+public import SingletonTransfer.Weighted.LawMixture
 
 /-!
 # Actual cherry evaluation models and their ordered observation laws
@@ -9,6 +11,8 @@ Every pair has its own finite probability weight on a common finite sample
 space. Evaluations at external indices and the ternary constituent relations
 are actual functions and finite sets. Reindexing keeps these data unchanged.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry

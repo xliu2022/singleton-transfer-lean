@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ComplexProfiles
+module
+
+public import SingletonTransfer.Regularity.ComplexProfiles
 
 /-!
 # Restricting complete profiles to actual index subsets
@@ -8,6 +10,8 @@ their ranks. Restricting actual labels and independent profiles commutes
 with taking the profile of a vertex assignment. The local profile fiber
 is precisely the original coherent relation on that index subset.
 -/
+
+@[expose] public section
 
 noncomputable section
 

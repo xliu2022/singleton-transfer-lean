@@ -1,5 +1,7 @@
-import SingletonTransfer.Constructions.FamilyJoinPartition
-import SingletonTransfer.Constructions.LinearBoxHitter
+module
+
+public import SingletonTransfer.Constructions.FamilyJoinPartition
+public import SingletonTransfer.Constructions.LinearBoxHitter
 
 /-!
 # The actual finite mixed-type tree family
@@ -8,6 +10,8 @@ Every root block and every child block independently receives a member of
 the input family.  A transversal relation supplies the spokes, with all
 child vertices retained, including isolates in their input hypergraphs.
 -/
+
+@[expose] public section
 
 noncomputable section
 

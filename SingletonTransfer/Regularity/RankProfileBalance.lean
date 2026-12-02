@@ -1,8 +1,10 @@
-import SingletonTransfer.Regularity.BalancedProfileEdits
-import SingletonTransfer.Regularity.RankRegularity
-import SingletonTransfer.Regularity.CommonFaceTestCounts
-import SingletonTransfer.Regularity.CountingDeletions
-import Mathlib.Algebra.BigOperators.Intervals
+module
+
+public import SingletonTransfer.Regularity.BalancedProfileEdits
+public import SingletonTransfer.Regularity.RankRegularity
+public import SingletonTransfer.Regularity.CommonFaceTestCounts
+public import SingletonTransfer.Regularity.CountingDeletions
+public import Mathlib.Algebra.BigOperators.Intervals
 
 /-!
 # Profile balance while adding one rank
@@ -12,6 +14,8 @@ new-rank constraints are counted. Their errors accumulate linearly in the
 number of new faces, so an existing lower-profile balance is retained
 without asking the old lower regularity errors to pay a new counting budget.
 -/
+
+@[expose] public section
 
 noncomputable section
 

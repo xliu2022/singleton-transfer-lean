@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.PinnedCountingSampleAtOrder
-import SingletonTransfer.Regularity.PinnedCatalogueRealizationCount
-import SingletonTransfer.Palette.VariableFaceCatalogueRepresentation
+module
+
+public import SingletonTransfer.Regularity.PinnedCountingSampleAtOrder
+public import SingletonTransfer.Regularity.PinnedCatalogueRealizationCount
+public import SingletonTransfer.Palette.VariableFaceCatalogueRepresentation
 
 /-!
 # Exact core extensions at the manuscript parameters
@@ -10,6 +12,8 @@ its displayed manuscript conditions. Each palette has its own previously
 fixed auxiliary order, and every counted embedding fixes the exact given
 core map. All constants precede the host and that map.
 -/
+
+@[expose] public section
 
 noncomputable section
 

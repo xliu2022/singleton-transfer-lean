@@ -1,5 +1,7 @@
-import SingletonTransfer.Cherry.K5HoleGrowth
-import SingletonTransfer.Cherry.K5TwoHoles
+module
+
+public import SingletonTransfer.Cherry.K5HoleGrowth
+public import SingletonTransfer.Cherry.K5TwoHoles
 
 /-!
 # Two disjoint holes with few bad cherries
@@ -8,6 +10,8 @@ Finite iteration of the proved growth alternative cannot increase the mass
 of the union beyond one. All error and order budgets are chosen before the
 underlying system. This gives the weighted form of Corollary 4.20.
 -/
+
+@[expose] public section
 
 noncomputable section
 

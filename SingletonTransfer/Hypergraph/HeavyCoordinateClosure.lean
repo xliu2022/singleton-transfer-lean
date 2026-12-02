@@ -1,6 +1,10 @@
-import SingletonTransfer.Hypergraph.CoordinateSectionCrossEdge
+module
+
+public import SingletonTransfer.Hypergraph.CoordinateSectionCrossEdge
 
 /-! # The actual small co-neighborhood closes a coordinate of heavy values -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Ramsey.FaceSeedBasic
-import SingletonTransfer.Ramsey.FaceStructures
+module
+
+public import SingletonTransfer.Ramsey.FaceSeedBasic
+public import SingletonTransfer.Ramsey.FaceStructures
 
 /-! The disjoint seed as an actual partite structure. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Partite
 

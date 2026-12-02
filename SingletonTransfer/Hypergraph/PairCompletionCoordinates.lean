@@ -1,6 +1,10 @@
-import SingletonTransfer.Hypergraph.Faces
+module
+
+public import SingletonTransfer.Hypergraph.Faces
 
 /-! A pair and an external vertex determine its unique triangle and deleted coordinate. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Face

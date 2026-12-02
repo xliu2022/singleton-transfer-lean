@@ -1,8 +1,15 @@
-import SingletonTransfer.Reduced.Palette
-import SingletonTransfer.Reduced.Projection
-import SingletonTransfer.Reduced.Restriction
-import SingletonTransfer.Reduced.RoundStep
-import SingletonTransfer.Reduced.SamplingProducts
+module
+
+public import SingletonTransfer.Reduced.Palette
+public import SingletonTransfer.Reduced.Projection
+public import SingletonTransfer.Reduced.Restriction
+public import SingletonTransfer.Reduced.RoundStep
+public import SingletonTransfer.Reduced.SamplingProducts
+public meta import SingletonTransfer.Reduced.Palette
+public meta import SingletonTransfer.Reduced.Projection
+public meta import SingletonTransfer.Reduced.Restriction
+public meta import SingletonTransfer.Reduced.RoundStep
+public meta import SingletonTransfer.Reduced.SamplingProducts
 
 /-!
 Finite checks of reduced-class cardinalities, deletion-coordinate order,
@@ -11,6 +18,8 @@ collisions.  Evaluations are separate from the kernel-checked assertions.
 The repeated-sample evaluation uses the executable defining predicate of
 `sampledConstituents`; a theorem identifies it with that actual construction.
 -/
+
+@[expose] public section
 
 open SingletonTransfer
 open SingletonTransfer.ReducedGraph

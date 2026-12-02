@@ -1,12 +1,16 @@
-import SingletonTransfer.Density.SingletonTestsFinite
-import SingletonTransfer.Density.TestTransport
-import SingletonTransfer.Density.OrdinaryUpper
-import SingletonTransfer.Palette.SymmetricCoordinateDegree
-import SingletonTransfer.Palette.CoordinateDegreeRationalApproximation
+module
+
+public import SingletonTransfer.Density.SingletonTestsFinite
+public import SingletonTransfer.Density.TestTransport
+public import SingletonTransfer.Density.OrdinaryUpper
+public import SingletonTransfer.Palette.SymmetricCoordinateDegree
+public import SingletonTransfer.Palette.CoordinateDegreeRationalApproximation
 
 /-! The one-singleton coordinate system has exactly the ordinary Turán
 density. Optimal symmetric weights give genuine minimum degree in every
 coordinate; rational full clones realize it at arbitrarily large orders. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.TestDensity

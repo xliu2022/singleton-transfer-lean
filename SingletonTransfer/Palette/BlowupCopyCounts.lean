@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.BlowupEmbeddings
-import SingletonTransfer.Weighted.DenseGridCounts
+module
+
+public import SingletonTransfer.Palette.BlowupEmbeddings
+public import SingletonTransfer.Weighted.DenseGridCounts
 
 /-! Positive directed copy density survives every fixed complete blowup. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

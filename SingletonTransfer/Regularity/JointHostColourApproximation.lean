@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HierarchyTwoScaleEnergy
-import SingletonTransfer.Regularity.VolumeFreeScheduledFaceRebalance
+module
+
+public import SingletonTransfer.Regularity.HierarchyTwoScaleEnergy
+public import SingletonTransfer.Regularity.VolumeFreeScheduledFaceRebalance
 
 /-!
 # A uniform single-rank host-colour approximation
@@ -18,6 +20,8 @@ This is a single-rank conclusion: the lower hierarchy is retained, while
 balanced or equitable lower layers and a multirank iteration are not
 asserted. Source colours may change, including on small coarse polyads.
 -/
+
+@[expose] public section
 
 noncomputable section
 

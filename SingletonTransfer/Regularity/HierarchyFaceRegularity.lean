@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.HierarchyFaceEncoding
-import SingletonTransfer.Regularity.TwoScaleDensity
-import SingletonTransfer.Regularity.FamilyFaceRegularityCounts
+module
+
+public import SingletonTransfer.Regularity.HierarchyFaceEncoding
+public import SingletonTransfer.Regularity.TwoScaleDensity
+public import SingletonTransfer.Regularity.FamilyFaceRegularityCounts
 
 /-!
 # Host regularization retaining an entire prescribed hierarchy
@@ -11,6 +13,8 @@ complexity bound chosen before all clusters, hierarchies, and host relations.
 The coarse/fine version also preserves actual densities outside a quantified
 exceptional set. No lower-layer equitability of the refined labels is asserted.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Algorithms.RationalLinearSolver
+module
+
+public import SingletonTransfer.Algorithms.RationalLinearSolver
 
 /-! # Exact executable feasibility and rational witnesses for finite probability laws -/
+
+@[expose] public section
 
 namespace SingletonTransfer.RationalLinearProgram
 

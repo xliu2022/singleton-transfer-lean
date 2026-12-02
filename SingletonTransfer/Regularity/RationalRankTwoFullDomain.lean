@@ -1,9 +1,13 @@
-import SingletonTransfer.Regularity.RationalHostRankTwoApproximation
-import SingletonTransfer.Regularity.RankTwoDecodedBound
-import SingletonTransfer.Regularity.RankTwoFullDomainBound
+module
+
+public import SingletonTransfer.Regularity.RationalHostRankTwoApproximation
+public import SingletonTransfer.Regularity.RankTwoDecodedBound
+public import SingletonTransfer.Regularity.RankTwoFullDomainBound
 
 /-! The executable pair-host bound gives the actual original-domain
 recolouring, with every subsequent host-order threshold still unrestricted. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.ComplexPartition
 universe v

@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.TypeMapCollisions
+module
+
+public import SingletonTransfer.Regularity.TypeMapCollisions
 
 /-! Kernel checks for repeated types and the uniform collision cutoff. -/
+
+@[expose] public section
 
 noncomputable section
 

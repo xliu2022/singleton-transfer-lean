@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.ProductEvaluationModel
-import SingletonTransfer.Palette.CompletionDegree
-import SingletonTransfer.Palette.CoordinateDegreePushforward
-import SingletonTransfer.Palette.CoordinateDegreeWeights
+module
+
+public import SingletonTransfer.Regularity.ProductEvaluationModel
+public import SingletonTransfer.Palette.CompletionDegree
+public import SingletonTransfer.Palette.CoordinateDegreePushforward
+public import SingletonTransfer.Palette.CoordinateDegreeWeights
 
 /-!
 # Completion lines of an actual evaluation model
@@ -10,6 +12,8 @@ Positive marginal letters have actual preimages in their pair classes.
 Thus the all-input completion inequality transfers to the evaluation
 alphabet on every such prescribed input, including non-surjective maps.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

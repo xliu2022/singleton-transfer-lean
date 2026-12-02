@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.EmbeddedPartiteGraph
-import SingletonTransfer.Regularity.NestedHostRetention
-import SingletonTransfer.Hypergraph.PartiteCopies
+module
+
+public import SingletonTransfer.Regularity.EmbeddedPartiteGraph
+public import SingletonTransfer.Regularity.NestedHostRetention
+public import SingletonTransfer.Hypergraph.PartiteCopies
 
 /-!
 # Part-preserving copies through actual retained vertex embeddings
@@ -11,6 +13,8 @@ partite graph, including isolated target vertices. Conversely, every
 counted fine copy of the prescribed types gives a distinct original
 partite copy. Both passages use actual vertex functions.
 -/
+
+@[expose] public section
 
 noncomputable section
 

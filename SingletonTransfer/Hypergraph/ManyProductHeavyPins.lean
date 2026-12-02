@@ -1,7 +1,11 @@
-import SingletonTransfer.Hypergraph.ProductHeavySection
-import SingletonTransfer.Weighted.PinnedSliceDeletion
+module
+
+public import SingletonTransfer.Hypergraph.ProductHeavySection
+public import SingletonTransfer.Weighted.PinnedSliceDeletion
 
 /-! # Finding genuinely distinct heavy pins by deleting the previous hyperplanes -/
+
+@[expose] public section
 
 noncomputable section
 

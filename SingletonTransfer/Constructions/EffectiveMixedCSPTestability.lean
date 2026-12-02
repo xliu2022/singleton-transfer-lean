@@ -1,9 +1,13 @@
-import SingletonTransfer.Constructions.EffectiveCSPTestability
-import SingletonTransfer.Constructions.MixedCSPPaddingBounds
-import SingletonTransfer.Constructions.WeightedMixedCSPTestability
+module
+
+public import SingletonTransfer.Constructions.EffectiveCSPTestability
+public import SingletonTransfer.Constructions.MixedCSPPaddingBounds
+public import SingletonTransfer.Constructions.WeightedMixedCSPTestability
 
 /-! Executable rational cutoffs for mixed-arity testing, also for arbitrary
 real probability weights. Padding and real-weight closure add no oracle. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FiniteCSP
 

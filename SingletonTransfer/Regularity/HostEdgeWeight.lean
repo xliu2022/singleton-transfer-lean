@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HostSourceExtension
-import SingletonTransfer.Weighted.SelectorParameters
+module
+
+public import SingletonTransfer.Regularity.HostSourceExtension
+public import SingletonTransfer.Weighted.SelectorParameters
 
 /-!
 # Fixed original-host weights for actual unordered edge sets
@@ -9,6 +11,8 @@ zero. This subprobability weight uses the original vertex count N and is
 independent of all later child systems. Exact extension counts therefore
 give precisely the host normalization needed by a common-domain potential.
 -/
+
+@[expose] public section
 
 noncomputable section
 

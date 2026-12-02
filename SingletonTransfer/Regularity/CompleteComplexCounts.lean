@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.CompleteComplexFaces
-import SingletonTransfer.Regularity.ComplexCountingTests
+module
+
+public import SingletonTransfer.Regularity.CompleteComplexFaces
+public import SingletonTransfer.Regularity.ComplexCountingTests
 
 /-!
 # Complete-complex counts and relative error bounds
@@ -10,6 +12,8 @@ at most `ε` times this density product gives the usual `(1 ± ε)` bounds.
 Thus relative counting requires an error budget measured against the
 whole density product; no density-independent top-layer error is asserted.
 -/
+
+@[expose] public section
 
 noncomputable section
 

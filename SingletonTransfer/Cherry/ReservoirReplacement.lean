@@ -1,4 +1,6 @@
-import SingletonTransfer.Cherry.ReservoirLawBounds
+module
+
+public import SingletonTransfer.Cherry.ReservoirLawBounds
 
 /-!
 # Replacing every target incidence by its reference gap law
@@ -7,6 +9,8 @@ Each pair's complete actual observation law is compared with fresh
 independent reference-block observations, conditional on the pair variable.
 The estimate includes every external target position.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.EvaluationModel

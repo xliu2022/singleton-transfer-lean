@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.WeightedPartiteRemoval
+module
+
+public import SingletonTransfer.Density.WeightedPartiteRemoval
 
 /-! Exact threshold transport through uniform, clone-partition and arbitrary
 real-weight removal. All losses in the threshold are displayed. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FaceEnergyTransfer
-import SingletonTransfer.Regularity.FamilyFaceEnergy
+module
+
+public import SingletonTransfer.Regularity.FaceEnergyTransfer
+public import SingletonTransfer.Regularity.FamilyFaceEnergy
 
 /-!
 # Simultaneous density transfer for a finite family
@@ -8,6 +10,8 @@ The energy gap pays for density changes on all colours and constituents at
 once. Summing the actual normalized exceptional counts introduces no further
 factor for the number of colours or constituents.
 -/
+
+@[expose] public section
 
 noncomputable section
 

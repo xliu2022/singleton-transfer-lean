@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.MixedCSPPadding
-import SingletonTransfer.Constructions.CSPRealizedClauses
+module
+
+public import SingletonTransfer.Constructions.MixedCSPPadding
+public import SingletonTransfer.Constructions.CSPRealizedClauses
 
 /-! Padding loses only the probability of a collision in the full tuple. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP.MixedSystem

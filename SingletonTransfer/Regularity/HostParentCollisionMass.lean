@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HostCofacePartitionEnergy
-import SingletonTransfer.Regularity.ParentCollisionMass
+module
+
+public import SingletonTransfer.Regularity.HostCofacePartitionEnergy
+public import SingletonTransfer.Regularity.ParentCollisionMass
 
 /-!
 # Actual parent collisions in the fixed original-host measure
@@ -9,6 +11,8 @@ Its image under the joint embedding has mass at most choose(k,2)*n/N,
 where n bounds an old parent class and N is the fixed original host order.
 For m equal old classes embedded in that host, the bound is choose(k,2)/m.
 -/
+
+@[expose] public section
 
 noncomputable section
 

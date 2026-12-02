@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.HigherFaceRelabel
-import SingletonTransfer.Palette.FaceRealization
+module
+
+public import SingletonTransfer.Palette.HigherFaceRelabel
+public import SingletonTransfer.Palette.FaceRealization
 
 /-! # Actual palette maps carry every realization back to its original face cells -/
+
+@[expose] public section
 
 noncomputable section
 

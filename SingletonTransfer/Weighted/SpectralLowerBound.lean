@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.HigherLevels
+module
+
+public import SingletonTransfer.Weighted.HigherLevels
 
 /-!
 # The first-level lower bound for an independent set
@@ -8,6 +10,8 @@ orthogonal complement of their span. Expanding the actual bilinear form
 along these three pieces gives the first-level estimate used by the heavy
 section argument. Symmetry of the kernels is not required.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

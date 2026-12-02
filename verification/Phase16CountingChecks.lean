@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.CountingDeletions
+module
+
+public import SingletonTransfer.Regularity.CountingDeletions
 
 /-!
 Actual nested constraints: the coarse constraint retains two of four points,
 and the finer constraint retains one of those two. Each admissible deletion
 has density 1/2, although deleting the coarse constraint first would not.
 -/
+
+@[expose] public section
 
 noncomputable section
 

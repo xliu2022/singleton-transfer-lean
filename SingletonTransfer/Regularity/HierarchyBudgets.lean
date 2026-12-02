@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.EquitableProfileCounts
+module
+
+public import SingletonTransfer.Regularity.EquitableProfileCounts
 
 /-!
 # Error budgets for a prescribed finite hierarchy
@@ -7,6 +9,8 @@ The alphabet sizes and requested errors are fixed before the vertex classes.
 Smaller positive errors can satisfy all prefix counting budgets at once.
 This permits successive actual rank extensions without changing old labels.
 -/
+
+@[expose] public section
 
 noncomputable section
 

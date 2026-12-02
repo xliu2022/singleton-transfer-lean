@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ProfileRankExtension
-import SingletonTransfer.Regularity.RankTwoReducedPartition
+module
+
+public import SingletonTransfer.Regularity.ProfileRankExtension
+public import SingletonTransfer.Regularity.RankTwoReducedPartition
 
 /-!
 # Actual top-face classes over one fixed coherent lower profile
@@ -9,6 +11,8 @@ one global lower profile turns every independent tuple of these labels
 into a genuine full hierarchy cell. In particular, different constituents
 share exactly the same labels on every overlapping lower face.
 -/
+
+@[expose] public section
 
 noncomputable section
 

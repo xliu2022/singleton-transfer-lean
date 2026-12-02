@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.RankThreeReducedFamily
-import SingletonTransfer.Regularity.BalancedProfileEdits
-import SingletonTransfer.Regularity.UnaryBoundaryRelations
-import SingletonTransfer.Regularity.ScheduledRankTwoApproximation
+module
+
+public import SingletonTransfer.Regularity.RankThreeReducedFamily
+public import SingletonTransfer.Regularity.BalancedProfileEdits
+public import SingletonTransfer.Regularity.UnaryBoundaryRelations
+public import SingletonTransfer.Regularity.ScheduledRankTwoApproximation
 
 /-!
 # Lower regularity requests for the final rank-three reduction
@@ -12,6 +14,8 @@ balance error, even when the iteration maintains only the coarser balance
 invariant one half. The same regularity retains the one-test condition
 needed by actual embedding.
 -/
+
+@[expose] public section
 
 noncomputable section
 

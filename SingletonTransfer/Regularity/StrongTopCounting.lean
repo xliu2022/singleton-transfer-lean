@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.AmplifiedCountingTelescope
-import SingletonTransfer.Regularity.CommonFaceTestCounts
-import SingletonTransfer.Regularity.LowerCountBudgets
-import SingletonTransfer.Regularity.LowerOverlapCounting
+module
+
+public import SingletonTransfer.Regularity.AmplifiedCountingTelescope
+public import SingletonTransfer.Regularity.CommonFaceTestCounts
+public import SingletonTransfer.Regularity.LowerCountBudgets
+public import SingletonTransfer.Regularity.LowerOverlapCounting
 
 /-!
 # Top counting with a density-independent top tolerance
@@ -10,6 +12,8 @@ The top tolerance is fixed before the positive lower densities. Those
 densities then determine one lower tolerance and one common test count,
 before all actual vertex classes and face relations.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Transforms.TernaryPolynomialConditions
+module
+
+public import SingletonTransfer.Transforms.TernaryPolynomialConditions
 
 /-! # Exact semantics of the rational ternary input and output arrays -/
+
+@[expose] public section
 
 namespace SingletonTransfer.TernaryPolynomial
 

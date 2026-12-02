@@ -1,9 +1,13 @@
-import SingletonTransfer.Palette.DirectedAnchoredLinks
-import SingletonTransfer.Constructions.DirectedJoinPartition
-import SingletonTransfer.Palette.Product
-import SingletonTransfer.Hypergraph.ProductLinkEnergy
+module
+
+public import SingletonTransfer.Palette.DirectedAnchoredLinks
+public import SingletonTransfer.Constructions.DirectedJoinPartition
+public import SingletonTransfer.Palette.Product
+public import SingletonTransfer.Hypergraph.ProductLinkEnergy
 
 /-! Actual directed product links, cross-independent masses and conditional first energy. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

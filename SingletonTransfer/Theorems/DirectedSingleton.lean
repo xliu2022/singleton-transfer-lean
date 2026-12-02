@@ -1,7 +1,11 @@
-import SingletonTransfer.Theorems.DirectedCatalogueDensity
-import SingletonTransfer.Density.DirectedRationalFamily
+module
+
+public import SingletonTransfer.Theorems.DirectedCatalogueDensity
+public import SingletonTransfer.Density.DirectedRationalFamily
 
 /-! An actual single finite directed relation with exactly the rationally transformed density. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

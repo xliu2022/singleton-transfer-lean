@@ -1,8 +1,12 @@
-import SingletonTransfer.Regularity.RationalRankTwoHostSource
-import SingletonTransfer.Regularity.HostRankTwoApproximation
+module
+
+public import SingletonTransfer.Regularity.RationalRankTwoHostSource
+public import SingletonTransfer.Regularity.HostRankTwoApproximation
 
 /-! An actual regular equitable pair hierarchy at the displayed forward
 complexity, with arbitrary rational final error schedules. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.ComplexPartition
 open scoped BigOperators

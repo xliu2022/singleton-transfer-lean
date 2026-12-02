@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.CoordinateSampling
+module
+
+public import SingletonTransfer.Weighted.CoordinateSampling
 
 /-!
 # Exact cardinalities of uniformly weighted coordinate sections
@@ -7,6 +9,8 @@ Fixing one coordinate leaves the uniform distribution on the actual product
 of the other coordinate classes. The resulting degree is the cardinality of
 the allowed section divided by that product's size.
 -/
+
+@[expose] public section
 
 noncomputable section
 

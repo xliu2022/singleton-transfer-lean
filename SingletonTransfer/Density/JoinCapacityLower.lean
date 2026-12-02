@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.CoordinateJoinCollision
-import SingletonTransfer.Density.JoinCapacity
-import SingletonTransfer.Transforms.PsiJoinRounding
+module
+
+public import SingletonTransfer.Density.CoordinateJoinCollision
+public import SingletonTransfer.Density.JoinCapacity
+public import SingletonTransfer.Transforms.PsiJoinRounding
 
 /-! # The asymptotic lower bound from the actual rounded finite join -/
+
+@[expose] public section
 
 noncomputable section
 

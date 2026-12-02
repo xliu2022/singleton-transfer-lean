@@ -1,8 +1,12 @@
-import SingletonTransfer.Theorems.DirectedGuardedSelector
-import SingletonTransfer.Palette.DirectedCatalogueNonempty
-import SingletonTransfer.Palette.ProductReindexEmbedding
+module
+
+public import SingletonTransfer.Theorems.DirectedGuardedSelector
+public import SingletonTransfer.Palette.DirectedCatalogueNonempty
+public import SingletonTransfer.Palette.ProductReindexEmbedding
 
 /-! The actual finite guard-catalogue product lies outside the original directed join class. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette.DirectedGuardCatalogue

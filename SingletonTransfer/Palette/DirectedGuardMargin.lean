@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.DirectedSelectorScalars
-import SingletonTransfer.Transforms.Psi
+module
+
+public import SingletonTransfer.Palette.DirectedSelectorScalars
+public import SingletonTransfer.Transforms.Psi
 
 /-! A fixed rational guard-sampling margin lies below every transformed directed density. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

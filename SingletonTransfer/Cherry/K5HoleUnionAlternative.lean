@@ -1,8 +1,12 @@
-import SingletonTransfer.Cherry.K5HoleUnion
-import SingletonTransfer.Cherry.K5HoleClasses
+module
+
+public import SingletonTransfer.Cherry.K5HoleUnion
+public import SingletonTransfer.Cherry.K5HoleClasses
 
 /-! A third wide hole can be merged into one of two disjoint holes while
 preserving their disjointness. This is the weighted form of Corollary 4.14. -/
+
+@[expose] public section
 
 noncomputable section
 

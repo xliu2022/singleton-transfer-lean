@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FacePartition
-import Mathlib.Logic.Equiv.Prod
+module
+
+public import SingletonTransfer.Regularity.FacePartition
+public import Mathlib.Logic.Equiv.Prod
 
 /-!
 # Slicing actual crossing assignments
@@ -8,6 +10,8 @@ Fixing the vertices outside an index set leaves an actual finite fiber on
 that set. Splitting assignments is a bijection, so all fiber counts sum
 exactly to the original count, including empty vertex classes.
 -/
+
+@[expose] public section
 
 noncomputable section
 

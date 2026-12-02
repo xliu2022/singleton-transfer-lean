@@ -1,5 +1,7 @@
-import SingletonTransfer.Constructions.CSPMatchingRows
-import Mathlib.Data.Fintype.CardEmbedding
+module
+
+public import SingletonTransfer.Constructions.CSPMatchingRows
+public import Mathlib.Data.Fintype.CardEmbedding
 
 /-!
 # Finite slots for typed patterns with repeated types
@@ -8,6 +10,8 @@ Every type receives `q*H` slots. One majority label contains at least `H`
 slots, enough to realize all occurrences of that type in any pattern of
 order at most `H` by distinct actual base vertices.
 -/
+
+@[expose] public section
 
 noncomputable section
 

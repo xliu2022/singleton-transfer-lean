@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.DirectedManuscriptParameters
-import SingletonTransfer.Weighted.ManuscriptRootPartitionConcentration
-import SingletonTransfer.Weighted.CoordinateClosureMass
+module
+
+public import SingletonTransfer.Palette.DirectedManuscriptParameters
+public import SingletonTransfer.Weighted.ManuscriptRootPartitionConcentration
+public import SingletonTransfer.Weighted.CoordinateClosureMass
 
 /-! # Directed concentration for every order satisfying the manuscript inequalities -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.Basic
-import Mathlib.Data.Fintype.Prod
+module
+
+public import SingletonTransfer.Palette.Basic
+public import Mathlib.Data.Fintype.Prod
 
 /-! Coordinatewise finite products of palettes. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

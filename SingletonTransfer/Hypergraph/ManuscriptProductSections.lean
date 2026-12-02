@@ -1,7 +1,9 @@
-import SingletonTransfer.Hypergraph.ExactAnchoredCrossEdge
-import SingletonTransfer.Hypergraph.ExactProductIndependentMass
-import SingletonTransfer.Hypergraph.ExactProductHeavySection
-import SingletonTransfer.Hypergraph.AnchoredCrossEdge
+module
+
+public import SingletonTransfer.Hypergraph.ExactAnchoredCrossEdge
+public import SingletonTransfer.Hypergraph.ExactProductIndependentMass
+public import SingletonTransfer.Hypergraph.ExactProductHeavySection
+public import SingletonTransfer.Hypergraph.AnchoredCrossEdge
 
 /-! # Manuscript Lemmas 4.11--4.13 with the exact injection error
 
@@ -9,6 +11,8 @@ The only hypotheses are the original minimum codegrees and the displayed
 numerical inequalities. No channel estimates, anchor events, conditional
 spectral bounds, or section-existence assertions are supplied by callers.
 -/
+
+@[expose] public section
 
 noncomputable section
 

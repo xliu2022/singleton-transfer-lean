@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.VertexPairCatalogue
-import SingletonTransfer.Theorems.EffectiveFaceCompiler
+module
+
+public import SingletonTransfer.Palette.VertexPairCatalogue
+public import SingletonTransfer.Theorems.EffectiveFaceCompiler
 
 /-!
 # Actual finite vertex-pair obstruction graphs
@@ -9,6 +11,8 @@ graph are executable definitions. The graph excludes the complete literal
 root class in every vertex order and carries the actual root-face dichotomy.
 The next module chooses a sufficient cutoff by the proved degree guard.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.VertexPairPaletteTransfer
 

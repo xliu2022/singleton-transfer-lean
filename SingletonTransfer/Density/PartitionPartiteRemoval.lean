@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.UniformPartiteNetworkRemoval
-import SingletonTransfer.Density.PartiteThresholdPullback
+module
+
+public import SingletonTransfer.Density.UniformPartiteNetworkRemoval
+public import SingletonTransfer.Density.PartiteThresholdPullback
 
 /-! Weighted network removal for every actual finite uniform clone partition. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedPartite

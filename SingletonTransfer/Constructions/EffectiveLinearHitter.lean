@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.LinearBoxHitter
-import Mathlib.Logic.Encodable.Pi
+module
+
+public import SingletonTransfer.Constructions.LinearBoxHitter
+public import Mathlib.Logic.Encodable.Pi
 
 /-! An executable bounded search for the proved linear box hitter. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.LinearBoxHitter
 

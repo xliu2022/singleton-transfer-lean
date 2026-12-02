@@ -1,9 +1,11 @@
-import SingletonTransfer.Density.UniformReducedUpper
-import SingletonTransfer.Regularity.HostRankThreeScheduledSourceStabilization
-import SingletonTransfer.Regularity.RankThreeOriginalHostExtraction
-import SingletonTransfer.Regularity.RankThreeReducedDensity
-import SingletonTransfer.Regularity.RankThreeFinalParameters
-import SingletonTransfer.Regularity.RankThreeGeometryReduction
+module
+
+public import SingletonTransfer.Density.UniformReducedUpper
+public import SingletonTransfer.Regularity.HostRankThreeScheduledSourceStabilization
+public import SingletonTransfer.Regularity.RankThreeOriginalHostExtraction
+public import SingletonTransfer.Regularity.RankThreeReducedDensity
+public import SingletonTransfer.Regularity.RankThreeFinalParameters
+public import SingletonTransfer.Regularity.RankThreeGeometryReduction
 
 /-!
 # The actual uniform Turán palette characterization in rank three
@@ -16,6 +18,8 @@ to those original edges. Actual cleaning, extraction and strong embedding
 then supply a forbidden-free dense reduced graph. No regularity or
 embedding oracle is an assumption of the final density equality.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Cherry.K5ConditionalAveraging
+module
+
+public import SingletonTransfer.Cherry.K5ConditionalAveraging
 
 /-! Exact normalized laws on the two actual colour classes. -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.CompleteComplexCounts
-import SingletonTransfer.Regularity.ComplexNonempty
+module
+
+public import SingletonTransfer.Regularity.CompleteComplexCounts
+public import SingletonTransfer.Regularity.ComplexNonempty
 
 /-!
 # Complete counting with regularity only on realized boundaries
@@ -9,6 +11,8 @@ clique-union regularity is required only when the actual lower domain is
 nonempty. The strict product budget proves those nonemptiness statements
 before the complete counting theorem is used.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankOriginalProfileCleaning
-import SingletonTransfer.Regularity.ProfileSectionAverages
-import SingletonTransfer.Regularity.ProfileRankExtension
+module
+
+public import SingletonTransfer.Regularity.RankOriginalProfileCleaning
+public import SingletonTransfer.Regularity.ProfileSectionAverages
+public import SingletonTransfer.Regularity.ProfileRankExtension
 
 /-!
 # One common lower profile with few bad original-source top sections
@@ -12,6 +14,8 @@ actual source edit budget therefore selects one global lower profile and
 one index subset with simultaneous constituent control, without any factor
 from the hierarchy alphabets or the source colour count.
 -/
+
+@[expose] public section
 
 noncomputable section
 

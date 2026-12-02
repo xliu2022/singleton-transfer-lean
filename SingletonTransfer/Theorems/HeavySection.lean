@@ -1,7 +1,9 @@
-import SingletonTransfer.Weighted.SpectralLowerBound
-import SingletonTransfer.Weighted.IndependentMoments
-import SingletonTransfer.Weighted.HeavySectionNumeric
-import Mathlib.Data.Finset.Max
+module
+
+public import SingletonTransfer.Weighted.SpectralLowerBound
+public import SingletonTransfer.Weighted.IndependentMoments
+public import SingletonTransfer.Weighted.HeavySectionNumeric
+public import Mathlib.Data.Finset.Max
 
 /-!
 # A heavy coordinate section of an independent set
@@ -11,6 +13,8 @@ weights and kernels. A maximum coordinate section supplies the uniform
 bound on the centered coordinate functions; the proved spectral and
 fourth-moment estimates then force this maximum to be large.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

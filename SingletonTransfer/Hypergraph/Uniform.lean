@@ -1,9 +1,11 @@
-import SingletonTransfer.Palette.Basic
-import SingletonTransfer.Hypergraph.Basic
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Data.Fintype.Perm
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Logic.Equiv.Basic
+module
+
+public import SingletonTransfer.Palette.Basic
+public import SingletonTransfer.Hypergraph.Basic
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Data.Fintype.Perm
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Logic.Equiv.Basic
 
 /-!
 # Uniform hypergraphs as symmetric rainbow palettes
@@ -12,6 +14,8 @@ Vertices are explicit, including isolated vertices. A hypergraph homomorphism
 maps each edge onto an edge; vertices outside a common edge may be identified.
 The associated palette consists of all orderings of the unordered edges.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

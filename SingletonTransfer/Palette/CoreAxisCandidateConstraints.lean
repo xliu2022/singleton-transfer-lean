@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.CoreAxisCrossThresholds
-import SingletonTransfer.Palette.CoreMixedTuples
-import SingletonTransfer.Weighted.LinearUniqueLabels
+module
+
+public import SingletonTransfer.Palette.CoreAxisCrossThresholds
+public import SingletonTransfer.Palette.CoreMixedTuples
+public import SingletonTransfer.Weighted.LinearUniqueLabels
 
 /-! # A prescribed core neighborhood forbids two common regular candidates -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.IndependentMarginals
-import SingletonTransfer.Weighted.CoordinateSlices
+module
+
+public import SingletonTransfer.Weighted.IndependentMarginals
+public import SingletonTransfer.Weighted.CoordinateSlices
 
 /-!
 # A common assignment from high-probability local constraints
@@ -8,6 +10,8 @@ Each local event observes its actual subset of independently sampled
 coordinates. The finite union bound supplies an actual simultaneous
 assignment when the sum of its failure budgets is below one.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedKernel

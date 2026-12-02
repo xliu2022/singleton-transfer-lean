@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.RankThreeOriginalSourceRegularity
-import SingletonTransfer.Regularity.BalancedProfileMarginals
-import SingletonTransfer.Regularity.Cleaning
+module
+
+public import SingletonTransfer.Regularity.RankThreeOriginalSourceRegularity
+public import SingletonTransfer.Regularity.BalancedProfileMarginals
+public import SingletonTransfer.Regularity.Cleaning
 
 /-!
 # Actual original-source profile cleaning
@@ -11,6 +13,8 @@ cancels. A genuine index subset is then selected on which every constituent
 has the requested small bad-profile fraction, before applying reduced
 density extraction to the original host.
 -/
+
+@[expose] public section
 
 noncomputable section
 

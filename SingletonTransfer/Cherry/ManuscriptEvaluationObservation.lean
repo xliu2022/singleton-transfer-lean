@@ -1,5 +1,7 @@
-import SingletonTransfer.Cherry.ManuscriptEvaluationCoordinates
-import SingletonTransfer.Cherry.ManuscriptIncidenceObservation
+module
+
+public import SingletonTransfer.Cherry.ManuscriptEvaluationCoordinates
+public import SingletonTransfer.Cherry.ManuscriptIncidenceObservation
 
 /-! # Lemma 6.3 for the literal evaluation data and every larger order
 
@@ -7,6 +9,8 @@ The seed and the target count both use the manuscript's `(ij,ik,jk)`
 convention. The original weights, evaluations and relations are retained.
 Only the internal model passed to the proved observation theorem is reversed.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Cherry
 

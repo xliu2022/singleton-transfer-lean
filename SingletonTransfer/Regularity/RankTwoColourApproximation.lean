@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.TotalColourApproximation
-import SingletonTransfer.Regularity.UnaryBoundaryRelations
-import SingletonTransfer.Regularity.ApproxEquitableCells
+module
+
+public import SingletonTransfer.Regularity.TotalColourApproximation
+public import SingletonTransfer.Regularity.UnaryBoundaryRelations
+public import SingletonTransfer.Regularity.ApproxEquitableCells
 
 /-!
 # An actual regular equitable pair hierarchy from regular source colours
@@ -11,6 +13,8 @@ labels and decoders assemble into the same hierarchy whose regularity,
 exact equitable sizes, profile balance, and actual decoding errors are
 proved here.
 -/
+
+@[expose] public section
 
 noncomputable section
 

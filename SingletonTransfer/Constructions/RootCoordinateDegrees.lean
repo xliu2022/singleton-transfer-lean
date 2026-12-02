@@ -1,4 +1,6 @@
-import SingletonTransfer.Constructions.RootDegreeSections
+module
+
+public import SingletonTransfer.Constructions.RootDegreeSections
 
 /-!
 # Exact ternary coordinate degrees of the root extension
@@ -7,6 +9,8 @@ The formulas separate the actual data section from the mixed tuples and
 retain the sum of squares of the individual root masses. Root masses need
 not be equal, data colors may repeat, and zero-weight colors are included.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.ClosureSamplingBudget
+module
+
+public import SingletonTransfer.Weighted.ClosureSamplingBudget
 
 /-! # Uniform finite sampling orders for both core-axis extension budgets -/
+
+@[expose] public section
 
 namespace SingletonTransfer.CoreAxis
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Density.DirectedPinnedSample
-import SingletonTransfer.Density.SamplingPrefixParameters
+module
+
+public import SingletonTransfer.Density.DirectedPinnedSample
+public import SingletonTransfer.Density.SamplingPrefixParameters
 
 /-! Uniform fixed-core guard sampling: the guard order precedes the ambient host and every core injection. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

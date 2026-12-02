@@ -1,10 +1,14 @@
-import SingletonTransfer.Regularity.TwoScaleFaceRegularity
+module
+
+public import SingletonTransfer.Regularity.TwoScaleFaceRegularity
 
 /-!
 Kernel checks for energy stabilization and actual coarse/fine regularity.
 The examples retain the dependence of the fine error on the coarse output,
 preserve an arbitrary initial partition, and allow nonmonotone schedules.
 -/
+
+@[expose] public section
 
 noncomputable section
 

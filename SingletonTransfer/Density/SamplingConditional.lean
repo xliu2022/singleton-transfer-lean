@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.SamplingProbability
-import SingletonTransfer.Density.SamplingPair
-import SingletonTransfer.Density.SamplingBounds
+module
+
+public import SingletonTransfer.Density.SamplingProbability
+public import SingletonTransfer.Density.SamplingPair
+public import SingletonTransfer.Density.SamplingBounds
 
 /-! Pair conditioning, using the finite product decomposition of the sample space. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.SamplingProbability

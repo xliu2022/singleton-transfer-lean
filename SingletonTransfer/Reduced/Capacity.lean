@@ -1,6 +1,8 @@
-import SingletonTransfer.Reduced.Contraction
-import SingletonTransfer.Reduced.FixedCapacity
-import SingletonTransfer.Reduced.Restriction
+module
+
+public import SingletonTransfer.Reduced.Contraction
+public import SingletonTransfer.Reduced.FixedCapacity
+public import SingletonTransfer.Reduced.Restriction
 
 /-!
 # The palette-capacity upper bound for arbitrary reduced class sizes
@@ -10,6 +12,8 @@ indices. The fixed-class Ramsey argument can then be applied without any
 bound on the original class sizes. Reduced embeddings project through both
 sampling and index restriction.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ReducedGraph
 

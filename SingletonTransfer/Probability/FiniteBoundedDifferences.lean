@@ -1,5 +1,7 @@
-import SingletonTransfer.Probability.WeightedMeasure
-import SingletonTransfer.Probability.BoundedDifferences
+module
+
+public import SingletonTransfer.Probability.WeightedMeasure
+public import SingletonTransfer.Probability.BoundedDifferences
 
 /-!
 # Bounded differences for finite probability weights
@@ -8,6 +10,8 @@ These statements use only finite sums. The proof equips the finite colour
 set with its discrete measurable space, applies product-measure concentration,
 and rewrites both expectation and event probability as their defining sums.
 -/
+
+@[expose] public section
 
 noncomputable section
 

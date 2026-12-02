@@ -1,6 +1,8 @@
-import SingletonTransfer.Density.FaceSampling
-import SingletonTransfer.Palette.CoordinateDegreeCapacity
-import SingletonTransfer.Reduced.Extensions
+module
+
+public import SingletonTransfer.Density.FaceSampling
+public import SingletonTransfer.Palette.CoordinateDegreeCapacity
+public import SingletonTransfer.Reduced.Extensions
 
 /-!
 # Exact conditional means of links in the random face construction
@@ -11,6 +13,8 @@ exact conditional expected link size. A supported minimum coordinate
 degree therefore supplies a link expectation with only the unavoidable
 loss from vertices already in the base face.
 -/
+
+@[expose] public section
 
 noncomputable section
 

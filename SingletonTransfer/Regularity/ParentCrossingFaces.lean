@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.VertexRefinementClasses
-import SingletonTransfer.Regularity.TypeMapPullback
+module
+
+public import SingletonTransfer.Regularity.VertexRefinementClasses
+public import SingletonTransfer.Regularity.TypeMapPullback
 
 /-!
 # Exact relations on faces with distinct parents
@@ -9,6 +11,8 @@ into its parent face. On those faces we restrict the old relations exactly.
 Other faces receive an independent relation system: their values cannot
 affect any lower condition on a face with distinct parents.
 -/
+
+@[expose] public section
 
 noncomputable section
 

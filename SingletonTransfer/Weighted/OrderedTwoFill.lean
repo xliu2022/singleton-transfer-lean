@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.TwoPositionFill
-import SingletonTransfer.Hypergraph.OneFreeCoordinate
+module
+
+public import SingletonTransfer.Weighted.TwoPositionFill
+public import SingletonTransfer.Hypergraph.OneFreeCoordinate
 
 /-! Ordered completion prefixes retain the original position names. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.PrescribedInjection
 

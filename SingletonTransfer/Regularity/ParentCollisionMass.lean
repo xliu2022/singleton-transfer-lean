@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.ParentCrossingFaces
-import SingletonTransfer.Regularity.PartiteClique
-import SingletonTransfer.Palette.SharpCollision
+module
+
+public import SingletonTransfer.Regularity.ParentCrossingFaces
+public import SingletonTransfer.Regularity.PartiteClique
+public import SingletonTransfer.Palette.SharpCollision
 
 /-!
 # Actual assignment mass of parent collisions
@@ -10,6 +12,8 @@ divided by the total retained number. The birthday bound therefore controls
 actual vertex tuples, even when child classes have different sizes. Unordered
 fine-face assignments are counted through their genuine partite hypergraph.
 -/
+
+@[expose] public section
 
 noncomputable section
 

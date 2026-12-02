@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.DecodedBoundaryEdits
-import SingletonTransfer.Regularity.ComplexEditRegularity
-import SingletonTransfer.Regularity.HostColourRepair
-import SingletonTransfer.Regularity.RankTruncation
+module
+
+public import SingletonTransfer.Regularity.DecodedBoundaryEdits
+public import SingletonTransfer.Regularity.ComplexEditRegularity
+public import SingletonTransfer.Regularity.HostColourRepair
+public import SingletonTransfer.Regularity.RankTruncation
 
 /-!
 # Source regularity on decoded and modified fine boundaries
@@ -16,6 +18,8 @@ The last endpoint starts with the actual colour repair construction. Its
 old source regularity is proved by that construction, and is then transported
 to the new hierarchy's actual boundary with an explicit fine-volume budget.
 -/
+
+@[expose] public section
 
 noncomputable section
 

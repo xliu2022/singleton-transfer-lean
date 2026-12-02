@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.InjectedPartitionEnergy
+module
+
+public import SingletonTransfer.Regularity.InjectedPartitionEnergy
 
 /-!
 # Exact finite energy transport
@@ -8,6 +10,8 @@ its unchanged outside component and its actual inside partition. The
 identities allow signed weights and empty domains; no positivity or
 regularity assumptions are needed for these exact transport formulas.
 -/
+
+@[expose] public section
 
 noncomputable section
 

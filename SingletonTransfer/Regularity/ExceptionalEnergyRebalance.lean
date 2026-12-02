@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.EnergyStableColourRebalance
-import SingletonTransfer.Regularity.ExceptionalCoarseColourRebalance
+module
+
+public import SingletonTransfer.Regularity.EnergyStableColourRebalance
+public import SingletonTransfer.Regularity.ExceptionalCoarseColourRebalance
 
 /-!
 # Energy-stable recolouring with exceptional fine cells
@@ -10,6 +12,8 @@ actual global recolouring has coarse regularity with the exact exceptional
 point count charged to each coarse cell, and a global edit bound controlled
 by the coarse/fine energy gaps plus integer rounding.
 -/
+
+@[expose] public section
 
 noncomputable section
 

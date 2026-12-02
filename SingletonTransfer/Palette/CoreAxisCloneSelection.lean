@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.CoreAxisCandidateConstraints
-import SingletonTransfer.Hypergraph.Blowup
+module
+
+public import SingletonTransfer.Palette.CoreAxisCandidateConstraints
+public import SingletonTransfer.Hypergraph.Blowup
 
 /-! # Selecting core clones using the actual finite linear coloring witness -/
+
+@[expose] public section
 
 noncomputable section
 

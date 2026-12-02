@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.InjectionJointMoments
+module
+
+public import SingletonTransfer.Weighted.InjectionJointMoments
 
 /-! # Actual anchor-membership events have the required positive mass -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.OriginalHostColouredSourceStabilization
+module
+
+public import SingletonTransfer.Regularity.OriginalHostColouredSourceStabilization
 
 /-! # Actual captured subsets and pinned vertices of a retained class system -/
+
+@[expose] public section
 
 noncomputable section
 

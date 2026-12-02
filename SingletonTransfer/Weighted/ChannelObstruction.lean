@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.ChannelDeviation
+module
+
+public import SingletonTransfer.Weighted.ChannelDeviation
 
 /-! # A positive event of suppressed section masses forces a variance deficit -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.ExplicitTotalColourApproximation
-import SingletonTransfer.Regularity.RankTwoColourApproximation
+module
+
+public import SingletonTransfer.Regularity.ExplicitTotalColourApproximation
+public import SingletonTransfer.Regularity.RankTwoColourApproximation
 
 /-! The pair-hierarchy splitter at its displayed source tolerance. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.ComplexPartition

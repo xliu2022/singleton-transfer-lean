@@ -1,6 +1,8 @@
-import SingletonTransfer.Hypergraph.TestSystem
-import SingletonTransfer.Density.Ordinary
-import Mathlib.Tactic.Linarith
+module
+
+public import SingletonTransfer.Hypergraph.TestSystem
+public import SingletonTransfer.Density.Ordinary
+public import Mathlib.Tactic.Linarith
 
 /-!
 # Density defined by coordinate tests
@@ -10,6 +12,8 @@ Its error is measured against the full ambient tuple count, as in the paper.
 The asymptotic parameter uses arbitrarily large forbidden-free finite hosts
 at every positive error tolerance.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

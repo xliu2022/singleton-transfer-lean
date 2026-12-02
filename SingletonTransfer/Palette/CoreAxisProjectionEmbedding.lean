@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.CoreAxisFormalProjection
-import SingletonTransfer.Palette.CoreFaceRealizationLift
-import SingletonTransfer.Palette.FaceUniversalEmbedding
+module
+
+public import SingletonTransfer.Palette.CoreAxisFormalProjection
+public import SingletonTransfer.Palette.CoreFaceRealizationLift
+public import SingletonTransfer.Palette.FaceUniversalEmbedding
 
 /-! # The finite colored test graph embeds into the actual realization product -/
+
+@[expose] public section
 
 noncomputable section
 

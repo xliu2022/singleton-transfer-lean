@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.RetainedPairEditBudget
+module
+
+public import SingletonTransfer.Regularity.RetainedPairEditBudget
 
 /-!
 # Retained-domain edit budgets at every rank
@@ -7,6 +9,8 @@ The old-to-retained normalization factor is raised to the actual edge rank.
 Choosing the old source tolerance with (1-rho)^k pays it before any later
 regularity, balance or test schedule is supplied.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

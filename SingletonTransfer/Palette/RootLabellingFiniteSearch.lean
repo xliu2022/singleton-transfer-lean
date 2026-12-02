@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.RootPatternCatalogue
+module
+
+public import SingletonTransfer.Palette.RootPatternCatalogue
 
 /-!
 # Executable root-labelling tests
@@ -6,6 +8,8 @@ import SingletonTransfer.Palette.RootPatternCatalogue
 The test enumerates root labels and maps from each forbidden palette into
 the original colour type. No comparison of real capacities is involved.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

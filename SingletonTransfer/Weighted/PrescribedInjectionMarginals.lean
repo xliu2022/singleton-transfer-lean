@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.PrescribedInjection
+module
+
+public import SingletonTransfer.Weighted.PrescribedInjection
 
 /-! Exact fixed and free marginals in the actual finite space of prescribed completions. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.PrescribedInjection

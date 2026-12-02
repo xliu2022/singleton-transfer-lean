@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.CoordinateDegreePushforward
+module
+
+public import SingletonTransfer.Palette.CoordinateDegreePushforward
 
 /-! Symmetry turns stationarity into a separate minimum degree bound
 in every coordinate, including all positive colors of an optimal weight. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

@@ -1,9 +1,13 @@
-import SingletonTransfer.Constructions.ProperConstraintSections
-import SingletonTransfer.Density.Test
+module
+
+public import SingletonTransfer.Constructions.ProperConstraintSections
+public import SingletonTransfer.Density.Test
 
 /-! Full-face tests count arbitrary simple uniform hypergraphs. Each
 edge is inserted using its actual test section and costs one absolute
 ambient-normalized error. No regularity or counting hypothesis is used. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteConstraints

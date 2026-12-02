@@ -1,4 +1,6 @@
-import SingletonTransfer.Weighted.LawMixture
+module
+
+public import SingletonTransfer.Weighted.LawMixture
 
 /-!
 # Fresh and reused finite observations
@@ -8,6 +10,8 @@ a position. Giving every edge fresh independent observations can only
 decrease the reused success probability after the stated power loss. The
 proof compares actual finite expectations and applies finite Jensen.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedKernel

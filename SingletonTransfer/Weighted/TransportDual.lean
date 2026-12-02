@@ -1,6 +1,8 @@
-import SingletonTransfer.Weighted.DenseRelation
-import Mathlib.Data.Finset.Max
-import Mathlib.Data.Set.Finite.Lattice
+module
+
+public import SingletonTransfer.Weighted.DenseRelation
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Set.Finite.Lattice
 
 /-!
 # The dual inequality for finite weighted Hall conditions
@@ -10,6 +12,8 @@ level of the row potential. Its row support and column neighborhood satisfy the
 weighted Hall inequality, and the remaining positive support is strictly smaller.
 Shifting arbitrary potentials then yields the dual inequality for transport.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

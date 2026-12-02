@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.UnionDiscrepancy
-import SingletonTransfer.Regularity.FiberFaceTests
+module
+
+public import SingletonTransfer.Regularity.UnionDiscrepancy
+public import SingletonTransfer.Regularity.FiberFaceTests
 
 /-!
 # From one clique test to a prescribed number of clique tests
@@ -9,6 +11,8 @@ hypergraph clique tests are finite unions of their one-test versions.
 Their one-test families are closed under intersections. The finite-union
 discrepancy bound therefore gives the conversion at the same density.
 -/
+
+@[expose] public section
 
 noncomputable section
 

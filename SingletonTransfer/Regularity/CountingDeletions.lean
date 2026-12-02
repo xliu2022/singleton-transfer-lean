@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.CountingTelescope
+module
+
+public import SingletonTransfer.Regularity.CountingTelescope
 
 /-!
 # Counting along admissible deletions
@@ -8,6 +10,8 @@ one removes a maximal constraint. Strong induction follows any admissible
 deletion sequence and accumulates the one-step errors additively. This
 keeps the product estimate available for downward-closed complexes.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.Counting
 

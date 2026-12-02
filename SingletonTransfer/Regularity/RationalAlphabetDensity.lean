@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.RationalReducedCountingParameters
+module
+
+public import SingletonTransfer.Regularity.RationalReducedCountingParameters
 
 /-! Every natural alphabet has an explicit positive rational completion. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.PartiteComplex
 

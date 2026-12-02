@@ -1,8 +1,12 @@
-import SingletonTransfer.Hypergraph.PuncturedLinks
-import SingletonTransfer.Weighted.PrescribedRetainedImages
-import SingletonTransfer.Weighted.SupportedCoupling
+module
+
+public import SingletonTransfer.Hypergraph.PuncturedLinks
+public import SingletonTransfer.Weighted.PrescribedRetainedImages
+public import SingletonTransfer.Weighted.SupportedCoupling
 
 /-! # Actual two-position completion laws in one pinned coordinate -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.HigherFaces
-import SingletonTransfer.Regularity.ComplexProfiles
+module
+
+public import SingletonTransfer.Palette.HigherFaces
+public import SingletonTransfer.Regularity.ComplexProfiles
 
 /-!
 # Complete hierarchy profiles as proper-face palette profiles
@@ -8,6 +10,8 @@ The unique unary labels carry no information. Removing them gives an
 actual equivalence with the palette profile on all ranks from two to the
 last lower rank. Local cells retain precisely the same vertex assignments.
 -/
+
+@[expose] public section
 
 noncomputable section
 

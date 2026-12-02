@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.FixedBoundaryReducedCounting
+module
+
+public import SingletonTransfer.Regularity.FixedBoundaryReducedCounting
 
 /-!
 # A positive original-host copy bound before the final alphabet is known
@@ -7,6 +9,8 @@ A uniform upper bound on every hierarchy alphabet gives a uniform lower
 bound for the strong-counting coefficient. Actual half retention then
 converts class-order normalization into original-host normalization.
 -/
+
+@[expose] public section
 
 noncomputable section
 

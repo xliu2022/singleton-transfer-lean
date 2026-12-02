@@ -1,5 +1,7 @@
-import SingletonTransfer.Weighted.LawMixture
-import SingletonTransfer.Weighted.RestrictionMean
+module
+
+public import SingletonTransfer.Weighted.LawMixture
+public import SingletonTransfer.Weighted.RestrictionMean
 
 /-!
 # Removing profiles with small marginal letters
@@ -7,6 +9,8 @@ import SingletonTransfer.Weighted.RestrictionMean
 The reference law may have arbitrary correlations between its coordinates.
 Only its actual one-coordinate pushforwards enter the retained set.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedKernel

@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.CardinalUniformFamilyRefinement
-import SingletonTransfer.Regularity.RationalUnaryRegularityBound
+module
+
+public import SingletonTransfer.Regularity.CardinalUniformFamilyRefinement
+public import SingletonTransfer.Regularity.RationalUnaryRegularityBound
 
 /-! Executable numerical bounds for captured actual face refinements. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

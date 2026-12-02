@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.PartiteEmbedding
-import SingletonTransfer.Regularity.OriginalHostPrefixDensity
+module
+
+public import SingletonTransfer.Regularity.PartiteEmbedding
+public import SingletonTransfer.Regularity.OriginalHostPrefixDensity
 
 /-! # Splitting an actual crossing coface into its prefix and last class -/
+
+@[expose] public section
 
 noncomputable section
 

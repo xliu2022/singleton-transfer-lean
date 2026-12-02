@@ -1,4 +1,6 @@
-import SingletonTransfer.Reduced.CoordinateRoundConstraints
+module
+
+public import SingletonTransfer.Reduced.CoordinateRoundConstraints
 
 /-!
 # One local sampling round advances both coordinate-degree invariants
@@ -7,6 +9,8 @@ Every admissible new profile has one unique new round. If that round is
 the fixed coordinate, avoidance of an old bad-color set gives the bound.
 Otherwise, the direct sample test or its exceptional-color version applies.
 -/
+
+@[expose] public section
 
 noncomputable section
 

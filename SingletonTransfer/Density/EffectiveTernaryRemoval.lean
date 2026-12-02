@@ -1,9 +1,13 @@
-import SingletonTransfer.Regularity.RationalRankOneSourceBound
-import SingletonTransfer.Density.RationalWeightedRemoval
+module
+
+public import SingletonTransfer.Regularity.RationalRankOneSourceBound
+public import SingletonTransfer.Density.RationalWeightedRemoval
 
 /-! Computable rational partite and real-weight removal moduli for every
 finite ternary hypergraph. The original-host hierarchy bound is discharged
 by its actual executable construction and energy iteration. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 open Regularity Regularity.ComplexPartition Regularity.PartiteComplex

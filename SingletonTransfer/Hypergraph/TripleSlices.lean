@@ -1,8 +1,12 @@
-import SingletonTransfer.Hypergraph.TestSystem
-import Mathlib.Order.Fin.Tuple
-import Mathlib.Tactic.FinCases
+module
+
+public import SingletonTransfer.Hypergraph.TestSystem
+public import Mathlib.Order.Fin.Tuple
+public import Mathlib.Tactic.FinCases
 
 /-! Exact decomposition of ordered triple events by their first coordinate. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

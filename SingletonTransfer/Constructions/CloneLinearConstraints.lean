@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.LinearChromaticWitness
-import SingletonTransfer.Hypergraph.Blowup
+module
+
+public import SingletonTransfer.Constructions.LinearChromaticWitness
+public import SingletonTransfer.Hypergraph.Blowup
 
 /-! # Actual linear constraint copies inside the clone classes of a core -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

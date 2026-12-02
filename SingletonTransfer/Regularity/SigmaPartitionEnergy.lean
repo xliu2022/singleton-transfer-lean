@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.PartitionEnergyTransport
+module
+
+public import SingletonTransfer.Regularity.PartitionEnergyTransport
 
 /-!
 # Energy on genuinely disjoint constituent domains
@@ -9,6 +11,8 @@ of the constituent energies, even when their label types differ. For equal
 constituent cardinalities and constant original-host weight this gives the
 exact conversion to a sum of uniformly normalized constituent energies.
 -/
+
+@[expose] public section
 
 noncomputable section
 

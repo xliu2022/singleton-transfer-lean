@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.Lagrangian
-import Mathlib.Analysis.Calculus.Deriv.Add
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Calculus.LocalExtr.Basic
+module
+
+public import SingletonTransfer.Palette.Lagrangian
+public import Mathlib.Analysis.Calculus.Deriv.Add
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.LocalExtr.Basic
 
 /-!
 # Conditional degrees and stationarity of optimal weights
@@ -12,6 +14,8 @@ transfer proves equality of the total conditional degrees on the positive
 support of any maximizing probability weight; Euler's identity then computes
 their common value.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

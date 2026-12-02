@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.RootRepairCore
+module
+
+public import SingletonTransfer.Palette.RootRepairCore
 
 /-!
 # A host-independent stable-core tolerance
@@ -6,6 +8,8 @@ import SingletonTransfer.Palette.RootRepairCore
 The one allowance is selected before the host color type, its finite
 cardinality, the original capacity, and every actual palette or weight.
 -/
+
+@[expose] public section
 
 noncomputable section
 

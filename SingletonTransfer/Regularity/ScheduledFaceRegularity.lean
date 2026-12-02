@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.ScheduledFaceBound
-import SingletonTransfer.Regularity.SimultaneousFaceRegularity
-import SingletonTransfer.Regularity.TrivialPartition
+module
+
+public import SingletonTransfer.Regularity.ScheduledFaceBound
+public import SingletonTransfer.Regularity.SimultaneousFaceRegularity
+public import SingletonTransfer.Regularity.TrivialPartition
 
 /-!
 # Simultaneous face regularity with an output-dependent test count
@@ -10,6 +12,8 @@ At each failed step we use the current schedule value, bounded by its finite
 box envelope. The same fixed positive error gives the same energy increment,
 so the iteration still terminates uniformly before cluster sizes are chosen.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.TypedProductPartition
-import SingletonTransfer.Regularity.TwoScaleFaceRegularity
+module
+
+public import SingletonTransfer.Regularity.TypedProductPartition
+public import SingletonTransfer.Regularity.TwoScaleFaceRegularity
 
 /-!
 # Genuine finite weighted product-cut approximation
@@ -8,6 +10,8 @@ The partition bound depends only on the requested error. Each failed box
 test is made measurable by doubling each coordinate's actual labels and
 pays the square of its discrepancy in conditional-average energy.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity

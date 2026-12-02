@@ -1,6 +1,10 @@
-import SingletonTransfer.Constructions.TypedPatternRows
+module
+
+public import SingletonTransfer.Constructions.TypedPatternRows
 
 /-! # Distinct actual typed-pattern copies meet in at most one vertex -/
+
+@[expose] public section
 
 noncomputable section
 

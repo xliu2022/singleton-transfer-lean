@@ -1,6 +1,10 @@
-import SingletonTransfer.Hypergraph.GeneralCodegree
+module
+
+public import SingletonTransfer.Hypergraph.GeneralCodegree
 
 /-! Arbitrary-uniformity, finite-family minimum-codegree thresholds of actual hosts. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.GeneralCodegreeDensity
 

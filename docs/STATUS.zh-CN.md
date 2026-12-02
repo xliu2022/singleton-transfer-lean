@@ -1,5 +1,7 @@
 # 第四十六阶段：原稿逐条闭合与 F32 无条件密度
 
+本页记载第四十六阶段的原始核验。Palomar 版的五条登记陈述对应论文定理 1.1 和 1.2。推论 1.3 的证明保存在原工程中。参见[当前工程说明](../README.md)和[论文 PDF](forbidden_families-original.pdf)。
+
 ## 完成范围
 
 原稿的 **67 条编号结论均已逐条核对**：66 条按原陈述给出证明；第 6.11 条的原文遗漏必要的阶数条件，已给出有限反例和补充条件后的完整证明。不能把这项记作原文已证。完整对应见 [manuscript-coverage.zh-CN.md](manuscript-coverage.zh-CN.md)，机器可读权威索引为 `theorem-map.json`。

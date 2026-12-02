@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.CoreAxisProjectionEmbedding
+module
+
+public import SingletonTransfer.Palette.CoreAxisProjectionEmbedding
 
 /-! # Universal palette realizations contain the actual finite product test graph -/
+
+@[expose] public section
 
 noncomputable section
 

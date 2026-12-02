@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.ParentHierarchyRegularity
-import SingletonTransfer.Regularity.SelectedHierarchyRelations
+module
+
+public import SingletonTransfer.Regularity.ParentHierarchyRegularity
+public import SingletonTransfer.Regularity.SelectedHierarchyRelations
 
 /-!
 # Inputs for completing the crossing part of a child hierarchy
@@ -9,6 +11,8 @@ regularity with the stated volume ratios gives `RegularCellsOn` on that
 family. A completion preserving precisely those labels refines the whole
 pulled-back hierarchy, since its other labels are constant defaults.
 -/
+
+@[expose] public section
 
 noncomputable section
 

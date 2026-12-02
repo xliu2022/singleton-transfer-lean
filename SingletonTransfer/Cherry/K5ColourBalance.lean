@@ -1,8 +1,12 @@
-import SingletonTransfer.Ramsey.FiniteSets
-import SingletonTransfer.Weighted.LawGrid
-import SingletonTransfer.Weighted.FiniteRounding
+module
+
+public import SingletonTransfer.Ramsey.FiniteSets
+public import SingletonTransfer.Weighted.LawGrid
+public import SingletonTransfer.Weighted.FiniteRounding
 
 /-! A finite Ramsey selection makes the two actual colour fractions nearly constant. -/
+
+@[expose] public section
 
 noncomputable section
 

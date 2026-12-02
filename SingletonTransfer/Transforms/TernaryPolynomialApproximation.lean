@@ -1,6 +1,10 @@
-import SingletonTransfer.Transforms.TernaryPolynomialConditions
+module
+
+public import SingletonTransfer.Transforms.TernaryPolynomialConditions
 
 /-! # Actual near-optimal mass vectors satisfy the certified inputs -/
+
+@[expose] public section
 
 namespace SingletonTransfer.TernaryPolynomial
 

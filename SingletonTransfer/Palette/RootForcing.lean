@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.RootLabellingPullback
+module
+
+public import SingletonTransfer.Palette.RootLabellingPullback
 
 /-!
 # Actual configurations forcing a non-data root label
@@ -8,6 +10,8 @@ common distinguished color to be a root, provided all other colors from
 different admissions cooccur. The proof uses actual palette maps and the
 ordinary finite pigeonhole principle.
 -/
+
+@[expose] public section
 
 noncomputable section
 

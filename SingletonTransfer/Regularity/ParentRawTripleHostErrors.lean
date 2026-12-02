@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.ParentRawTripleDecoder
-import SingletonTransfer.Regularity.HostPartitionEnergy
-import SingletonTransfer.Regularity.HostFaceProfileEdits
+module
+
+public import SingletonTransfer.Regularity.ParentRawTripleDecoder
+public import SingletonTransfer.Regularity.HostPartitionEnergy
+public import SingletonTransfer.Regularity.HostFaceProfileEdits
 
 /-!
 # Actual full-host errors of the child-to-parent triple-profile decoder
@@ -12,6 +14,8 @@ and repaired pair sources on its actual pairs recovers its old raw label.
 Thus every genuine profile error belongs to the pair-error coface union
 or to the explicit parent-collision graph, without a discard-domain term.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.CompletionDegree
-import SingletonTransfer.Palette.CoordinateDegreeRationalApproximation
+module
+
+public import SingletonTransfer.Palette.CompletionDegree
+public import SingletonTransfer.Palette.CoordinateDegreeRationalApproximation
 
 /-! Simultaneous all-input completion bounds under rational uniform approximation. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

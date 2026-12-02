@@ -1,8 +1,10 @@
-import SingletonTransfer.Regularity.CardinalUniformFiberColourApproximation
-import SingletonTransfer.Regularity.RankTwoBoundaryVolumes
-import SingletonTransfer.Regularity.RankDecodedApproximation
-import SingletonTransfer.Regularity.ApproxEquitableCells
-import SingletonTransfer.Regularity.RankProfileBalance
+module
+
+public import SingletonTransfer.Regularity.CardinalUniformFiberColourApproximation
+public import SingletonTransfer.Regularity.RankTwoBoundaryVolumes
+public import SingletonTransfer.Regularity.RankDecodedApproximation
+public import SingletonTransfer.Regularity.ApproxEquitableCells
+public import SingletonTransfer.Regularity.RankProfileBalance
 
 /-!
 # Actual rank-three extension with a source tolerance chosen first
@@ -13,6 +15,8 @@ tests and numerical index bound are supplied later. Actual sharp triple
 volumes follow from the unchanged pair hierarchy, so no local volume or
 local realizability is supplied by the caller.
 -/
+
+@[expose] public section
 
 noncomputable section
 

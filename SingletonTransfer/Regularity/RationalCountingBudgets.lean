@@ -1,8 +1,12 @@
-import SingletonTransfer.Regularity.CommonFaceTestCounts
-import SingletonTransfer.Regularity.LowerCountBudgets
-import Mathlib.Data.Rat.Floor
+module
+
+public import SingletonTransfer.Regularity.CommonFaceTestCounts
+public import SingletonTransfer.Regularity.LowerCountBudgets
+public import Mathlib.Data.Rat.Floor
 
 /-! Executable rational schedules for the strong counting theorem. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.PartiteComplex
 

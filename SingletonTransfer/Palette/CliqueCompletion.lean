@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.Compatibility
-import SingletonTransfer.Palette.Cliques
+module
+
+public import SingletonTransfer.Palette.Compatibility
+public import SingletonTransfer.Palette.Cliques
 
 /-!
 # Completing two prescribed entries inside a clique
@@ -8,6 +10,8 @@ Any two distinct positions of a complete tuple can be placed in any two
 distinct positions of an allowed tuple. A finite permutation extends the
 two prescribed images, retaining the actual ambient color type.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

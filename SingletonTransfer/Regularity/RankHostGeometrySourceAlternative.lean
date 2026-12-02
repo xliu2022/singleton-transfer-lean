@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.RankHostGeometry
-import SingletonTransfer.Regularity.HostRankSourceSuccess
-import SingletonTransfer.Regularity.GeneralHostEnergyIncrement
-import SingletonTransfer.Regularity.GeneralRankIterationBudget
+module
+
+public import SingletonTransfer.Regularity.RankHostGeometry
+public import SingletonTransfer.Regularity.HostRankSourceSuccess
+public import SingletonTransfer.Regularity.GeneralHostEnergyIncrement
+public import SingletonTransfer.Regularity.GeneralRankIterationBudget
 
 /-!
 # Actual source success or a uniform raw gain on an arbitrary-rank geometry
@@ -12,6 +14,8 @@ branch has the same alphabet-independent original-host gain used by the
 finite iteration budget. Its successful branch supplies an actual source
 on the original host with the requested weighted edit bound.
 -/
+
+@[expose] public section
 
 noncomputable section
 

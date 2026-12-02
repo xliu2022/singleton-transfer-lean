@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.Kernel
+module
+
+public import SingletonTransfer.Weighted.Kernel
 
 /-! # The scalar closing inequality for the hypergraph product mass estimate -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

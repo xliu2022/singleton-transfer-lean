@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.SetSections
-import SingletonTransfer.Weighted.BoxMean
+module
+
+public import SingletonTransfer.Weighted.SetSections
+public import SingletonTransfer.Weighted.BoxMean
 
 /-! # Simultaneous avoidance from an actual finite weighted union bound -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.RootPatternCounts
-import SingletonTransfer.Weighted.QuotientCounts
+module
+
+public import SingletonTransfer.Palette.RootPatternCounts
+public import SingletonTransfer.Weighted.QuotientCounts
 
 /-!
 # All labelled root-pattern maps are controlled by injective invalid images
@@ -9,6 +11,8 @@ map is onto, and invalidity passes to the image palette by the genuine
 label-preserving map. Finite weighted quotient counting then gives an
 explicit constant independent of the host alphabet and all atom weights.
 -/
+
+@[expose] public section
 
 noncomputable section
 

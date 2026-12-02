@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.UnaryPartitionGeometry
-import SingletonTransfer.Weighted.DenseSamples
+module
+
+public import SingletonTransfer.Regularity.UnaryPartitionGeometry
+public import SingletonTransfer.Weighted.DenseSamples
 
 /-! Exact cell mass decompositions and the discarded coarse profile budget. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.UnaryPartition

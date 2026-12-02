@@ -1,4 +1,6 @@
-import SingletonTransfer.Cherry.K5BicolouredWitness
+module
+
+public import SingletonTransfer.Cherry.K5BicolouredWitness
 
 /-!
 # The exact scalar threshold for the bicoloured five-clique
@@ -7,6 +9,8 @@ The two conditional degree bounds a,b need only satisfy a+b<3ab. Common
 upper bounds B,R on the two colour fractions therefore suffice whenever
 B+R<3d, where d is the original monochromatic completion density.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Cherry
 

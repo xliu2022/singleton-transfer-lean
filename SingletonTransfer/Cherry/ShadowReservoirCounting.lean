@@ -1,5 +1,7 @@
-import SingletonTransfer.Cherry.ReservoirCounting
-import SingletonTransfer.Palette.HomDensitySupport
+module
+
+public import SingletonTransfer.Cherry.ReservoirCounting
+public import SingletonTransfer.Palette.HomDensitySupport
 
 /-!
 # Reservoir counting with the exact shadow retention exponent
@@ -8,6 +10,8 @@ All original vertices and pair variables remain in the actual count.
 Only used source colours need to be retained in the reference palette.
 Unused colours integrate to one, giving the manuscript shadow exponent.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.EvaluationModel

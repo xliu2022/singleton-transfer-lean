@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.FixedBoundaryReducedCounting
-import SingletonTransfer.Regularity.RankFinalParameters
+module
+
+public import SingletonTransfer.Regularity.FixedBoundaryReducedCounting
+public import SingletonTransfer.Regularity.RankFinalParameters
 
 /-!
 # Uniform choices for actual counted lifts in the removal argument
@@ -9,6 +11,8 @@ alphabet determines positive lower regularity, a top test count and a
 class-order cutoff. The output counts distinct actual host embeddings
 with their prescribed index projection.
 -/
+
+@[expose] public section
 
 noncomputable section
 

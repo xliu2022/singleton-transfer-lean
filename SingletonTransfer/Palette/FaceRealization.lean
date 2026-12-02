@@ -1,11 +1,15 @@
-import SingletonTransfer.Palette.HigherFaceSampling
-import SingletonTransfer.Hypergraph.Blowup
+module
+
+public import SingletonTransfer.Palette.HigherFaceSampling
+public import SingletonTransfer.Hypergraph.Blowup
 
 /-! # Actual finite face-palette realizations and their compatible embeddings
 
 Each actual auxiliary face stores a full profile as a redundant finite
 encoding. Only the component indexed by that face's type set is read.
 -/
+
+@[expose] public section
 
 noncomputable section
 

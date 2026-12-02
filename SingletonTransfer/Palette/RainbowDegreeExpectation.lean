@@ -1,6 +1,8 @@
-import SingletonTransfer.Palette.RainbowDegreeSampling
-import SingletonTransfer.Palette.CoordinateDegreeWeights
-import SingletonTransfer.Weighted.Sections
+module
+
+public import SingletonTransfer.Palette.RainbowDegreeSampling
+public import SingletonTransfer.Palette.CoordinateDegreeWeights
+public import SingletonTransfer.Weighted.Sections
 
 /-!
 # Means of sampled rainbow coordinate degrees
@@ -9,6 +11,8 @@ The mean fixed-color degree is the original degree times the exact fraction
 of ordered pairs that avoid the prescribed position and each other.
 The resulting loss is at most `3/m`, independently of the original palette.
 -/
+
+@[expose] public section
 
 noncomputable section
 

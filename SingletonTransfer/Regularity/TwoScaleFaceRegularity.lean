@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.EnergyStabilization
-import SingletonTransfer.Regularity.FamilyFaceRegularity
+module
+
+public import SingletonTransfer.Regularity.EnergyStabilization
+public import SingletonTransfer.Regularity.FamilyFaceRegularity
 
 /-!
 # Bounded coarse/fine face regularization
@@ -10,6 +12,8 @@ Both partitions refine the prescribed initial partition, their sizes are
 uniformly bounded before the host is chosen, and their family-energy gap
 is small. Finite box maxima handle schedules without monotonicity.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.AmplifiedCountingStep
-import SingletonTransfer.Regularity.CountingDeletions
+module
+
+public import SingletonTransfer.Regularity.AmplifiedCountingStep
+public import SingletonTransfer.Regularity.CountingDeletions
 
 /-!
 # Amplified counting of a whole top layer
@@ -9,6 +11,8 @@ top constraints shrink its fibers, so the same estimate applies throughout
 the actual top-face deletion argument. No representability assumption for
 those residual fibers is introduced.
 -/
+
+@[expose] public section
 
 noncomputable section
 

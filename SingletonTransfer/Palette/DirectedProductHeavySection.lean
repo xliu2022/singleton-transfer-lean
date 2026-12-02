@@ -1,9 +1,13 @@
-import SingletonTransfer.Palette.DirectedProductLinks
-import SingletonTransfer.Weighted.ConditionalEnergyLowerBound
-import SingletonTransfer.Weighted.InjectionChannelDomination
-import SingletonTransfer.Theorems.HeavySectionFromEnergy
+module
+
+public import SingletonTransfer.Palette.DirectedProductLinks
+public import SingletonTransfer.Weighted.ConditionalEnergyLowerBound
+public import SingletonTransfer.Weighted.InjectionChannelDomination
+public import SingletonTransfer.Theorems.HeavySectionFromEnergy
 
 /-! Actual heavy sections in directed products, with constants independent of the number of factors. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

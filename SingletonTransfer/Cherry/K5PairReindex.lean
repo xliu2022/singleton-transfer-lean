@@ -1,6 +1,10 @@
-import SingletonTransfer.Cherry.K5PairSystem
+module
+
+public import SingletonTransfer.Cherry.K5PairSystem
 
 /-! Restricting actual incidence systems to an injective set of indices. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Cherry.PairSystem
 

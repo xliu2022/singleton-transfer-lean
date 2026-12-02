@@ -1,5 +1,7 @@
-import SingletonTransfer.Theorems.VertexPairObstruction
-import SingletonTransfer.Palette.VertexPairCatalogueReceiving
+module
+
+public import SingletonTransfer.Theorems.VertexPairObstruction
+public import SingletonTransfer.Palette.VertexPairCatalogueReceiving
 
 /-!
 # The vertex-pair finite-family-to-single-graph capacity identity
@@ -9,6 +11,8 @@ target palette. The resulting actual compiled graph has exactly the
 coordinate-degree capacity of the full root class. The cutoff existence
 is proved here; it is not an extra hypothesis or an executable bound.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.VertexPairPaletteTransfer
 

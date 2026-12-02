@@ -1,6 +1,8 @@
-import SingletonTransfer.Algorithms.RationalLinearSystem
-import Mathlib.Basic.Real.Basic
-import Mathlib.Data.List.OfFn
+module
+
+public import SingletonTransfer.Algorithms.RationalLinearSystem
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Data.List.OfFn
 
 /-!
 # An executable exact rational linear solver
@@ -11,6 +13,8 @@ solution. The search terminates by the proved elimination theorem. The
 same decision is equivalent to real feasibility, including lower-dimensional
 polyhedra and systems of exact equalities expressed as two inequalities.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.RationalLinearProgram
 

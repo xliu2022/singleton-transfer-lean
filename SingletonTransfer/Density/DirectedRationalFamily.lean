@@ -1,8 +1,12 @@
-import SingletonTransfer.Density.DirectedNormalization
-import SingletonTransfer.Density.DirectedJoinCapacity
+module
+
+public import SingletonTransfer.Density.DirectedNormalization
+public import SingletonTransfer.Density.DirectedJoinCapacity
 
 /-! The full directed rational family transformation for arbitrary finite input
 orders, preserving the literal original forbidden family at the join-class boundary. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer

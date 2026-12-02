@@ -1,6 +1,8 @@
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Finset.Card
-import Mathlib.Logic.Equiv.Prod
+module
+
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Logic.Equiv.Prod
 
 /-!
 # Exact rectangular sections of linearly intersecting constraints
@@ -10,6 +12,8 @@ that meets it in at most one variable becomes a one-variable test.  The
 resulting section is therefore an actual rectangle, with no representation
 assumption or analytic layer-cake argument.
 -/
+
+@[expose] public section
 
 noncomputable section
 

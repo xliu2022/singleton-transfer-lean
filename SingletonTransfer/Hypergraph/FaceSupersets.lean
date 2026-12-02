@@ -1,7 +1,11 @@
-import SingletonTransfer.Hypergraph.Faces
-import Mathlib.Data.Finset.Powerset
+module
+
+public import SingletonTransfer.Hypergraph.Faces
+public import Mathlib.Data.Finset.Powerset
 
 /-! # The exact number of fixed-order faces containing a specified face -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Face
 

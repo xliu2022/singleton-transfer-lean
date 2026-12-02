@@ -1,9 +1,13 @@
-import SingletonTransfer.Palette.DirectedPairs
-import SingletonTransfer.Weighted.UniformInjectionExtension
-import SingletonTransfer.Weighted.UniformDirectedKernel
+module
+
+public import SingletonTransfer.Palette.DirectedPairs
+public import SingletonTransfer.Weighted.UniformInjectionExtension
+public import SingletonTransfer.Weighted.UniformDirectedKernel
 
 /-! Genuine directed links on the complement of a fixed anchor, with both row
 and column degree inherited from the original ordered completion minima. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

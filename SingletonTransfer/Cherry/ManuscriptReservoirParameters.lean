@@ -1,6 +1,10 @@
-import SingletonTransfer.Cherry.ReservoirParameters
+module
+
+public import SingletonTransfer.Cherry.ReservoirParameters
 
 /-! # The manuscript's exact K, T and c constants -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry

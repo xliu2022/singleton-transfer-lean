@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.DirectedProductCrossThree
-import SingletonTransfer.Weighted.SetSections
+module
+
+public import SingletonTransfer.Palette.DirectedProductCrossThree
+public import SingletonTransfer.Weighted.SetSections
 
 /-! Actual coordinate sections and their ordered co-neighborhood closure. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

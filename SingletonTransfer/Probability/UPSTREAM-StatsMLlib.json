@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/Lean-MoDS/StatsMLlib",
+  "commit": "edcd3104f1eaf6b2eba9d2fc7ecb0f09aa7f606f",
+  "license": "Apache-2.0",
+  "license_file": "LICENSE-StatsMLlib",
+  "adaptations": {
+    "McDiarmid.lean": "StatsMLlib/Probability/Concentration/McDiarmid.lean",
+    "McDiarmidBasic.lean": "StatsMLlib/Probability/Moments/Expectation.lean"
+  },
+  "changes": "Ported to the pinned Mathlib and Lean module system; namespaced declarations and replaced local prerequisite results with Mathlib proofs."
+}

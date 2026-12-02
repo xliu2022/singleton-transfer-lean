@@ -1,8 +1,12 @@
-import SingletonTransfer.Regularity.RationalStrongCounting
-import SingletonTransfer.Regularity.TypedAssignmentCounts
+module
+
+public import SingletonTransfer.Regularity.RationalStrongCounting
+public import SingletonTransfer.Regularity.TypedAssignmentCounts
 
 /-! Explicit rational strong-counting cutoffs preserve actual injective
 vertex assignments and all source isolates. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity.PartiteComplex
 

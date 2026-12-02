@@ -1,5 +1,7 @@
-import SingletonTransfer.Density.CherryReducedApproximation
-import SingletonTransfer.Cherry.K5CompletionSample
+module
+
+public import SingletonTransfer.Density.CherryReducedApproximation
+public import SingletonTransfer.Cherry.K5CompletionSample
 
 /-!
 # A completion-forcing criterion for actual cherry density
@@ -9,6 +11,8 @@ sample.  Both its length and exceptional-pair tolerance are fixed before
 the host and its regularity alphabet.  Forbidden freeness survives the
 sample by projection.
 -/
+
+@[expose] public section
 
 noncomputable section
 

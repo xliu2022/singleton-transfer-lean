@@ -1,8 +1,12 @@
-import SingletonTransfer.Regularity.UnarySamplingErrors
-import SingletonTransfer.Regularity.EquitableLabels
-import SingletonTransfer.Weighted.IndependentMarginals
+module
+
+public import SingletonTransfer.Regularity.UnarySamplingErrors
+public import SingletonTransfer.Regularity.EquitableLabels
+public import SingletonTransfer.Weighted.IndependentMarginals
 
 /-! Equitable initial cells, refinement caps, and the actual mass of unusable profiles. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.UnaryPartition

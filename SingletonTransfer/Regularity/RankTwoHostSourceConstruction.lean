@@ -1,8 +1,10 @@
-import SingletonTransfer.Regularity.JointHostColourApproximation
-import SingletonTransfer.Regularity.AbsorbedColourRegularity
-import SingletonTransfer.Regularity.PairParentBlockSource
-import SingletonTransfer.Regularity.UniformParentBlocks
-import SingletonTransfer.Regularity.LowerErrorBudget
+module
+
+public import SingletonTransfer.Regularity.JointHostColourApproximation
+public import SingletonTransfer.Regularity.AbsorbedColourRegularity
+public import SingletonTransfer.Regularity.PairParentBlockSource
+public import SingletonTransfer.Regularity.UniformParentBlocks
+public import SingletonTransfer.Regularity.LowerErrorBudget
 
 /-!
 # An actual regular graph source after monochromatic vertex refinement
@@ -14,6 +16,8 @@ After host regularization, actual monochromatic blocks inherit a total
 regular source, including the pairs whose parents coincide. A later order
 request is met at the actual child count without any monotonicity premise.
 -/
+
+@[expose] public section
 
 noncomputable section
 

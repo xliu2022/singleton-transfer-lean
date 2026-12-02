@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.VertexClassRegularity
-import SingletonTransfer.Regularity.ComplexRefinement
-import SingletonTransfer.Regularity.RankRegularity
+module
+
+public import SingletonTransfer.Regularity.VertexClassRegularity
+public import SingletonTransfer.Regularity.ComplexRefinement
+public import SingletonTransfer.Regularity.RankRegularity
 
 /-!
 # Actual hierarchy labels on vertex subclasses
@@ -10,6 +12,8 @@ profiles, actual cells, lower boundaries and label refinements commute with
 this construction. Lower regularity follows from the explicit boundary-volume
 budgets; exact equitable sizes are not a restriction invariant.
 -/
+
+@[expose] public section
 
 noncomputable section
 

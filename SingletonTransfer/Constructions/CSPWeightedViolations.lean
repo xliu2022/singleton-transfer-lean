@@ -1,7 +1,9 @@
-import SingletonTransfer.Constructions.CSPClone
-import SingletonTransfer.Regularity.UnaryRepresentativeEvents
-import SingletonTransfer.Weighted.NonStrictMeanSelection
-import Mathlib.Topology.Algebra.Polynomial
+module
+
+public import SingletonTransfer.Constructions.CSPClone
+public import SingletonTransfer.Regularity.UnaryRepresentativeEvents
+public import SingletonTransfer.Weighted.NonStrictMeanSelection
+public import Mathlib.Topology.Algebra.Polynomial
 
 /-!
 # Weighted actual constraint violations and exact clone-label pullback
@@ -11,6 +13,8 @@ labelling back to one genuine labelling of the original variables. The
 expected weighted violation count is exactly the normalized actual count
 in the uniform clone, because every original clause uses distinct variables.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.FiniteCSP

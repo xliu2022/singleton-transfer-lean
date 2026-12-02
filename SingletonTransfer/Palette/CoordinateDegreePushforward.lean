@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.CoordinateDegreeCapacity
-import SingletonTransfer.Palette.Clone
+module
+
+public import SingletonTransfer.Palette.CoordinateDegreeCapacity
+public import SingletonTransfer.Palette.Clone
 
 /-!
 # Coordinate degrees under actual color maps
@@ -11,6 +13,8 @@ degree can only increase. Positive target weight has a positive source
 preimage. These facts prove monotonicity of the support-sensitive degree
 capacity and its exact invariance under full color cloning.
 -/
+
+@[expose] public section
 
 noncomputable section
 

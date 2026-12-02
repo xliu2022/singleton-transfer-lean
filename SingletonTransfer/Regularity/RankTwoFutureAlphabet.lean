@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HierarchyAlphabetTransport
-import SingletonTransfer.Regularity.ScheduledRankTwoApproximation
+module
+
+public import SingletonTransfer.Regularity.HierarchyAlphabetTransport
+public import SingletonTransfer.Regularity.ScheduledRankTwoApproximation
 
 /-!
 # The constructed pair hierarchy with an arbitrary future triple alphabet
@@ -9,6 +11,8 @@ whose unused triple entry is one. This module replaces that future entry
 by any requested triple colour count, preserving every actual old label,
 decoded pair colour, global profile count and unary refinement witness.
 -/
+
+@[expose] public section
 
 noncomputable section
 

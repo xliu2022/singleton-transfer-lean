@@ -1,6 +1,8 @@
-import SingletonTransfer.Reduced.CoordinateRoundIteration
-import SingletonTransfer.Reduced.RoundConclusion
-import SingletonTransfer.Reduced.FixedRoundCollisions
+module
+
+public import SingletonTransfer.Reduced.CoordinateRoundIteration
+public import SingletonTransfer.Reduced.RoundConclusion
+public import SingletonTransfer.Reduced.FixedRoundCollisions
 
 /-!
 # Concatenating rounds while preserving every coordinate degree
@@ -10,6 +12,8 @@ round choices are injective except for a fraction at most `3/r`, and every
 injective choice satisfies the sampled-color invariant. This gives the
 required minimum degree for every actual concatenated sample occurrence.
 -/
+
+@[expose] public section
 
 noncomputable section
 

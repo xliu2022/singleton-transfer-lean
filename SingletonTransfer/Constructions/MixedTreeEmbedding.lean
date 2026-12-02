@@ -1,8 +1,12 @@
-import SingletonTransfer.Constructions.MixedTreeRootEmbedding
-import SingletonTransfer.Hypergraph.GreedyFamily
-import SingletonTransfer.Hypergraph.GeneralCodegree
+module
+
+public import SingletonTransfer.Constructions.MixedTreeRootEmbedding
+public import SingletonTransfer.Hypergraph.GreedyFamily
+public import SingletonTransfer.Hypergraph.GeneralCodegree
 
 /-! # Gluing actual root and child copies into one mixed tree embedding -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,9 +1,13 @@
-import SingletonTransfer.Weighted.MaskSampling
-import SingletonTransfer.Palette.CompletionTensor
-import SingletonTransfer.Density.FaceSampling
-import SingletonTransfer.Hypergraph.TripleSlices
+module
+
+public import SingletonTransfer.Weighted.MaskSampling
+public import SingletonTransfer.Palette.CompletionTensor
+public import SingletonTransfer.Density.FaceSampling
+public import SingletonTransfer.Hypergraph.TripleSlices
 
 /-! Conditional sampling fixes exactly the pair colors incident with one centre. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry

@@ -1,6 +1,10 @@
-import SingletonTransfer.Transforms.PhiInversePolynomial
+module
+
+public import SingletonTransfer.Transforms.PhiInversePolynomial
 
 /-! The explicit inverse equations and their unique relevant solution. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer

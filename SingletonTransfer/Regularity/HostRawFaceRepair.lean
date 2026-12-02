@@ -1,8 +1,10 @@
-import SingletonTransfer.Regularity.ParentRawFaceHostErrors
-import SingletonTransfer.Regularity.RawFaceHostSource
-import SingletonTransfer.Regularity.HostSourceTransport
-import SingletonTransfer.Regularity.HostParentCollisionMass
-import SingletonTransfer.Regularity.HostWeightedSourceEdits
+module
+
+public import SingletonTransfer.Regularity.ParentRawFaceHostErrors
+public import SingletonTransfer.Regularity.RawFaceHostSource
+public import SingletonTransfer.Regularity.HostSourceTransport
+public import SingletonTransfer.Regularity.HostParentCollisionMass
+public import SingletonTransfer.Regularity.HostWeightedSourceEdits
 
 /-!
 # Actual raw-profile repair at every positive lower rank
@@ -12,6 +14,8 @@ weighted original-host edits cost only the upper rank factor; actual
 parent collisions cost choose(k,2)/m. Neither charge depends on the raw
 alphabet or the final number of children.
 -/
+
+@[expose] public section
 
 noncomputable section
 

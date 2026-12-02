@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.ChannelDeviation
+module
+
+public import SingletonTransfer.Weighted.ChannelDeviation
 
 /-! # A proved bounded-function correlation estimate for finite channels -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedChannel
 

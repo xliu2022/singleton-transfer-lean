@@ -1,9 +1,11 @@
-import SingletonTransfer.Hypergraph.FaceRealization
-import SingletonTransfer.Hypergraph.FaceLabelWitnesses
-import SingletonTransfer.Palette.FaceObstruction
-import SingletonTransfer.Palette.FaceTemplate
-import SingletonTransfer.Ramsey.CanonicalFaces
-import SingletonTransfer.Theorems.FaceRootObstruction
+module
+
+public import SingletonTransfer.Hypergraph.FaceRealization
+public import SingletonTransfer.Hypergraph.FaceLabelWitnesses
+public import SingletonTransfer.Palette.FaceObstruction
+public import SingletonTransfer.Palette.FaceTemplate
+public import SingletonTransfer.Ramsey.CanonicalFaces
+public import SingletonTransfer.Theorems.FaceRootObstruction
 
 /-!
 # Realizing a palette obstruction by a finite hypergraph
@@ -13,6 +15,8 @@ ordered input graph. A proved finite Ramsey extension makes every new face
 label a function of its original palette colour on one copy of that template.
 Completing the partial colouring gives the actual finite hypergraph.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

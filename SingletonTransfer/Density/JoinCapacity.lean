@@ -1,6 +1,10 @@
-import SingletonTransfer.Density.JoinCapacityUpper
+module
+
+public import SingletonTransfer.Density.JoinCapacityUpper
 
 /-! # Capacity of the actual finite-family join class -/
+
+@[expose] public section
 
 namespace SingletonTransfer.JoinDensity
 

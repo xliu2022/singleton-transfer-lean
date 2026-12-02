@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.RootPartitionFibers
+module
+
+public import SingletonTransfer.Weighted.RootPartitionFibers
 
 /-! A finite root sum when at most one regular label has a large section. -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

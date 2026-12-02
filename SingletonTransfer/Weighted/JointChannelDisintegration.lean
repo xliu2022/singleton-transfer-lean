@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.JointChannelTensor
+module
+
+public import SingletonTransfer.Weighted.JointChannelTensor
 
 /-! # Exact conditional means for functions depending jointly on heads and tails -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedChannel
 

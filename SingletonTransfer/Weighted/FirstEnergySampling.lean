@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.FirstLevelEnergy
-import SingletonTransfer.Weighted.CoordinateSampling
+module
+
+public import SingletonTransfer.Weighted.FirstLevelEnergy
+public import SingletonTransfer.Weighted.CoordinateSampling
 
 /-! # Exact transport of first-level energy along product sample maps -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

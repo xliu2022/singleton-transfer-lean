@@ -1,8 +1,12 @@
-import SingletonTransfer
-import Lean.Compiler.NoncomputableAttr
+module
+
+public import SingletonTransfer
+public import Lean.Compiler.NoncomputableAttr
 
 /-! Verify the compiler's computability metadata for the actual finite
 construction APIs. This does not evaluate their potentially enormous outputs. -/
+
+@[expose] public section
 
 open Lean Elab Command
 

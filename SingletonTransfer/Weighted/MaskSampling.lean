@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.WeightedLinearConstraints
-import SingletonTransfer.Weighted.IndependentMarginals
+module
+
+public import SingletonTransfer.Constructions.WeightedLinearConstraints
+public import SingletonTransfer.Weighted.IndependentMarginals
 
 /-! Fixing an arbitrary coordinate set and mixing its independent values is exact. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedKernel

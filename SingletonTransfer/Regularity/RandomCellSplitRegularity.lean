@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RandomCellSplitSets
-import SingletonTransfer.Regularity.Relative
+module
+
+public import SingletonTransfer.Regularity.RandomCellSplitSets
+public import SingletonTransfer.Regularity.Relative
 
 /-!
 # Regularity inherited by random colour cells
@@ -9,6 +11,8 @@ the source to each colour cell. Combining the proved random splitting
 with the regularity/discrepancy conversion gives simultaneous regularity
 of all the cells at the divided density.
 -/
+
+@[expose] public section
 
 noncomputable section
 

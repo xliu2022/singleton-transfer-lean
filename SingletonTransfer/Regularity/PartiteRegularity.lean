@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.PartiteTests
+module
+
+public import SingletonTransfer.Regularity.PartiteTests
 
 /-!
 # Exact transport of relative regularity through crossing assignments
@@ -8,6 +10,8 @@ cardinality. The host-edge intersections agree under the same injective map.
 Consequently the regularity condition transfers with exactly the same density
 and error parameters, for the concrete clique-union test families.
 -/
+
+@[expose] public section
 
 noncomputable section
 

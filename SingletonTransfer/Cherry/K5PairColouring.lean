@@ -1,6 +1,10 @@
-import SingletonTransfer.Cherry.K5PairDensity
+module
+
+public import SingletonTransfer.Cherry.K5PairDensity
 
 /-! Exact colour and monochromatic-cherry transfer from the actual pair classes. -/
+
+@[expose] public section
 
 noncomputable section
 

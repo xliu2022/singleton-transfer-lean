@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.FaceColouring
-import SingletonTransfer.Palette.Forbidden
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Data.Nat.Choose.Basic
+module
+
+public import SingletonTransfer.Palette.FaceColouring
+public import SingletonTransfer.Palette.Forbidden
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Data.Nat.Choose.Basic
 
 /-!
 # The finite family of all ordered face palettes
@@ -11,6 +13,8 @@ vertex order. Its face palette retains all `(k-1)`-sets, including those that
 belong to no edge. Deficiency is exactly the absence of a face colouring in
 every vertex order.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette.FaceFamily
 

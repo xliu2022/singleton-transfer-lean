@@ -1,7 +1,9 @@
-import SingletonTransfer.Weighted.TransportDual
-import Mathlib.Analysis.Convex.Topology
-import Mathlib.Analysis.Convex.Combination
-import Mathlib.Analysis.LocallyConvex.Separation
+module
+
+public import SingletonTransfer.Weighted.TransportDual
+public import Mathlib.Analysis.Convex.Topology
+public import Mathlib.Analysis.Convex.Combination
+public import Mathlib.Analysis.LocallyConvex.Separation
 
 /-!
 # Finite nonnegative transport from the weighted Hall criterion
@@ -12,6 +14,8 @@ contradicts the proved weighted Hall dual inequality. Convex-combination
 coefficients then give a nonnegative matrix with the required exact marginals.
 The zero-mass and empty-type cases are included.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.WeightedKernel
 

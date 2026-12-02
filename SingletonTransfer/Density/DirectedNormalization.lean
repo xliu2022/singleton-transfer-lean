@@ -1,8 +1,12 @@
-import SingletonTransfer.Constructions.DirectedNormalization
-import SingletonTransfer.Density.DirectedHomomorphism
-import SingletonTransfer.Density.DirectedFamilyTransport
+module
+
+public import SingletonTransfer.Constructions.DirectedNormalization
+public import SingletonTransfer.Density.DirectedHomomorphism
+public import SingletonTransfer.Density.DirectedFamilyTransport
 
 /-! Directed density and actual transports for unequal source orders, including isolates. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer

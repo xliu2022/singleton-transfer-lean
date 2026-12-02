@@ -1,4 +1,9 @@
-import SingletonTransfer.Theorems.ExplicitCherrySequenceLower
+module
+
+public import SingletonTransfer.Theorems.ExplicitCherrySequenceLower
+public meta import SingletonTransfer.Theorems.ExplicitCherrySequenceLower
+
+@[expose] public section
 
 #eval (SingletonTransfer.CherrySeed.explicitSeedPalette 1).tuples.card
 #eval (SingletonTransfer.CherrySeed.explicitSeedPalette 2).tuples.card

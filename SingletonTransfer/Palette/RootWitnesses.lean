@@ -1,4 +1,6 @@
-import SingletonTransfer.Palette.RootForcing
+module
+
+public import SingletonTransfer.Palette.RootForcing
 
 /-!
 # Bounded induced witnesses with ambient root labels
@@ -7,6 +9,8 @@ Writing local labels on the ambient color type removes repeated subtype
 transport when witnesses are united. The local validity condition still
 means validity on the actual induced palette.
 -/
+
+@[expose] public section
 
 noncomputable section
 

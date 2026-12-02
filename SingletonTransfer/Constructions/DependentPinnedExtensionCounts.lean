@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.PinnedExtensionCounts
-import Mathlib.Combinatorics.Pigeonhole
+module
+
+public import SingletonTransfer.Constructions.PinnedExtensionCounts
+public import Mathlib.Combinatorics.Pigeonhole
 
 /-! # Fixed-core extension counts with different auxiliary vertex sets -/
+
+@[expose] public section
 
 noncomputable section
 

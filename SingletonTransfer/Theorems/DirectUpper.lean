@@ -1,7 +1,9 @@
-import SingletonTransfer.Constructions.DirectEmbedding
-import SingletonTransfer.Transforms.Psi
-import SingletonTransfer.Density.Codegree
-import Mathlib.Tactic.Positivity
+module
+
+public import SingletonTransfer.Constructions.DirectEmbedding
+public import SingletonTransfer.Transforms.Psi
+public import SingletonTransfer.Density.Codegree
+public import Mathlib.Tactic.Positivity
 
 /-!
 # The upper bound for the direct construction
@@ -10,6 +12,8 @@ The finite lemma below isolates exactly the estimates in the greedy upper-bound
 proof of Theorem 4.25. Its forcing hypotheses concern actual induced subgraphs;
 they are subsequently supplied by the codegree-density threshold theorem.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Direct
 

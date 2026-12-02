@@ -1,4 +1,6 @@
-import SingletonTransfer.Reduced.ConditionalSampleConstraints
+module
+
+public import SingletonTransfer.Reduced.ConditionalSampleConstraints
 
 /-!
 # A class-size independent budget for coordinate-degree sampling
@@ -7,6 +9,8 @@ The exceptional-color allowance may depend on the sample length. An
 exponential tail still dominates the resulting linear polynomial factor,
 so both parameters are fixed before any desired number of surviving indices.
 -/
+
+@[expose] public section
 
 noncomputable section
 

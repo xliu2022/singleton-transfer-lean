@@ -1,7 +1,11 @@
-import SingletonTransfer.Hypergraph.Faces
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+module
+
+public import SingletonTransfer.Hypergraph.Faces
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 /-! Sum a function over all codimension-one faces of an actual edge. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

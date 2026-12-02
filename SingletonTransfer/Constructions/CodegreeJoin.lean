@@ -1,9 +1,11 @@
-import SingletonTransfer.Hypergraph.Relation
-import SingletonTransfer.Hypergraph.Codegree
-import SingletonTransfer.Transforms.Psi
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Data.Finset.Sum
-import Mathlib.Algebra.Order.Floor.Semiring
+module
+
+public import SingletonTransfer.Hypergraph.Relation
+public import SingletonTransfer.Hypergraph.Codegree
+public import SingletonTransfer.Transforms.Psi
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Data.Finset.Sum
+public import Mathlib.Algebra.Order.Floor.Semiring
 
 /-!
 # The codegree join
@@ -12,6 +14,8 @@ The data part carries `G`. There are `q` additional independent parts, each
 of size `t`. Every triple meeting at least two parts is an edge.
 This is the join used for the lower bound in Theorem 4.25.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

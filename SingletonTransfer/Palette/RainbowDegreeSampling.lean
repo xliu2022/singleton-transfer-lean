@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.CoordinateDegreeSections
-import SingletonTransfer.Palette.Collision
-import SingletonTransfer.Weighted.EmpiricalSampling
-import Mathlib.Algebra.BigOperators.Field
+module
+
+public import SingletonTransfer.Palette.CoordinateDegreeSections
+public import SingletonTransfer.Palette.Collision
+public import SingletonTransfer.Weighted.EmpiricalSampling
+public import Mathlib.Algebra.BigOperators.Field
 
 /-!
 # Actual rainbow palettes on sampled positions
@@ -11,6 +13,8 @@ projected color tuple is allowed. Its projection is a genuine palette
 homomorphism. Fixing one sampled position leaves an explicit sum over
 ordered pairs of distinct other positions.
 -/
+
+@[expose] public section
 
 noncomputable section
 

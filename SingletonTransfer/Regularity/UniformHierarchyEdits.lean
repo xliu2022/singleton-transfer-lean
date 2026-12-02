@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.ComplexEditRegularity
+module
+
+public import SingletonTransfer.Regularity.ComplexEditRegularity
 
 /-!
 # A uniform tolerance for editing a regular hierarchy
@@ -8,6 +10,8 @@ one positive edit tolerance before any vertex classes or actual labels are
 chosen. Uniformly small actual face edits then preserve every regular cell
 and a positive proportion of every complete profile fiber.
 -/
+
+@[expose] public section
 
 noncomputable section
 

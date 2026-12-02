@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.CoreFaceRealization
-import SingletonTransfer.Constructions.LinearFaceAssignments
-import Mathlib.Data.Finset.Preimage
+module
+
+public import SingletonTransfer.Palette.CoreFaceRealization
+public import SingletonTransfer.Constructions.LinearFaceAssignments
+public import Mathlib.Data.Finset.Preimage
 
 /-! # Finite universal realizations obtained by listing all finite face assignments -/
+
+@[expose] public section
 
 noncomputable section
 

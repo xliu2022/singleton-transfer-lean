@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.SharpCollision
-import SingletonTransfer.Constructions.OrdinaryRoot
+module
+
+public import SingletonTransfer.Palette.SharpCollision
+public import SingletonTransfer.Constructions.OrdinaryRoot
 
 /-!
 # The binomial error for simple root extensions
@@ -7,6 +9,8 @@ import SingletonTransfer.Constructions.OrdinaryRoot
 The sharp collision bound also applies when only data colors are copied and
 the q root colors remain fixed. This strengthens the earlier coarse estimate.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

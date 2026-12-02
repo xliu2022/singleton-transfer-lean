@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.HigherFacePruning
-import SingletonTransfer.Weighted.CliqueMarginals
-import SingletonTransfer.Reduced.SamplingBasic
+module
+
+public import SingletonTransfer.Palette.HigherFacePruning
+public import SingletonTransfer.Weighted.CliqueMarginals
+public import SingletonTransfer.Reduced.SamplingBasic
 
 /-! # Exact type marginals are preserved by actual bounded-alphabet pruning -/
+
+@[expose] public section
 
 noncomputable section
 

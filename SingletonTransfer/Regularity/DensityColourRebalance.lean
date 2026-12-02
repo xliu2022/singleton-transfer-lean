@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.PrescribedColourRebalance
-import SingletonTransfer.Regularity.PrescribedDensityTargets
-import SingletonTransfer.Regularity.EquitableFaceSplit
+module
+
+public import SingletonTransfer.Regularity.PrescribedColourRebalance
+public import SingletonTransfer.Regularity.PrescribedDensityTargets
+public import SingletonTransfer.Regularity.EquitableFaceSplit
 
 /-!
 # Rebalancing actual colours toward arbitrary prescribed densities
@@ -14,6 +16,8 @@ For actual face tests, the source tolerance depends only on the colour count
 and requested output error. The test count, fine-volume floor, permitted
 rounding cost and all actual data are chosen afterwards.
 -/
+
+@[expose] public section
 
 noncomputable section
 

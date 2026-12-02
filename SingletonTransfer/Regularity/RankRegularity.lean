@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RankExtension
-import SingletonTransfer.Regularity.EquitableProfileCounts
+module
+
+public import SingletonTransfer.Regularity.RankExtension
+public import SingletonTransfer.Regularity.EquitableProfileCounts
 
 /-!
 # Regularity through rank extension
@@ -8,6 +10,8 @@ The new-rank hypotheses are stated using actual face tests. The lower
 ranks retain their original relations and regularity, and the existing
 clique-test equivalence supplies the hierarchy's `RegularCells` interface.
 -/
+
+@[expose] public section
 
 noncomputable section
 

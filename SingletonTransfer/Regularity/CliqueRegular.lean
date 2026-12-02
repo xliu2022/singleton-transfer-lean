@@ -1,5 +1,7 @@
-import SingletonTransfer.Hypergraph.CliqueTests
-import SingletonTransfer.Regularity.Relative
+module
+
+public import SingletonTransfer.Hypergraph.CliqueTests
+public import SingletonTransfer.Regularity.Relative
 
 /-!
 # Relative regularity on unions of lower-graph cliques
@@ -9,6 +11,8 @@ union of their `k`-cliques. Relative regularity compares the density of `G`
 on every large such union with a prescribed density. The general finite
 regularity/discrepancy estimates apply directly to these tests.
 -/
+
+@[expose] public section
 
 noncomputable section
 

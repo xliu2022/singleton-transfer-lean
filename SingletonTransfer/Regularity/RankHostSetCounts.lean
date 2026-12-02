@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.RankHostCapturedSets
+module
+
+public import SingletonTransfer.Regularity.RankHostCapturedSets
 
 /-! # Counting any original-host set through actual retained classes -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,6 +1,8 @@
-import SingletonTransfer.Weighted.Kernel
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Finset.Card
+module
+
+public import SingletonTransfer.Weighted.Kernel
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Finset.Card
 
 /-!
 # Finite independent-neighborhood expansion
@@ -9,6 +11,8 @@ This denominator-free formulation is the invariant in the finite product
 proof of Tóth's tensor independent-set theorem. All neighborhoods and their
 coordinate sections are actual finite sets.
 -/
+
+@[expose] public section
 
 noncomputable section
 

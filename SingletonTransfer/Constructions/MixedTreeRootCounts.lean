@@ -1,8 +1,12 @@
-import SingletonTransfer.Constructions.MixedTreeSupports
-import SingletonTransfer.Theorems.DenseCopies
-import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
+module
+
+public import SingletonTransfer.Constructions.MixedTreeSupports
+public import SingletonTransfer.Theorems.DenseCopies
+public import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
 
 /-! # Exact independent root-copy counts, with all root vertices retained -/
+
+@[expose] public section
 
 noncomputable section
 

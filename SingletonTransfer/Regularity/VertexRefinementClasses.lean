@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.InitialVertexPartition
-import SingletonTransfer.Regularity.VertexClassRestriction
+module
+
+public import SingletonTransfer.Regularity.InitialVertexPartition
+public import SingletonTransfer.Regularity.VertexClassRestriction
 
 /-!
 # Actual vertex classes refining parent classes
@@ -9,6 +11,8 @@ still give an injection of the full disjoint union. Cutting each parent by
 its old colours supplies such classes, with exact retained and discarded
 counts and one common positive block size.
 -/
+
+@[expose] public section
 
 noncomputable section
 

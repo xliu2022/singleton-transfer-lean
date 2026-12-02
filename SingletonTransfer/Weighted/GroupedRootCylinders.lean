@@ -1,7 +1,11 @@
-import SingletonTransfer.Weighted.RootPartitionFibers
-import Mathlib.Data.Finset.Sigma
+module
+
+public import SingletonTransfer.Weighted.RootPartitionFibers
+public import Mathlib.Data.Finset.Sigma
 
 /-! # Grouping actual root closure cylinders and accounting for uncovered mass -/
+
+@[expose] public section
 
 noncomputable section
 

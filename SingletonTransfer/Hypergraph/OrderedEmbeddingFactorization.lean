@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.FaceFamily
+module
+
+public import SingletonTransfer.Palette.FaceFamily
 
 /-! Every finite graph embedding factors through one explicitly enumerated source order. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.KGraph

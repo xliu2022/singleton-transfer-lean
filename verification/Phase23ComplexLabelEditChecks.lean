@@ -1,11 +1,15 @@
-import SingletonTransfer.Regularity.ComplexLabelEdits
-import SingletonTransfer.Regularity.UniformHierarchyEdits
+module
+
+public import SingletonTransfer.Regularity.ComplexLabelEdits
+public import SingletonTransfer.Regularity.UniformHierarchyEdits
 
 /-!
 Kernel checks for exact cylinder multiplicities, an empty outside class,
 and a genuine change confined to the upper face. The last example uses
 the propagated edit budget to show that the lower ambient stays fixed.
 -/
+
+@[expose] public section
 
 noncomputable section
 

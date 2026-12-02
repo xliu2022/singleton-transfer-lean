@@ -1,5 +1,7 @@
-import SingletonTransfer.Palette.CollisionProbabilities
-import SingletonTransfer.Palette.CollisionPairs
+module
+
+public import SingletonTransfer.Palette.CollisionProbabilities
+public import SingletonTransfer.Palette.CollisionPairs
 
 /-!
 # The total intersection mass of pair collisions
@@ -9,6 +11,8 @@ pair, every other pair either shares one position or uses two outside positions.
 The exact moment identities and the corresponding finite counts give the
 intersection term in the two-term Bonferroni inequality.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

@@ -1,4 +1,6 @@
-import SingletonTransfer.Constructions.RootCoordinateCapacity
+module
+
+public import SingletonTransfer.Constructions.RootCoordinateCapacity
 
 /-!
 # A formal extra root creates a fixed coordinate-degree gap
@@ -7,6 +9,8 @@ If the deficient data objective lies below `1−κ`, assigning a new formal
 root mass `κ/8` raises every coordinate degree above the target by at least
 `κ²/16`. The constants depend only on the explicit missing-edge gap.
 -/
+
+@[expose] public section
 
 noncomputable section
 

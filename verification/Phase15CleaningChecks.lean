@@ -1,6 +1,10 @@
-import SingletonTransfer.Regularity.CleaningTransversals
-import Mathlib.Tactic.FinCases
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import SingletonTransfer.Regularity.CleaningTransversals
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Algebra.BigOperators.Fin
+
+@[expose] public section
 
 open SingletonTransfer SingletonTransfer.Regularity.Cleaning
 open SingletonTransfer.WeightedKernel

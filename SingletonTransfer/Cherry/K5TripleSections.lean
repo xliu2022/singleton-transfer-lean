@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.K5HoleMass
-import SingletonTransfer.Weighted.IndependentMoments
+module
+
+public import SingletonTransfer.Cherry.K5HoleMass
+public import SingletonTransfer.Weighted.IndependentMoments
 
 /-! A lower bound on every middle completion gives the actual triple mass. -/
+
+@[expose] public section
 
 noncomputable section
 

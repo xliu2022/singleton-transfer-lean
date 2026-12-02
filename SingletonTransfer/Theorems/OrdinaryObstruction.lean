@@ -1,4 +1,6 @@
-import SingletonTransfer.Theorems.ProductObstruction
+module
+
+public import SingletonTransfer.Theorems.ProductObstruction
 
 /-!
 # The ordinary obstruction as an actual uniform hypergraph
@@ -8,6 +10,8 @@ simple `k`-graph on exactly the same vertices. Its palette is the original
 product, so the two obstruction properties transfer to actual hypergraph
 homomorphisms without an additional density interface.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette.GuardedCatalogue
 

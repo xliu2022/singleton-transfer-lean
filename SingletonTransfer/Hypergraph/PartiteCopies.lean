@@ -1,6 +1,8 @@
-import SingletonTransfer.Theorems.DenseCopies
-import SingletonTransfer.Regularity.PartiteBasic
-import SingletonTransfer.Regularity.TypeMapCollisions
+module
+
+public import SingletonTransfer.Theorems.DenseCopies
+public import SingletonTransfer.Regularity.PartiteBasic
+public import SingletonTransfer.Regularity.TypeMapCollisions
 
 /-!
 # Actual copies respecting prescribed vertex parts
@@ -10,6 +12,8 @@ vertex function is automatically injective. The crossing partite clone
 of an ordinary host records all edge-preserving functions into that host;
 only globally colliding functions distinguish its copies from embeddings.
 -/
+
+@[expose] public section
 
 noncomputable section
 

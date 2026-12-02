@@ -1,6 +1,8 @@
-import SingletonTransfer.Constructions.EffectiveLinearHitter
-import SingletonTransfer.Constructions.MixedTree
-import Mathlib.Data.Finset.Sort
+module
+
+public import SingletonTransfer.Constructions.EffectiveLinearHitter
+public import SingletonTransfer.Constructions.MixedTree
+public import Mathlib.Data.Finset.Sort
 
 /-!
 # An explicit effective finite mixed-tree construction
@@ -9,6 +11,8 @@ The hitter is selected by a terminating finite search. Vertices and choices
 are enumerated in the order of their natural-number encodings, so the
 entire output is an ordinary finite object depending only on the input.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer
 

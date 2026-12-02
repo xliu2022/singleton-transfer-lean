@@ -1,10 +1,14 @@
-import SingletonTransfer.Palette.EffectiveLabelledRootRemoval
-import SingletonTransfer.Palette.RootPatternQuotientCounts
-import SingletonTransfer.Palette.BoundedRootLabellingObstruction
+module
+
+public import SingletonTransfer.Palette.EffectiveLabelledRootRemoval
+public import SingletonTransfer.Palette.RootPatternQuotientCounts
+public import SingletonTransfer.Palette.BoundedRootLabellingObstruction
 
 /-! A genuinely computable root-repair cutoff for arbitrary finite real
 probability weights, proved from the actual hierarchy, deletion and CSP
 constructions. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 open WeightedKernel

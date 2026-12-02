@@ -1,7 +1,11 @@
-import SingletonTransfer.Cherry.OrderedReservoir
-import SingletonTransfer.Hypergraph.OrderedPairNaturality
+module
+
+public import SingletonTransfer.Cherry.OrderedReservoir
+public import SingletonTransfer.Hypergraph.OrderedPairNaturality
 
 /-! Actual reservoir blocks stay in the required three gaps of every target pair. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Cherry.OrderedReservoir

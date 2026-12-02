@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.CardinalUniformColourApproximation
-import SingletonTransfer.Regularity.RankColourApproximation
+module
+
+public import SingletonTransfer.Regularity.CardinalUniformColourApproximation
+public import SingletonTransfer.Regularity.RankColourApproximation
 
 /-!
 # Fibre colour approximation with the source tolerance chosen first
@@ -10,6 +12,8 @@ boundary volume are supplied afterwards. The resulting order cutoff works
 for every actual index type and every old fibre label type, and the actual
 fibre labels are glued into a total new colour map.
 -/
+
+@[expose] public section
 
 noncomputable section
 

@@ -1,8 +1,12 @@
-import SingletonTransfer.Hypergraph.GeneralCodegreeClone
-import SingletonTransfer.Density.SamplingPrefixExistence
-import SingletonTransfer.Density.SamplingPrefixParameters
+module
+
+public import SingletonTransfer.Hypergraph.GeneralCodegreeClone
+public import SingletonTransfer.Density.SamplingPrefixExistence
+public import SingletonTransfer.Density.SamplingPrefixParameters
 
 /-! Actual induced hypergraph samples from a small exceptional set of low-degree prefixes. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.KGraph

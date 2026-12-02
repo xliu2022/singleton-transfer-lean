@@ -1,8 +1,12 @@
-import SingletonTransfer.Regularity.RationalReducedCounting
-import SingletonTransfer.Regularity.RationalAlphabetDensity
-import SingletonTransfer.Regularity.FixedBoundaryReducedCounting
+module
+
+public import SingletonTransfer.Regularity.RationalReducedCounting
+public import SingletonTransfer.Regularity.RationalAlphabetDensity
+public import SingletonTransfer.Regularity.FixedBoundaryReducedCounting
 
 /-! The actual fixed-boundary lift has explicit rational counting schedules. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Regularity.ComplexPartition

@@ -1,7 +1,11 @@
-import SingletonTransfer.Regularity.GeneralRankIterationBudget
-import SingletonTransfer.Regularity.RationalUnaryRegularityBound
+module
+
+public import SingletonTransfer.Regularity.GeneralRankIterationBudget
+public import SingletonTransfer.Regularity.RationalUnaryRegularityBound
 
 /-! Executable rational energy, length, decoder and discard budgets for rank-source iteration. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Regularity
 

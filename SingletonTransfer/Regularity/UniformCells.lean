@@ -1,6 +1,8 @@
-import SingletonTransfer.Regularity.Relative
-import SingletonTransfer.Regularity.FiniteEnergy
-import SingletonTransfer.Reduced.SamplingBasic
+module
+
+public import SingletonTransfer.Regularity.Relative
+public import SingletonTransfer.Regularity.FiniteEnergy
+public import SingletonTransfer.Reduced.SamplingBasic
 
 /-!
 # Actual cell regularity and uniform weighted witnesses
@@ -9,6 +11,8 @@ Uniform cell averages are exactly the relative densities of the underlying
 finite sets. A failed relative-regularity test gives the mass and discrepancy
 witnesses used by the finite energy increment argument.
 -/
+
+@[expose] public section
 
 noncomputable section
 

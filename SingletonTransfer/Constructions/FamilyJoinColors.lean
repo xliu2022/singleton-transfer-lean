@@ -1,6 +1,10 @@
-import SingletonTransfer.Constructions.FamilyJoinPartition
+module
+
+public import SingletonTransfer.Constructions.FamilyJoinPartition
 
 /-! # Exact removal and relabelling of independent colors -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

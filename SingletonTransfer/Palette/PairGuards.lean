@@ -1,8 +1,10 @@
-import SingletonTransfer.Palette.Compatibility
-import SingletonTransfer.Palette.OptimalSupport
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Fintype.Perm
+module
+
+public import SingletonTransfer.Palette.Compatibility
+public import SingletonTransfer.Palette.OptimalSupport
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Fintype.Perm
 
 /-!
 # Finite pair-covering extensions
@@ -13,6 +15,8 @@ form a finite type. Every resulting extension covers the source pairs and is
 rainbow when the source is rainbow. Pair coverage in a target supplies both a
 choice of positions and images for the fresh colors, extending a source map.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.HostSubfaceEditMass
-import SingletonTransfer.Regularity.WeightedColourEnergy
+module
+
+public import SingletonTransfer.Regularity.HostSubfaceEditMass
+public import SingletonTransfer.Regularity.WeightedColourEnergy
 
 /-!
 # Actual lower-face errors in one fixed-host colour potential
@@ -11,6 +13,8 @@ original source unchanged, the resulting energy loss is derived from this
 set containment and the original-host weights. No energy inequality is a
 hypothesis, and no order on the original host vertices is required.
 -/
+
+@[expose] public section
 
 noncomputable section
 

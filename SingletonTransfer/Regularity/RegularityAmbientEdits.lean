@@ -1,5 +1,7 @@
-import SingletonTransfer.Regularity.RegularityEdits
-import SingletonTransfer.Regularity.UnionDiscrepancy
+module
+
+public import SingletonTransfer.Regularity.RegularityEdits
+public import SingletonTransfer.Regularity.UnionDiscrepancy
 
 /-!
 # Regularity when both the relation and its boundary change
@@ -9,6 +11,8 @@ boundary and the new points. The old regularity controls the first part;
 the actual number of added boundary points controls the second. Relation
 edits and a changed target density then have their usual additive costs.
 -/
+
+@[expose] public section
 
 noncomputable section
 

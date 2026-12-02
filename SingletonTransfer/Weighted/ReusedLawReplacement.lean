@@ -1,6 +1,10 @@
-import SingletonTransfer.Weighted.FreshObservationCount
+module
+
+public import SingletonTransfer.Weighted.FreshObservationCount
 
 /-! Actual bounded constraint products change by at most the sum of coordinate law distances. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.WeightedKernel

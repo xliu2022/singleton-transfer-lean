@@ -1,10 +1,14 @@
-import SingletonTransfer.Weighted.IndependentMarginals
-import SingletonTransfer.Weighted.EmpiricalSampling
-import SingletonTransfer.Probability.FiniteBoundedDifferences
+module
+
+public import SingletonTransfer.Weighted.IndependentMarginals
+public import SingletonTransfer.Weighted.EmpiricalSampling
+public import SingletonTransfer.Probability.FiniteBoundedDifferences
 
 /-! Independent labelled samples in finite classes. A constituent mean
 has the exact original expectation and a uniform one-entry influence
 bound, independent of the colour alphabet. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Reduced.Sampling

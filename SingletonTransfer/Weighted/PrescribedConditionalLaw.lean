@@ -1,8 +1,12 @@
-import SingletonTransfer.Weighted.PrescribedRetainedAssembly
-import SingletonTransfer.Weighted.PrescribedRetainedChannel
-import SingletonTransfer.Weighted.JointChannelDisintegration
+module
+
+public import SingletonTransfer.Weighted.PrescribedRetainedAssembly
+public import SingletonTransfer.Weighted.PrescribedRetainedChannel
+public import SingletonTransfer.Weighted.JointChannelDisintegration
 
 /-! # The actual conditional law after revealing the retained positions -/
+
+@[expose] public section
 
 noncomputable section
 

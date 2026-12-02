@@ -1,9 +1,13 @@
-import SingletonTransfer.Palette.CoreAxisCrossThresholds
-import SingletonTransfer.Palette.CoreAxisDataLift
-import SingletonTransfer.Weighted.FewRegularLabels
-import SingletonTransfer.Weighted.ThresholdRootLabel
+module
+
+public import SingletonTransfer.Palette.CoreAxisCrossThresholds
+public import SingletonTransfer.Palette.CoreAxisDataLift
+public import SingletonTransfer.Weighted.FewRegularLabels
+public import SingletonTransfer.Weighted.ThresholdRootLabel
 
 /-! # Actual core partitions from selected clones with few regular candidates -/
+
+@[expose] public section
 
 noncomputable section
 

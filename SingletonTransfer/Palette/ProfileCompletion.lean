@@ -1,7 +1,9 @@
-import SingletonTransfer.Regularity.EvaluatedCompletion
-import SingletonTransfer.Weighted.ProfileTrimming
-import SingletonTransfer.Palette.Induced
-import SingletonTransfer.Weighted.FiniteMeanInstances
+module
+
+public import SingletonTransfer.Regularity.EvaluatedCompletion
+public import SingletonTransfer.Weighted.ProfileTrimming
+public import SingletonTransfer.Palette.Induced
+public import SingletonTransfer.Weighted.FiniteMeanInstances
 
 /-!
 # The retained profile palette and its completion degree
@@ -11,6 +13,8 @@ Closeness of the actual evaluation marginals guarantees a preimage for
 every retained input, and normalizing the retained set loses at most its
 deleted probability mass.
 -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette

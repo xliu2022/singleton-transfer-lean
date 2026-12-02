@@ -1,7 +1,13 @@
-import SingletonTransfer.Hypergraph.FaceLabelDecision
-import SingletonTransfer.Palette.FiniteSearch
-import SingletonTransfer.Palette.HomEnumeration
-import SingletonTransfer.Theorems.EffectiveFaceCompiler
+module
+
+public import SingletonTransfer.Hypergraph.FaceLabelDecision
+public import SingletonTransfer.Palette.FiniteSearch
+public import SingletonTransfer.Palette.HomEnumeration
+public import SingletonTransfer.Theorems.EffectiveFaceCompiler
+public meta import SingletonTransfer.Hypergraph.FaceLabelDecision
+public meta import SingletonTransfer.Palette.FiniteSearch
+public meta import SingletonTransfer.Palette.HomEnumeration
+public meta import SingletonTransfer.Theorems.EffectiveFaceCompiler
 
 /-!
 Executable checks of the actual face types, root-label maps, finite

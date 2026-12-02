@@ -1,4 +1,6 @@
-import SingletonTransfer.Regularity.BalancedRankApproximation
+module
+
+public import SingletonTransfer.Regularity.BalancedRankApproximation
 
 /-!
 # Gluing actual local colour approximations into one hierarchy extension
@@ -7,6 +9,8 @@ All maps and decoders are actual functions on the same lower hierarchy.
 Their local exact sizes, regularity and edit bounds are assembled without
 changing the lower labels or introducing an additional error term.
 -/
+
+@[expose] public section
 
 noncomputable section
 

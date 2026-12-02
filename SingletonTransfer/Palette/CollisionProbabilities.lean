@@ -1,7 +1,9 @@
-import SingletonTransfer.Palette.RandomHom
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.Ring
+module
+
+public import SingletonTransfer.Palette.RandomHom
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.Ring
 
 /-!
 # Exact probabilities of one or two color collisions
@@ -10,6 +12,8 @@ These are identities for the actual finite independent product weights.
 Two equality events sharing one coordinate have mass `sum mu^3`; events on
 four distinct coordinates have mass `(sum mu^2)^2`.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.Palette
 

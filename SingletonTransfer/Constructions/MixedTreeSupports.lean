@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.MixedTree
-import SingletonTransfer.Constructions.LinearConstraintInjectivity
+module
+
+public import SingletonTransfer.Constructions.MixedTree
+public import SingletonTransfer.Constructions.LinearConstraintInjectivity
 
 /-! # The genuine supports of root blocks and transversal constraints -/
+
+@[expose] public section
 
 noncomputable section
 

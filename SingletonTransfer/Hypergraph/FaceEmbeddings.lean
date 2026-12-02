@@ -1,7 +1,11 @@
-import SingletonTransfer.Palette.FaceFamily
-import SingletonTransfer.Palette.Embeddings
+module
+
+public import SingletonTransfer.Palette.FaceFamily
+public import SingletonTransfer.Palette.Embeddings
 
 /-! Order-preserving graph embeddings retain injectivity on the full face type. -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

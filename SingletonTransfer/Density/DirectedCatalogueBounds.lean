@@ -1,8 +1,12 @@
-import SingletonTransfer.Palette.DirectedGuardCatalogue
-import SingletonTransfer.Density.DirectedHomomorphism
-import SingletonTransfer.Density.DirectedJoinLower
+module
+
+public import SingletonTransfer.Palette.DirectedGuardCatalogue
+public import SingletonTransfer.Density.DirectedHomomorphism
+public import SingletonTransfer.Density.DirectedJoinLower
 
 /-! The catalogue product inherits the family's upper bound and its literal join obstruction's lower bound. -/
+
+@[expose] public section
 
 noncomputable section
 namespace SingletonTransfer.Palette.DirectedGuardCatalogue

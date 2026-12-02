@@ -1,7 +1,11 @@
-import SingletonTransfer.Constructions.RationalCSPParameters
-import SingletonTransfer.Constructions.CSPTestabilityCutoff
+module
+
+public import SingletonTransfer.Constructions.RationalCSPParameters
+public import SingletonTransfer.Constructions.CSPTestabilityCutoff
 
 /-! # Executable finite host cutoffs for the rational CSP schedules -/
+
+@[expose] public section
 
 namespace SingletonTransfer.FiniteCSP
 

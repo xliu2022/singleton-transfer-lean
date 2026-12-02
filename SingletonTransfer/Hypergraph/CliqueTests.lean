@@ -1,4 +1,6 @@
-import SingletonTransfer.Hypergraph.TestSystem
+module
+
+public import SingletonTransfer.Hypergraph.TestSystem
 
 /-!
 # Unordered cliques and their coordinate tests
@@ -8,6 +10,8 @@ of `L`. The corresponding coordinate tests allow repetitions in their
 ambient domain, while each ordered edge remains injective. The exact edge
 count therefore differs from the unordered count by the factor `k!`.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.KGraph
 

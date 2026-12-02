@@ -1,6 +1,8 @@
-import SingletonTransfer.Hypergraph.Codegree
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Data.Fintype.Prod
+module
+
+public import SingletonTransfer.Hypergraph.Codegree
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Data.Fintype.Prod
 
 /-!
 # A finite greedy embedding lemma
@@ -9,6 +11,8 @@ The extension hypothesis is finite: after deleting a bounded set, a suitable
 copy can still be chosen. The conclusion packages all choices into a single
 injective map, so disjointness is available without any implicit greedy step.
 -/
+
+@[expose] public section
 
 namespace SingletonTransfer.ThreeGraph
 

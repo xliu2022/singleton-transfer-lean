@@ -1,6 +1,10 @@
-import SingletonTransfer.Palette.HigherFaces
+module
+
+public import SingletonTransfer.Palette.HigherFaces
 
 /-! # Restricting actual face alphabets without creating new patterns -/
+
+@[expose] public section
 
 noncomputable section
 

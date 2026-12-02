@@ -1,8 +1,12 @@
-import SingletonTransfer.Regularity.HierarchyFaceSourceDensity
-import SingletonTransfer.Regularity.CofaceWeightTransfer
-import SingletonTransfer.Palette.HigherFaceProbabilityBounds
+module
+
+public import SingletonTransfer.Regularity.HierarchyFaceSourceDensity
+public import SingletonTransfer.Regularity.CofaceWeightTransfer
+public import SingletonTransfer.Palette.HigherFaceProbabilityBounds
 
 /-! # Original-source face palettes and their actual host-density losses -/
+
+@[expose] public section
 
 noncomputable section
 
