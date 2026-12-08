@@ -1,0 +1,148 @@
+module
+
+public import SingletonTransfer.Structure.HomFreeCleanup
+public import SingletonTransfer.Structure.NearExtremal
+public import SingletonTransfer.Structure.LagrangianCapacity
+public import SingletonTransfer.Structure.HomProfiles
+public import SingletonTransfer.Structure.ExtremalProfiles
+public import SingletonTransfer.Structure.JoinProfiles
+public import SingletonTransfer.Structure.JoinHomFormula
+public import SingletonTransfer.Structure.WeightedProfiles
+public import SingletonTransfer.Structure.StrongConcavity
+public import SingletonTransfer.Structure.CollisionRoot
+public import SingletonTransfer.Structure.CollisionData
+public import SingletonTransfer.Structure.Collision
+public import SingletonTransfer.Structure.CollisionStability
+public import SingletonTransfer.Structure.CanonicalPairExtension
+public import SingletonTransfer.Structure.CanonicalProductBridge
+public import SingletonTransfer.Structure.CanonicalIsomorphismCatalogue
+public import SingletonTransfer.Structure.ForbiddenProduct
+public import SingletonTransfer.Structure.EditDistance
+public import SingletonTransfer.Structure.Join
+public import SingletonTransfer.Structure.EditPairDegree
+public import SingletonTransfer.Structure.EditRootRecovery
+public import SingletonTransfer.Structure.EditRestriction
+public import SingletonTransfer.Structure.EditPairLink
+public import SingletonTransfer.Structure.JoinCompletions
+public import SingletonTransfer.Structure.JoinPairGap
+public import SingletonTransfer.Structure.EditRelabel
+public import SingletonTransfer.Structure.JoinReverseEdit
+public import SingletonTransfer.Structure.ZeroKernelFinite
+public import SingletonTransfer.Structure.ZeroKernelMeasure
+public import SingletonTransfer.Structure.ZeroKernelClasses
+public import SingletonTransfer.Structure.ZeroKernelAERows
+public import SingletonTransfer.Structure.ZeroKernelAEClasses
+public import SingletonTransfer.Structure.KernelPartitionSign
+public import SingletonTransfer.Structure.ZeroKernelDecomposition
+public import SingletonTransfer.Structure.Stability
+public import SingletonTransfer.Structure.CleanupEdit
+public import SingletonTransfer.Structure.StabilityPullback
+public import SingletonTransfer.Structure.Hypergraphon
+public import SingletonTransfer.Structure.JoinFreeness
+public import SingletonTransfer.Structure.FiniteLifting
+public import SingletonTransfer.Structure.StabilityReverse
+public import SingletonTransfer.Structure.EditHomDensity
+public import SingletonTransfer.Structure.RootOmission
+public import SingletonTransfer.Structure.AtomicRootSelection
+public import SingletonTransfer.Structure.SamplingHomFree
+public import SingletonTransfer.Structure.StationarityKernel
+public import SingletonTransfer.Structure.ZeroKernelExtremal
+public import SingletonTransfer.Structure.JoinRootRounding
+public import SingletonTransfer.Structure.EditResizeLimits
+public import SingletonTransfer.Structure.TransversalRootSelection
+public import SingletonTransfer.Structure.StationarityTheorem
+public import SingletonTransfer.Structure.SamplingAmbient
+public import SingletonTransfer.Structure.FiniteMixedPowers
+public import SingletonTransfer.Structure.TemplateStability
+public import SingletonTransfer.Structure.MixedLawConvergence
+public import SingletonTransfer.Structure.TemplateStabilityReverse
+public import SingletonTransfer.Structure.CommonDensity
+public import SingletonTransfer.Structure.TemplateKernel
+public import SingletonTransfer.Structure.SamplingExtremalClasses
+public import SingletonTransfer.Structure.SamplingResidualFree
+public import SingletonTransfer.Structure.HypergraphonJoinPairGap
+public import SingletonTransfer.Structure.HypergraphonJoinExtremal
+public import SingletonTransfer.Structure.AnchorLoss
+public import SingletonTransfer.Structure.HomCountCleanup
+public import SingletonTransfer.Structure.DataRecoveryCleanup
+public import SingletonTransfer.Structure.TemplateApproach
+public import SingletonTransfer.Structure.SamplingClassification
+public import SingletonTransfer.Structure.ZeroKernelCanonical
+public import SingletonTransfer.Structure.AnchorWitnessLimit
+public import SingletonTransfer.Structure.JoinDensityLimits
+public import SingletonTransfer.Structure.RecoveredJoin
+public import SingletonTransfer.Structure.RecoveredDataDensity
+public import SingletonTransfer.Structure.HypergraphonJoinEquivalence
+public import SingletonTransfer.Structure.SamplingProfileRealization
+public import SingletonTransfer.Structure.SamplingJoinRepresentation
+public import SingletonTransfer.Structure.SamplingExtremalImage
+public import SingletonTransfer.Structure.SamplingKernelJoinHomeomorphism
+public import SingletonTransfer.Structure.SamplingRootUniqueness
+public import SingletonTransfer.Structure.AnchorRecovery
+public import SingletonTransfer.Structure.CanonicalApproximationOfKernelLimit
+public import SingletonTransfer.Structure.EditComparisonTheorem
+public import SingletonTransfer.Structure.TemplateStabilityNumberReverse
+public import SingletonTransfer.Structure.FiniteProfileRealization
+public import SingletonTransfer.Structure.ExtremalProfileRealization
+public import SingletonTransfer.Structure.KernelProfileClosure
+public import SingletonTransfer.Structure.FiniteRecoveryOfKernelLimit
+public import SingletonTransfer.Structure.TemplateStabilityForwardKernel
+public import SingletonTransfer.Structure.JoinExtremalProfilesForward
+public import SingletonTransfer.Structure.StabilityForwardOfKernelLimit
+public import SingletonTransfer.Structure.ApproximationCompactness
+public import SingletonTransfer.Structure.TemplateExtremalCardinality
+public import SingletonTransfer.Structure.StationarityNearRows
+public import SingletonTransfer.Structure.FiniteNearStationarity
+public import SingletonTransfer.Structure.CanonicalJoinShadowTriple
+public import SingletonTransfer.Structure.HomeomorphismAssumingRepresentation
+public import SingletonTransfer.Structure.StabilityTransferAssumingRepresentation
+public import SingletonTransfer.Structure.TemplateStabilityRepresentation
+public import SingletonTransfer.Structure.FiniteProjectiveRelabel
+public import SingletonTransfer.Structure.FiniteMarginalIndependence
+public import SingletonTransfer.Structure.FiniteHomFreeMerge
+public import SingletonTransfer.Structure.F5TripartiteTemplate
+public import SingletonTransfer.Structure.F5DensityVariants
+public import SingletonTransfer.Structure.F5Cleanup
+public import SingletonTransfer.Structure.InducedProfileExchangeability
+public import SingletonTransfer.Structure.InducedProfileInfiniteIndependence
+public import SingletonTransfer.Structure.InducedProfileInfiniteMoments
+public import SingletonTransfer.Structure.CancellativeStabilityDegrees
+public import SingletonTransfer.Structure.TripartiteEditStability
+public import SingletonTransfer.Structure.TripartiteInducedExtension
+public import SingletonTransfer.Structure.TripartiteApproximationChoice
+public import SingletonTransfer.Structure.CancellativeStabilityRecoveryBounds
+public import SingletonTransfer.Structure.CancellativeStabilityCoreBounds
+public import SingletonTransfer.Structure.GraphTriangleCorePruning
+public import SingletonTransfer.Structure.ExchangeableArrayLocalInformation
+public import SingletonTransfer.Structure.ExchangeableArrayEmbedding
+public import SingletonTransfer.Structure.InducedProfileRankedArray
+public import SingletonTransfer.Structure.MeasurePreservingL2
+public import SingletonTransfer.Structure.ConditionalProductLaw
+public import SingletonTransfer.Structure.FiniteKernelSymmetrization
+public import SingletonTransfer.Structure.ConditionalDistributionLocalization
+
+public import SingletonTransfer.Structure.DissociatedArrayRepresentation
+public import SingletonTransfer.Structure.FrozenArrayMarginals
+public import SingletonTransfer.Structure.NonemptyHypergraphonRestriction
+public import SingletonTransfer.Structure.HypergraphonFromSubsetModel
+
+public import SingletonTransfer.Structure.ExtremalHomeomorphism
+public import SingletonTransfer.Structure.FiniteRecoveryAndStability
+public import SingletonTransfer.Structure.FixedTemplateTransfer
+public import SingletonTransfer.Structure.StabilityNumberAttainment
+public import SingletonTransfer.Structure.GammaStabilityInfinity
+public import SingletonTransfer.Structure.ActualStabilitySpectrum
+
+/-!
+# Verified structural extension
+
+Only completed, compiled modules are exported here.  The requested scope of
+the expanded manuscript is complete: Sections 1--5, including introductory
+Corollary 1.2.  See `STRUCTURE_STATUS.md` and the semantic statement map for
+the precise coverage. Unused or out-of-scope drafts are not exported.
+
+The completed finite cancellative/tripartite support modules are retained
+as optional verified results.  They do not assert F5 stability.  Section 6
+corollaries 6.1--6.3 are outside the current requested scope and are not
+claimed as complete. Introductory Corollary 1.2 is proved unconditionally.
+-/

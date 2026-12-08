@@ -1,6 +1,6 @@
 name = "singletonTransfer"
 version = "0.1.0"
-defaultTargets = ["SingletonTransfer", "Challenge", "Solution"]
+defaultTargets = ["SingletonTransfer", "Challenge", "Solution", "StructureChallenge", "StructureSolution"]
 
 [[lean_lib]]
 name = "SingletonTransfer"
@@ -10,6 +10,12 @@ name = "Challenge"
 
 [[lean_lib]]
 name = "Solution"
+
+[[lean_lib]]
+name = "StructureChallenge"
+
+[[lean_lib]]
+name = "StructureSolution"
 
 [[require]]
 name = "mathlib"

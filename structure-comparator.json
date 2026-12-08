@@ -1,0 +1,14 @@
+{
+  "challenge_module": "StructureChallenge",
+  "solution_module": "StructureSolution",
+  "theorem_names": [
+    "SingletonTransfer.StructureRegistry.structural_transfer",
+    "SingletonTransfer.StructureRegistry.stability_spectrum"
+  ],
+  "definition_names": [
+    "SingletonTransfer.StructureRegistry.threshold",
+    "SingletonTransfer.StructureRegistry.target"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": true
+}

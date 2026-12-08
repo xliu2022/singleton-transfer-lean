@@ -1,0 +1,1067 @@
+'SingletonTransfer.KGraph.mem_shadowTwo_canonicalJoin_triple_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.shadowTwo_canonicalJoin_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.tendsto_shadowDensity_canonicalJoin_triple_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.extremalProfiles_forbiddenGraph_eq_join_image_of_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.extremalProfiles_joinHomeomorph_of_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.finiteCanonicalApproximation_uniform_assuming_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.stableWith_iff_assuming_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.stabilityNumber_eq_assuming_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.stableRelativeTo_join_iff_of_profileRepresentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.fixedTemplateStabilityNumber_forbiddenGraph_eq_of_profileRepresentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.finiteGraphTemplate_pairKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.finite_pairDegree_near_bounded_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.finite_pairDegree_row_variance_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.joinProfile_preserves_limitProfiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.joinProfile_density_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.joinProfile_mem_extremalProfiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.extremalProfileJoinEmbedding_isClosedEmbedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.exists_stabilityComparisons_for_kernelLimits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.homConvergentApproximation_iff_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.StableRelativeTo.extremalProfiles_eq_retained_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ApproachedTemplate.realizations_nearExtremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.StableWith.card_le_of_distinct_profile_limits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.stabilityNumber_eq_of_distinct_approached_template_list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.StableRelativeTo.exists_distinct_approached_list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.StableRelativeTo.stabilityNumber_eq_fixedTemplateStabilityNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.StableRelativeTo.stabilityNumber_eq_extremalProfiles_ncard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.pairKernel_near_bounded_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.tendsto_rowDensity_variance_of_near_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.exists_finite_approximating_sequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.exists_nearExtremal_approximating_sequence_of_profile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.finiteGraphTemplate_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.closure_kernelProfiles_eq_limitProfiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.sequentialApproximation_iff_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.eventually_finiteCanonicalApproximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.eventually_finiteCanonicalApproximation_of_kernelLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.StableRelativeTo.approximates_partitionJoins' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.StableRelativeTo.join_approximates_of_kernelLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.exists_sample_approximating_sequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.homProfile_mem_limitProfiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.exists_nearExtremal_approximating_sequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.exists_residual_join_representation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.extremal_kernel_profile_mem_join_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.kernelExtremalProfiles_subset_extremalProfiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.kernelExtremalProfiles_forbiddenGraph_eq_join_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.kernelExtremalProfiles_joinHomeomorph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ZeroKernel.exists_perm_zeroClasses_ae_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.rootClasses_unique_of_join_rule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.integral_kernelJoinDataHomIndicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.AnchorWitnessSampling.tendsto_anchorWeightedRecoveryLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.AnchorWitnessSampling.exists_anchorPartition_vanishingLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.kernel_limit_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.canonicalApproximation_of_kernelLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.exists_canonicalJoin_edit_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.exists_unequal_canonicalJoin_edit_errors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.lemma_4_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.FiniteWeightedTemplate.atomicRestriction_kernel_homDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ApproachedTemplate.exists_join_dataTemplate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.StableRelativeTo.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.FiniteWeightedTemplate.tendsto_editDistance_realization_of_profile_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.FiniteWeightedTemplate.profile_eq_iff_tendsto_editDistance_realization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.StableRelativeTo.exists_join_dataTemplates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.StableRelativeTo.exists_data_stability_list_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.fixedTemplateStabilityNumber_le_forbiddenGraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.exists_homFree_subgraph_of_freeFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.homFreeFamily_iff_free_homImageFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.tendsto_homFreeCore_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.NearExtremal.homFreeCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.density_eq_sSup_homFreeLagrangians' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.exists_homDensity_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.profile_positive_of_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.extremalProfiles_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.isCompact_extremalProfiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.isClosedEmbedding_joinProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.homDensity_rootExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.weightedHomProfile_rootExtension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.proposition_2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.rootStrongConcavityConstant_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.deriv_deriv_bernstein_le_neg_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.phi_quadratic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.rootPartition_joint_collision_deficit_of_deficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.rootPartition_near_extremal_convergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.OrdinaryTransfer.density_canonicalGraph_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.OrdinaryTransfer.canonicalGraph_not_hom_to_rootClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.OrdinaryTransfer.density_manuscriptGraph_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.OrdinaryTransfer.manuscriptGraph_not_hom_to_rootClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.editDistance_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.editDistance_canonicalJoin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.dataRegion_fraction_le_labeledEditDistance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.exists_induce_edit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.canonicalJoin_hasPairDegreeGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.editDistance_data_le_canonicalJoin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.ZeroKernel.quasi_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.ZeroKernel.weighted_quasi_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ZeroKernel.ae_quasi_triangle_of_finite_approximations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ZeroKernel.exists_countable_zero_classes_of_quasi_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ZeroKernel.ae_goodRow_of_ae_transitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ZeroKernel.exists_countable_goodRow_representatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ZeroKernel.exists_disjoint_classes_of_ae_transitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ZeroKernel.exists_zero_classes_of_ae_quasi_triangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ZeroKernel.ae_nonneg_of_setIntegral_nonneg_on_semiring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ZeroKernel.ae_quasi_triangle_of_integralConditionallyNegative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ZeroKernel.zero_class_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ZeroKernel.zero_class_decomposition_and_vanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.stabilityNumber_eq_one_of_density_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.editDistance_closestHomFreeLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.tendsto_editDistance_homFreeCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.stableWith_of_nearExtremal_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.exists_optimalJoinMasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.proposition_4_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.proposition_4_4_edit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.proposition_4_4_positive_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.tendsto_roundedEditCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.stableWith_data_of_forbiddenGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.stabilityNumber_data_le_forbiddenGraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.abs_finiteHomDensity_sub_le_editDistance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.tendsto_finiteHomDensity_of_editDistance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.rootOmissionGap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Palette.heavy_vertex_mem_roots_of_small_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.atomic_root_identification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.integral_homMapIndicator_of_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.abs_integral_finiteHomDensity_sample_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.tendsto_integral_finiteHomDensity_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.homDensity_pow_le_of_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.homDensity_pos_of_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.edgeDensity_le_ordinaryDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.ae_sampleGraph_homFreeFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.ae_sampleGraph_homFreeFamily_of_absolutelyContinuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.vertex_stationarity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.vertex_stationarity_of_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.zero_class_decomposition_of_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.editDistance_canonicalJoin_le_with_root_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.editDistance_data_le_canonicalJoin_with_root_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.homFree_resizeGraph_all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.uniformValue_resize_gap_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.tendsto_uniformValue_resizeGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.nearExtremal_resizeGraph_of_homFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.transversal_root_identification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.near_extremal_transversal_atom_identification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.lemma_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.conditionalPairDensity_eq_pairKernel_ae_of_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.forbiddenGraph_hom_of_dense_nonroot_pairCovered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.PairAttachment.homDensity_graph_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.ambient_sampling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.finiteHomDensity_pairMomentTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.finiteHomDensity_mixedMomentTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.tendsto_finiteMixedMoment_of_homDensities' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.FiniteWeightedTemplate.homDensity_realize_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.FiniteWeightedTemplate.tendsto_finiteHomDensity_realization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.FiniteWeightedTemplate.profile_join' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.FiniteWeightedTemplate.join_profile_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.FiniteWeightedTemplate.editDistance_realize_le_proportions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.FiniteWeightedTemplate.tendsto_editDistance_realize_of_proportions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.StableRelativeTo.approximates_any_realizations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.stabilityNumber_le_fixedTemplateStabilityNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.homDensity_mixedMomentTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.tendsto_finiteMixedMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.CompactMoments.tendsto_of_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.tendsto_probabilityMeasure_map_of_ae_continuousAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.CompactMoments.tendsto_threshold_map_of_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.tendsto_finiteMixedLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.tendsto_thresholded_finiteMixedLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.FiniteWeightedTemplate.roundedJoin_realize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.FiniteWeightedTemplate.tendsto_editDistance_roundedJoin_realization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.stableRelativeTo_data_of_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.stableRelativeTo_data_of_forbiddenGraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.tendsto_phi_roots_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.exists_large_root_common_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.FiniteWeightedTemplate.kernel_homDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.zeroClassSample_convergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.zeroClass_masses_eq_of_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.exists_finite_zeroClasses_of_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.residual_homDensity_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.kernelJoin_conditionalPairDensity_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.kernelJoin_conditionalPairDensity_lt_half_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.kernelJoin_conditionalPairDensity_zero_or_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.kernelJoin_edgeDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.kernelJoin_homDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.homProfile_kernelJoin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.kernelJoin_forbidden_homDensity_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.kernelJoin_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.card_dataHomFunctions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.tendsto_rootFraction_of_recoveryLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.tendsto_dataFraction_of_recoveryLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.tendsto_edit_of_recoveryLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.tendsto_dataHomMass_of_recoveryLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.exists_homFree_subgraph_of_small_homCounts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.tendsto_homFreeCoreOn_deletion_of_homCounts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.tendsto_uniformValue_homFreeCoreOn_of_homCounts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.tendsto_dataCore_deletion_of_recoveryLoss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ApproachedTemplate.kernel_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.measurable_extremal_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ZeroKernel.positive_zero_square_eq_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.tendsto_finiteLocalTest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.AnchorWitnessSampling.tendsto_anchorWitnessProbability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.uniformValue_canonicalJoin_general_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.tendsto_uniformValue_data_of_canonicalJoin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.recoveredJoin_homFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.tendsto_labeledEditDistance_recoveredJoin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.recoveredData_extremal_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.kernelJoin_homDensity_eq_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.kernelJoin_homDensity_tendsto_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.finiteProjectiveContent_sigmaSubadditive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.finiteProjectiveLimit_isProjectiveLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.exists_unique_finiteProjectiveLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.finiteProjectiveLimit_map_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.indepFun_pi_of_finite_restrictions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Palette.FiniteMerge.expected_rowSquareEnergy_merge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.FiniteMerge.homFree_outcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.FiniteMerge.expected_density_outcome' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.FiniteMerge.expected_energy_outcome' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.FiniteMerge.expected_density_deficit_outcome' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.FiniteMerge.bad_outcome_mass_le_deficit_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.FiniteMerge.energy_increment_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.FiniteMerge.endpoint_degree_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Constructions.nonempty_hom_f5_iff_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.cancellative_iff_free_f5_and_k4Minus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.lagrangian_le_two_ninths_of_homFree_f5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.Cancellative.edges_card_le_cube_div_twenty_seven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Constructions.density_f5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Constructions.balancedTripartiteTemplate_nearExtremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Constructions.tendsto_f5CancellativeCore_deletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Constructions.density_cancellativeForbiddenGraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Constructions.density_f5_clone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.InducedProfile.mass_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.InducedProfile.sum_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.InducedProfile.expectation_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.InducedProfile.expectation_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.InducedProfile.finiteEdgeLaw_projective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.InducedProfile.infiniteGraphLaw_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.InducedProfile.law_prod_of_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.InducedProfile.infiniteGraphLaw_indep_inducedArray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.InducedProfile.infiniteGraphLaw_graphMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.card_edges_sub_induce_triple_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.cancellative_vertexDegree_variance_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.eventually_highDegree_induced_cancellative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.tendsto_tripartite_weights_of_near_max' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.mem_tripartiteGraph_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.tendsto_editDistance_tripartite_balanced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.tendsto_editDistance_balanced_of_few_nontransversal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.card_nontransversal_extend_le_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.triangleCore_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.exists_triangleCore_of_minDegree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.triangleCoreAt_few_nonNeighbors_in_disjoint_set' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.k4Free_card_edgeFinset_le_remaining_square_add_deleted_degrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.exists_highDegree_induced_subgraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.restrictedTriangleCore_cross_nonNeighbors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.Cancellative.tripleLink_triangle_colors_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.Cancellative.tripleLinkUnion_cliqueFree_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.CancellativeColorFrame.mixed_same_core_edge_forces_missing_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.Cancellative.exists_colorFrame_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.KGraph.CancellativeColorFrame.exists_main_flippedPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.card_edges_sdiff_le_of_vertex_pair_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.CancellativeColorFrame.recovery_bad_edge_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.CancellativeColorFrame.recovery_bad_edge_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.KGraph.CancellativeColorFrame.recovery_bad_edge_fraction_of_budgets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.optimalTripartiteLabel_min_sdiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.tendsto_optimalTripartite_sdiff_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.exists_finiteFreshPermutation_for_faces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.lpMeas_iSup_eq_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.ArrayCoordinateInformation.lpMeas_sigma_eq_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.condExpL2_energy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.condExpL2_eq_of_dense_measurePreserving_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.condExp_coordinate_eq_of_finite_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.measurePreservingLpEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.lpPullback_mem_lpMeas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.exists_localizingPermutation_subtype' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.conditionalExpectation_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.conditionalExpectation_top_given_other' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.iCondIndepFun_of_complement_conditioning' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.top_coordinates_conditionally_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.IsExchangeable.map_internalize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.decodeInternalizedFace_internalize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.internalize_comap_eq_baseInfo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.localInternalize_comap_eq_localInfo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.IsExchangeable.map_relabel_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.InducedProfile.rankedGraphLaw_exchangeable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.InducedProfile.rankedGraphLaw_readUniformArray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.condDistrib_pi_eq_finiteProductKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.jointLaw_eq_compProd_finiteProductKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.condDistrib_ae_eq_comap_of_condExp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.UniversalKernelSampler.exists_measure_determined_realization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.FiniteKernelSymmetrization.symmetrize_ae_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.FiniteKernelSymmetrization.exists_symmetric_realization_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.condDistrib_ae_invariant_of_measurePreserving' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.FiniteKernelSampling.jointSampleAll_condDistrib_map_of_baseModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.InfiniteKernelSampling.measure_eq_of_joint_finite_marginals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.InfiniteKernelSampling.jointSampleAll_condDistrib_map_of_baseModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.top_condDistrib_localized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.jointLaw_topFamily_localized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.anchorJointLaw_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.anchorKernel_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.anchorObservation_comap_eq_localInfo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.anchor_condDistrib_canonical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.symmetricAnchorSampler_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.symmetricAnchorSampler_map_global_ae' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel.sample_apply_of_enumeration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel.sample_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel.infiniteSampleLaw_map_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.uniform_rankSplit_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.jointSampleMainTops_map_of_baseModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel.infiniteSampleLaw_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.exists_rankZeroModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.map_reconstructMain_internalize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.infiniteSampleLaw_internalizedModelLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.exists_subsetArrayModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.uniform_emptySplit_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel.infiniteSampleLaw_eq_global_mixture' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel.infiniteSampleLaw_map_disjoint_copies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.MixtureIndependence.sectionLaw_ae_eq_of_indep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.InducedProfile.rankedGraphLaw_indep_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel.frozenSampleLaw_ae_eq_of_relabel_indep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.exists_frozenSubsetArrayModel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.InducedProfile.exists_frozenModel_rankedGraphLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.InducedProfile.exists_frozenModel_infiniteGraphLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel.frozenSampleLaw_map_relabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.nonemptyCoordinates_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.nonemptyCoordinates_restrictSample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel.toHypergraphon_value_eq_true_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.integral_allEdgesIndicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.InducedProfile.frozenSampleLaw_real_allEdgesTrue_finiteGraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel.toHypergraphon_homDensity_eq_frozenSampleLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.exists_hypergraphon_of_mem_limitProfiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.limitProfiles_subset_kernelProfiles_allRanks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.limitProfiles_subset_kernelProfiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.kernelProfiles_eq_limitProfiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.isCompact_kernelProfiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.extremalProfiles_forbiddenGraph_eq_join_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.extremalProfiles_joinHomeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.extremalProfiles_joinHomeomorph_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.finiteCanonicalApproximation_sequential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.eventually_finiteCanonicalApproximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.finiteCanonicalApproximation_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.stableWith_forbiddenGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.stableWith_forbiddenGraph_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.stabilityNumber_eq_forbiddenGraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.StableRelativeTo.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.stableRelativeTo_join_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.fixedTemplateStabilityNumber_forbiddenGraph_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.stabilityNumber_stabilitySingleThreeGraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.exists_single_threeGraph_same_stabilityNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.corollary_1_2_from_finiteFamily_attainment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.exists_single_threeGraph_stabilityNumber_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.BoundedColorability.family_edges_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.BoundedColorability.nonemptyIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.BoundedColorability.exists_small_pair_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.BoundedColorability.exists_optimal_support_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.BoundedColorability.density_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.BoundedColorability.family_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.GammaSeed.weightedValue_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.GammaSeed.weightedValue_graph_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.GammaSeed.lagrangian_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.GammaSeed.homDensity_diamond_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.GammaSeed.template_profile_diamond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.stabilityNumber_eq_top_of_injective_template_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.GammaSeed.templateSequence_profile_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.GammaSeed.template_nearExtremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.GammaSeed.stabilityNumber_forbiddenFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.GammaSeed.stabilityNumber_singleInfinityGraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.exists_single_threeGraph_stabilityNumber_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.corollary_1_2_from_finite_attainment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearComplete.weightedValue_completeTriple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearComplete.sum_edges_sum_vertices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearComplete.tripleComplement_centered_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearComplete.eq_uniform_of_weightedValue_ge_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearComplete.lagrangian_tripleComplement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearCompleteSeeds.missing_vertexDegree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearCompleteSeeds.missing_pairSquareSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearCompleteSeeds.graphFamily_not_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearCompleteSeeds.graphFamily_pairCovered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearCompleteSeeds.graphFamily_unique_optimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearCompleteSeeds.templateFamily_profile_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.MultiColorability.family_edges_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.MultiColorability.nonemptyIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.MultiColorability.exists_optimal_support_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.MultiColorability.density_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.card_le_of_positive_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.zeroClass_residual_null_and_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.exists_finite_zeroClasses_of_multiColorability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.mixtureMeasure_finite_zeroClasses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.integral_weightedValue_finite_zeroClasses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.ae_weightedValue_finite_zeroClasses_eq_extremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.integral_homIntegrand_disjointSum_with' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.optimal_coloring_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.exists_uniform_template_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.PairAttachment.homDensity_graphOn_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.exists_template_hom_graphOn_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.PairAttachment.tupleEdge_mem_of_disjoint_edge_attachment_hom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.ae_conditionalClass_selected_pair_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.averagedEdgeValue_zero_of_template_anchor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.homProfile_eq_template_of_binary_averages' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.averagedEdgeValue_eq_binary_of_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.Hypergraphon.homProfile_eq_template_of_multiColorability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.PairCoveredTemplate.tendsto_edit_selectedLabel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.PairCoveredTemplate.tendsto_edit_clone_to_template' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.FiniteWeightedTemplate.tendsto_editDistance_of_pairCovered_homLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.stableRelativeTo_of_pairCovered_kernel_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.stableWith_of_pairCovered_kernel_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.stabilityNumber_eq_of_pairCovered_extremal_templates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearCompleteSeeds.density_forbiddenFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearCompleteSeeds.templateFamily_realizations_nearExtremal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearCompleteSeeds.le_stabilityNumber_forbiddenFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearCompleteSeeds.homProfile_eq_templateFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearCompleteSeeds.stableWith_forbiddenFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearCompleteSeeds.stabilityNumber_forbiddenFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.NearCompleteSeeds.stabilityNumber_singleFiniteGraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.exists_single_threeGraph_stabilityNumber_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingletonTransfer.Structure.corollary_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]

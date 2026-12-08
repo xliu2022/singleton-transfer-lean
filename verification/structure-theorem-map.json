@@ -1,0 +1,491 @@
+{
+  "schema_version": 1,
+  "manuscript": "Transferring Turán densities and extremal structures to single forbidden hypergraphs",
+  "manuscript_source": "docs/structural-manuscript.tex",
+  "declaration_prefix": "SingletonTransfer.",
+  "fully_formalized": false,
+  "requested_scope": {
+    "description": "All numbered results in Sections 1-5 of the expanded manuscript, including introductory Corollary 1.2. Section 6 corollaries 6.1-6.3 and introductory restatements of these excluded applications are out of scope at the user's request.",
+    "excluded_numbered_items": [
+      "6.1",
+      "6.2",
+      "6.3"
+    ],
+    "introductory_corollary_1_2_in_scope": true,
+    "complete": true
+  },
+  "note": "Semantic coverage map. Every in-scope numbered result has unconditional public proof endpoints. Compilation counts alone do not certify coverage. The actual principal axiom and statement-interface audits accompany the map. Old phase46 counts describe the earlier manuscript.",
+  "numbered_items": [
+    {
+      "number": "1.1",
+      "title": "Main transfer theorem",
+      "status": "complete",
+      "entry_points": [
+        "Structure.extremalProfileJoinEmbedding_isClosedEmbedding",
+        "Structure.kernelExtremalProfiles_joinHomeomorph",
+        "Structure.canonicalApproximation_of_kernelLimit",
+        "KGraph.proposition_4_4",
+        "KGraph.stabilityNumber_data_le_forbiddenGraph",
+        "Structure.exists_stabilityComparisons_for_kernelLimits",
+        "Structure.extremalProfiles_joinHomeomorph",
+        "Structure.finiteCanonicalApproximation_uniform",
+        "Structure.stabilityNumber_eq_forbiddenGraph"
+      ],
+      "remaining": null,
+      "historical_conditional_entry_points": [
+        "Structure.stabilityNumber_eq_assuming_representation"
+      ]
+    },
+    {
+      "number": "1.2",
+      "title": "All stability numbers",
+      "status": "complete",
+      "entry_points": [
+        "Structure.corollary_1_2",
+        "Structure.exists_single_threeGraph_stabilityNumber_nat",
+        "Structure.exists_single_threeGraph_stabilityNumber_top",
+        "Structure.NearCompleteSeeds.stabilityNumber_forbiddenFamily",
+        "Structure.NearCompleteSeeds.stabilityNumber_singleFiniteGraph",
+        "Structure.GammaSeed.stabilityNumber_forbiddenFamily",
+        "Structure.GammaSeed.stabilityNumber_singleInfinityGraph",
+        "Structure.exists_single_threeGraph_stabilityNumber_one",
+        "Structure.exists_single_threeGraph_same_stabilityNumber"
+      ],
+      "remaining": null,
+      "historical_conditional_entry_points": [
+        "Structure.corollary_1_2_from_finiteFamily_attainment",
+        "Structure.corollary_1_2_from_finite_attainment"
+      ],
+      "proof_method": "Self-contained actual seeds: finite positive t uses explicit distinct complements of 3-regular graphs, common unique uniform optimum, bounded non-colorability family, classification of every extremal kernel, and actual finite edit recovery. Infinity uses Gamma and separating diamond moments. The proved single-forbidden-graph transfer closes both branches; no literature seed is assumed."
+    },
+    {
+      "number": "2.1",
+      "title": "Positivity transfer",
+      "status": "complete",
+      "entry_points": [
+        "Structure.profile_positive_of_hom",
+        "Structure.Hypergraphon.homDensity_pow_le_of_hom",
+        "Structure.Hypergraphon.homDensity_pos_of_graphHom",
+        "Structure.Hypergraphon.ae_sampleGraph_homFreeFamily_with"
+      ],
+      "remaining": null
+    },
+    {
+      "number": "2.2",
+      "title": "Hom-free cleanup",
+      "status": "complete",
+      "entry_points": [
+        "KGraph.exists_homFree_subgraph_of_freeFamily",
+        "KGraph.NearExtremal.homFreeCore",
+        "Structure.density_eq_sSup_homFreeLagrangians"
+      ],
+      "remaining": null
+    },
+    {
+      "number": "2.3",
+      "title": "Numerical construction",
+      "status": "complete",
+      "entry_points": [
+        "Structure.proposition_2_3"
+      ],
+      "remaining": null
+    },
+    {
+      "number": "2.4",
+      "title": "Joint collision deficit",
+      "status": "complete",
+      "entry_points": [
+        "Palette.rootPartition_joint_collision_deficit_of_deficient",
+        "Palette.rootPartition_near_extremal_convergence"
+      ],
+      "remaining": null
+    },
+    {
+      "number": "3.1",
+      "title": "Extremal-limit classification",
+      "status": "complete",
+      "entry_points": [
+        "Structure.Hypergraphon.measurable_extremal_classification",
+        "Structure.Hypergraphon.exists_residual_join_representation",
+        "Structure.Hypergraphon.rootClasses_unique_of_join_rule",
+        "Structure.kernelExtremalProfiles_joinHomeomorph",
+        "Structure.extremalProfileJoinEmbedding_isClosedEmbedding",
+        "Structure.extremalProfiles_forbiddenGraph_eq_join_image",
+        "Structure.extremalProfiles_joinHomeomorph"
+      ],
+      "remaining": null,
+      "historical_conditional_entry_points": [
+        "Structure.extremalProfiles_joinHomeomorph_of_representation"
+      ]
+    },
+    {
+      "number": "3.2",
+      "title": "Stationarity",
+      "status": "complete",
+      "entry_points": [
+        "Structure.Hypergraphon.lemma_3_2"
+      ],
+      "remaining": null
+    },
+    {
+      "number": "3.3",
+      "title": "Zero classes",
+      "status": "complete",
+      "entry_points": [
+        "Structure.ZeroKernel.zero_class_decomposition_and_vanishing",
+        "Structure.Hypergraphon.zero_class_decomposition_of_extremal"
+      ],
+      "remaining": null
+    },
+    {
+      "number": "3.4",
+      "title": "Ambient sampling",
+      "status": "complete",
+      "entry_points": [
+        "Structure.Hypergraphon.ambient_sampling"
+      ],
+      "remaining": null
+    },
+    {
+      "number": "3.5",
+      "title": "Transversal sampling",
+      "status": "complete",
+      "entry_points": [
+        "Structure.Hypergraphon.zeroClassSample_convergence",
+        "Structure.Hypergraphon.ae_zeroClassSample_le_extremal",
+        "Structure.Hypergraphon.ae_zeroClassSample_pair_positive",
+        "Structure.Hypergraphon.ae_sampleGraph_homFreeFamily_with"
+      ],
+      "remaining": null
+    },
+    {
+      "number": "3.6",
+      "title": "Root-class identification",
+      "status": "complete",
+      "entry_points": [
+        "Structure.Hypergraphon.zeroClass_masses_eq_of_extremal"
+      ],
+      "remaining": null
+    },
+    {
+      "number": "4.1",
+      "title": "Pair-degree tests",
+      "status": "complete",
+      "entry_points": [
+        "Structure.Hypergraphon.tendsto_finiteMixedLaw",
+        "Structure.Hypergraphon.tendsto_thresholded_finiteMixedLaw"
+      ],
+      "remaining": null
+    },
+    {
+      "number": "4.2",
+      "title": "Finite canonical approximation",
+      "status": "complete",
+      "entry_points": [
+        "Structure.canonicalApproximation_of_kernelLimit",
+        "Structure.eventually_finiteCanonicalApproximation_of_kernelLimit",
+        "KGraph.homConvergentApproximation_iff_uniform",
+        "Structure.finiteCanonicalApproximation_sequential",
+        "Structure.eventually_finiteCanonicalApproximation",
+        "Structure.finiteCanonicalApproximation_uniform"
+      ],
+      "remaining": null,
+      "historical_conditional_entry_points": [
+        "Structure.finiteCanonicalApproximation_uniform_assuming_representation"
+      ]
+    },
+    {
+      "number": "4.3",
+      "title": "Edit-distance comparison",
+      "status": "complete",
+      "entry_points": [
+        "KGraph.lemma_4_3"
+      ],
+      "remaining": null
+    },
+    {
+      "number": "4.4",
+      "title": "Lifting near-extremal sequences",
+      "status": "complete",
+      "entry_points": [
+        "KGraph.proposition_4_4",
+        "KGraph.proposition_4_4_edit_iff",
+        "KGraph.proposition_4_4_positive_separation"
+      ],
+      "remaining": null
+    },
+    {
+      "number": "5.1",
+      "title": "Stability relative to fixed finite weighted templates",
+      "status": "definition_complete",
+      "entry_points": [
+        "Structure.StableRelativeTo",
+        "Structure.FiniteWeightedTemplate",
+        "Structure.FiniteWeightedTemplate.tendsto_finiteHomDensity_realization"
+      ],
+      "remaining": null
+    },
+    {
+      "number": "5.2",
+      "title": "Fixed-template stability",
+      "status": "complete",
+      "entry_points": [
+        "Structure.stableRelativeTo_data_of_forbiddenGraph",
+        "Structure.ApproachedTemplate.exists_join_dataTemplate",
+        "Structure.StableRelativeTo.exists_join_dataTemplates",
+        "Structure.fixedTemplateStabilityNumber_le_forbiddenGraph",
+        "Structure.StableRelativeTo.join_approximates_of_kernelLimit",
+        "Structure.stableRelativeTo_join_iff",
+        "Structure.fixedTemplateStabilityNumber_forbiddenGraph_eq"
+      ],
+      "remaining": null,
+      "historical_conditional_entry_points": [
+        "Structure.stableRelativeTo_join_iff_of_profileRepresentation",
+        "Structure.fixedTemplateStabilityNumber_forbiddenGraph_eq_of_profileRepresentation"
+      ]
+    },
+    {
+      "number": "6.1",
+      "title": "Nested stability",
+      "status": "out_of_scope",
+      "entry_points": [],
+      "remaining": "Not pursued under the current requested scope. Common transformed densities tending to one are verified support; the complete corollary is not claimed."
+    },
+    {
+      "number": "6.2",
+      "title": "Stable versus infinite stability",
+      "status": "out_of_scope",
+      "entry_points": [
+        "Constructions.density_f5",
+        "KGraph.Cancellative.edges_card_le_cube_div_twenty_seven",
+        "Constructions.balancedTripartiteTemplate_nearExtremal",
+        "Constructions.tendsto_f5CancellativeCore_deletion"
+      ],
+      "remaining": "Not pursued under the current requested scope. Already verified F5 density, cleanup, and finite cancellative/tripartite support are retained as optional results. Neither F5 stability nor this corollary is claimed."
+    },
+    {
+      "number": "6.3",
+      "title": "Mixing patterns",
+      "status": "out_of_scope",
+      "entry_points": [],
+      "remaining": "Not pursued under the current requested scope; the mixing-pattern corollary is not claimed."
+    }
+  ],
+  "explicit_unproved_foundation": null,
+  "foundation_status": "Proved. The entire actual graph-law, rank induction, global-coordinate removal, full-edge integration, and all-finite-graph moment bridge have been compiled. Unconditional main theorem, full extremal-space homeomorphism, unrestricted finite recovery and both stability transfers no longer take hrep as a premise.",
+  "optional_verified_support": {
+    "scope": "Frozen finite cancellative/tripartite tools, retained after Section 6 corollaries were excluded. They do not assert F5 stability. General finite recovery and the representation foundation are proved separately.",
+    "new_modules": [
+      "FiniteVertexDeletion",
+      "CancellativeStabilityDegrees",
+      "TripartiteBalance",
+      "TripartiteRealization",
+      "TripartiteEditStability",
+      "TripartiteInducedExtension",
+      "CancellativeStabilityBadEdges",
+      "TripartiteApproximationChoice",
+      "CancellativeStabilityRecovery",
+      "CancellativeStabilityRecoveryBounds",
+      "GraphTriangleCore",
+      "GraphTriangleCoreExistence",
+      "GraphTriangleCoreBounds",
+      "GraphTriangleCorePruningCount",
+      "GraphTriangleCorePruning",
+      "GraphTriangleCoreRestriction",
+      "CancellativeStabilityLinks",
+      "CancellativeStabilityK4",
+      "CancellativeStabilityColors",
+      "CancellativeStabilityFrame",
+      "CancellativeStabilityCoreBounds"
+    ]
+  },
+  "unnumbered_results": [
+    {
+      "name": "Exact join density deficit on all finite limits",
+      "status": "complete",
+      "entry_points": [
+        "Structure.joinProfile_density_deficit"
+      ]
+    },
+    {
+      "name": "Actual shadow density of canonical triple joins",
+      "status": "complete",
+      "entry_points": [
+        "KGraph.tendsto_shadowDensity_canonicalJoin_triple_relabel"
+      ]
+    },
+    {
+      "name": "Actual exchangeable dissociated infinite law of every finite hom-density limit",
+      "status": "complete",
+      "entry_points": [
+        "Structure.exists_unique_finiteProjectiveLimit",
+        "Structure.InducedProfile.infiniteGraphLaw_projective",
+        "Structure.InducedProfile.infiniteGraphLaw_reindex",
+        "Structure.InducedProfile.infiniteGraphLaw_indep_inducedArray",
+        "Structure.InducedProfile.infiniteGraphLaw_graphMoment"
+      ],
+      "scope": "A genuine law on countably many edge coordinates, now used in the proved actual hypergraphon representation."
+    },
+    {
+      "name": "Actual finite random cloning identities",
+      "status": "complete",
+      "entry_points": [
+        "KGraph.FiniteMerge.expected_density_deficit_outcome",
+        "KGraph.FiniteMerge.expected_energy_outcome",
+        "KGraph.FiniteMerge.endpoint_degree_drift"
+      ],
+      "scope": "Single-step identities for a strictly uncovered pair. No iterated edit coupling or finite recovery conclusion."
+    },
+    {
+      "name": "F5 density variants",
+      "status": "complete",
+      "entry_points": [
+        "Constructions.density_cancellativeForbiddenGraph",
+        "Constructions.density_f5_clone"
+      ],
+      "scope": "Ordinary density 2/9 for the actual F5/K4-minus pair and any finite nonempty clone classes of F5. Stability is not asserted."
+    },
+    {
+      "name": "Locality and top-layer conditional independence of actual exchangeable arrays",
+      "status": "complete",
+      "entry_points": [
+        "Structure.ExchangeableArray.conditionalExpectation_local",
+        "Structure.ExchangeableArray.top_coordinates_conditionally_independent",
+        "Structure.ExchangeableArray.internalize_comap_eq_baseInfo",
+        "Structure.ExchangeableArray.localInternalize_comap_eq_localInfo",
+        "Structure.ExchangeableArray.IsExchangeable.map_relabel_embedding",
+        "Structure.InducedProfile.rankedGraphLaw_readUniformArray"
+      ],
+      "scope": "Actual locality, conditional independence and rank-reducing encoding, now used in the proved complete rank induction."
+    },
+    {
+      "name": "Actual finite conditional-product laws and symmetric kernel sampling",
+      "status": "complete",
+      "entry_points": [
+        "Structure.jointLaw_eq_compProd_finiteProductKernel",
+        "Structure.condDistrib_ae_eq_comap_of_condExp",
+        "Structure.UniversalKernelSampler.exists_measure_determined_realization",
+        "Structure.FiniteKernelSymmetrization.exists_symmetric_realization_ae"
+      ],
+      "scope": "Genuine conditional probability kernels and product uniform coins, including full infinite-array sampling and the complete rank induction."
+    },
+    {
+      "name": "Actual full-rank exchangeable-array representation",
+      "status": "complete",
+      "entry_points": [
+        "Structure.ExchangeableArray.exists_subsetArrayModel",
+        "Structure.ExchangeableArray.infiniteSampleLaw_internalizedModelLift",
+        "Structure.ExchangeableArray.SubsetArrayModel.infiniteSampleLaw_lift"
+      ],
+      "scope": "Every standard-Borel common-color probability law on a finite-rank exchangeable array over the naturals has a concrete symmetric uniform-subset model. The empty uniform coordinate is retained here."
+    },
+    {
+      "name": "Removal of the actual global random coordinate by dissociation",
+      "status": "complete",
+      "entry_points": [
+        "Structure.MixtureIndependence.sectionLaw_ae_eq_of_indep",
+        "Structure.ExchangeableArray.exists_frozenSubsetArrayModel",
+        "Structure.InducedProfile.exists_frozenModel_rankedGraphLaw",
+        "Structure.InducedProfile.exists_frozenModel_infiniteGraphLaw"
+      ],
+      "scope": "Every finite-limit profile has an actual frozen model preserving the entire infinite graph law. No representation or dissociation premise is left in the profile endpoint."
+    },
+    {
+      "name": "Actual uniform coordinate laws and frozen-model marginals",
+      "status": "complete",
+      "entry_points": [
+        "Structure.ExchangeableArray.uniform_rankSplit_map",
+        "Structure.ExchangeableArray.uniform_emptySplit_map",
+        "Structure.ExchangeableArray.SubsetArrayModel.infiniteSampleLaw_map_disjoint_copies",
+        "Structure.ExchangeableArray.SubsetArrayModel.frozenSampleLaw_map_relabel",
+        "Structure.Hypergraphon.nonemptyCoordinates_map"
+      ],
+      "scope": "Exact genuine product-law identities, including infinite blocks and finite hypergraphon sample coordinates."
+    },
+    {
+      "name": "Genuine hypergraphon obtained from a frozen subset model",
+      "status": "complete",
+      "entry_points": [
+        "Structure.ExchangeableArray.SubsetArrayModel.toHypergraphon_value_eq_true_probability",
+        "Structure.ExchangeableArray.SubsetArrayModel.toHypergraphon_homDensity_eq_frozenSampleLaw"
+      ],
+      "scope": "Actual measurable symmetric [0,1]-valued kernel and exact all-finite-graph moment identity, including isolated vertices and all ranks."
+    },
+    {
+      "name": "Actual hypergraphon representation of every finite hom-density limit",
+      "status": "complete",
+      "entry_points": [
+        "Structure.exists_hypergraphon_of_mem_limitProfiles",
+        "Structure.limitProfiles_subset_kernelProfiles_allRanks",
+        "Structure.kernelProfiles_eq_limitProfiles",
+        "Structure.isCompact_kernelProfiles"
+      ],
+      "scope": "The genuine representation is a proved conclusion, not a supplied hypothesis. Every original finite profile coordinate is recovered."
+    },
+    {
+      "name": "Concrete finite-family and singleton infinite stability",
+      "status": "complete",
+      "entry_points": [
+        "Structure.BoundedColorability.family_spec",
+        "Structure.BoundedColorability.density_family",
+        "Structure.BoundedColorability.exists_optimal_support_hom",
+        "Structure.GammaSeed.lagrangian_graph",
+        "Structure.GammaSeed.homDensity_diamond_weight",
+        "Structure.GammaSeed.template_nearExtremal",
+        "Structure.GammaSeed.templateSequence_profile_injective",
+        "Structure.GammaSeed.stabilityNumber_forbiddenFamily",
+        "Structure.exists_single_threeGraph_stabilityNumber_top"
+      ],
+      "scope": "Actual <=28-vertex non-Gamma-colorability family, density 2/9, genuine optimizing Gamma blowups, a separating diamond homomorphism moment, infinite ordinary stability number, and the concrete singleton transfer."
+    },
+    {
+      "name": "Actual finite positive stability seeds and their exact ordinary stability numbers",
+      "status": "complete",
+      "entry_points": [
+        "Structure.NearCompleteSeeds.missing_vertexDegree",
+        "Structure.NearCompleteSeeds.missing_pairSquareSum",
+        "Structure.NearCompleteSeeds.graphFamily_not_hom",
+        "Structure.NearCompleteSeeds.graphFamily_lagrangian",
+        "Structure.NearCompleteSeeds.graphFamily_unique_optimum",
+        "Structure.NearCompleteSeeds.templateFamily_profile_injective",
+        "Structure.NearCompleteSeeds.density_forbiddenFamily",
+        "Structure.NearCompleteSeeds.stabilityNumber_forbiddenFamily"
+      ],
+      "scope": "For each positive t, an explicit finite forbidden family has ordinary stability number exactly t. The distinct supports, exact density, positive optimizing weights, both stability bounds and all needed finite realizations are proved."
+    },
+    {
+      "name": "Actual extremal-kernel classification for a bounded multi-template non-colorability family",
+      "status": "complete",
+      "entry_points": [
+        "Structure.MultiColorability.density_family",
+        "Structure.Hypergraphon.exists_finite_zeroClasses_of_multiColorability",
+        "Structure.Hypergraphon.exists_uniform_template_anchor",
+        "Structure.Hypergraphon.PairAttachment.homDensity_graphOn_pos",
+        "Structure.Hypergraphon.averagedEdgeValue_zero_of_template_anchor",
+        "Structure.Hypergraphon.homProfile_eq_template_of_multiColorability"
+      ],
+      "scope": "Templates have the explicitly stated finite equal-order/equal-size, pair-coverage, common optimum and unique uniform optimizer conditions, all discharged by the actual finite seeds. No target partition or classification premise is supplied."
+    },
+    {
+      "name": "Actual finite edit recovery for pair-covered positive templates",
+      "status": "complete",
+      "entry_points": [
+        "Structure.FiniteWeightedTemplate.tendsto_editDistance_of_pairCovered_homLimit",
+        "Structure.stableRelativeTo_of_pairCovered_kernel_classification",
+        "Structure.stabilityNumber_eq_of_pairCovered_extremal_templates"
+      ],
+      "scope": "Arbitrary actual finite graph sequences converging in hom-density to a positive pair-covered simple template converge in normalized edit distance to its rounded realizations. Genuine kernel classification is then sufficient for ordinary stability, with its input discharged for the actual finite seeds."
+    }
+  ],
+  "proved_foundation": {
+    "statement": "limitProfiles k ⊆ kernelProfiles k",
+    "entry_points": [
+      "Structure.exists_hypergraphon_of_mem_limitProfiles",
+      "Structure.limitProfiles_subset_kernelProfiles_allRanks",
+      "Structure.kernelProfiles_eq_limitProfiles"
+    ],
+    "scope": "Actual unit-interval hypergraphon with every finite hom-density equal to the original profile, including isolated vertices. Inverse inclusion holds at all ranks; equality of profile spaces is proved at positive rank."
+  },
+  "all_in_scope_numbered_statements_proved": true,
+  "fully_formalized_note": "The full unchanged manuscript includes the excluded Section 6 corollaries. All statements in the requested scope are proved; the exclusions are not marked complete."
+}

@@ -5,9 +5,9 @@
   "returncode": 0,
   "warnings": 0,
   "queries": 8338,
-  "seconds": 14.39,
+  "seconds": 17.245,
   "source": "verification/Statements.lean",
   "source_sha256": "1bcbe581e2500ab1b79d8bc43e660f8865b3e1b0d392a1953e4c7dcb6a5c75ed",
-  "verified_build_report_sha256": "f00b12bd4a80da0154afcf743fcbeb59e8fea81d77abb2446a31e19a93aec7f0",
+  "verified_build_report_sha256": "dbeb5ba305844db9c4fe2b5d2c855dbf09c2f72b905a0772e133a442b85de433",
   "log": "verification/phase46-statements.log"
 }

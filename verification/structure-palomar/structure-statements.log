@@ -1,0 +1,1212 @@
+SingletonTransfer.Structure.extremalProfileJoinEmbedding_isClosedEmbedding.{u} {k q : ℕ} {ι : Type u} [Fintype ι]
+  [Nonempty ι] (F : ι → SingletonTransfer.Structure.FiniteGraph k) (hk : 3 ≤ k)
+  (hF : ∀ (i : ι), (F i).snd.edges.Nonempty)
+  (hq : (SingletonTransfer.Structure.forbiddenThreshold k fun i => Fin (F i).fst) ≤ q)
+  (M :
+    SingletonTransfer.Structure.OptimalJoinMasses q k (SingletonTransfer.OrdinaryDensity.density fun i => (F i).snd)) :
+  Topology.IsClosedEmbedding (SingletonTransfer.Structure.extremalProfileJoinEmbedding F hk hF hq M)
+SingletonTransfer.Structure.kernelExtremalProfiles_joinHomeomorph.{u, v, w} {n : ℕ} {ι : Type v} {C : ι → Type w}
+  [Fintype ι] [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)]
+  (F : (i : ι) → SingletonTransfer.KGraph (n + 3) (C i)) (hF : ∀ (i : ι), (F i).edges.Nonempty) (q : ℕ)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold (n + 3) C ≤ q)
+  (M : SingletonTransfer.Structure.OptimalJoinMasses q (n + 3) (SingletonTransfer.OrdinaryDensity.density F)) :
+  ↑(SingletonTransfer.Structure.kernelExtremalProfiles F) ≃ₜ
+    ↑(SingletonTransfer.Structure.kernelExtremalProfiles fun x =>
+        SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq)
+SingletonTransfer.Structure.canonicalApproximation_of_kernelLimit.{u, v, w} {r q : ℕ} {ι : Type u} {C : ι → Type v}
+  [Fintype ι] [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)] {Ω : Type w} [MeasurableSpace Ω]
+  (F : (i : ι) → SingletonTransfer.KGraph (r + 3) (C i)) (hF : ∀ (i : ι), (F i).edges.Nonempty)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold (r + 3) C ≤ q)
+  (M : SingletonTransfer.Structure.OptimalJoinMasses q (r + 3) (SingletonTransfer.OrdinaryDensity.density F))
+  {N : ℕ → ℕ} (G : (j : ℕ) → SingletonTransfer.KGraph (r + 3) (Fin (N j)))
+  (hG : SingletonTransfer.KGraph.NearExtremal (fun x => SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq) N G)
+  (W : SingletonTransfer.Structure.Hypergraphon (r + 3) Ω) (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ]
+  (hlim :
+    ∀ (A : SingletonTransfer.Structure.FiniteGraph (r + 3)),
+      Filter.Tendsto (fun j => SingletonTransfer.Structure.finiteHomDensity A (G j)) Filter.atTop
+        (nhds (W.homDensity μ A.snd))) :
+  ∃ label,
+    (∀ (i : Fin q),
+        Filter.Tendsto (fun j => ↑(SingletonTransfer.KGraph.labelFiber (label j) (some i)).card / ↑(N j)) Filter.atTop
+          (nhds M.rootMass)) ∧
+      Filter.Tendsto (fun j => ↑(SingletonTransfer.KGraph.labelFiber (label j) none).card / ↑(N j)) Filter.atTop
+          (nhds M.dataMass) ∧
+        Filter.Tendsto (fun j => (SingletonTransfer.KGraph.labelFiber (label j) none).card) Filter.atTop Filter.atTop ∧
+          (∀ (j : ℕ),
+              (SingletonTransfer.KGraph.recoveredData F hF (G j) (label j)).edges ⊆
+                  ((G j).induce (SingletonTransfer.KGraph.labelFiber (label j) none)).edges ∧
+                SingletonTransfer.KGraph.HomFreeFamily F
+                  (SingletonTransfer.KGraph.recoveredData F hF (G j) (label j))) ∧
+            Filter.Tendsto (fun j => (SingletonTransfer.KGraph.recoveredData F hF (G j) (label j)).uniformValue)
+                Filter.atTop (nhds (SingletonTransfer.OrdinaryDensity.density F)) ∧
+              (∀ (j : ℕ),
+                  ¬Nonempty
+                      ((SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq).Hom
+                        (SingletonTransfer.KGraph.recoveredJoin F hF (G j) (label j)))) ∧
+                Filter.Tendsto
+                  (fun j => (G j).labeledEditDistance (SingletonTransfer.KGraph.recoveredJoin F hF (G j) (label j)))
+                  Filter.atTop (nhds 0)
+SingletonTransfer.KGraph.proposition_4_4.{u, v} {k : ℕ} {ι : Type u} {C : ι → Type v} [Fintype ι] [Nonempty ι]
+  [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)] (F : (i : ι) → SingletonTransfer.KGraph k (C i))
+  (hF : ∀ (i : ι), (F i).edges.Nonempty) (hk : 3 ≤ k) (q : ℕ)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold k C ≤ q) {n : ℕ → ℕ}
+  {G : (j : ℕ) → SingletonTransfer.KGraph k (Fin (n j))} (hG : SingletonTransfer.KGraph.NearExtremal F n G) :
+  have M := SingletonTransfer.Structure.optimalJoinMasses F hF hk q hq;
+  have B := fun j => SingletonTransfer.KGraph.homFreeCore F hF (G j);
+  (∀ (j : ℕ), (B j).edges ⊆ (G j).edges ∧ SingletonTransfer.KGraph.HomFreeFamily F (B j)) ∧
+    Filter.Tendsto (fun j => ↑((G j).edges \ (B j).edges).card / ↑(n j) ^ k) Filter.atTop (nhds 0) ∧
+      SingletonTransfer.KGraph.NearExtremal F n B ∧
+        (SingletonTransfer.KGraph.NearExtremal (fun x => SingletonTransfer.Structure.forbiddenGraph F hF hk q hq)
+            (fun j => SingletonTransfer.KGraph.roundedJoinOrder q M.rootMass M.dataMass (n j)) fun j =>
+            SingletonTransfer.KGraph.roundedJoin q M.rootMass M.dataMass (B j)) ∧
+          ∀ (j : ℕ),
+            |↑(SingletonTransfer.KGraph.roundedJoinOrder q M.rootMass M.dataMass (n j)) - ↑(n j) / M.dataMass| ≤ ↑q
+SingletonTransfer.KGraph.stabilityNumber_data_le_forbiddenGraph.{u, v} {k : ℕ} {ι : Type u} {C : ι → Type v} [Fintype ι]
+  [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)] (F : (i : ι) → SingletonTransfer.KGraph k (C i))
+  (hF : ∀ (i : ι), (F i).edges.Nonempty) (hk : 3 ≤ k) (q : ℕ)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold k C ≤ q) :
+  SingletonTransfer.KGraph.stabilityNumber F ≤
+    SingletonTransfer.KGraph.stabilityNumber fun x => SingletonTransfer.Structure.forbiddenGraph F hF hk q hq
+SingletonTransfer.Structure.exists_stabilityComparisons_for_kernelLimits.{u, v, z} {r q t : ℕ} {ι : Type u}
+  {C : ι → Type v} [Fintype ι] [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)] {Ω : Type z}
+  [MeasurableSpace Ω] (F : (i : ι) → SingletonTransfer.KGraph (r + 3) (C i)) (hF : ∀ (i : ι), (F i).edges.Nonempty)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold (r + 3) C ≤ q)
+  (M : SingletonTransfer.Structure.OptimalJoinMasses q (r + 3) (SingletonTransfer.OrdinaryDensity.density F))
+  (hstable : SingletonTransfer.KGraph.StableWith F t) :
+  ∃ U,
+    ∀ (N : ℕ → ℕ) (G : (j : ℕ) → SingletonTransfer.KGraph (r + 3) (Fin (N j))),
+      SingletonTransfer.KGraph.NearExtremal (fun x => SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq) N G →
+        ∀ (W : SingletonTransfer.Structure.Hypergraphon (r + 3) Ω) (μ : MeasureTheory.Measure Ω)
+          [MeasureTheory.IsProbabilityMeasure μ],
+          (∀ (A : SingletonTransfer.Structure.FiniteGraph (r + 3)),
+              Filter.Tendsto (fun j => SingletonTransfer.Structure.finiteHomDensity A (G j)) Filter.atTop
+                (nhds (W.homDensity μ A.snd))) →
+            Filter.Tendsto (fun j => SingletonTransfer.KGraph.comparisonDistance (U (N j)) (G j)) Filter.atTop (nhds 0)
+SingletonTransfer.Structure.extremalProfiles_joinHomeomorph.{u} {r q : ℕ} {ι : Type u} [Fintype ι] [Nonempty ι]
+  (F : ι → SingletonTransfer.Structure.FiniteGraph (r + 3)) (hF : ∀ (i : ι), (F i).snd.edges.Nonempty)
+  (hq : (SingletonTransfer.Structure.forbiddenThreshold (r + 3) fun i => Fin (F i).fst) ≤ q)
+  (M :
+    SingletonTransfer.Structure.OptimalJoinMasses q (r + 3)
+      (SingletonTransfer.OrdinaryDensity.density fun i => (F i).snd)) :
+  ↑(SingletonTransfer.Structure.extremalProfiles F) ≃ₜ
+    ↑(SingletonTransfer.Structure.extremalProfiles fun x =>
+        SingletonTransfer.Structure.finiteTestOf
+          (SingletonTransfer.Structure.forbiddenGraph (fun i => (F i).snd) hF ⋯ q hq))
+SingletonTransfer.Structure.finiteCanonicalApproximation_uniform.{u, v} {r : ℕ} {ι : Type u} {C : ι → Type v}
+  [Fintype ι] [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)]
+  (F : (i : ι) → SingletonTransfer.KGraph (r + 3) (C i)) (hF : ∀ (i : ι), (F i).edges.Nonempty) (q : ℕ)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold (r + 3) C ≤ q) :
+  have M := SingletonTransfer.Structure.optimalJoinMasses F hF ⋯ q hq;
+  SingletonTransfer.KGraph.UniformApproximation (fun x => SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq)
+    fun ε x G =>
+    SingletonTransfer.KGraph.FiniteCanonicalApproximation F (SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq) q
+      (SingletonTransfer.OrdinaryDensity.density F) M.dataMass M.rootMass ε G
+SingletonTransfer.Structure.stabilityNumber_eq_forbiddenGraph.{u, v} {r : ℕ} {ι : Type u} {C : ι → Type v} [Fintype ι]
+  [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)]
+  (F : (i : ι) → SingletonTransfer.KGraph (r + 3) (C i)) (hF : ∀ (i : ι), (F i).edges.Nonempty) (q : ℕ)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold (r + 3) C ≤ q) :
+  SingletonTransfer.KGraph.stabilityNumber F =
+    SingletonTransfer.KGraph.stabilityNumber fun x => SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq
+SingletonTransfer.Structure.corollary_1_2 (t : ℕ∞) (ht : 0 < t) :
+  ∃ n H, H.edges.Nonempty ∧ (SingletonTransfer.KGraph.stabilityNumber fun x => H) = t
+SingletonTransfer.Structure.exists_single_threeGraph_stabilityNumber_nat (t : ℕ) (ht : 0 < t) :
+  ∃ n H, H.edges.Nonempty ∧ (SingletonTransfer.KGraph.stabilityNumber fun x => H) = ↑t
+SingletonTransfer.Structure.exists_single_threeGraph_stabilityNumber_top :
+  ∃ n H, H.edges.Nonempty ∧ (SingletonTransfer.KGraph.stabilityNumber fun x => H) = ⊤
+SingletonTransfer.Structure.NearCompleteSeeds.stabilityNumber_forbiddenFamily (t : ℕ) (ht : 0 < t) :
+  SingletonTransfer.KGraph.stabilityNumber (SingletonTransfer.Structure.NearCompleteSeeds.forbiddenFamily t) = ↑t
+SingletonTransfer.Structure.NearCompleteSeeds.stabilityNumber_singleFiniteGraph (t : ℕ) (ht : 0 < t) :
+  (SingletonTransfer.KGraph.stabilityNumber fun x =>
+      (SingletonTransfer.Structure.NearCompleteSeeds.singleFiniteGraph t ht).snd) =
+    ↑t
+SingletonTransfer.Structure.GammaSeed.stabilityNumber_forbiddenFamily :
+  SingletonTransfer.KGraph.stabilityNumber
+      (SingletonTransfer.Structure.BoundedColorability.family SingletonTransfer.Structure.GammaSeed.graph) =
+    ⊤
+SingletonTransfer.Structure.GammaSeed.stabilityNumber_singleInfinityGraph :
+  (SingletonTransfer.KGraph.stabilityNumber fun x => SingletonTransfer.Structure.GammaSeed.singleInfinityGraph.snd) = ⊤
+SingletonTransfer.Structure.exists_single_threeGraph_stabilityNumber_one :
+  ∃ n H, H.edges.Nonempty ∧ (SingletonTransfer.KGraph.stabilityNumber fun x => H) = 1
+SingletonTransfer.Structure.exists_single_threeGraph_same_stabilityNumber.{u, v} {ι : Type u} {C : ι → Type v}
+  [Fintype ι] [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)]
+  (F : (i : ι) → SingletonTransfer.KGraph 3 (C i)) (hF : ∀ (i : ι), (F i).edges.Nonempty) :
+  ∃ n H,
+    H.edges.Nonempty ∧
+      (SingletonTransfer.KGraph.stabilityNumber fun x => H) = SingletonTransfer.KGraph.stabilityNumber F
+SingletonTransfer.Structure.profile_positive_of_hom {k : ℕ} (A B : SingletonTransfer.Structure.FiniteGraph k)
+  (f : A.snd.Hom B.snd) {p : SingletonTransfer.Structure.HomProfile k}
+  (hp : p ∈ SingletonTransfer.Structure.limitProfiles k) (hB : 0 < ↑(p B)) : 0 < ↑(p A)
+SingletonTransfer.Structure.Hypergraphon.homDensity_pow_le_of_hom.{u} {k : ℕ} {Ω : Type u} [MeasurableSpace Ω]
+  (W : SingletonTransfer.Structure.Hypergraphon k Ω) (A B : SingletonTransfer.Structure.FiniteGraph k)
+  (f : A.snd.Hom B.snd) (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ] :
+  W.homDensity μ B.snd ^ max 1 A.fst ^ B.fst ≤ W.homDensity μ A.snd
+SingletonTransfer.Structure.Hypergraphon.homDensity_pos_of_graphHom.{u, v, w} {k : ℕ} {Ω : Type u} [MeasurableSpace Ω]
+  {U : Type v} {V : Type w} [Fintype U] [Fintype V] [DecidableEq U] [DecidableEq V]
+  (W : SingletonTransfer.Structure.Hypergraphon k Ω) {A : SingletonTransfer.KGraph k U}
+  {B : SingletonTransfer.KGraph k V} (f : A.Hom B) (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ]
+  (hB : 0 < W.homDensity μ B) : 0 < W.homDensity μ A
+SingletonTransfer.Structure.Hypergraphon.ae_sampleGraph_homFreeFamily_with.{u, v, w, z} {k : ℕ} {Ω : Type u}
+  [MeasurableSpace Ω] {V : Type w} [Fintype V] [DecidableEq V] {ι : Type v} {C : ι → Type z} [Countable ι]
+  [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)] (W : SingletonTransfer.Structure.Hypergraphon k Ω)
+  (F : (i : ι) → SingletonTransfer.KGraph k (C i)) (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ]
+  (hF : ∀ (i : ι), W.homDensity μ (F i) = 0) (ν : V → MeasureTheory.Measure Ω)
+  [∀ (i : V), MeasureTheory.IsProbabilityMeasure (ν i)] (hν : ∀ (i : V), (ν i).AbsolutelyContinuous μ) :
+  ∀ᵐ (x :
+    SingletonTransfer.Structure.Hypergraphon.SampleSpace k V
+      Ω) ∂SingletonTransfer.Structure.Hypergraphon.sampleMeasureWith ν,
+    SingletonTransfer.KGraph.HomFreeFamily F (W.sampleGraph x)
+SingletonTransfer.KGraph.exists_homFree_subgraph_of_freeFamily.{u, v} {k : ℕ} {ι : Type u} {C : ι → Type v}
+  [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)] [Fintype ι] (F : (i : ι) → SingletonTransfer.KGraph k (C i))
+  (hk : 3 ≤ k) (hF : ∀ (i : ι), (F i).edges.Nonempty) {ε : ℝ} (hε : 0 < ε) :
+  ∃ N,
+    ∀ (n : ℕ),
+      N ≤ n →
+        ∀ (G : SingletonTransfer.KGraph k (Fin n)),
+          SingletonTransfer.KGraph.FreeFamily F G →
+            ∃ B, B.edges ⊆ G.edges ∧ SingletonTransfer.KGraph.HomFreeFamily F B ∧ ↑(G.edges \ B.edges).card ≤ ε * ↑n ^ k
+SingletonTransfer.KGraph.NearExtremal.homFreeCore.{u, v} {k : ℕ} {ι : Type u} {C : ι → Type v} [(i : ι) → Fintype (C i)]
+  [(i : ι) → DecidableEq (C i)] [Fintype ι] {F : (i : ι) → SingletonTransfer.KGraph k (C i)} (hk : 3 ≤ k)
+  (hF : ∀ (i : ι), (F i).edges.Nonempty) {n : ℕ → ℕ} {G : (j : ℕ) → SingletonTransfer.KGraph k (Fin (n j))}
+  (hG : SingletonTransfer.KGraph.NearExtremal F n G) :
+  SingletonTransfer.KGraph.NearExtremal F n fun j => SingletonTransfer.KGraph.homFreeCore F hF (G j)
+SingletonTransfer.Structure.density_eq_sSup_homFreeLagrangians.{u, v} {k : ℕ} {ι : Type u} {C : ι → Type v} [Fintype ι]
+  [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)] (F : (i : ι) → SingletonTransfer.KGraph k (C i))
+  (hF : ∀ (i : ι), (F i).edges.Nonempty) :
+  SingletonTransfer.OrdinaryDensity.density F = sSup (SingletonTransfer.Structure.homFreeLagrangians F)
+SingletonTransfer.Structure.proposition_2_3.{u, v, w} {k : ℕ} {ι : Type u} {C : ι → Type v} [Fintype ι] [Nonempty ι]
+  [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)] (F : (i : ι) → SingletonTransfer.KGraph k (C i))
+  (hF : ∀ (i : ι), (F i).edges.Nonempty) (hk : 3 ≤ k) (q : ℕ)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold k C ≤ q) :
+  have h := SingletonTransfer.Structure.forbiddenOrder C;
+  have m := q ^ 2;
+  have N0 := h * ∑ j ∈ Finset.range (q + 1), h ^ j;
+  have γ := SingletonTransfer.Structure.catalogueGamma k q;
+  have H := SingletonTransfer.Structure.forbiddenGraph F hF hk q hq;
+  k ≤ q ∧
+    (k - 1) * (k - 2) < q ∧
+      (∀ {V : Type w} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SingletonTransfer.KGraph k V),
+          ¬SingletonTransfer.Palette.RootClass (fun i => (F i).toPalette) q G.toPalette →
+            ∃ B,
+              B.card ≤ N0 ∧ ¬SingletonTransfer.Palette.RootClass (fun i => (F i).toPalette) q (G.induce B).toPalette) ∧
+        ↑(k.choose 2) / ↑m < SingletonTransfer.phi q k 0 - γ ∧
+          H.edges.Nonempty ∧
+            (SingletonTransfer.OrdinaryDensity.density fun x => H) =
+                SingletonTransfer.phi q k (SingletonTransfer.OrdinaryDensity.density F) ∧
+              ∀ {V : Type w} [inst : Fintype V] [inst_1 : DecidableEq V] (G : SingletonTransfer.KGraph k V),
+                SingletonTransfer.Palette.RootClass (fun i => (F i).toPalette) q G.toPalette → ¬Nonempty (H.Hom G)
+SingletonTransfer.Palette.rootPartition_joint_collision_deficit_of_deficient.{u_1, u_2, u_3} {n q : ℕ} {V : Type u_1}
+  [Fintype V] [DecidableEq V] {ι : Type u_2} {W : ι → Type u_3} (A : (i : ι) → SingletonTransfer.Palette (n + 3) (W i))
+  (P : SingletonTransfer.Palette (n + 3) V) (hP : P.Rainbow) (hPsym : P.Symmetric) (R : Finset V) (hR : R.card ≤ q)
+  (hq : 0 < q) (hD : SingletonTransfer.Palette.Deficient A (P.induce Rᶜ)) {w : V → ℝ}
+  (hw : SingletonTransfer.Palette.IsProbabilityWeight w) :
+  have a := SingletonTransfer.Palette.ordinaryDeficientCapacity A;
+  have z :=
+    SingletonTransfer.Palette.pushWeight
+      (SingletonTransfer.Palette.rootPartitionMap R (SingletonTransfer.Palette.rootLabel R hR)) w;
+  SingletonTransfer.phi q (n + 3) a - P.weightedValue w ≥
+    SingletonTransfer.phi q (n + 3) a -
+          SingletonTransfer.phiObjective q (n + 3) a (SingletonTransfer.Palette.selectedRootMass z) +
+        ↑((n + 3).choose 2) * (1 - SingletonTransfer.Palette.selectedRootMass z) ^ (n + 1) *
+          SingletonTransfer.Palette.selectedRootVariance z +
+      ↑(n + 3) * SingletonTransfer.Palette.selectedRootMass z * (1 - SingletonTransfer.Palette.selectedRootMass z) ^ n *
+        ∑ v, w ↑v ^ 2
+SingletonTransfer.Palette.rootPartition_near_extremal_convergence.{u_2} {n q : ℕ} (hq : n + 3 ≤ q)
+  (hthreshold : (n + 1) * (n + 2) < q) {a center : ℝ} (ha : a ≤ 1) (hcenter : center ∈ Set.Ioo 0 1)
+  (hzero : SingletonTransfer.phiObjectiveSlope q (n + 3) a center = 0) {U : ℕ → Type u_2} [(j : ℕ) → Fintype (U j)]
+  [(j : ℕ) → DecidableEq (U j)] (P : (j : ℕ) → SingletonTransfer.Palette (n + 3) (U j)) (hP : ∀ (j : ℕ), (P j).Rainbow)
+  (R : (j : ℕ) → Finset (U j)) (hR : ∀ (j : ℕ), (R j).card ≤ q) (w : (j : ℕ) → U j → ℝ)
+  (hw : ∀ (j : ℕ), SingletonTransfer.Palette.IsProbabilityWeight (w j))
+  (hdata : ∀ (j : ℕ), ((P j).induce (R j)ᶜ).lagrangian ≤ a)
+  (hnear :
+    Filter.Tendsto (fun j => (P j).weightedValue (w j)) Filter.atTop (nhds (SingletonTransfer.phi q (n + 3) a))) :
+  have z := fun j =>
+    SingletonTransfer.Palette.pushWeight
+      (SingletonTransfer.Palette.rootPartitionMap (R j) (SingletonTransfer.Palette.rootLabel (R j) ⋯)) (w j);
+  Filter.Tendsto (fun j => SingletonTransfer.Palette.selectedRootMass (z j)) Filter.atTop (nhds center) ∧
+    (∀ (r : Fin q), Filter.Tendsto (fun j => z j (Sum.inr r)) Filter.atTop (nhds (center / ↑q))) ∧
+      Filter.Tendsto (fun j => SingletonTransfer.Palette.maxDataWeight fun v => w j ↑v) Filter.atTop (nhds 0)
+SingletonTransfer.Structure.Hypergraphon.measurable_extremal_classification.{u, v, w} {n : ℕ} {Ω : Type u}
+  [MeasurableSpace Ω] {ι : Type v} {C : ι → Type w} [Fintype ι] [Nonempty ι] [(i : ι) → Fintype (C i)]
+  [(i : ι) → DecidableEq (C i)] (F : (i : ι) → SingletonTransfer.KGraph (n + 3) (C i))
+  (hF : ∀ (i : ι), (F i).edges.Nonempty) (q : ℕ) (hq : SingletonTransfer.Structure.forbiddenThreshold (n + 3) C ≤ q)
+  (W : SingletonTransfer.Structure.Hypergraphon (n + 3) Ω) (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ]
+  (hH : W.homDensity μ (SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq) = 0)
+  (hext :
+    W.edgeDensity μ =
+      SingletonTransfer.OrdinaryDensity.density fun x => SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq) :
+  ∃ center A,
+    center ∈ Set.Ioo 0 1 ∧
+      SingletonTransfer.phiObjectiveSlope q (n + 3) (SingletonTransfer.OrdinaryDensity.density F) center = 0 ∧
+        (∀ (i : Fin q), MeasurableSet (A i) ∧ 0 < μ (A i) ∧ μ.real (A i) = center / ↑q) ∧
+          (Pairwise fun i j => Disjoint (A i) (A j)) ∧
+            (∀ᵐ (x : Ω) (y : Ω) ∂μ, W.pairKernel μ x y = 0 ↔ ∃ i, x ∈ A i ∧ y ∈ A i) ∧
+              μ.real (SingletonTransfer.Structure.Hypergraphon.zeroClassResidual A) = 1 - center ∧
+                (∀ (i : ι), W.homDensity μ[|SingletonTransfer.Structure.Hypergraphon.zeroClassResidual A] (F i) = 0) ∧
+                  W.edgeDensity μ[|SingletonTransfer.Structure.Hypergraphon.zeroClassResidual A] =
+                      SingletonTransfer.OrdinaryDensity.density F ∧
+                    (∀ᵐ (x :
+                        SingletonTransfer.Structure.Hypergraphon.Coordinates (n + 3) (Fin (n + 3))
+                          Ω) ∂SingletonTransfer.Structure.Hypergraphon.coordinateMeasure μ,
+                        W.value x =
+                          if SingletonTransfer.Structure.Hypergraphon.HasZeroClass A x.1 then
+                            if SingletonTransfer.Structure.Hypergraphon.DistinctZeroClasses A x.1 then 1 else 0
+                          else W.value x) ∧
+                      ∀ᵐ (p : (Ω × Ω) × ↑unitInterval) ∂(μ.prod μ).prod MeasureTheory.volume,
+                        W.conditionalPairDensity μ p.1.1 p.1.2 p.2 = W.pairKernel μ p.1.1 p.1.2
+SingletonTransfer.Structure.Hypergraphon.exists_residual_join_representation.{u, v, w} {n : ℕ} {Ω : Type u}
+  [MeasurableSpace Ω] {ι : Type v} {C : ι → Type w} [Fintype ι] [Nonempty ι] [(i : ι) → Fintype (C i)]
+  [(i : ι) → DecidableEq (C i)] (F : (i : ι) → SingletonTransfer.KGraph (n + 3) (C i))
+  (hF : ∀ (i : ι), (F i).edges.Nonempty) (q : ℕ) (hq : SingletonTransfer.Structure.forbiddenThreshold (n + 3) C ≤ q)
+  (M : SingletonTransfer.Structure.OptimalJoinMasses q (n + 3) (SingletonTransfer.OrdinaryDensity.density F))
+  (W : SingletonTransfer.Structure.Hypergraphon (n + 3) Ω) (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ]
+  (hH : W.homDensity μ (SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq) = 0)
+  (hext :
+    W.edgeDensity μ =
+      SingletonTransfer.OrdinaryDensity.density fun x => SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq) :
+  ∃ A,
+    (∀ (i : Fin q), MeasurableSet (A i) ∧ 0 < μ (A i) ∧ μ.real (A i) = M.rootMass) ∧
+      (Pairwise fun i j => Disjoint (A i) (A j)) ∧
+        (∀ᵐ (x : Ω) (y : Ω) ∂μ, W.pairKernel μ x y = 0 ↔ ∃ i, x ∈ A i ∧ y ∈ A i) ∧
+          μ.real (SingletonTransfer.Structure.Hypergraphon.zeroClassResidual A) = M.dataMass ∧
+            ∃ (hν :
+              MeasureTheory.IsProbabilityMeasure μ[|SingletonTransfer.Structure.Hypergraphon.zeroClassResidual A]),
+              have x := hν;
+              have x_1 := ⋯;
+              (∀ (i : ι), W.homDensity μ[|SingletonTransfer.Structure.Hypergraphon.zeroClassResidual A] (F i) = 0) ∧
+                W.edgeDensity μ[|SingletonTransfer.Structure.Hypergraphon.zeroClassResidual A] =
+                    SingletonTransfer.OrdinaryDensity.density F ∧
+                  W.homProfile μ =
+                    (W.kernelJoin q).homProfile
+                      (SingletonTransfer.Structure.Hypergraphon.kernelJoinMeasure
+                        μ[|SingletonTransfer.Structure.Hypergraphon.zeroClassResidual A] q M.dataMass M.rootMass)
+SingletonTransfer.Structure.Hypergraphon.rootClasses_unique_of_join_rule.{u} {n q : ℕ} {Ω : Type u} [MeasurableSpace Ω]
+  (W : SingletonTransfer.Structure.Hypergraphon (n + 3) Ω) (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ] (A B : Fin q → Set Ω) (hAdisj : Pairwise fun i j => Disjoint (A i) (A j))
+  (hArel : ∀ᵐ (x : Ω) (y : Ω) ∂μ, W.pairKernel μ x y = 0 ↔ ∃ i, x ∈ A i ∧ y ∈ A i) {w : ℝ} (hw : 0 < w)
+  (hAmass : ∀ (i : Fin q), μ.real (A i) = w) (hBmeas : ∀ (i : Fin q), MeasurableSet (B i))
+  (hBdisj : Pairwise fun i j => Disjoint (B i) (B j)) (hBmass : ∀ (i : Fin q), μ.real (B i) = w)
+  (hrule :
+    ∀ᵐ (x :
+      SingletonTransfer.Structure.Hypergraphon.Coordinates (n + 3) (Fin (n + 3))
+        Ω) ∂SingletonTransfer.Structure.Hypergraphon.coordinateMeasure μ,
+      W.value x =
+        if SingletonTransfer.Structure.Hypergraphon.HasZeroClass B x.1 then
+          if SingletonTransfer.Structure.Hypergraphon.DistinctZeroClasses B x.1 then 1 else 0
+        else W.value x) :
+  ∃ e, ∀ (i : Fin q), B i =ᵐ[μ] A (e i)
+SingletonTransfer.Structure.extremalProfiles_forbiddenGraph_eq_join_image.{u} {r q : ℕ} {ι : Type u} [Fintype ι]
+  [Nonempty ι] (F : ι → SingletonTransfer.Structure.FiniteGraph (r + 3)) (hF : ∀ (i : ι), (F i).snd.edges.Nonempty)
+  (hq : (SingletonTransfer.Structure.forbiddenThreshold (r + 3) fun i => Fin (F i).fst) ≤ q)
+  (M :
+    SingletonTransfer.Structure.OptimalJoinMasses q (r + 3)
+      (SingletonTransfer.OrdinaryDensity.density fun i => (F i).snd)) :
+  (SingletonTransfer.Structure.extremalProfiles fun x =>
+      SingletonTransfer.Structure.finiteTestOf
+        (SingletonTransfer.Structure.forbiddenGraph (fun i => (F i).snd) hF ⋯ q hq)) =
+    SingletonTransfer.Structure.joinProfile q M.dataMass M.rootMass ⋯ ⋯ ⋯ ''
+      SingletonTransfer.Structure.extremalProfiles F
+SingletonTransfer.Structure.Hypergraphon.lemma_3_2.{u, v} {n : ℕ} {Ω : Type u} [MeasurableSpace Ω] {ι : Type v}
+  [Countable ι] (W : SingletonTransfer.Structure.Hypergraphon (n + 3) Ω)
+  (F : ι → SingletonTransfer.Structure.FiniteGraph (n + 3)) (i₀ : ι) (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ] (hFedge : ∀ (i : ι), (F i).snd.edges.Nonempty)
+  (hF : ∀ (i : ι), W.homDensity μ (F i).snd = 0)
+  (hext : W.edgeDensity μ = SingletonTransfer.OrdinaryDensity.density fun i => (F i).snd) :
+  (∀ᵐ (p : (Ω × Ω) × ↑unitInterval) ∂(μ.prod μ).prod MeasureTheory.volume,
+      W.conditionalPairDensity μ p.1.1 p.1.2 p.2 = W.pairKernel μ p.1.1 p.1.2) ∧
+    (∀ᵐ (x : Ω) ∂μ, W.rowDensity μ x = SingletonTransfer.OrdinaryDensity.density fun i => (F i).snd) ∧
+      SingletonTransfer.Structure.ZeroKernel.IntegralConditionallyNegative μ (W.pairKernel μ)
+SingletonTransfer.Structure.ZeroKernel.zero_class_decomposition_and_vanishing.{u, v} {X : Type u} [MeasurableSpace X]
+  {μ : MeasureTheory.Measure X} [MeasureTheory.IsFiniteMeasure μ] {Y : Type v} [MeasurableSpace Y]
+  {ν : MeasureTheory.Measure Y} [MeasureTheory.SFinite ν] {W : (X × X) × Y → ℝ} {K : X → X → ℝ}
+  (hK : Measurable fun p => K p.1 p.2) (hneg : SingletonTransfer.Structure.ZeroKernel.IntegralConditionallyNegative μ K)
+  (hsym : ∀ (x y : X), K x y = K y x) (hrange : ∀ (x y : X), 0 ≤ K x y ∧ K x y ≤ 1)
+  (hW : MeasureTheory.Integrable W ((μ.prod μ).prod ν)) (hWpos : ∀ᵐ (p : (X × X) × Y) ∂(μ.prod μ).prod ν, 0 ≤ W p)
+  (hmean : ∀ᵐ (x : X) (y : X) ∂μ, ∫ (z : Y), W ((x, y), z) ∂ν = K x y) :
+  ∃ I,
+    ∃ (_ : Countable I),
+      ∃ A,
+        (∀ (i : I), MeasurableSet (A i) ∧ 0 < μ (A i)) ∧
+          (Pairwise fun i j => Disjoint (A i) (A j)) ∧
+            (∀ᵐ (x : X) (y : X) ∂μ, K x y = 0 ↔ ∃ i, x ∈ A i ∧ y ∈ A i) ∧
+              ∀ᵐ (x : X) (y : X) ∂μ, ∀ᵐ (z : Y) ∂ν, (∃ i, x ∈ A i ∧ y ∈ A i) → W ((x, y), z) = 0
+SingletonTransfer.Structure.Hypergraphon.zero_class_decomposition_of_extremal.{u, v} {n : ℕ} {Ω : Type u}
+  [MeasurableSpace Ω] {ι : Type v} [Countable ι] (W : SingletonTransfer.Structure.Hypergraphon (n + 2) Ω)
+  (F : ι → SingletonTransfer.Structure.FiniteGraph (n + 2)) (i₀ : ι) (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ] (hFedge : ∀ (i : ι), (F i).snd.edges.Nonempty)
+  (hF : ∀ (i : ι), W.homDensity μ (F i).snd = 0)
+  (hext : W.edgeDensity μ = SingletonTransfer.OrdinaryDensity.density fun i => (F i).snd) :
+  ∃ J,
+    ∃ (_ : Countable J),
+      ∃ A,
+        (∀ (j : J), MeasurableSet (A j) ∧ 0 < μ (A j)) ∧
+          (Pairwise fun i j => Disjoint (A i) (A j)) ∧
+            (∀ᵐ (x : Ω) (y : Ω) ∂μ, W.pairKernel μ x y = 0 ↔ ∃ j, x ∈ A j ∧ y ∈ A j) ∧
+              ∀ᵐ (x : Ω) (y : Ω) ∂μ,
+                ∀ᵐ (z :
+                  SingletonTransfer.Structure.Hypergraphon.PairCompletion n
+                    Ω) ∂SingletonTransfer.Structure.Hypergraphon.pairCompletionMeasure μ,
+                  (∃ j, x ∈ A j ∧ y ∈ A j) →
+                    W.value (SingletonTransfer.Structure.Hypergraphon.pairCoordinates x y z) = 0
+SingletonTransfer.Structure.Hypergraphon.ambient_sampling.{u, v, w, z} {n : ℕ} {Ω : Type u} [MeasurableSpace Ω]
+  {V : Type w} [Fintype V] [DecidableEq V] {ι : Type v} {C : ι → Type z} [Fintype ι] [Nonempty ι]
+  [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)] (F : (i : ι) → SingletonTransfer.KGraph (n + 3) (C i))
+  (hF : ∀ (i : ι), (F i).edges.Nonempty) (q : ℕ) (hq : SingletonTransfer.Structure.forbiddenThreshold (n + 3) C ≤ q)
+  (W : SingletonTransfer.Structure.Hypergraphon (n + 3) Ω) (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ]
+  (hH : W.homDensity μ (SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq) = 0) (ν : V → MeasureTheory.Measure Ω)
+  [∀ (i : V), MeasureTheory.IsProbabilityMeasure (ν i)] (hν : ∀ (i : V), (ν i).AbsolutelyContinuous μ)
+  (hpairs :
+    ∀ᵐ (x :
+      SingletonTransfer.Structure.Hypergraphon.SampleSpace (n + 3) V
+        Ω) ∂SingletonTransfer.Structure.Hypergraphon.sampleMeasureWith ν,
+      ∀ (p : SingletonTransfer.Structure.Hypergraphon.PairAttachment.Pair V),
+        0 <
+          W.conditionalPairDensity μ (x.1.1 (↑p).1) (x.1.1 (↑p).2)
+            (x.1.2 (SingletonTransfer.Structure.Hypergraphon.PairAttachment.pairFace p)))
+  (weights : V → ℝ) (hweights : SingletonTransfer.Palette.IsProbabilityWeight weights) :
+  ∀ᵐ (x :
+    SingletonTransfer.Structure.Hypergraphon.SampleSpace (n + 3) V
+      Ω) ∂SingletonTransfer.Structure.Hypergraphon.sampleMeasureWith ν,
+    SingletonTransfer.Structure.catalogueGamma (n + 3) q + ↑((n + 3).choose 2) / ↑(q ^ 2) <
+        (W.sampleGraph x).toPalette.weightedValue weights →
+      SingletonTransfer.Palette.RootClass (fun i => (F i).toPalette) q (W.sampleGraph x).toPalette
+SingletonTransfer.Structure.Hypergraphon.zeroClassSample_convergence.{u, v, w, z} {n : ℕ} {Ω : Type u}
+  [MeasurableSpace Ω] {J : Type v} [Countable J] {ι : Type w} {C : ι → Type z} [Fintype ι] [Nonempty ι]
+  [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)] (F : (i : ι) → SingletonTransfer.KGraph (n + 3) (C i))
+  (hF : ∀ (i : ι), (F i).edges.Nonempty) (q : ℕ) (hq : SingletonTransfer.Structure.forbiddenThreshold (n + 3) C ≤ q)
+  (W : SingletonTransfer.Structure.Hypergraphon (n + 3) Ω) (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ]
+  (hH : W.homDensity μ (SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq) = 0)
+  (hext :
+    W.edgeDensity μ =
+      SingletonTransfer.OrdinaryDensity.density fun x => SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq)
+  (A : J → Set Ω) (hA : ∀ (i : J), MeasurableSet (A i)) (hpos : ∀ (i : J), 0 < μ (A i))
+  (hdisj : Pairwise fun i j => Disjoint (A i) (A j))
+  (hzero : ∀ᵐ (x : Ω) (y : Ω) ∂μ, W.pairKernel μ x y = 0 ↔ ∃ i, x ∈ A i ∧ y ∈ A i)
+  (hstation :
+    ∀ᵐ (p : (Ω × Ω) × ↑unitInterval) ∂(μ.prod μ).prod MeasureTheory.volume,
+      W.conditionalPairDensity μ p.1.1 p.1.2 p.2 = W.pairKernel μ p.1.1 p.1.2)
+  (S : ℕ → Finset J) (hS : ∀ (j : ℕ), 0 < μ.real (SingletonTransfer.Structure.Hypergraphon.zeroClassTruncation A (S j)))
+  (hmass :
+    Filter.Tendsto (fun j => μ.real (SingletonTransfer.Structure.Hypergraphon.zeroClassTruncation A (S j))) Filter.atTop
+      (nhds 1)) :
+  Filter.Tendsto
+      (fun j =>
+        ∫ (x :
+          SingletonTransfer.Structure.Hypergraphon.SampleSpace (n + 3)
+            (↥(S j) ⊕ Fin (SingletonTransfer.Structure.Hypergraphon.zeroClassResidualCount μ A j)) Ω),
+          |W.zeroClassSampleScore μ A (S j) (SingletonTransfer.Structure.Hypergraphon.zeroClassResidualCount μ A j) x -
+              W.edgeDensity
+                μ| ∂SingletonTransfer.Structure.Hypergraphon.sampleMeasureWith
+            (SingletonTransfer.Structure.Hypergraphon.zeroClassSampleLaw μ A (S j)
+              (SingletonTransfer.Structure.Hypergraphon.zeroClassResidualCount μ A j)))
+      Filter.atTop (nhds 0) ∧
+    Filter.Tendsto
+      (fun j =>
+        (SingletonTransfer.Structure.Hypergraphon.sampleMeasureWith
+              (SingletonTransfer.Structure.Hypergraphon.zeroClassSampleLaw μ A (S j)
+                (SingletonTransfer.Structure.Hypergraphon.zeroClassResidualCount μ A j))).real
+          {x | SingletonTransfer.Palette.RootClass (fun i => (F i).toPalette) q (W.sampleGraph x).toPalette})
+      Filter.atTop (nhds 1)
+SingletonTransfer.Structure.Hypergraphon.ae_zeroClassSample_le_extremal.{u, v, w, z} {n : ℕ} {Ω : Type u}
+  [MeasurableSpace Ω] {J : Type v} [Countable J] {ι : Type w} {C : ι → Type z} [Fintype ι] [Nonempty ι]
+  [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)] (F : (i : ι) → SingletonTransfer.KGraph (n + 3) (C i))
+  (hF : ∀ (i : ι), (F i).edges.Nonempty) (q : ℕ) (hq : SingletonTransfer.Structure.forbiddenThreshold (n + 3) C ≤ q)
+  (W : SingletonTransfer.Structure.Hypergraphon (n + 3) Ω) (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ]
+  (hH : W.homDensity μ (SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq) = 0)
+  (hext :
+    W.edgeDensity μ =
+      SingletonTransfer.OrdinaryDensity.density fun x => SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq)
+  (A : J → Set Ω) (hA : ∀ (i : J), MeasurableSet (A i)) (hpos : ∀ (i : J), 0 < μ (A i))
+  (hdisj : Pairwise fun i j => Disjoint (A i) (A j)) (S : Finset J) (j : ℕ)
+  (hS : 0 < μ.real (SingletonTransfer.Structure.Hypergraphon.zeroClassTruncation A S)) :
+  ∀ᵐ (x :
+    SingletonTransfer.Structure.Hypergraphon.SampleSpace (n + 3)
+      (↥S ⊕ Fin (SingletonTransfer.Structure.Hypergraphon.zeroClassResidualCount μ A j))
+      Ω) ∂SingletonTransfer.Structure.Hypergraphon.sampleMeasureWith
+      (SingletonTransfer.Structure.Hypergraphon.zeroClassSampleLaw μ A S
+        (SingletonTransfer.Structure.Hypergraphon.zeroClassResidualCount μ A j)),
+    W.zeroClassSampleScore μ A S (SingletonTransfer.Structure.Hypergraphon.zeroClassResidualCount μ A j) x ≤
+      W.edgeDensity μ
+SingletonTransfer.Structure.Hypergraphon.ae_zeroClassSample_pair_positive.{u, v} {n : ℕ} {Ω : Type u}
+  [MeasurableSpace Ω] {J : Type v} [Countable J] (W : SingletonTransfer.Structure.Hypergraphon (n + 3) Ω)
+  (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ] (A : J → Set Ω)
+  (hA : ∀ (i : J), MeasurableSet (A i)) (hdisj : Pairwise fun i j => Disjoint (A i) (A j))
+  (hzero : ∀ᵐ (x : Ω) (y : Ω) ∂μ, W.pairKernel μ x y = 0 ↔ ∃ i, x ∈ A i ∧ y ∈ A i)
+  (hstation :
+    ∀ᵐ (p : (Ω × Ω) × ↑unitInterval) ∂(μ.prod μ).prod MeasureTheory.volume,
+      W.conditionalPairDensity μ p.1.1 p.1.2 p.2 = W.pairKernel μ p.1.1 p.1.2)
+  (S : Finset J) (N : ℕ)
+  [∀ (v : ↥S ⊕ Fin N),
+      MeasureTheory.IsProbabilityMeasure (SingletonTransfer.Structure.Hypergraphon.zeroClassSampleLaw μ A S N v)] :
+  ∀ᵐ (x :
+    SingletonTransfer.Structure.Hypergraphon.SampleSpace (n + 3) (↥S ⊕ Fin N)
+      Ω) ∂SingletonTransfer.Structure.Hypergraphon.sampleMeasureWith
+      (SingletonTransfer.Structure.Hypergraphon.zeroClassSampleLaw μ A S N),
+    ∀ (p : SingletonTransfer.Structure.Hypergraphon.PairAttachment.Pair (↥S ⊕ Fin N)),
+      0 <
+        W.conditionalPairDensity μ (x.1.1 (↑p).1) (x.1.1 (↑p).2)
+          (x.1.2 (SingletonTransfer.Structure.Hypergraphon.PairAttachment.pairFace p))
+SingletonTransfer.Structure.Hypergraphon.zeroClass_masses_eq_of_extremal.{u, v, w, z} {n : ℕ} {Ω : Type u}
+  [MeasurableSpace Ω] {J : Type v} [Countable J] {ι : Type w} {C : ι → Type z} [Fintype ι] [Nonempty ι]
+  [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)] (F : (i : ι) → SingletonTransfer.KGraph (n + 3) (C i))
+  (hF : ∀ (i : ι), (F i).edges.Nonempty) (q : ℕ) (hq : SingletonTransfer.Structure.forbiddenThreshold (n + 3) C ≤ q)
+  (W : SingletonTransfer.Structure.Hypergraphon (n + 3) Ω) (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ]
+  (hH : W.homDensity μ (SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq) = 0)
+  (hext :
+    W.edgeDensity μ =
+      SingletonTransfer.OrdinaryDensity.density fun x => SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq)
+  (A : J → Set Ω) (hA : ∀ (i : J), MeasurableSet (A i)) (hpos : ∀ (i : J), 0 < μ (A i))
+  (hdisj : Pairwise fun i j => Disjoint (A i) (A j))
+  (hzero : ∀ᵐ (x : Ω) (y : Ω) ∂μ, W.pairKernel μ x y = 0 ↔ ∃ i, x ∈ A i ∧ y ∈ A i)
+  (hstation :
+    ∀ᵐ (p : (Ω × Ω) × ↑unitInterval) ∂(μ.prod μ).prod MeasureTheory.volume,
+      W.conditionalPairDensity μ p.1.1 p.1.2 p.2 = W.pairKernel μ p.1.1 p.1.2)
+  {center : ℝ} (hc : center ∈ Set.Ioo 0 1)
+  (hslope : SingletonTransfer.phiObjectiveSlope q (n + 3) (SingletonTransfer.OrdinaryDensity.density F) center = 0) :
+  Nonempty (J ≃ Fin q) ∧ ∀ (i : J), μ.real (A i) = center / ↑q
+SingletonTransfer.Structure.Hypergraphon.tendsto_finiteMixedLaw.{u, v, w} {r : ℕ} {V : Type u} {T : Type v} [Fintype V]
+  [Fintype T] [DecidableEq V] [DecidableEq T] {Ω : Type w} [MeasurableSpace Ω]
+  (W : SingletonTransfer.Structure.Hypergraphon (r + 3) Ω) (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ] (A : SingletonTransfer.KGraph (r + 3) V)
+  (endpoints : T → SingletonTransfer.Structure.Hypergraphon.MomentAttachment.Pair V) (N : ℕ → ℕ)
+  (G : (j : ℕ) → SingletonTransfer.KGraph (r + 3) (Fin (N j))) (hN : Filter.Tendsto N Filter.atTop Filter.atTop)
+  (hG :
+    ∀ (B : SingletonTransfer.Structure.FiniteGraph (r + 3)),
+      Filter.Tendsto (fun j => SingletonTransfer.Structure.finiteHomDensity B (G j)) Filter.atTop
+        (nhds (W.homDensity μ B.snd))) :
+  Filter.Tendsto (fun j => SingletonTransfer.Structure.finiteMixedLawTotal A endpoints (G j)) Filter.atTop
+    (nhds (W.sampleMixedLaw μ A endpoints))
+SingletonTransfer.Structure.Hypergraphon.tendsto_thresholded_finiteMixedLaw.{u, v, w} {r : ℕ} {V : Type u} {T : Type v}
+  [Fintype V] [Fintype T] [DecidableEq V] [DecidableEq T] {Ω : Type w} [MeasurableSpace Ω]
+  (W : SingletonTransfer.Structure.Hypergraphon (r + 3) Ω) (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ] (A : SingletonTransfer.KGraph (r + 3) V)
+  (endpoints : T → SingletonTransfer.Structure.Hypergraphon.MomentAttachment.Pair V) (N : ℕ → ℕ)
+  (G : (j : ℕ) → SingletonTransfer.KGraph (r + 3) (Fin (N j))) (hN : Filter.Tendsto N Filter.atTop Filter.atTop)
+  (hG :
+    ∀ (B : SingletonTransfer.Structure.FiniteGraph (r + 3)),
+      Filter.Tendsto (fun j => SingletonTransfer.Structure.finiteHomDensity B (G j)) Filter.atTop
+        (nhds (W.homDensity μ B.snd)))
+  {κ : ℝ} (hκ : 0 < κ)
+  (hgap :
+    ∀ᵐ (x :
+      SingletonTransfer.Structure.Hypergraphon.Coordinates (r + 3) V
+        Ω) ∂SingletonTransfer.Structure.Hypergraphon.coordinateMeasure μ,
+      ∀ (i : T),
+        W.conditionalPairDensity μ (x.1 (↑(endpoints i)).1) (x.1 (↑(endpoints i)).2)
+              (x.2 (SingletonTransfer.Structure.Hypergraphon.MomentAttachment.pairFace endpoints i)) =
+            0 ∨
+          κ ≤
+            W.conditionalPairDensity μ (x.1 (↑(endpoints i)).1) (x.1 (↑(endpoints i)).2)
+              (x.2 (SingletonTransfer.Structure.Hypergraphon.MomentAttachment.pairFace endpoints i))) :
+  Filter.Tendsto
+    (fun j =>
+      (SingletonTransfer.Structure.finiteMixedLawTotal A endpoints (G j)).map
+        (SingletonTransfer.Structure.CompactMoments.threshold
+          (SingletonTransfer.Structure.Hypergraphon.pairObservableIndices A) (κ / 2)))
+    Filter.atTop
+    (nhds
+      ((W.sampleMixedLaw μ A endpoints).map
+        (SingletonTransfer.Structure.CompactMoments.threshold
+          (SingletonTransfer.Structure.Hypergraphon.pairObservableIndices A) (κ / 2))))
+SingletonTransfer.Structure.eventually_finiteCanonicalApproximation_of_kernelLimit.{u, v, w} {r q : ℕ} {ι : Type u}
+  {C : ι → Type v} [Fintype ι] [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)] {Ω : Type w}
+  [MeasurableSpace Ω] (F : (i : ι) → SingletonTransfer.KGraph (r + 3) (C i)) (hF : ∀ (i : ι), (F i).edges.Nonempty)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold (r + 3) C ≤ q)
+  (M : SingletonTransfer.Structure.OptimalJoinMasses q (r + 3) (SingletonTransfer.OrdinaryDensity.density F))
+  {N : ℕ → ℕ} (G : (j : ℕ) → SingletonTransfer.KGraph (r + 3) (Fin (N j)))
+  (hG : SingletonTransfer.KGraph.NearExtremal (fun x => SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq) N G)
+  (W : SingletonTransfer.Structure.Hypergraphon (r + 3) Ω) (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ]
+  (hlim :
+    ∀ (A : SingletonTransfer.Structure.FiniteGraph (r + 3)),
+      Filter.Tendsto (fun j => SingletonTransfer.Structure.finiteHomDensity A (G j)) Filter.atTop
+        (nhds (W.homDensity μ A.snd)))
+  (ε : ℝ) :
+  0 < ε →
+    ∀ᶠ (j : ℕ) in Filter.atTop,
+      SingletonTransfer.KGraph.FiniteCanonicalApproximation F (SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq) q
+        (SingletonTransfer.OrdinaryDensity.density F) M.dataMass M.rootMass ε (G j)
+SingletonTransfer.KGraph.homConvergentApproximation_iff_uniform.{u, v} {k : ℕ} {ι : Type u} {C : ι → Type v}
+  (F : (i : ι) → SingletonTransfer.KGraph k (C i)) (hF : ∀ (i : ι), (F i).edges.Nonempty)
+  (P : ℝ → (n : ℕ) → SingletonTransfer.KGraph k (Fin n) → Prop) :
+  SingletonTransfer.KGraph.HomConvergentApproximation F P ↔ SingletonTransfer.KGraph.UniformApproximation F P
+SingletonTransfer.Structure.finiteCanonicalApproximation_sequential.{u, v} {r : ℕ} {ι : Type u} {C : ι → Type v}
+  [Fintype ι] [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)]
+  (F : (i : ι) → SingletonTransfer.KGraph (r + 3) (C i)) (hF : ∀ (i : ι), (F i).edges.Nonempty) (q : ℕ)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold (r + 3) C ≤ q) :
+  have M := SingletonTransfer.Structure.optimalJoinMasses F hF ⋯ q hq;
+  SingletonTransfer.KGraph.SequentialApproximation (fun x => SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq)
+    fun ε x G =>
+    SingletonTransfer.KGraph.FiniteCanonicalApproximation F (SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq) q
+      (SingletonTransfer.OrdinaryDensity.density F) M.dataMass M.rootMass ε G
+SingletonTransfer.Structure.eventually_finiteCanonicalApproximation.{u, v} {r : ℕ} {ι : Type u} {C : ι → Type v}
+  [Fintype ι] [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)]
+  (F : (i : ι) → SingletonTransfer.KGraph (r + 3) (C i)) (hF : ∀ (i : ι), (F i).edges.Nonempty) (q : ℕ)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold (r + 3) C ≤ q) {N : ℕ → ℕ}
+  (G : (j : ℕ) → SingletonTransfer.KGraph (r + 3) (Fin (N j)))
+  (hG : SingletonTransfer.KGraph.NearExtremal (fun x => SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq) N G) :
+  have M := SingletonTransfer.Structure.optimalJoinMasses F hF ⋯ q hq;
+  ∀ (ε : ℝ),
+    0 < ε →
+      ∀ᶠ (j : ℕ) in Filter.atTop,
+        SingletonTransfer.KGraph.FiniteCanonicalApproximation F (SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq)
+          q (SingletonTransfer.OrdinaryDensity.density F) M.dataMass M.rootMass ε (G j)
+SingletonTransfer.KGraph.lemma_4_3.{u, v, w, z, t} {I : Type u} [Fintype I] [DecidableEq I] {r : ℕ} (hrank : 3 ≤ r)
+  (hq : r ≤ Fintype.card I) {w b : ℝ} (hw : 0 < w) (hb : 0 < b) (D : ℕ → Type v) (E : ℕ → Type t) (R : ℕ → I → Type w)
+  (T : ℕ → I → Type z) [(j : ℕ) → Fintype (D j)] [(j : ℕ) → DecidableEq (D j)] [(j : ℕ) → Fintype (E j)]
+  [(j : ℕ) → DecidableEq (E j)] [(j : ℕ) → (i : I) → Fintype (R j i)] [(j : ℕ) → (i : I) → DecidableEq (R j i)]
+  [(j : ℕ) → (i : I) → Fintype (T j i)] [(j : ℕ) → (i : I) → DecidableEq (T j i)]
+  (e : (j : ℕ) → SingletonTransfer.KGraph.JoinVertex (E j) (T j) ≃ SingletonTransfer.KGraph.JoinVertex (D j) (R j))
+  (hN :
+    Filter.Tendsto (fun j => Fintype.card (SingletonTransfer.KGraph.JoinVertex (D j) (R j))) Filter.atTop Filter.atTop)
+  (hd :
+    Filter.Tendsto (fun j => ↑(Fintype.card (D j)) / ↑(Fintype.card (SingletonTransfer.KGraph.JoinVertex (D j) (R j))))
+      Filter.atTop (nhds b))
+  (he :
+    Filter.Tendsto (fun j => ↑(Fintype.card (E j)) / ↑(Fintype.card (SingletonTransfer.KGraph.JoinVertex (D j) (R j))))
+      Filter.atTop (nhds b))
+  (hr :
+    ∀ (i : I),
+      Filter.Tendsto
+        (fun j => ↑(Fintype.card (R j i)) / ↑(Fintype.card (SingletonTransfer.KGraph.JoinVertex (D j) (R j))))
+        Filter.atTop (nhds w))
+  (ht :
+    ∀ (i : I),
+      Filter.Tendsto
+        (fun j => ↑(Fintype.card (T j i)) / ↑(Fintype.card (SingletonTransfer.KGraph.JoinVertex (D j) (R j))))
+        Filter.atTop (nhds w))
+  (B : (j : ℕ) → SingletonTransfer.KGraph r (D j)) (C : (j : ℕ) → SingletonTransfer.KGraph r (E j)) :
+  ∃ ε η,
+    Filter.Tendsto ε Filter.atTop (nhds 0) ∧
+      Filter.Tendsto η Filter.atTop (nhds 0) ∧
+        (∀ (j : ℕ), 0 ≤ ε j ∧ 0 ≤ η j) ∧
+          ∀ᶠ (j : ℕ) in Filter.atTop,
+            ((B j).canonicalJoin (R j)).editDistance (((C j).canonicalJoin (T j)).relabel (e j)) ≤
+                b ^ r * (B j).adjustedDataEditDistance (C j) + ε j ∧
+              (B j).adjustedDataEditDistance (C j) ≤
+                (b⁻¹ ^ r + ↑r / (↑((Fintype.card I - 2).descFactorial (r - 2)) * w ^ (r - 2) * w * b)) *
+                    ((B j).canonicalJoin (R j)).editDistance (((C j).canonicalJoin (T j)).relabel (e j)) +
+                  η j
+SingletonTransfer.KGraph.proposition_4_4_edit_iff.{u, v} {k : ℕ} {ι : Type u} {C : ι → Type v} [Fintype ι] [Nonempty ι]
+  [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)] (F : (i : ι) → SingletonTransfer.KGraph k (C i))
+  (hF : ∀ (i : ι), (F i).edges.Nonempty) (hk : 3 ≤ k) (q : ℕ)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold k C ≤ q) {n : ℕ → ℕ}
+  (G H : (j : ℕ) → SingletonTransfer.KGraph k (Fin (n j))) (hn : Filter.Tendsto n Filter.atTop Filter.atTop)
+  (hG : ∀ (j : ℕ), SingletonTransfer.KGraph.FreeFamily F (G j))
+  (hH : ∀ (j : ℕ), SingletonTransfer.KGraph.FreeFamily F (H j)) :
+  have M := SingletonTransfer.Structure.optimalJoinMasses F hF hk q hq;
+  Filter.Tendsto
+      (fun j =>
+        (SingletonTransfer.KGraph.roundedJoin q M.rootMass M.dataMass
+              (SingletonTransfer.KGraph.homFreeCore F hF (G j))).editDistance
+          (SingletonTransfer.KGraph.roundedJoin q M.rootMass M.dataMass
+            (SingletonTransfer.KGraph.homFreeCore F hF (H j))))
+      Filter.atTop (nhds 0) ↔
+    Filter.Tendsto (fun j => (G j).editDistance (H j)) Filter.atTop (nhds 0)
+SingletonTransfer.KGraph.proposition_4_4_positive_separation.{u, v} {k : ℕ} {ι : Type u} {C : ι → Type v} [Fintype ι]
+  [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)] (F : (i : ι) → SingletonTransfer.KGraph k (C i))
+  (hF : ∀ (i : ι), (F i).edges.Nonempty) (hk : 3 ≤ k) (q : ℕ)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold k C ≤ q) {n : ℕ → ℕ}
+  (G H : (j : ℕ) → SingletonTransfer.KGraph k (Fin (n j))) (hn : Filter.Tendsto n Filter.atTop Filter.atTop)
+  (hG : ∀ (j : ℕ), SingletonTransfer.KGraph.FreeFamily F (G j))
+  (hH : ∀ (j : ℕ), SingletonTransfer.KGraph.FreeFamily F (H j)) {ε : ℝ} (hε : 0 < ε)
+  (hsep : ∀ᶠ (j : ℕ) in Filter.atTop, ε ≤ (G j).editDistance (H j)) :
+  have M := SingletonTransfer.Structure.optimalJoinMasses F hF hk q hq;
+  ∃ η,
+    0 < η ∧
+      ∀ᶠ (j : ℕ) in Filter.atTop,
+        η ≤
+          (SingletonTransfer.KGraph.roundedJoin q M.rootMass M.dataMass
+                (SingletonTransfer.KGraph.homFreeCore F hF (G j))).editDistance
+            (SingletonTransfer.KGraph.roundedJoin q M.rootMass M.dataMass
+              (SingletonTransfer.KGraph.homFreeCore F hF (H j)))
+SingletonTransfer.Structure.StableRelativeTo.{u, v} {k t : ℕ} {ι : Type u} {C : ι → Type v}
+  (F : (i : ι) → SingletonTransfer.KGraph k (C i)) (T : Fin t → SingletonTransfer.Structure.FiniteWeightedTemplate k) :
+  Prop
+SingletonTransfer.Structure.FiniteWeightedTemplate (k : ℕ) : Type
+SingletonTransfer.Structure.FiniteWeightedTemplate.tendsto_finiteHomDensity_realization {k : ℕ}
+  (T : SingletonTransfer.Structure.FiniteWeightedTemplate k) (A : SingletonTransfer.Structure.FiniteGraph k) :
+  Filter.Tendsto (fun n => SingletonTransfer.Structure.finiteHomDensity A (T.realization n)) Filter.atTop
+    (nhds ↑(T.profile A))
+SingletonTransfer.Structure.stableRelativeTo_data_of_forbiddenGraph.{u, v} {k t : ℕ} {ι : Type u} {C : ι → Type v}
+  [Fintype ι] [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)]
+  (F : (i : ι) → SingletonTransfer.KGraph k (C i)) (hF : ∀ (i : ι), (F i).edges.Nonempty) (hk : 3 ≤ k) (q : ℕ)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold k C ≤ q)
+  (T : Fin t → SingletonTransfer.Structure.FiniteWeightedTemplate k)
+  (hstable :
+    have M := SingletonTransfer.Structure.optimalJoinMasses F hF hk q hq;
+    SingletonTransfer.Structure.StableRelativeTo (fun x => SingletonTransfer.Structure.forbiddenGraph F hF hk q hq)
+      fun i => (T i).join q M.dataMass M.rootMass ⋯ ⋯ ⋯) :
+  SingletonTransfer.Structure.StableRelativeTo F T
+SingletonTransfer.Structure.ApproachedTemplate.exists_join_dataTemplate.{u, v} {n q : ℕ} {ι : Type u} {C : ι → Type v}
+  [Fintype ι] [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)]
+  (F : (i : ι) → SingletonTransfer.KGraph (n + 3) (C i)) (hF : ∀ (i : ι), (F i).edges.Nonempty)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold (n + 3) C ≤ q)
+  (M : SingletonTransfer.Structure.OptimalJoinMasses q (n + 3) (SingletonTransfer.OrdinaryDensity.density F))
+  {P : SingletonTransfer.Structure.FiniteWeightedTemplate (n + 3)}
+  (hP :
+    SingletonTransfer.Structure.ApproachedTemplate (fun x => SingletonTransfer.Structure.forbiddenGraph F hF ⋯ q hq)
+      P) :
+  ∃ T,
+    (∀ (i : ι), T.kernel.homDensity T.measure (F i) = 0) ∧
+      T.kernel.edgeDensity T.measure = SingletonTransfer.OrdinaryDensity.density F ∧
+        P.profile = (T.join q M.dataMass M.rootMass ⋯ ⋯ ⋯).profile
+SingletonTransfer.Structure.StableRelativeTo.exists_join_dataTemplates.{u, v} {k t : ℕ} {ι : Type u} {C : ι → Type v}
+  [Fintype ι] [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)]
+  (F : (i : ι) → SingletonTransfer.KGraph k (C i)) (hF : ∀ (i : ι), (F i).edges.Nonempty) (hk : 3 ≤ k) (q : ℕ)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold k C ≤ q)
+  (M : SingletonTransfer.Structure.OptimalJoinMasses q k (SingletonTransfer.OrdinaryDensity.density F))
+  {P : Fin t → SingletonTransfer.Structure.FiniteWeightedTemplate k}
+  (hP :
+    SingletonTransfer.Structure.StableRelativeTo (fun x => SingletonTransfer.Structure.forbiddenGraph F hF hk q hq) P) :
+  ∃ T,
+    (∀
+        (a :
+          Fin
+            (SingletonTransfer.Structure.approachedIndices
+                (fun x => SingletonTransfer.Structure.forbiddenGraph F hF hk q hq) P).card)
+        (i : ι), (T a).kernel.homDensity (T a).measure (F i) = 0) ∧
+      (∀
+          (a :
+            Fin
+              (SingletonTransfer.Structure.approachedIndices
+                  (fun x => SingletonTransfer.Structure.forbiddenGraph F hF hk q hq) P).card),
+          (T a).kernel.edgeDensity (T a).measure = SingletonTransfer.OrdinaryDensity.density F) ∧
+        (∀
+            (a :
+              Fin
+                (SingletonTransfer.Structure.approachedIndices
+                    (fun x => SingletonTransfer.Structure.forbiddenGraph F hF hk q hq) P).card),
+            (SingletonTransfer.Structure.retainedTemplates
+                  (fun x => SingletonTransfer.Structure.forbiddenGraph F hF hk q hq) P a).profile =
+              ((T a).join q M.dataMass M.rootMass ⋯ ⋯ ⋯).profile) ∧
+          (SingletonTransfer.Structure.StableRelativeTo
+              (fun x => SingletonTransfer.Structure.forbiddenGraph F hF hk q hq) fun a =>
+              (T a).join q M.dataMass M.rootMass ⋯ ⋯ ⋯) ∧
+            SingletonTransfer.Structure.StableRelativeTo F T
+SingletonTransfer.Structure.fixedTemplateStabilityNumber_le_forbiddenGraph.{u, v} {k : ℕ} {ι : Type u} {C : ι → Type v}
+  [Fintype ι] [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)]
+  (F : (i : ι) → SingletonTransfer.KGraph k (C i)) (hF : ∀ (i : ι), (F i).edges.Nonempty) (hk : 3 ≤ k) (q : ℕ)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold k C ≤ q) :
+  SingletonTransfer.Structure.fixedTemplateStabilityNumber F ≤
+    SingletonTransfer.Structure.fixedTemplateStabilityNumber fun x =>
+      SingletonTransfer.Structure.forbiddenGraph F hF hk q hq
+SingletonTransfer.Structure.StableRelativeTo.join_approximates_of_kernelLimit.{u, v, w} {k t : ℕ} {ι : Type u}
+  {C : ι → Type v} [Fintype ι] [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)] {Ω : Type w}
+  [MeasurableSpace Ω] (F : (i : ι) → SingletonTransfer.KGraph k (C i)) (hF : ∀ (i : ι), (F i).edges.Nonempty)
+  (hk : 3 ≤ k) (q : ℕ) (hq : SingletonTransfer.Structure.forbiddenThreshold k C ≤ q)
+  (M : SingletonTransfer.Structure.OptimalJoinMasses q k (SingletonTransfer.OrdinaryDensity.density F))
+  {T : Fin t → SingletonTransfer.Structure.FiniteWeightedTemplate k}
+  (hT : SingletonTransfer.Structure.StableRelativeTo F T) {N : ℕ → ℕ}
+  (G : (j : ℕ) → SingletonTransfer.KGraph k (Fin (N j)))
+  (hG : SingletonTransfer.KGraph.NearExtremal (fun x => SingletonTransfer.Structure.forbiddenGraph F hF hk q hq) N G)
+  (W : SingletonTransfer.Structure.Hypergraphon k Ω) (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ]
+  (hlim :
+    ∀ (A : SingletonTransfer.Structure.FiniteGraph k),
+      Filter.Tendsto (fun j => SingletonTransfer.Structure.finiteHomDensity A (G j)) Filter.atTop
+        (nhds (W.homDensity μ A.snd))) :
+  Filter.Tendsto
+    (fun j =>
+      SingletonTransfer.KGraph.comparisonDistance
+        (fun a => ((T a).join q M.dataMass M.rootMass ⋯ ⋯ ⋯).realization (N j)) (G j))
+    Filter.atTop (nhds 0)
+SingletonTransfer.Structure.stableRelativeTo_join_iff.{u, v} {k t : ℕ} {ι : Type u} {C : ι → Type v} [Fintype ι]
+  [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)] (F : (i : ι) → SingletonTransfer.KGraph k (C i))
+  (hF : ∀ (i : ι), (F i).edges.Nonempty) (hk : 3 ≤ k) (q : ℕ)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold k C ≤ q)
+  (M : SingletonTransfer.Structure.OptimalJoinMasses q k (SingletonTransfer.OrdinaryDensity.density F))
+  (T : Fin t → SingletonTransfer.Structure.FiniteWeightedTemplate k) :
+  SingletonTransfer.Structure.StableRelativeTo F T ↔
+    SingletonTransfer.Structure.StableRelativeTo (fun x => SingletonTransfer.Structure.forbiddenGraph F hF hk q hq)
+      fun i => (T i).join q M.dataMass M.rootMass ⋯ ⋯ ⋯
+SingletonTransfer.Structure.fixedTemplateStabilityNumber_forbiddenGraph_eq.{u, v} {k : ℕ} {ι : Type u} {C : ι → Type v}
+  [Fintype ι] [Nonempty ι] [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)]
+  (F : (i : ι) → SingletonTransfer.KGraph k (C i)) (hF : ∀ (i : ι), (F i).edges.Nonempty) (hk : 3 ≤ k) (q : ℕ)
+  (hq : SingletonTransfer.Structure.forbiddenThreshold k C ≤ q) :
+  (SingletonTransfer.Structure.fixedTemplateStabilityNumber fun x =>
+      SingletonTransfer.Structure.forbiddenGraph F hF hk q hq) =
+    SingletonTransfer.Structure.fixedTemplateStabilityNumber F
+SingletonTransfer.Constructions.density_f5 :
+  (SingletonTransfer.OrdinaryDensity.density fun x => SingletonTransfer.Constructions.f5) = 2 / 9
+SingletonTransfer.KGraph.Cancellative.edges_card_le_cube_div_twenty_seven.{u} {V : Type u} [Fintype V] [DecidableEq V]
+  {G : SingletonTransfer.KGraph 3 V} (hG : G.Cancellative) : ↑G.edges.card ≤ ↑(Fintype.card V) ^ 3 / 27
+SingletonTransfer.Constructions.balancedTripartiteTemplate_nearExtremal :
+  SingletonTransfer.KGraph.NearExtremal (fun x => SingletonTransfer.Constructions.f5) id
+    SingletonTransfer.Constructions.balancedTripartiteTemplate.realization
+SingletonTransfer.Constructions.tendsto_f5CancellativeCore_deletion (N : ℕ → ℕ)
+  (G : (j : ℕ) → SingletonTransfer.KGraph 3 (Fin (N j))) (hN : Filter.Tendsto N Filter.atTop Filter.atTop)
+  (hG : ∀ (j : ℕ), (G j).Free SingletonTransfer.Constructions.f5) :
+  Filter.Tendsto
+    (fun j => ↑((G j).edges \ (SingletonTransfer.Constructions.f5CancellativeCore (G j)).edges).card / ↑(N j) ^ 3)
+    Filter.atTop (nhds 0)
+SingletonTransfer.Structure.joinProfile_density_deficit {k q : ℕ} {a : ℝ}
+  (M : SingletonTransfer.Structure.OptimalJoinMasses q k a) (hq : 0 < q) {p : SingletonTransfer.Structure.HomProfile k}
+  (hp : p ∈ SingletonTransfer.Structure.limitProfiles k) :
+  SingletonTransfer.phi q k a -
+      ↑(SingletonTransfer.Structure.joinProfile q M.dataMass M.rootMass ⋯ ⋯ ⋯ p
+          (SingletonTransfer.Structure.edgeTest k)) =
+    M.dataMass ^ k * (a - ↑(p (SingletonTransfer.Structure.edgeTest k)))
+SingletonTransfer.KGraph.tendsto_shadowDensity_canonicalJoin_triple_relabel.{u, v, w} {q : ℕ} (Data : ℕ → Type u)
+  (Roots : ℕ → Fin q → Type v) [(j : ℕ) → Fintype (Data j)] [(j : ℕ) → DecidableEq (Data j)]
+  [(j : ℕ) → (i : Fin q) → Fintype (Roots j i)] [(j : ℕ) → (i : Fin q) → DecidableEq (Roots j i)]
+  (B : (j : ℕ) → SingletonTransfer.KGraph 3 (Data j)) (hq : 3 ≤ q)
+  (hN :
+    Filter.Tendsto (fun j => Fintype.card (SingletonTransfer.KGraph.JoinVertex (Data j) (Roots j))) Filter.atTop
+      Filter.atTop)
+  {w : ℝ} (hw : 0 < w)
+  (hroot :
+    ∀ (i : Fin q),
+      Filter.Tendsto
+        (fun j =>
+          ↑(Fintype.card (Roots j i)) / ↑(Fintype.card (SingletonTransfer.KGraph.JoinVertex (Data j) (Roots j))))
+        Filter.atTop (nhds w))
+  (V : ℕ → Type w) [(j : ℕ) → Fintype (V j)] [(j : ℕ) → DecidableEq (V j)]
+  (e : (j : ℕ) → SingletonTransfer.KGraph.JoinVertex (Data j) (Roots j) ≃ V j) :
+  Filter.Tendsto (fun j => (((B j).canonicalJoin (Roots j)).relabel (e j)).shadowDensity) Filter.atTop
+    (nhds (1 - ↑q * w ^ 2))
+SingletonTransfer.Structure.exists_unique_finiteProjectiveLimit.{u_1, u_2} {ι : Type u_1} {α : ι → Type u_2}
+  [(i : ι) → MeasurableSpace (α i)] [∀ (i : ι), Finite (α i)]
+  {P : (J : Finset ι) → MeasureTheory.Measure ((j : ↥J) → α ↑j)}
+  [∀ (J : Finset ι), MeasureTheory.IsProbabilityMeasure (P J)] (hP : MeasureTheory.IsProjectiveMeasureFamily P) :
+  ∃! μ, MeasureTheory.IsProjectiveLimit μ P
+SingletonTransfer.Structure.InducedProfile.infiniteGraphLaw_projective {k : ℕ}
+  (p : SingletonTransfer.Structure.HomProfile k) (hp : p ∈ SingletonTransfer.Structure.limitProfiles k) :
+  MeasureTheory.IsProjectiveLimit (SingletonTransfer.Structure.InducedProfile.infiniteGraphLaw p hp)
+    (SingletonTransfer.Structure.InducedProfile.finiteEdgeLaw p hp)
+SingletonTransfer.Structure.InducedProfile.infiniteGraphLaw_reindex {k : ℕ}
+  (p : SingletonTransfer.Structure.HomProfile k) (hp : p ∈ SingletonTransfer.Structure.limitProfiles k) (f : ℕ ↪ ℕ) :
+  MeasureTheory.Measure.map (fun x e => x ((SingletonTransfer.Structure.InducedProfile.edgeMap f) e))
+      (SingletonTransfer.Structure.InducedProfile.infiniteGraphLaw p hp) =
+    SingletonTransfer.Structure.InducedProfile.infiniteGraphLaw p hp
+SingletonTransfer.Structure.InducedProfile.infiniteGraphLaw_indep_inducedArray.{u, v} {k : ℕ} {V : Type u} {W : Type v}
+  (p : SingletonTransfer.Structure.HomProfile k) (hp : p ∈ SingletonTransfer.Structure.limitProfiles k) (f : V ↪ ℕ)
+  (g : W ↪ ℕ) (hdisj : ∀ (v : V) (w : W), f v ≠ g w) :
+  ProbabilityTheory.IndepFun (SingletonTransfer.Structure.InducedProfile.inducedArray f)
+    (SingletonTransfer.Structure.InducedProfile.inducedArray g)
+    (SingletonTransfer.Structure.InducedProfile.infiniteGraphLaw p hp)
+SingletonTransfer.Structure.InducedProfile.infiniteGraphLaw_graphMoment.{u} {k : ℕ} {V : Type u} [Fintype V]
+  [DecidableEq V] (p : SingletonTransfer.Structure.HomProfile k) (hp : p ∈ SingletonTransfer.Structure.limitProfiles k)
+  (f : V ↪ ℕ) (A : SingletonTransfer.KGraph k V) :
+  (SingletonTransfer.Structure.InducedProfile.infiniteGraphLaw p hp)
+      (SingletonTransfer.Structure.InducedProfile.homEvent f
+        (SingletonTransfer.Structure.InducedProfile.coordinates A)) =
+    ENNReal.ofReal ↑(p (SingletonTransfer.Structure.finiteTestOf A))
+SingletonTransfer.KGraph.FiniteMerge.expected_density_deficit_outcome.{u, v, z} {k : ℕ} {V : Type u} [Fintype V]
+  [DecidableEq V] {ι : Type v} {C : ι → Type z} (F : (i : ι) → SingletonTransfer.KGraph k (C i))
+  (G : SingletonTransfer.KGraph k V) {w : V → ℝ} (hw : SingletonTransfer.Palette.IsProbabilityWeight w) {u v : V}
+  (huv : u ≠ v) (hzero : SingletonTransfer.Palette.FiniteMerge.UncoveredPair G.toPalette u v) (hc : 0 < w u + w v) :
+  ∑ z,
+      SingletonTransfer.Palette.FiniteMerge.choiceWeight w u v z *
+        (SingletonTransfer.OrdinaryDensity.density F -
+          (SingletonTransfer.KGraph.FiniteMerge.outcome G u v z).toPalette.weightedValue w) =
+    SingletonTransfer.OrdinaryDensity.density F - G.toPalette.weightedValue w
+SingletonTransfer.KGraph.FiniteMerge.expected_energy_outcome.{u} {k : ℕ} {V : Type u} [Fintype V] [DecidableEq V]
+  (G : SingletonTransfer.KGraph (k + 1) V) (w : V → ℝ) {u v : V} (huv : u ≠ v)
+  (hzero : SingletonTransfer.Palette.FiniteMerge.UncoveredPair G.toPalette u v) (hc : w u + w v ≠ 0) (s : Fin (k + 1)) :
+  ∑ z,
+      SingletonTransfer.Palette.FiniteMerge.choiceWeight w u v z *
+        SingletonTransfer.Palette.FiniteMerge.rowSquareEnergy
+          (SingletonTransfer.KGraph.FiniteMerge.outcome G u v z).toPalette w s =
+    SingletonTransfer.Palette.FiniteMerge.rowSquareEnergy G.toPalette w s +
+      w u * w v / (w u + w v) ^ 2 * SingletonTransfer.Palette.FiniteMerge.mergeRowSpread G.toPalette w s u v
+SingletonTransfer.KGraph.FiniteMerge.endpoint_degree_drift.{u} {k : ℕ} {V : Type u} [Fintype V] [DecidableEq V]
+  (G : SingletonTransfer.KGraph (k + 1) V) (w : V → ℝ) {u v : V} (huv : u ≠ v)
+  (hzero : SingletonTransfer.Palette.FiniteMerge.UncoveredPair G.toPalette u v) (hc : w u + w v ≠ 0) (s : Fin (k + 1)) :
+  ∑ z,
+        SingletonTransfer.Palette.FiniteMerge.choiceWeight w u v z *
+          (SingletonTransfer.KGraph.FiniteMerge.outcome G u v z).toPalette.conditionalDegree w s u -
+      G.toPalette.conditionalDegree w s u =
+    w v / (w u + w v) * (G.toPalette.conditionalDegree w s v - G.toPalette.conditionalDegree w s u)
+SingletonTransfer.Constructions.density_cancellativeForbiddenGraph :
+  (SingletonTransfer.OrdinaryDensity.density fun b =>
+      (SingletonTransfer.Constructions.cancellativeForbiddenGraph b).snd) =
+    2 / 9
+SingletonTransfer.Constructions.density_f5_clone.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V] (f : V → Fin 5)
+  (hf : Function.Surjective f) :
+  (SingletonTransfer.OrdinaryDensity.density fun x => SingletonTransfer.Constructions.f5.clone f) = 2 / 9
+SingletonTransfer.Structure.ExchangeableArray.conditionalExpectation_local.{u_1, u_2} {k : ℕ} {V : Type u_1}
+  {C : Type u_2} [DecidableEq V] [MeasurableSpace C]
+  {μ : MeasureTheory.Measure (SingletonTransfer.Structure.ExchangeableArray.Array k V C)}
+  [MeasureTheory.IsFiniteMeasure μ] (hμ : SingletonTransfer.Structure.ExchangeableArray.IsExchangeable μ)
+  (e : SingletonTransfer.Structure.ExchangeableArray.Face k V) (A : Set V) (hA : A.Infinite) (φ : C → ℝ)
+  (hf : MeasureTheory.MemLp (fun x => φ (x e)) 2 μ) :
+  μ[fun x => φ (x e) | SingletonTransfer.Structure.ExchangeableArray.otherInfo e] =ᵐ[μ]
+    μ[fun x => φ (x e) | SingletonTransfer.Structure.ExchangeableArray.localInfo e A]
+SingletonTransfer.Structure.ExchangeableArray.top_coordinates_conditionally_independent.{u_1, u_2} {k : ℕ}
+  {V : Type u_1} {C : Type u_2} [DecidableEq V] [MeasurableSpace C]
+  [StandardBorelSpace (SingletonTransfer.Structure.ExchangeableArray.Array k V C)]
+  {μ : MeasureTheory.Measure (SingletonTransfer.Structure.ExchangeableArray.Array k V C)}
+  [MeasureTheory.IsFiniteMeasure μ] (hμ : SingletonTransfer.Structure.ExchangeableArray.IsExchangeable μ) {M A : Set V}
+  (hA : A.Infinite) (hMA : Disjoint M A) :
+  ProbabilityTheory.iCondIndepFun (SingletonTransfer.Structure.ExchangeableArray.baseInfo k M) ⋯ (fun e x => x ↑e) μ
+SingletonTransfer.Structure.ExchangeableArray.internalize_comap_eq_baseInfo.{u_1, u_2, u_3} {k : ℕ} {V : Type u_1}
+  {A : Type u_2} {C : Type u_3} [MeasurableSpace C] (c0 : C) :
+  MeasurableSpace.comap (SingletonTransfer.Structure.ExchangeableArray.internalize c0) MeasurableSpace.pi =
+    SingletonTransfer.Structure.ExchangeableArray.baseInfo (k + 1) (Set.range Sum.inl)
+SingletonTransfer.Structure.ExchangeableArray.localInternalize_comap_eq_localInfo.{u_1, u_2, u_3} {k : ℕ} {V : Type u_1}
+  {A : Type u_2} {C : Type u_3} [MeasurableSpace C] (c0 : C)
+  (e : SingletonTransfer.Structure.ExchangeableArray.Face (k + 1) (V ⊕ A))
+  (he : SingletonTransfer.Structure.ExchangeableArray.IsMainTopFace e) :
+  MeasurableSpace.comap (SingletonTransfer.Structure.ExchangeableArray.localInternalize c0 e) MeasurableSpace.pi =
+    SingletonTransfer.Structure.ExchangeableArray.localInfo e (Set.range Sum.inr)
+SingletonTransfer.Structure.ExchangeableArray.IsExchangeable.map_relabel_embedding.{u, w} {k : ℕ} {V : Type u}
+  {C : Type w} [DecidableEq V] [MeasurableSpace C]
+  {μ : MeasureTheory.Measure (SingletonTransfer.Structure.ExchangeableArray.Array k V C)}
+  [MeasureTheory.IsFiniteMeasure μ] (hμ : SingletonTransfer.Structure.ExchangeableArray.IsExchangeable μ) (f : V ↪ V) :
+  MeasureTheory.Measure.map (SingletonTransfer.Structure.ExchangeableArray.relabel f) μ = μ
+SingletonTransfer.Structure.InducedProfile.rankedGraphLaw_readUniformArray {k : ℕ}
+  (p : SingletonTransfer.Structure.HomProfile k) (hp : p ∈ SingletonTransfer.Structure.limitProfiles k) :
+  MeasureTheory.Measure.map SingletonTransfer.Structure.InducedProfile.readUniformArray
+      (SingletonTransfer.Structure.InducedProfile.rankedGraphLaw p hp) =
+    SingletonTransfer.Structure.InducedProfile.infiniteGraphLaw p hp
+SingletonTransfer.Structure.jointLaw_eq_compProd_finiteProductKernel.{u_1, u_2, u_3, u_4} {Ω : Type u_1} {ι : Type u_2}
+  {B : Type u_3} [mΩ : MeasurableSpace Ω] [StandardBorelSpace Ω] [Fintype ι] [mB : MeasurableSpace B] {C : ι → Type u_4}
+  [mC : (i : ι) → MeasurableSpace (C i)] [∀ (i : ι), StandardBorelSpace (C i)] [∀ (i : ι), Nonempty (C i)]
+  {μ : MeasureTheory.Measure Ω} [MeasureTheory.IsFiniteMeasure μ] (X : (i : ι) → Ω → C i) (Y : Ω → B)
+  (hX : ∀ (i : ι), Measurable (X i)) (hY : Measurable Y)
+  (hind : ProbabilityTheory.iCondIndepFun (MeasurableSpace.comap Y mB) ⋯ X μ) :
+  MeasureTheory.Measure.map (fun ω => (Y ω, fun i => X i ω)) μ =
+    (MeasureTheory.Measure.map Y μ).compProd
+      (SingletonTransfer.Structure.finiteProductKernel fun i => ProbabilityTheory.condDistrib (X i) Y μ)
+SingletonTransfer.Structure.condDistrib_ae_eq_comap_of_condExp.{u_1, u_2, u_3, u_4} {Ω : Type u_1} {B : Type u_2}
+  {D : Type u_3} {C : Type u_4} [MeasurableSpace Ω] [MeasurableSpace B] [MeasurableSpace D] [MeasurableSpace C]
+  [StandardBorelSpace C] [Nonempty C] {μ : MeasureTheory.Measure Ω} [MeasureTheory.IsFiniteMeasure μ] (X : Ω → C)
+  (Y : Ω → B) (Z : Ω → D) (hX : Measurable X) (hY : Measurable Y) (hZ : Measurable Z) (g : B → D) (hg : Measurable g)
+  (hZY : Z = g ∘ Y)
+  (hlocal :
+    ∀ (s : Set C),
+      MeasurableSet s →
+        μ[(X ⁻¹' s).indicator fun ω => 1 | MeasurableSpace.comap Y inferInstance] =ᵐ[μ]
+          μ[(X ⁻¹' s).indicator fun ω => 1 | MeasurableSpace.comap Z inferInstance]) :
+  ⇑(ProbabilityTheory.condDistrib X Y μ) =ᵐ[MeasureTheory.Measure.map Y μ]
+    ⇑((ProbabilityTheory.condDistrib X Z μ).comap g hg)
+SingletonTransfer.Structure.UniversalKernelSampler.exists_measure_determined_realization.{u_1, u_3} {α : Type u_1}
+  {C : Type u_3} [MeasurableSpace α] [MeasurableSpace C] [StandardBorelSpace C] [Nonempty C]
+  (κ : ProbabilityTheory.Kernel α C) [ProbabilityTheory.IsMarkovKernel κ] :
+  ∃ T,
+    Measurable (Function.uncurry T) ∧
+      (∀ (a : α), MeasureTheory.Measure.map (T a) MeasureTheory.volume = κ a) ∧
+        ∀ (a b : α), κ a = κ b → ∀ (u : ↑unitInterval), T a u = T b u
+SingletonTransfer.Structure.FiniteKernelSymmetrization.exists_symmetric_realization_ae.{u_1, u_2, u_3} (G : Type u_1)
+  [Group G] [Fintype G] {X : Type u_2} {C : Type u_3} [MeasurableSpace X] [MeasurableSpace C] [MulAction G X]
+  [StandardBorelSpace C] [Nonempty C] (κ : ProbabilityTheory.Kernel X C) [ProbabilityTheory.IsMarkovKernel κ]
+  (hact : ∀ (g : G), Measurable fun x => g • x) (ν : MeasureTheory.Measure X)
+  (hinv : ∀ (g : G), ∀ᵐ (x : X) ∂ν, κ (g • x) = κ x) :
+  ∃ T,
+    Measurable (Function.uncurry T) ∧
+      (∀ (g : G) (x : X) (u : ↑unitInterval), T (g • x) u = T x u) ∧
+        ∀ᵐ (x : X) ∂ν, MeasureTheory.Measure.map (T x) MeasureTheory.volume = κ x
+SingletonTransfer.Structure.ExchangeableArray.exists_subsetArrayModel.{u_1} {k : ℕ} {C : Type u_1} [MeasurableSpace C]
+  [StandardBorelSpace C] [Nonempty C]
+  (μ : MeasureTheory.Measure (SingletonTransfer.Structure.ExchangeableArray.Array k ℕ C))
+  [MeasureTheory.IsProbabilityMeasure μ] (hμ : SingletonTransfer.Structure.ExchangeableArray.IsExchangeable μ) :
+  ∃ M, M.infiniteSampleLaw ℕ = μ
+SingletonTransfer.Structure.ExchangeableArray.infiniteSampleLaw_internalizedModelLift.{u_1} {k : ℕ} {C : Type u_1}
+  [MeasurableSpace C] [StandardBorelSpace C] [Nonempty C]
+  (μ : MeasureTheory.Measure (SingletonTransfer.Structure.ExchangeableArray.Array (k + 1) (ℕ ⊕ ℕ) C))
+  [MeasureTheory.IsFiniteMeasure μ] (hμ : SingletonTransfer.Structure.ExchangeableArray.IsExchangeable μ) (c0 : C)
+  (M : SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel k (Finset ℕ → C))
+  (hM :
+    M.infiniteSampleLaw ℕ =
+      MeasureTheory.Measure.map (SingletonTransfer.Structure.ExchangeableArray.internalize c0) μ) :
+  (SingletonTransfer.Structure.ExchangeableArray.internalizedModelLift μ c0 M).infiniteSampleLaw ℕ =
+    MeasureTheory.Measure.map (SingletonTransfer.Structure.ExchangeableArray.relabel Function.Embedding.inl) μ
+SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel.infiniteSampleLaw_lift.{v, w, z} {k : ℕ} {V : Type v}
+  {C : Type w} {D : Type z} [MeasurableSpace C] [MeasurableSpace D]
+  (M : SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel k D) (g : D → C) (hg : Measurable g)
+  (T : SingletonTransfer.Structure.ExchangeableArray.Array k (Fin (k + 1)) D → ↑unitInterval → C)
+  (hT : Measurable (Function.uncurry T))
+  (hsym :
+    ∀ (p : Equiv.Perm (Fin (k + 1))) (x : SingletonTransfer.Structure.ExchangeableArray.Array k (Fin (k + 1)) D)
+      (u : ↑unitInterval), T (SingletonTransfer.Structure.ExchangeableArray.relabel (Equiv.toEmbedding p) x) u = T x u)
+  [DecidableEq V] :
+  (M.lift g hg T hT hsym).infiniteSampleLaw V =
+    MeasureTheory.Measure.map (SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel.assembleLift g T)
+      ((M.infiniteSampleLaw V).prod (MeasureTheory.Measure.infinitePi fun x => MeasureTheory.volume))
+SingletonTransfer.Structure.MixtureIndependence.sectionLaw_ae_eq_of_indep.{u_1, u_2, u_3} {A : Type u_1} {B : Type u_2}
+  {C : Type u_3} [MeasurableSpace A] [MeasurableSpace B] [MeasurableSpace C] (ν : MeasureTheory.Measure A)
+  (ρ : MeasureTheory.Measure B) [MeasureTheory.IsProbabilityMeasure ν] [MeasureTheory.IsProbabilityMeasure ρ]
+  (F : A × B → C) (hF : Measurable F)
+  (hind : ProbabilityTheory.IndepFun (fun p => F (p.1, p.2.1)) (fun p => F (p.1, p.2.2)) (ν.prod (ρ.prod ρ)))
+  [MeasurableSpace.CountablyGenerated C] :
+  (fun a => MeasureTheory.Measure.map (fun b => F (a, b)) ρ) =ᵐ[ν] fun x => MeasureTheory.Measure.map F (ν.prod ρ)
+SingletonTransfer.Structure.ExchangeableArray.exists_frozenSubsetArrayModel.{u_1} {k : ℕ} {C : Type u_1}
+  [MeasurableSpace C] [StandardBorelSpace C] [Nonempty C]
+  (μ : MeasureTheory.Measure (SingletonTransfer.Structure.ExchangeableArray.Array k ℕ C))
+  [MeasureTheory.IsProbabilityMeasure μ] (hμ : SingletonTransfer.Structure.ExchangeableArray.IsExchangeable μ)
+  (hd :
+    ∀ (f g : ℕ ↪ ℕ),
+      (∀ (m n : ℕ), f m ≠ g n) →
+        ProbabilityTheory.IndepFun (SingletonTransfer.Structure.ExchangeableArray.relabel f)
+          (SingletonTransfer.Structure.ExchangeableArray.relabel g) μ) :
+  ∃ M a, M.infiniteSampleLaw ℕ = μ ∧ M.frozenSampleLaw a ℕ = μ
+SingletonTransfer.Structure.InducedProfile.exists_frozenModel_rankedGraphLaw {k : ℕ}
+  (p : SingletonTransfer.Structure.HomProfile k) (hp : p ∈ SingletonTransfer.Structure.limitProfiles k) :
+  ∃ M a,
+    M.infiniteSampleLaw ℕ = SingletonTransfer.Structure.InducedProfile.rankedGraphLaw p hp ∧
+      M.frozenSampleLaw a ℕ = SingletonTransfer.Structure.InducedProfile.rankedGraphLaw p hp
+SingletonTransfer.Structure.InducedProfile.exists_frozenModel_infiniteGraphLaw {k : ℕ}
+  (p : SingletonTransfer.Structure.HomProfile k) (hp : p ∈ SingletonTransfer.Structure.limitProfiles k) :
+  ∃ M a,
+    MeasureTheory.Measure.map SingletonTransfer.Structure.InducedProfile.readUniformArray (M.frozenSampleLaw a ℕ) =
+      SingletonTransfer.Structure.InducedProfile.infiniteGraphLaw p hp
+SingletonTransfer.Structure.ExchangeableArray.uniform_rankSplit_map.{u_1} {k : ℕ} {V : Type u_1} :
+  MeasureTheory.Measure.map SingletonTransfer.Structure.ExchangeableArray.rankSplit
+      (MeasureTheory.Measure.infinitePi fun x => MeasureTheory.volume) =
+    (MeasureTheory.Measure.infinitePi fun x => MeasureTheory.volume).prod
+      (MeasureTheory.Measure.infinitePi fun x => MeasureTheory.volume)
+SingletonTransfer.Structure.ExchangeableArray.uniform_emptySplit_map.{v} {k : ℕ} {V : Type v} :
+  MeasureTheory.Measure.map SingletonTransfer.Structure.ExchangeableArray.emptySplit
+      (MeasureTheory.Measure.infinitePi fun x => MeasureTheory.volume) =
+    MeasureTheory.volume.prod (SingletonTransfer.Structure.ExchangeableArray.nonemptyUniform k V)
+SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel.infiniteSampleLaw_map_disjoint_copies.{u, v, w, z}
+  {k : ℕ} {U : Type u} {V : Type v} {W : Type w} {C : Type z} [MeasurableSpace C] [DecidableEq U] [DecidableEq V]
+  [DecidableEq W] (M : SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel k C) (f : U ↪ W) (g : V ↪ W)
+  (hfg : ∀ (u : U) (v : V), f u ≠ g v) :
+  MeasureTheory.Measure.map
+      (fun x =>
+        (SingletonTransfer.Structure.ExchangeableArray.relabel f x,
+          SingletonTransfer.Structure.ExchangeableArray.relabel g x))
+      (M.infiniteSampleLaw W) =
+    MeasureTheory.Measure.map M.pairedFrozenSample
+      (MeasureTheory.volume.prod
+        ((SingletonTransfer.Structure.ExchangeableArray.nonemptyUniform k U).prod
+          (SingletonTransfer.Structure.ExchangeableArray.nonemptyUniform k V)))
+SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel.frozenSampleLaw_map_relabel.{u, v, w} {k : ℕ}
+  {U : Type u} {V : Type v} {C : Type w} [MeasurableSpace C] [DecidableEq U] [DecidableEq V]
+  (M : SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel k C) (a : ↑unitInterval) (f : U ↪ V) :
+  MeasureTheory.Measure.map (SingletonTransfer.Structure.ExchangeableArray.relabel f) (M.frozenSampleLaw a V) =
+    M.frozenSampleLaw a U
+SingletonTransfer.Structure.Hypergraphon.nonemptyCoordinates_map.{u_2} {k : ℕ} {V : Type u_2} [Fintype V]
+  [DecidableEq V] :
+  MeasureTheory.Measure.map SingletonTransfer.Structure.Hypergraphon.nonemptyCoordinates
+      (SingletonTransfer.Structure.Hypergraphon.sampleMeasure MeasureTheory.volume) =
+    SingletonTransfer.Structure.ExchangeableArray.nonemptyUniform k V
+SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel.toHypergraphon_value_eq_true_probability {k : ℕ}
+  (M : SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel k Bool) (a : ↑unitInterval)
+  (x : SingletonTransfer.Structure.Hypergraphon.Coordinates k (Fin k) ↑unitInterval) :
+  (M.toHypergraphon a).value x =
+    MeasureTheory.volume.real
+      {t | M.value k ⋯ (SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel.completeEdgeInput a x t) = true}
+SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel.toHypergraphon_homDensity_eq_frozenSampleLaw.{u_1}
+  {k : ℕ} {V : Type u_1} [Fintype V] [DecidableEq V]
+  (M : SingletonTransfer.Structure.ExchangeableArray.SubsetArrayModel k Bool) (a : ↑unitInterval)
+  (G : SingletonTransfer.KGraph k V) :
+  (M.toHypergraphon a).homDensity MeasureTheory.volume G =
+    (M.frozenSampleLaw a V).real (SingletonTransfer.Structure.ExchangeableArray.allEdgesTrue G)
+SingletonTransfer.Structure.exists_hypergraphon_of_mem_limitProfiles {k : ℕ}
+  (p : SingletonTransfer.Structure.HomProfile k) (hp : p ∈ SingletonTransfer.Structure.limitProfiles k) :
+  ∃ W, W.homProfile MeasureTheory.volume = p
+SingletonTransfer.Structure.limitProfiles_subset_kernelProfiles_allRanks (k : ℕ) :
+  SingletonTransfer.Structure.limitProfiles k ⊆ SingletonTransfer.Structure.kernelProfiles k
+SingletonTransfer.Structure.kernelProfiles_eq_limitProfiles {k : ℕ} (hk : 0 < k) :
+  SingletonTransfer.Structure.kernelProfiles k = SingletonTransfer.Structure.limitProfiles k
+SingletonTransfer.Structure.isCompact_kernelProfiles {k : ℕ} (hk : 0 < k) :
+  IsCompact (SingletonTransfer.Structure.kernelProfiles k)
+SingletonTransfer.Structure.BoundedColorability.family_spec {m : ℕ} (T : SingletonTransfer.KGraph 3 (Fin m))
+  (hm : 3 ≤ m) :
+  Nonempty (SingletonTransfer.Structure.BoundedColorability.Index T) ∧
+    (∀ (i : SingletonTransfer.Structure.BoundedColorability.Index T),
+        (SingletonTransfer.Structure.BoundedColorability.family T i).edges.Nonempty) ∧
+      SingletonTransfer.KGraph.HomFreeFamily (SingletonTransfer.Structure.BoundedColorability.family T) T ∧
+        SingletonTransfer.OrdinaryDensity.density (SingletonTransfer.Structure.BoundedColorability.family T) =
+          T.toPalette.lagrangian
+SingletonTransfer.Structure.BoundedColorability.density_family {m : ℕ} (T : SingletonTransfer.KGraph 3 (Fin m))
+  (hm : 0 < m) :
+  SingletonTransfer.OrdinaryDensity.density (SingletonTransfer.Structure.BoundedColorability.family T) =
+    T.toPalette.lagrangian
+SingletonTransfer.Structure.BoundedColorability.exists_optimal_support_hom.{u} {V : Type u} [Fintype V] [DecidableEq V]
+  [Nonempty V] {m : ℕ} (T : SingletonTransfer.KGraph 3 (Fin m)) (G : SingletonTransfer.KGraph 3 V)
+  (hG : SingletonTransfer.KGraph.HomFreeFamily (SingletonTransfer.Structure.BoundedColorability.family T) G) :
+  ∃ S,
+    S.Nonempty ∧
+      S.card ≤ m ∧
+        (G.induce S).toPalette.lagrangian = G.toPalette.lagrangian ∧
+          (G.induce S).toPalette.PairCoveredOn Finset.univ ∧
+            Nonempty ((G.induce S).Hom T) ∧
+              ∃ w,
+                SingletonTransfer.Palette.IsProbabilityWeight w ∧
+                  (∀ (x : ↥S), 0 < w x) ∧ (G.induce S).toPalette.weightedValue w = (G.induce S).toPalette.lagrangian
+SingletonTransfer.Structure.GammaSeed.lagrangian_graph :
+  SingletonTransfer.Structure.GammaSeed.graph.toPalette.lagrangian = 2 / 9
+SingletonTransfer.Structure.GammaSeed.homDensity_diamond_weight (u : ℝ) :
+  SingletonTransfer.Structure.GammaSeed.diamond.toPalette.homDensity
+      SingletonTransfer.Structure.GammaSeed.graph.toPalette (SingletonTransfer.Structure.GammaSeed.weight u) =
+    2 * (3 * u ^ 2 - u + 1) / 27
+SingletonTransfer.Structure.GammaSeed.template_nearExtremal {u : ℝ} (hu : 0 < u) (hu' : u < 1 / 6) :
+  SingletonTransfer.KGraph.NearExtremal
+    (SingletonTransfer.Structure.BoundedColorability.family SingletonTransfer.Structure.GammaSeed.graph) id
+    (SingletonTransfer.Structure.GammaSeed.template u hu hu').realization
+SingletonTransfer.Structure.GammaSeed.templateSequence_profile_injective :
+  Function.Injective fun n => (SingletonTransfer.Structure.GammaSeed.templateSequence n).profile
+SingletonTransfer.Structure.NearCompleteSeeds.missing_vertexDegree (L i : ℕ) (hi : i ≤ L) (x : Fin (28 * L)) :
+  (SingletonTransfer.Structure.NearCompleteSeeds.missing L i hi).vertexDegree x = 3
+SingletonTransfer.Structure.NearCompleteSeeds.missing_pairSquareSum (L i : ℕ) (hi : i ≤ L) :
+  (SingletonTransfer.Structure.NearCompleteSeeds.missing L i hi).pairSquareSum = 168 * L + 168 * i
+SingletonTransfer.Structure.NearCompleteSeeds.graphFamily_not_hom (t : ℕ) (i j : Fin t) (hij : i ≠ j) :
+  ¬Nonempty
+      ((SingletonTransfer.Structure.NearCompleteSeeds.graphFamily t i).Hom
+        (SingletonTransfer.Structure.NearCompleteSeeds.graphFamily t j))
+SingletonTransfer.Structure.NearCompleteSeeds.graphFamily_lagrangian (t : ℕ) (i : Fin t) :
+  (SingletonTransfer.Structure.NearCompleteSeeds.graphFamily t i).toPalette.lagrangian =
+    SingletonTransfer.Structure.NearCompleteSeeds.commonDensity t
+SingletonTransfer.Structure.NearCompleteSeeds.graphFamily_unique_optimum (t : ℕ) (i : Fin t)
+  (x : Fin (SingletonTransfer.Structure.NearCompleteSeeds.chosenOrder t) → ℝ)
+  (hx : SingletonTransfer.Palette.IsProbabilityWeight x)
+  (hopt :
+    (SingletonTransfer.Structure.NearCompleteSeeds.graphFamily t i).toPalette.weightedValue x =
+      (SingletonTransfer.Structure.NearCompleteSeeds.graphFamily t i).toPalette.lagrangian) :
+  x = fun x => 1 / ↑(SingletonTransfer.Structure.NearCompleteSeeds.chosenOrder t)
+SingletonTransfer.Structure.NearCompleteSeeds.templateFamily_profile_injective (t : ℕ) :
+  Function.Injective fun i => (SingletonTransfer.Structure.NearCompleteSeeds.templateFamily t i).profile
+SingletonTransfer.Structure.NearCompleteSeeds.density_forbiddenFamily (t : ℕ) (ht : 0 < t) :
+  SingletonTransfer.OrdinaryDensity.density (SingletonTransfer.Structure.NearCompleteSeeds.forbiddenFamily t) =
+    SingletonTransfer.Structure.NearCompleteSeeds.commonDensity t
+SingletonTransfer.Structure.MultiColorability.density_family.{u} {ι : Type u} {m : ℕ} [Nonempty ι]
+  (T : ι → SingletonTransfer.KGraph 3 (Fin m)) (hm : 0 < m) (α : ℝ) (hT : ∀ (i : ι), (T i).toPalette.lagrangian = α) :
+  SingletonTransfer.OrdinaryDensity.density (SingletonTransfer.Structure.MultiColorability.family T) = α
+SingletonTransfer.Structure.Hypergraphon.exists_finite_zeroClasses_of_multiColorability.{u, v} {ι : Type u} {m : ℕ}
+  {Ω : Type v} [MeasurableSpace Ω] [Nonempty ι] (T : ι → SingletonTransfer.KGraph 3 (Fin m)) (hm : 3 ≤ m)
+  (W : SingletonTransfer.Structure.Hypergraphon 3 Ω) (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ]
+  (hF :
+    ∀ (i : SingletonTransfer.Structure.MultiColorability.Index T),
+      W.homDensity μ (SingletonTransfer.Structure.MultiColorability.family T i) = 0)
+  (hext :
+    W.edgeDensity μ =
+      SingletonTransfer.OrdinaryDensity.density (SingletonTransfer.Structure.MultiColorability.family T)) :
+  ∃ J x A,
+    Fintype.card J ≤ m ∧
+      (∀ (i : J), MeasurableSet (A i) ∧ 0 < μ (A i)) ∧
+        (Pairwise fun i j => Disjoint (A i) (A j)) ∧
+          (∀ᵐ (x : Ω) (y : Ω) ∂μ, W.pairKernel μ x y = 0 ↔ ∃ i, x ∈ A i ∧ y ∈ A i) ∧
+            μ (SingletonTransfer.Structure.Hypergraphon.zeroClassResidual A) = 0 ∧
+              ∀ᵐ (p : (Ω × Ω) × ↑unitInterval) ∂(μ.prod μ).prod MeasureTheory.volume,
+                W.conditionalPairDensity μ p.1.1 p.1.2 p.2 = W.pairKernel μ p.1.1 p.1.2
+SingletonTransfer.Structure.Hypergraphon.exists_uniform_template_anchor.{u, v} {ι : Type u} [Nonempty ι] {m : ℕ}
+  {Ω : Type v} [MeasurableSpace Ω] (T : ι → SingletonTransfer.KGraph 3 (Fin m)) (hm : 3 ≤ m) (α : ℝ)
+  (hT : ∀ (i : ι), (T i).toPalette.lagrangian = α)
+  (hunique :
+    ∀ (i : ι) (x : Fin m → ℝ),
+      SingletonTransfer.Palette.IsProbabilityWeight x →
+        (T i).toPalette.weightedValue x = (T i).toPalette.lagrangian → x = fun x => 1 / ↑m)
+  (W : SingletonTransfer.Structure.Hypergraphon 3 Ω) (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ]
+  (hF :
+    ∀ (i : SingletonTransfer.Structure.MultiColorability.Index T),
+      W.homDensity μ (SingletonTransfer.Structure.MultiColorability.family T i) = 0)
+  (hext :
+    W.edgeDensity μ =
+      SingletonTransfer.OrdinaryDensity.density (SingletonTransfer.Structure.MultiColorability.family T)) :
+  ∃ i A,
+    (∀ (j : Fin m), MeasurableSet (A j) ∧ 0 < μ (A j) ∧ μ.real (A j) = 1 / ↑m) ∧
+      (Pairwise fun i j => Disjoint (A i) (A j)) ∧
+        (∀ᵐ (x : Ω) (y : Ω) ∂μ, W.pairKernel μ x y = 0 ↔ ∃ j, x ∈ A j ∧ y ∈ A j) ∧
+          μ (SingletonTransfer.Structure.Hypergraphon.zeroClassResidual A) = 0 ∧
+            (∀ᵐ (p : (Ω × Ω) × ↑unitInterval) ∂(μ.prod μ).prod MeasureTheory.volume,
+                W.conditionalPairDensity μ p.1.1 p.1.2 p.2 = W.pairKernel μ p.1.1 p.1.2) ∧
+              0 <
+                ∫ (x : SingletonTransfer.Structure.Hypergraphon.Coordinates 3 (Fin m) Ω),
+                  W.homIntegrand (T i)
+                    x ∂SingletonTransfer.Structure.Hypergraphon.coordinateMeasureWith fun j => μ[|A j]
+SingletonTransfer.Structure.Hypergraphon.PairAttachment.homDensity_graphOn_pos.{u, v} {n : ℕ} {V : Type u} [Fintype V]
+  [DecidableEq V] {Ω : Type v} [MeasurableSpace Ω] (W : SingletonTransfer.Structure.Hypergraphon (n + 3) Ω)
+  (Q : SingletonTransfer.KGraph (n + 3) V) (R : Finset (SingletonTransfer.Structure.Hypergraphon.PairAttachment.Pair V))
+  (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ] (ν : V → MeasureTheory.Measure Ω)
+  [∀ (i : V), MeasureTheory.IsProbabilityMeasure (ν i)] (hν : ∀ (i : V), (ν i).AbsolutelyContinuous μ)
+  (hbase :
+    0 <
+      ∫ (x : SingletonTransfer.Structure.Hypergraphon.Coordinates (n + 3) V Ω),
+        W.homIntegrand Q x ∂SingletonTransfer.Structure.Hypergraphon.coordinateMeasureWith ν)
+  (hpairs :
+    ∀ᵐ (x :
+      SingletonTransfer.Structure.Hypergraphon.Coordinates (n + 3) V
+        Ω) ∂SingletonTransfer.Structure.Hypergraphon.coordinateMeasureWith ν,
+      ∀ p ∈ R,
+        0 <
+          W.conditionalPairDensity μ (x.1 (↑p).1) (x.1 (↑p).2)
+            (x.2 (SingletonTransfer.Structure.Hypergraphon.PairAttachment.pairFace p))) :
+  0 < W.homDensity μ (SingletonTransfer.Structure.Hypergraphon.PairAttachment.graphOn Q R)
+SingletonTransfer.Structure.Hypergraphon.averagedEdgeValue_zero_of_template_anchor.{u, v} {ι : Type u} {m : ℕ}
+  {Ω : Type v} [MeasurableSpace Ω] (T : ι → SingletonTransfer.KGraph 3 (Fin m)) (hm : 2 ≤ m) (i : ι)
+  (hpair : (T i).toPalette.PairCoveredOn Finset.univ) (hcount : ∀ (j : ι), (T i).edges.card = (T j).edges.card)
+  (W : SingletonTransfer.Structure.Hypergraphon 3 Ω) (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure μ]
+  (hF :
+    ∀ (j : SingletonTransfer.Structure.MultiColorability.Index T),
+      W.homDensity μ (SingletonTransfer.Structure.MultiColorability.family T j) = 0)
+  (A : Fin m → Set Ω) (hA : ∀ (j : Fin m), MeasurableSet (A j)) (hpos : ∀ (j : Fin m), 0 < μ (A j))
+  (hdisj : Pairwise fun i j => Disjoint (A i) (A j))
+  (hzero : ∀ᵐ (x : Ω) (y : Ω) ∂μ, W.pairKernel μ x y = 0 ↔ ∃ j, x ∈ A j ∧ y ∈ A j)
+  (hstation :
+    ∀ᵐ (p : (Ω × Ω) × ↑unitInterval) ∂(μ.prod μ).prod MeasureTheory.volume,
+      W.conditionalPairDensity μ p.1.1 p.1.2 p.2 = W.pairKernel μ p.1.1 p.1.2)
+  (hanchor :
+    0 <
+      ∫ (x : SingletonTransfer.Structure.Hypergraphon.Coordinates 3 (Fin m) Ω),
+        W.homIntegrand (T i) x ∂SingletonTransfer.Structure.Hypergraphon.coordinateMeasureWith fun j => μ[|A j])
+  (f : Fin 3 → Fin m) (hf : SingletonTransfer.KGraph.tupleEdge f ∉ (T i).edges) :
+  W.averagedEdgeValue (fun j => μ[|A j]) f = 0
+SingletonTransfer.Structure.Hypergraphon.homProfile_eq_template_of_multiColorability.{u, v} {ι : Type u} {m : ℕ}
+  {Ω : Type v} [MeasurableSpace Ω] [Nonempty ι] (T : ι → SingletonTransfer.KGraph 3 (Fin m)) (hm : 3 ≤ m) (α : ℝ)
+  (hT : ∀ (i : ι), (T i).toPalette.lagrangian = α) (hTu : ∀ (i : ι), (T i).uniformValue = α)
+  (hunique :
+    ∀ (i : ι) (x : Fin m → ℝ),
+      SingletonTransfer.Palette.IsProbabilityWeight x →
+        (T i).toPalette.weightedValue x = (T i).toPalette.lagrangian → x = fun x => 1 / ↑m)
+  (hpair : ∀ (i : ι), (T i).toPalette.PairCoveredOn Finset.univ)
+  (hcount : ∀ (i j : ι), (T i).edges.card = (T j).edges.card) (W : SingletonTransfer.Structure.Hypergraphon 3 Ω)
+  (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ]
+  (hF :
+    ∀ (i : SingletonTransfer.Structure.MultiColorability.Index T),
+      W.homDensity μ (SingletonTransfer.Structure.MultiColorability.family T i) = 0)
+  (hext :
+    W.edgeDensity μ =
+      SingletonTransfer.OrdinaryDensity.density (SingletonTransfer.Structure.MultiColorability.family T)) :
+  ∃ i, W.homProfile μ = (SingletonTransfer.Structure.finiteGraphTemplate (T i) ⋯).profile
+SingletonTransfer.Structure.FiniteWeightedTemplate.tendsto_editDistance_of_pairCovered_homLimit {k : ℕ}
+  (T : SingletonTransfer.Structure.FiniteWeightedTemplate k) (hk : 0 < k)
+  (P : SingletonTransfer.KGraph k (Fin T.classCount)) (hpalette : T.palette = P.toPalette)
+  (hP : P.toPalette.PairCoveredOn Finset.univ) {n : ℕ → ℕ} (hn : Filter.Tendsto n Filter.atTop Filter.atTop)
+  (G : (j : ℕ) → SingletonTransfer.KGraph k (Fin (n j)))
+  (hlim :
+    ∀ (A : SingletonTransfer.Structure.FiniteGraph k),
+      Filter.Tendsto (fun j => SingletonTransfer.Structure.finiteHomDensity A (G j)) Filter.atTop
+        (nhds ↑(T.profile A))) :
+  Filter.Tendsto (fun j => (G j).editDistance (T.realization (n j))) Filter.atTop (nhds 0)
+SingletonTransfer.Structure.stableRelativeTo_of_pairCovered_kernel_classification.{u, v} {k t : ℕ} {ι : Type u}
+  {C : ι → Type v} [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)]
+  (F : (i : ι) → SingletonTransfer.KGraph k (C i)) (hk : 0 < k) (ht : 0 < t)
+  (T : Fin t → SingletonTransfer.Structure.FiniteWeightedTemplate k)
+  (P : (a : Fin t) → SingletonTransfer.KGraph k (Fin (T a).classCount))
+  (hpalette : ∀ (a : Fin t), (T a).palette = (P a).toPalette)
+  (hP : ∀ (a : Fin t), (P a).toPalette.PairCoveredOn Finset.univ)
+  (hclass :
+    ∀ (W : SingletonTransfer.Structure.Hypergraphon k ↑unitInterval),
+      (∀ (i : ι), W.homDensity MeasureTheory.volume (F i) = 0) →
+        W.edgeDensity MeasureTheory.volume = SingletonTransfer.OrdinaryDensity.density F →
+          ∃ a, W.homProfile MeasureTheory.volume = (T a).profile) :
+  SingletonTransfer.Structure.StableRelativeTo F T
+SingletonTransfer.Structure.stabilityNumber_eq_of_pairCovered_extremal_templates.{u, v} {k t : ℕ} {ι : Type u}
+  {C : ι → Type v} [(i : ι) → Fintype (C i)] [(i : ι) → DecidableEq (C i)]
+  (F : (i : ι) → SingletonTransfer.KGraph k (C i)) (hk : 0 < k) (ht : 0 < t)
+  (T : Fin t → SingletonTransfer.Structure.FiniteWeightedTemplate k)
+  (P : (a : Fin t) → SingletonTransfer.KGraph k (Fin (T a).classCount))
+  (hpalette : ∀ (a : Fin t), (T a).palette = (P a).toPalette)
+  (hP : ∀ (a : Fin t), (P a).toPalette.PairCoveredOn Finset.univ)
+  (hfree : ∀ (a : Fin t), SingletonTransfer.KGraph.HomFreeFamily F (P a))
+  (hvalue : ∀ (a : Fin t), (P a).toPalette.weightedValue (T a).weight = SingletonTransfer.OrdinaryDensity.density F)
+  (hinj : Function.Injective fun a => (T a).profile)
+  (hclass :
+    ∀ (W : SingletonTransfer.Structure.Hypergraphon k ↑unitInterval),
+      (∀ (i : ι), W.homDensity MeasureTheory.volume (F i) = 0) →
+        W.edgeDensity MeasureTheory.volume = SingletonTransfer.OrdinaryDensity.density F →
+          ∃ a, W.homProfile MeasureTheory.volume = (T a).profile) :
+  SingletonTransfer.KGraph.stabilityNumber F = ↑t

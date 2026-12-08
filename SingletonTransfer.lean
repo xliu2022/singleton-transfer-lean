@@ -1347,3 +1347,4 @@ public import SingletonTransfer.Transforms.RootLinkPerturbation
 public import SingletonTransfer.Weighted.ExactInjectionChannel
 public import SingletonTransfer.Weighted.ExactInjectionJointMoments
 public import SingletonTransfer.Weighted.ManuscriptRootPartitionConcentration
+public import SingletonTransfer.Structure

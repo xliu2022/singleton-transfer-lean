@@ -1,0 +1,5 @@
+'SingletonTransfer.StructureRegistry.structural_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.StructureRegistry.stability_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingletonTransfer.StructureRegistry.threshold' depends on axioms: [propext]
+'SingletonTransfer.StructureRegistry.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+computable: SingletonTransfer.StructureRegistry.threshold

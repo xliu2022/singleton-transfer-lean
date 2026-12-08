@@ -8332,10 +8332,10 @@
   "scope": "principal theorem statements and proofs, with their full transitive dependency closure",
   "checker": "Lean kernel replay from an empty environment; quotient declarations post-checked",
   "source_freshness_checked": true,
-  "verified_modules": 1630,
-  "verified_build_report_sha256": "f00b12bd4a80da0154afcf743fcbeb59e8fea81d77abb2446a31e19a93aec7f0",
+  "verified_modules": 2028,
+  "verified_build_report_sha256": "dbeb5ba305844db9c4fe2b5d2c855dbf09c2f72b905a0772e133a442b85de433",
   "export_command": "leanexport SingletonTransfer -- <the targets listed below>",
   "check_command": "leanchecker --from-export principal-theorems.export",
-  "seconds": 84.028,
+  "seconds": 94.429,
   "export_bytes": 732387346
 }

@@ -1,0 +1,105 @@
+{
+  "status": "passed",
+  "platform": "macOS arm64",
+  "lean": "Lean (version 4.35.0-rc2, arm64-apple-darwin24.6.0, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)",
+  "pipeline_commit": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+  "comparison": {
+    "method": "Canonical Challenge compiled in an isolated module from the pinned dependency artifacts. The solution was compiled separately. Lake compared their exports with the Lean and NanoDa kernels. Local macOS execution used --inadvisably-no-sandbox.",
+    "theorems": [
+      "SingletonTransfer.StructureRegistry.structural_transfer",
+      "SingletonTransfer.StructureRegistry.stability_spectrum"
+    ],
+    "definitions": [
+      "SingletonTransfer.StructureRegistry.threshold",
+      "SingletonTransfer.StructureRegistry.target"
+    ],
+    "seconds": 73.0,
+    "log_sha256": "13f825408bda946502c05bcf70372dfc06978feaf8869d3eb1bb9eb7ccdd4cab",
+    "exports": {
+      "challenge.export": {
+        "bytes": 42366143,
+        "sha256": "4437206e36b9d56ca2b36c2b6fd02504195e668945a06202b90ed93f8345ab95"
+      },
+      "solution.export": {
+        "bytes": 533720863,
+        "sha256": "5db4a3383919fd83b641b436eaaf303efed328cff9f29d821af18f15397438f6"
+      }
+    }
+  },
+  "transitive_axioms": {
+    "SingletonTransfer.StructureRegistry.structural_transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.StructureRegistry.stability_spectrum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SingletonTransfer.StructureRegistry.threshold": [
+      "propext"
+    ],
+    "SingletonTransfer.StructureRegistry.target": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "executable_definitions": [
+    "SingletonTransfer.StructureRegistry.threshold"
+  ],
+  "static_checks": {
+    "source_files": 2109,
+    "lean_parsed_headers": 2109,
+    "maximum_source_lines": 8423,
+    "challenge_lines": 218,
+    "challenge_bytes": 10818,
+    "challenge_direct_imports": [
+      "Mathlib.Data.ENat.Lattice",
+      "Mathlib.Data.Fintype.Pi",
+      "Mathlib.Data.Fintype.Powerset",
+      "Mathlib.Data.Nat.Choose.Sum",
+      "Mathlib.Topology.Homeomorph.Lemmas",
+      "Mathlib.Topology.UnitInterval"
+    ],
+    "metadata_origin": "source-based",
+    "pinned_packages": 9
+  },
+  "sources": {
+    "StructureChallenge.lean": "965e9f180bbfa1de7e385071fb9b563a251480ade2a140c60d04478fe1af2b9e",
+    "StructureSolution.lean": "1afdfaf48c9af17908cd33a0e553bdf0060a5446210c71ea5627cff5a1b6fe39",
+    "structure-comparator.json": "d75e5f504cfd0f7acb27ffd545bd86f7f1339bc4b2d9c5c74d4db088de543a48",
+    "structure-formalization.yaml": "7b3a1070995d322c91a55950df6e2a71318daad728d800da350701d9d31bcaa6",
+    "lean-toolchain": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a",
+    "lake-manifest.json": "4d681960d8ec718a7dc70b5e8e4bb1b0ff6b9f37b6f3c65875026788a6795819",
+    "docs/structural-manuscript.pdf": "a1adffd87ef5e5340325a0b21d985b15265919bed225e0a4a15723fe3db209e0",
+    "docs/structural-manuscript.tex": "46774595e59fa0abd972484a78ff68c0fa389b7f82b545419c49e153c8e9e6af",
+    "docs/references.bib": "00ea9a474ffd5ad36552467ed2a3cca2f2faf300942f4722c78a625ef353debd",
+    "verification/PalomarStructure.lean": "f363a367ca7f380de5cd0157e9c421c366723ac8870054f384ec591cfd3b6557",
+    "verification/StructureAxioms.lean": "c941e40114777a717b7ccd7f0f824e7d08d6805d7228289ff3c7c1f7680281a7",
+    "verification/StructureStatements.lean": "7e5f241afbea9b4752817341322cbe20c26b99286c52eadea5d9e1827e81e955",
+    "verification/structure-theorem-map.json": "9c569783432a6c4306a9765e5cda3798a8cb2d7edb8e38a4923adca70779e4d1"
+  },
+  "proof_library": {
+    "modules": 2028,
+    "rebuilt": 8,
+    "reused": 2020,
+    "structure_axiom_queries": 407,
+    "structure_statement_queries": 126,
+    "density_kernel_replay_targets": 8326,
+    "density_statement_queries": 8338,
+    "density_computability_queries": 28,
+    "reports": {
+      "verification/build-results.json": "dbeb5ba305844db9c4fe2b5d2c855dbf09c2f72b905a0772e133a442b85de433",
+      "verification/kernel-replay.json": "5e6a125566ee5f068715db2c594ee5f766d4f296f70b29a085d3b8f384496b3a",
+      "verification/phase46-statement-audit.json": "bf44bddd974907c7b21582ae65852c1f5a1776d6c0c69da05a30245944812f44",
+      "verification/phase46-computability-audit.json": "42dfb6c75c1ede2915fb7fe7d2ec531e97d484103c9fd54704ed6b2ef90d800b"
+    }
+  },
+  "logs": {
+    "registered-axioms.log": "f9d4d35b879fce96f67d2d2cda850e178c620a785e9521023f21e5308e5d0b5a",
+    "structure-axioms.log": "652e755e85809208e076a3faad0eb6635208395b0f9bc8a069b463970a1ec6a8",
+    "structure-statements.log": "0bf265a38b11611fc0df627f0fadd9b62f0983082933a9eb46489abfb383a338"
+  }
+}

@@ -1,0 +1,89 @@
+version: "v0.4"
+
+project:
+  name: "Transferring Turán densities and extremal structures to single forbidden hypergraphs"
+  description: >-
+    Given a nonempty finite family of r-uniform hypergraphs with edges, r at
+    least three, the same single forbidden hypergraph realizes the transformed
+    Turán density, the canonical homeomorphism of extremal limit spaces,
+    recovery and lifting of finite near-extremal graphs, and equality of the
+    ordinary stability numbers. For every positive finite stability number
+    and for infinity, a single forbidden triple system realizes that value.
+    The shared library also contains the earlier density-transfer formalization.
+  authors: ["Xizhi Liu"]
+  responsible_maintainers: ["Xizhi Liu"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C65", "05C35"]
+
+sources:
+  - title: "Transferring Turán densities and extremal structures to single forbidden hypergraphs"
+    authors: ["Heng Li", "Xizhi Liu"]
+    type: manuscript
+    relationship: formalizes
+    location: "docs/structural-manuscript.tex"
+    note: >-
+      The selected statements are Theorem 1.1 and Corollary 1.2. The repository
+      includes the authors' PDF, LaTeX source and bibliography.
+  - title: "From forbidden families to single forbidden hypergraphs"
+    authors: ["Heng Li", "Xizhi Liu"]
+    type: manuscript
+    relationship: background
+    location: "docs/forbidden_families-original.tex"
+    note: "Provides the single-forbidden-hypergraph construction underlying the structural result."
+
+related_formalizations:
+  - id: "PALOMAR-2026-12-03-000085"
+    relationship: "extends"
+    note: >-
+      Version 1 of this entry registered the earlier density-transfer theorems
+      in the shared library at commit eb5aa7f860634f80ce1423f0cb63e97fb1649d19.
+  - id: "https://github.com/Lean-MoDS/StatsMLlib/tree/edcd3104f1eaf6b2eba9d2fc7ecb0f09aa7f606f"
+    relationship: "adapts"
+    note: "The shared library's two McDiarmid modules preserve the upstream notices and Apache-2.0 licence."
+
+status:
+  scope: >-
+    The Comparator selects the full structural transfer in Theorem 1.1 and
+    the complete positive stability spectrum in Corollary 1.2. It also compares
+    the threshold and the single target graph. The broader structural library
+    formalizes Sections 1 through 5. Applications 6.1 through 6.3 are outside this scope.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: other
+      models: ["OpenAI GPT"]
+      tool_setup: >-
+        Xizhi Liu reports GPT assistance with the original structural proofs.
+        The exact model versions and per-lemma attribution were not recorded.
+    - method: agent
+      models: ["OpenAI GPT-6"]
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        Ported the supplied Lean source to public modules and prepared the
+        independent statement, equivalences to the proof library, and mechanical checks.
+
+fidelity:
+  divergences: >-
+    Rank r+3 and indices Fin (l+1) encode all ranks at least three and finite
+    nonempty families. Vertices are finitely labelled and isolates are included.
+    The target is the manuscript's finite catalogue construction relabelled on
+    a finite ordinal. The integer threshold is executable. Canonical relabelling
+    of the target uses classical finite enumeration. Extremal limits are
+    homomorphism-density profiles with the product topology. Finite recovery
+    uses the equivalent eventual bound for every positive edit tolerance.
+    The stability number ranges over the extended naturals.
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    The statement was checked against both numbered manuscript results,
+    including the common target, optimizing masses, the join on individual
+    homomorphism coordinates, edit normalization and quantifier order in
+    ordinary stability. Independent human review of this registration interface
+    has not been recorded.
