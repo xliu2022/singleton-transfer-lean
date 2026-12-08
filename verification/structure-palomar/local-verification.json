@@ -70,7 +70,7 @@
     "StructureChallenge.lean": "965e9f180bbfa1de7e385071fb9b563a251480ade2a140c60d04478fe1af2b9e",
     "StructureSolution.lean": "1afdfaf48c9af17908cd33a0e553bdf0060a5446210c71ea5627cff5a1b6fe39",
     "structure-comparator.json": "d75e5f504cfd0f7acb27ffd545bd86f7f1339bc4b2d9c5c74d4db088de543a48",
-    "structure-formalization.yaml": "7b3a1070995d322c91a55950df6e2a71318daad728d800da350701d9d31bcaa6",
+    "palomar/structure/formalization.yaml": "7b3a1070995d322c91a55950df6e2a71318daad728d800da350701d9d31bcaa6",
     "lean-toolchain": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a",
     "lake-manifest.json": "4d681960d8ec718a7dc70b5e8e4bb1b0ff6b9f37b6f3c65875026788a6795819",
     "docs/structural-manuscript.pdf": "a1adffd87ef5e5340325a0b21d985b15265919bed225e0a4a15723fe3db209e0",

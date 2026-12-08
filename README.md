@@ -19,7 +19,7 @@ This repository contains the Lean formalizations of two papers by **Heng Li and 
 
 [StructureChallenge.lean](StructureChallenge.lean) specifies the statements using Mathlib. [StructureSolution.lean](StructureSolution.lean) connects them to the proof library. The threshold is executable. The target uses classical enumeration to relabel the finite catalogue on a finite ordinal.
 
-The [theorem map](verification/structure-theorem-map.json) identifies the proofs for the 18 numbered items in Sections 1–5, including Definition 5.1. Section 6 applications are outside the recorded scope. The [metadata](structure-formalization.yaml), [local verification record](verification/structure-palomar/local-verification.json), and [Linux preflight workflow](.github/workflows/palomar-structure-preflight.yml) refer to this paper.
+The [theorem map](verification/structure-theorem-map.json) identifies the proofs for the 18 numbered items in Sections 1–5, including Definition 5.1. Section 6 applications are outside the recorded scope. The [metadata](palomar/structure/formalization.yaml), [local verification record](verification/structure-palomar/local-verification.json), and [Linux preflight workflow](.github/workflows/palomar-structure-preflight.yml) refer to this paper.
 
 ## Density-transfer theorems
 

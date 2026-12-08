@@ -10,7 +10,7 @@ parser.add_argument('--include-verified-cache',action='store_true',
 args=parser.parse_args()
 files=[root/x for x in ['README.md','LICENSE','SingletonTransfer.lean','Challenge.lean','Solution.lean',
                          'comparator.json','formalization.yaml','StructureChallenge.lean','StructureSolution.lean',
-                         'structure-comparator.json','structure-formalization.yaml','lakefile.toml','lake-manifest.json',
+                         'structure-comparator.json','palomar/structure/formalization.yaml','lakefile.toml','lake-manifest.json',
                          'lean-toolchain','.gitignore']]
 tex_auxiliary_suffixes = ('.aux', '.fdb_latexmk', '.fls', '.log', '.out', '.synctex.gz')
 files += [p for base in ['SingletonTransfer','docs','verification','.github/workflows'] for p in (root/base).rglob('*')
