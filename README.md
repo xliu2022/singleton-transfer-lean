@@ -1,6 +1,6 @@
 # Single forbidden hypergraphs in Lean
 
-This repository contains the Lean formalizations of two papers by **Heng Li and Xizhi Liu**. **Xizhi Liu** formalized and maintains both developments with GPT assistance.
+This repository contains the Lean formalizations of two papers by **Heng Li and Xizhi Liu**. **Xizhi Liu** maintains both Lean developments.
 
 | Paper | Manuscript | Palomar interface |
 |---|---|---|
@@ -18,6 +18,8 @@ This repository contains the Lean formalizations of two papers by **Heng Li and 
 | `threshold`, `target` | The computable bound on the selector parameter and the common forbidden hypergraph in finite labels |
 
 [StructureChallenge.lean](StructureChallenge.lean) specifies the statements using Mathlib. [StructureSolution.lean](StructureSolution.lean) connects them to the proof library. The threshold is executable. The target uses classical enumeration to relabel the finite catalogue on a finite ordinal.
+
+The structural manuscript credits GPT with generating all of its mathematical proofs. GPT also wrote most of the original Lean formalization of the structural results. GPT-6 Codex ported that code to public Lean modules and prepared the Palomar interface and mechanical checks.
 
 The [theorem map](verification/structure-theorem-map.json) identifies the proofs for the 18 numbered items in Sections 1–5, including Definition 5.1. Section 6 applications are outside the recorded scope. The [metadata](palomar/structure/formalization.yaml), [local verification record](verification/structure-palomar/local-verification.json), and [Linux preflight workflow](.github/workflows/palomar-structure-preflight.yml) refer to this paper.
 

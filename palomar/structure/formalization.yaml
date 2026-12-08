@@ -59,14 +59,20 @@ automation:
     - method: other
       models: ["OpenAI GPT"]
       tool_setup: >-
-        Xizhi Liu reports GPT assistance with the original structural proofs.
+        The structural manuscript states that GPT generated all of its mathematical proofs.
+    - method: other
+      models: ["OpenAI GPT"]
+      tool_setup: >-
+        GPT wrote most of the original Lean formalization of the structural results.
+        Xizhi Liu maintains the formalization.
         The exact model versions and per-lemma attribution were not recorded.
     - method: agent
       models: ["OpenAI GPT-6"]
       framework: "OpenAI Codex"
       tool_setup: >-
-        Ported the supplied Lean source to public modules and prepared the
-        independent statement, equivalences to the proof library, and mechanical checks.
+        GPT-6 Codex ported the supplied Lean code to public modules, wrote the
+        independent Palomar statements, connected them to the proof library,
+        and prepared the mechanical checks.
 
 fidelity:
   divergences: >-
